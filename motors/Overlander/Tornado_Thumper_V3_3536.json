@@ -1,0 +1,60 @@
+{
+    "Image": "",
+    "Manufacturer": "Overlander",
+    "Name": "Tornado Thumper V3 3536",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1500",
+        "1300",
+        "1050"
+    ],
+    "Internal Resistance (mΩ)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Naked Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "98.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "3.5mm bullet",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "not published",
+    "Link": "",
+    "Per-KV Values": {
+        "1500": {
+            "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/353605-1500KV-Tornado-Thumper-V3-Brushless-Outrunner-RC-Motor.png",
+            "Price ($)": "35.42",
+            "Link": "https://overlander.co.uk/product/3536-05-1500kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
+        },
+        "1300": {
+            "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/Untitled-design-4.png",
+            "Price ($)": "36.71",
+            "Link": "https://overlander.co.uk/product/3536-06-1300kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
+        },
+        "1050": {
+            "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/353608-1050KV-Tornado-Thumper-V3-Brushless-Outrunner-RC-Motor.png",
+            "Price ($)": "35.42",
+            "Link": "https://overlander.co.uk/product/3536-08-1050kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
+        }
+    }
+}
