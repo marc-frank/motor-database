@@ -1,0 +1,77 @@
+{
+    "Image": "https://emrax.com/wp-content/uploads/2024/09/268B.jpg",
+    "Manufacturer": "EMRAX",
+    "Name": "EMRAX 268 CC",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Axial",
+    "KV (RPM/V)": [
+        "5.83",
+        "8.68",
+        "23.56",
+        "16.49",
+        "11.78",
+        "6.11",
+        "4.08"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "not published",
+    "Base Type": "not published",
+    "Base Material": "Aluminium",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "21900.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "ring lug",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "40.0, 35.0",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Steel",
+    "Shaft Retention": "Lock Nut",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "80.0, 72.0",
+    "Bearing Inner Diameter": "40.0, 35.0",
+    "Bearing Thickness": "18.0, 27.0",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "75.0, 86.0",
+    "Number of Mounting Screws": "6, 16",
+    "Mounting Screw Thread": "M10, M8",
+    "Link": "https://emrax.com/e-motors/emrax-268/",
+    "Per-KV Values": {
+        "5.83": {
+            "Internal Resistance (mΩ)": "22.62",
+            "Cable length (mm)": "35.0"
+        },
+        "8.68": {
+            "Internal Resistance (mΩ)": "9.67",
+            "Cable length (mm)": "35.0"
+        },
+        "23.56": {
+            "Internal Resistance (mΩ)": "1.90",
+            "Cable length (mm)": "40.0"
+        },
+        "16.49": {
+            "Internal Resistance (mΩ)": "3.51",
+            "Cable length (mm)": "not published"
+        },
+        "11.78": {
+            "Internal Resistance (mΩ)": "5.61",
+            "Cable length (mm)": "not published"
+        },
+        "6.11": {
+            "Internal Resistance (mΩ)": "19.05",
+            "Cable length (mm)": "not published"
+        },
+        "4.08": {
+            "Internal Resistance (mΩ)": "48.85",
+            "Cable length (mm)": "not published"
+        }
+    }
+}
