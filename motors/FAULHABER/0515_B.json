@@ -1,0 +1,46 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/09/0d/52/1755609713/0515_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "0515 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "Slotless, 2P",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "8282"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Steel, nickel plated",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1.6",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "75.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Flex print (3-pole, 1 mm pitch)",
+    "Shaft Diameter (external) (mm)": "0.8",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Sintered Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.faulhaber.com/en/products/series/0515b/",
+    "Per-KV Values": {
+        "8282": {
+            "Internal Resistance (mΩ)": "16100.0"
+        }
+    }
+}

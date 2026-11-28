@@ -1,0 +1,54 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/70/de/8d/1755609867/3216_BXTR_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "3216 BXT R",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "Slotted, 14P",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "691",
+        "530",
+        "267"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "Unibell",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "57.9",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "17.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.faulhaber.com/en/products/series/3216bxtr/",
+    "Per-KV Values": {
+        "691": {
+            "Internal Resistance (mΩ)": "550.0"
+        },
+        "530": {
+            "Internal Resistance (mΩ)": "880.0"
+        },
+        "267": {
+            "Internal Resistance (mΩ)": "3260.0"
+        }
+    }
+}

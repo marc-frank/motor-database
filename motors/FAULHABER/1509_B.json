@@ -1,0 +1,50 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/b0/1c/6b/1755609755/1509_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "1509 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "Slotless, 4P",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Axial",
+    "KV (RPM/V)": [
+        "2682",
+        "1339"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Plastic",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "6.9",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "150.0",
+    "Cable Gauge (AWG)": "28",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "1.5",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "19.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.faulhaber.com/en/products/series/1509b/",
+    "Per-KV Values": {
+        "2682": {
+            "Internal Resistance (mΩ)": "22000.0"
+        },
+        "1339": {
+            "Internal Resistance (mΩ)": "92700.0"
+        }
+    }
+}
