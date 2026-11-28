@@ -1,0 +1,57 @@
+{
+    "Image": "",
+    "Manufacturer": "Castle Creations",
+    "Name": "0808",
+    "Price ($)": "59.95",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "4100",
+        "5300",
+        "8200"
+    ],
+    "Internal Resistance (mΩ)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "50.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "3.5mm bullet",
+    "Shaft Diameter (external) (mm)": "2.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "12.7, 14.0, 15.9",
+    "Number of Mounting Screws": "2, 2, 2",
+    "Mounting Screw Thread": "M2.5, M2.5, M2.5",
+    "Link": "",
+    "Per-KV Values": {
+        "4100": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0037-00.jpg",
+            "Link": "https://castlecreations.com/products/sensorless-motor-inrunner-0808-4100kv-motor-060-0037-00"
+        },
+        "5300": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0038-00.jpg",
+            "Link": "https://castlecreations.com/products/sensorless-motor-0808-5300kv-060-0038-00"
+        },
+        "8200": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0039-00.jpg",
+            "Link": "https://castlecreations.com/products/sensorless-motor-inrunner-0808-8200kv-motor-060-0039-00"
+        }
+    }
+}

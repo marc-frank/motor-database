@@ -1,0 +1,52 @@
+{
+    "Image": "",
+    "Manufacturer": "Castle Creations",
+    "Name": "1717 Sensored",
+    "Price ($)": "234.95",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "12N4P",
+    "Stator Material": "Steel",
+    "Stator Lamination Thickness (mm)": "0.2",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1260",
+        "1650"
+    ],
+    "Internal Resistance (mΩ)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "597.6",
+    "Weight (excl. Cable) (g)": "548.0",
+    "Cable length (mm)": "190.0",
+    "Cable Gauge (AWG)": "10",
+    "Connector": "6.5mm bullet",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "Stainless Steel",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "25.4, 25.4",
+    "Number of Mounting Screws": "4, 4",
+    "Mounting Screw Thread": "M3, M4",
+    "Link": "",
+    "Per-KV Values": {
+        "1260": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0082-00_1.jpg",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1717-1260kv-motor-060-0082-00"
+        },
+        "1650": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0081-00.jpg",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1717-1650kv-motor-060-0081-00"
+        }
+    }
+}
