@@ -2,15 +2,15 @@
     "Image": "https://s.turbifycdn.com/aah/yhst-129399866319704/me1004-brush-type-dc-motor-29.gif",
     "Manufacturer": "Motenergy",
     "Name": "ME1004",
-    "Price ($)": "not published",
+    "Price ($)": "725.00",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
-    "Flux Direction": "not published",
+    "Flux Direction": "Axial",
     "KV (RPM/V)": [
-        "77"
+        "not published"
     ],
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",
@@ -33,7 +33,7 @@
     "Bearing Outer Diameter": "55.0",
     "Bearing Inner Diameter": "30.0",
     "Bearing Thickness": "13.0",
-    "Magnet Type": "Neodymium, 150 °C",
+    "Magnet Type": "Neodymium Iron Boron",
     "Mounting Pattern Diameter (mm)": "106.4, 149.2",
     "Number of Mounting Screws": "4, 4",
     "Mounting Screw Thread": "5/16-18 UNC, 3/8-16 UNC",

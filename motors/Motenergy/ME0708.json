@@ -2,7 +2,7 @@
     "Image": "https://s.turbifycdn.com/aah/yhst-129399866319704/me0708-brush-type-dc-motor-29.gif",
     "Manufacturer": "Motenergy",
     "Name": "ME0708",
-    "Price ($)": "not published",
+    "Price ($)": "585.00",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -10,7 +10,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Axial",
     "KV (RPM/V)": [
-        "77"
+        "not published"
     ],
     "Internal Resistance (mΩ)": "10.0",
     "Winding Type": "not published",
@@ -20,7 +20,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "12700.6",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "12700.6",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "5/16-18 terminal studs",
@@ -33,7 +33,7 @@
     "Bearing Outer Diameter": "55.0",
     "Bearing Inner Diameter": "30.0",
     "Bearing Thickness": "13.0",
-    "Magnet Type": "Neodymium, 150 °C",
+    "Magnet Type": "Neodymium",
     "Mounting Pattern Diameter (mm)": "106.4, 149.2",
     "Number of Mounting Screws": "4, 4",
     "Mounting Screw Thread": "5/16-18 UNC, 3/8-16 UNC",
