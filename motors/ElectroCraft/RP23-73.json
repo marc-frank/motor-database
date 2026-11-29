@@ -1,0 +1,62 @@
+{
+    "Image": "https://cdn.shopify.com/s/files/1/0278/7311/6231/products/pic_rp23.jpg",
+    "Manufacturer": "ElectroCraft",
+    "Name": "RP23-73",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "159",
+        "89",
+        "56",
+        "36"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1332.4",
+    "Weight (excl. Cable) (g)": "1332.4",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "6.35",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "47.24, 47.24",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://electrocraft.com/products/bldc/rp23/",
+    "Per-KV Values": {
+        "159": {
+            "Price ($)": "149.99",
+            "Internal Resistance (mΩ)": "400.0"
+        },
+        "89": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "1300.0"
+        },
+        "56": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "3300.0"
+        },
+        "36": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "7900.0"
+        }
+    }
+}
