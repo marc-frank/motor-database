@@ -1,0 +1,54 @@
+{
+    "Image": "https://novanta.com/robotics-automation/wp-content/uploads/sites/3/2026/03/omni-plus.jpg",
+    "Manufacturer": "Novanta",
+    "Name": "Omni+ OPN-060-025",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "60.0",
+    "Stator Height (mm)": "25.0",
+    "Stator Configuration": "not published",
+    "Stator Material": "Steel",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "149",
+        "97.1",
+        "57.5"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "340.0",
+    "Weight (excl. Cable) (g)": "340.0",
+    "Cable length (mm)": "762.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "31.01",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
+    "Per-KV Values": {
+        "149": {
+            "Internal Resistance (mΩ)": "152.0"
+        },
+        "97.1": {
+            "Internal Resistance (mΩ)": "310.0"
+        },
+        "57.5": {
+            "Internal Resistance (mΩ)": "1060.0"
+        }
+    }
+}
