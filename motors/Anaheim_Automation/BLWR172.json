@@ -1,0 +1,57 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLWR171S-12V-5000__300x200__1_2.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLWR172",
+    "Price ($)": "91.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "685",
+        "260",
+        "182"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "399.2",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "2",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "685": {
+            "Internal Resistance (mΩ)": "480.0",
+            "Link": "https://anaheimautomation.com/blwr172s-12v-4200.html"
+        },
+        "260": {
+            "Internal Resistance (mΩ)": "1600.0",
+            "Link": "https://anaheimautomation.com/blwr172s-24v-4200.html"
+        },
+        "182": {
+            "Internal Resistance (mΩ)": "6000.0",
+            "Link": "https://anaheimautomation.com/blwr172s-24v-2000.html"
+        }
+    }
+}

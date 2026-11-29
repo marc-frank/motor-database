@@ -1,0 +1,52 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLY172S-24V-4000__300x200__1_34.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLY174",
+    "Price ($)": "105.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "645",
+        "323"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "798.3",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "400.1",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "36.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "",
+    "Per-KV Values": {
+        "645": {
+            "Internal Resistance (mΩ)": "73.0",
+            "Link": "https://anaheimautomation.com/bly174s-24v-12000.html"
+        },
+        "323": {
+            "Internal Resistance (mΩ)": "300.0",
+            "Link": "https://anaheimautomation.com/bly174s-24v-4000.html"
+        }
+    }
+}

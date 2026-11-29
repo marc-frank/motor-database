@@ -1,0 +1,52 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLWR09_Brushless_DC_Motor__300x200__1.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLWR092",
+    "Price ($)": "88.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "917",
+        "292"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "68.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "2.28",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB)",
+    "Mounting Pattern Diameter (mm)": "14.0",
+    "Number of Mounting Screws": "2",
+    "Mounting Screw Thread": "M2.5",
+    "Link": "",
+    "Per-KV Values": {
+        "917": {
+            "Internal Resistance (mΩ)": "3500.0",
+            "Link": "https://anaheimautomation.com/blwr092s-12v-8000.html"
+        },
+        "292": {
+            "Internal Resistance (mΩ)": "23000.0",
+            "Link": "https://anaheimautomation.com/blwr092s-24v-4600.html"
+        }
+    }
+}
