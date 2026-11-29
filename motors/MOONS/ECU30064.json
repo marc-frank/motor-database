@@ -1,0 +1,58 @@
+{
+    "Image": "https://www.moonsindustries.com/medias/en-A060109-1.jpg?context=bWFzdGVyfGltYWdlc3w3MjY5NHxpbWFnZS9qcGVnfGltYWdlcy9oZTUvaDM4Lzg4NDA1NDE4OTY3MzQuanBnfDBmOTk1OTQ4ZDZiZTMyODIwNzdlMGZkMWZiOWMwMTRmMGY0YmQwNTFmNTZlZjAyZTcyZmFjOGExOWE0ZTY5Yjg",
+    "Manufacturer": "MOONS'",
+    "Name": "ECU30064",
+    "Price ($)": "240.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "625",
+        "428",
+        "290.8",
+        "215.32"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "279.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.moonsindustries.com/series/ecu30064-slotless-brushless-dc-motors-a060109",
+    "Per-KV Values": {
+        "625": {
+            "Internal Resistance (mΩ)": "194.0"
+        },
+        "428": {
+            "Internal Resistance (mΩ)": "400.0"
+        },
+        "290.8": {
+            "Internal Resistance (mΩ)": "878.0"
+        },
+        "215.32": {
+            "Internal Resistance (mΩ)": "1545.0"
+        }
+    }
+}

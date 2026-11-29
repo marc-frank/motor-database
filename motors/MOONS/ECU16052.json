@@ -1,0 +1,58 @@
+{
+    "Image": "https://www.moonsindustries.com/medias/en-A060110-1.jpg?context=bWFzdGVyfGltYWdlc3w1NzIzMHxpbWFnZS9qcGVnfGltYWdlcy9oNTkvaGUzLzg4NDEyMTcwODEzNzQuanBnfGQzZmI1MGFmYzg5NDg4NTk4NGFhYTRmZWQ3MTY2OTYzMDY2Njg4OTdjMDYzOWFlODZmNjE3OTI0N2Q4ZTI4NWY",
+    "Manufacturer": "MOONS'",
+    "Name": "ECU16052",
+    "Price ($)": "186.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1298",
+        "643",
+        "432",
+        "334"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "65.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "155.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "13.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.moonsindustries.com/series/ecu16052-slotless-bldc-motors-a060110",
+    "Per-KV Values": {
+        "1298": {
+            "Internal Resistance (mΩ)": "770.0"
+        },
+        "643": {
+            "Internal Resistance (mΩ)": "3160.0"
+        },
+        "432": {
+            "Internal Resistance (mΩ)": "6740.0"
+        },
+        "334": {
+            "Internal Resistance (mΩ)": "11590.0"
+        }
+    }
+}
