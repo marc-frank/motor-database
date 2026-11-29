@@ -1,0 +1,54 @@
+{
+    "Image": "https://www.moonsindustries.com/medias/A050102-1.jpg?context=bWFzdGVyfGltYWdlc3wxNjQzNTV8aW1hZ2UvanBlZ3xpbWFnZXMvaDk0L2hmMi84ODMyOTgyMzE5MTM0LmpwZ3xhOTI2NTllNTVmNzA3Mjg3Njk0MGRmMjZmMTViMGUzNTQ2OGIxZTM5YjM1NDQ4NWE4MjNlYWVjZTRjMGZkYjQz",
+    "Manufacturer": "MOONS'",
+    "Name": "57BL180",
+    "Price ($)": "150.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "333",
+        "147"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class E",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1700.0",
+    "Weight (excl. Cable) (g)": "1700.0",
+    "Cable length (mm)": "340.0",
+    "Cable Gauge (AWG)": "",
+    "Connector": "",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "47.14, 47.14",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.moonsindustries.com/series/s57-series-brushless-dc-motors-a050102",
+    "Per-KV Values": {
+        "333": {
+            "Internal Resistance (mΩ)": "108.0",
+            "Cable Gauge (AWG)": "16",
+            "Connector": "none"
+        },
+        "147": {
+            "Internal Resistance (mΩ)": "440.0",
+            "Cable Gauge (AWG)": "18",
+            "Connector": "Molex 39-01-4031"
+        }
+    }
+}
