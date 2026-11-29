@@ -1,0 +1,52 @@
+{
+    "Image": "",
+    "Manufacturer": "Castle Creations",
+    "Name": "2028 Sensored",
+    "Price ($)": "304.95",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "12N4P",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "800",
+        "1100"
+    ],
+    "Internal Resistance (mΩ)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1250.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "8mm bullet",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "30.0",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "M4",
+    "Link": "",
+    "Per-KV Values": {
+        "800": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0064-00.jpg",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-2028-800kv-motor-060-0064-00"
+        },
+        "1100": {
+            "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0087-00.jpg",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-2028-1100kv-motor-060-0087-00"
+        }
+    }
+}
