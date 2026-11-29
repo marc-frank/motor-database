@@ -1,0 +1,54 @@
+{
+    "Image": "https://www.mclennan.co.uk/assets/products/front/large/large_14619370151444389805.png",
+    "Manufacturer": "Portescap",
+    "Name": "16ECP52 Ultra EC",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "",
+    "Stator Lamination Thickness (mm)": "",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "265",
+        "518",
+        "1190"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminum",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "62.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "",
+    "Bearing Inner Diameter": "",
+    "Bearing Thickness": "",
+    "Magnet Type": "",
+    "Mounting Pattern Diameter (mm)": "13.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.portescap.com/en/products/brushless-dc-motors/16ecp52-ultra-ec-slotless-brushless-dc-motor",
+    "Per-KV Values": {
+        "265": {
+            "Internal Resistance (mΩ)": "24500.0"
+        },
+        "518": {
+            "Internal Resistance (mΩ)": "6200.0"
+        },
+        "1190": {
+            "Internal Resistance (mΩ)": "1100.0"
+        }
+    }
+}

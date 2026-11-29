@@ -1,0 +1,50 @@
+{
+    "Image": "https://www.mclennan.co.uk/assets/products/front/large/large_14619380708808845715.png",
+    "Manufacturer": "Portescap",
+    "Name": "22 EC-Elite 45 (22ECP45)",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "",
+    "Stator Lamination Thickness (mm)": "",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "355",
+        "654"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminum",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "100.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "",
+    "Cable Gauge (AWG)": "",
+    "Connector": "",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "",
+    "Shaft Type": "",
+    "Shaft Material": "",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "",
+    "Bearing Inner Diameter": "",
+    "Bearing Thickness": "",
+    "Magnet Type": "",
+    "Mounting Pattern Diameter (mm)": "",
+    "Number of Mounting Screws": "",
+    "Mounting Screw Thread": "",
+    "Link": "https://www.portescap.com/en/products/brushless-dc-motors/22-ec-elite-45-slotless-brushless-dc-motor",
+    "Per-KV Values": {
+        "355": {
+            "Internal Resistance (mΩ)": "5800.0"
+        },
+        "654": {
+            "Internal Resistance (mΩ)": "1500.0"
+        }
+    }
+}

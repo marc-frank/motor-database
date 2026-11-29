@@ -1,0 +1,46 @@
+{
+    "Image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/300/466/758/MFG_3011223006_sml.jpg",
+    "Manufacturer": "Portescap",
+    "Name": "22 EC-Elite 35 (22ECP35)",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "",
+    "Stator Lamination Thickness (mm)": "",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "549"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "",
+    "Base Type": "Closed Bottom",
+    "Base Material": "",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "64.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "26",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "",
+    "Bearing Inner Diameter": "",
+    "Bearing Thickness": "",
+    "Magnet Type": "",
+    "Mounting Pattern Diameter (mm)": "17.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.portescap.com/en/products/brushless-dc-motors/22-ec-elite-35-slotless-brushless-dc-motor",
+    "Per-KV Values": {
+        "549": {
+            "Internal Resistance (mΩ)": "6580.0"
+        }
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "Image": "https://www.mclennan.co.uk/assets/products/front/large/large_14619376111617223080.png",
+    "Manufacturer": "Portescap",
+    "Name": "16 EC-Elite 36 (16ECP36)",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "",
+    "Stator Lamination Thickness (mm)": "",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1250",
+        "543",
+        "355"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminum",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "41.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "",
+    "Cable Gauge (AWG)": "",
+    "Connector": "",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "",
+    "Shaft Type": "",
+    "Shaft Material": "",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "",
+    "Bearing Inner Diameter": "",
+    "Bearing Thickness": "",
+    "Magnet Type": "",
+    "Mounting Pattern Diameter (mm)": "",
+    "Number of Mounting Screws": "",
+    "Mounting Screw Thread": "",
+    "Link": "https://www.portescap.com/en/products/brushless-dc-motors/16-ec-elite-36-slotless-brushless-dc-motor",
+    "Per-KV Values": {
+        "1250": {
+            "Internal Resistance (mΩ)": "4050.0"
+        },
+        "543": {
+            "Internal Resistance (mΩ)": "21000.0"
+        },
+        "355": {
+            "Internal Resistance (mΩ)": "52000.0"
+        }
+    }
+}
