@@ -12,21 +12,21 @@
     "KV (RPM/V)": [
         "17.73",
         "29.58",
-        "72.82",
-        "56.89",
+        "36.43",
         "50.93",
-        "36.43"
+        "56.89",
+        "72.82"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
     "Base Material": "Aluminium",
-    "Bell Type": "not published",
+    "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "7600.0",
-    "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "",
+    "Weight (excl. Cable) (g)": "7600.0",
+    "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
     "Shaft Diameter (external) (mm)": "not published",
@@ -45,28 +45,22 @@
     "Link": "https://emrax.com/e-motors/emrax-188/",
     "Per-KV Values": {
         "17.73": {
-            "Internal Resistance (mΩ)": "14.24",
-            "Cable length (mm)": "35.0"
+            "Internal Resistance (mΩ)": "14.24"
         },
         "29.58": {
-            "Internal Resistance (mΩ)": "6.31",
-            "Cable length (mm)": "35.0"
-        },
-        "72.82": {
-            "Internal Resistance (mΩ)": "1.05",
-            "Cable length (mm)": "40.5"
-        },
-        "56.89": {
-            "Internal Resistance (mΩ)": "1.55",
-            "Cable length (mm)": "not published"
-        },
-        "50.93": {
-            "Internal Resistance (mΩ)": "1.94",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "6.31"
         },
         "36.43": {
-            "Internal Resistance (mΩ)": "4.65",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "4.65"
+        },
+        "50.93": {
+            "Internal Resistance (mΩ)": "1.94"
+        },
+        "56.89": {
+            "Internal Resistance (mΩ)": "1.55"
+        },
+        "72.82": {
+            "Internal Resistance (mΩ)": "1.05"
         }
     }
 }

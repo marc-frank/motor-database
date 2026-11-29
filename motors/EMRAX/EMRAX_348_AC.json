@@ -10,12 +10,12 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Axial",
     "KV (RPM/V)": [
+        "2.25",
         "3.18",
         "4.92",
-        "13.18",
-        "9.36",
         "6.69",
-        "2.25"
+        "9.36",
+        "13.18"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
@@ -25,8 +25,8 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "43100.0",
-    "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "",
+    "Weight (excl. Cable) (g)": "43100.0",
+    "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
     "Shaft Diameter (external) (mm)": "not published",
@@ -44,29 +44,23 @@
     "Mounting Screw Thread": "M12, M8",
     "Link": "https://emrax.com/e-motors/emrax-348/",
     "Per-KV Values": {
+        "2.25": {
+            "Internal Resistance (mΩ)": "63.15"
+        },
         "3.18": {
-            "Internal Resistance (mΩ)": "30.21",
-            "Cable length (mm)": "35.0"
+            "Internal Resistance (mΩ)": "30.21"
         },
         "4.92": {
-            "Internal Resistance (mΩ)": "13.06",
-            "Cable length (mm)": "35.0"
-        },
-        "13.18": {
-            "Internal Resistance (mΩ)": "2.23",
-            "Cable length (mm)": "40.5"
-        },
-        "9.36": {
-            "Internal Resistance (mΩ)": "4.62",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "13.06"
         },
         "6.69": {
-            "Internal Resistance (mΩ)": "7.64",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "7.64"
         },
-        "2.25": {
-            "Internal Resistance (mΩ)": "63.15",
-            "Cable length (mm)": "not published"
+        "9.36": {
+            "Internal Resistance (mΩ)": "4.62"
+        },
+        "13.18": {
+            "Internal Resistance (mΩ)": "2.23"
         }
     }
 }

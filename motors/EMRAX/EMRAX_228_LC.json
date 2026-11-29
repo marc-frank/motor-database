@@ -10,23 +10,23 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Axial",
     "KV (RPM/V)": [
+        "7.13",
         "10.14",
         "15.53",
-        "40.30",
-        "28.19",
         "20.15",
-        "7.13"
+        "28.19",
+        "40.30"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
     "Base Material": "Aluminium",
-    "Bell Type": "not published",
+    "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "13500.0",
-    "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "",
+    "Weight (excl. Cable) (g)": "13500.0",
+    "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
     "Shaft Diameter (external) (mm)": "not published",
@@ -44,29 +44,23 @@
     "Mounting Screw Thread": "M8, M8",
     "Link": "https://emrax.com/e-motors/emrax-228/",
     "Per-KV Values": {
+        "7.13": {
+            "Internal Resistance (mΩ)": "33.17"
+        },
         "10.14": {
-            "Internal Resistance (mΩ)": "16.09",
-            "Cable length (mm)": "35.0"
+            "Internal Resistance (mΩ)": "16.09"
         },
         "15.53": {
-            "Internal Resistance (mΩ)": "6.95",
-            "Cable length (mm)": "35.0"
-        },
-        "40.30": {
-            "Internal Resistance (mΩ)": "1.36",
-            "Cable length (mm)": "40.5"
-        },
-        "28.19": {
-            "Internal Resistance (mΩ)": "2.55",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "6.95"
         },
         "20.15": {
-            "Internal Resistance (mΩ)": "5.31",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "5.31"
         },
-        "7.13": {
-            "Internal Resistance (mΩ)": "33.17",
-            "Cable length (mm)": "not published"
+        "28.19": {
+            "Internal Resistance (mΩ)": "2.55"
+        },
+        "40.30": {
+            "Internal Resistance (mΩ)": "1.36"
         }
     }
 }

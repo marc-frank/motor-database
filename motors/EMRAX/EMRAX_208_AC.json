@@ -10,23 +10,23 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Axial",
     "KV (RPM/V)": [
+        "10.93",
         "15.53",
         "25.02",
-        "64.01",
-        "44.77",
         "32.01",
-        "10.93"
+        "44.77",
+        "64.01"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
     "Base Material": "not published",
-    "Bell Type": "not published",
+    "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "9400.0",
-    "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "",
+    "Weight (excl. Cable) (g)": "9400.0",
+    "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
     "Shaft Diameter (external) (mm)": "not published",
@@ -44,29 +44,23 @@
     "Mounting Screw Thread": "M8, M8",
     "Link": "https://emrax.com/e-motors/emrax-208/",
     "Per-KV Values": {
+        "10.93": {
+            "Internal Resistance (mΩ)": "25.68"
+        },
         "15.53": {
-            "Internal Resistance (mΩ)": "12.77",
-            "Cable length (mm)": "35.0"
+            "Internal Resistance (mΩ)": "12.77"
         },
         "25.02": {
-            "Internal Resistance (mΩ)": "5.54",
-            "Cable length (mm)": "35.0"
-        },
-        "64.01": {
-            "Internal Resistance (mΩ)": "1.11",
-            "Cable length (mm)": "40.5"
-        },
-        "44.77": {
-            "Internal Resistance (mΩ)": "2.04",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "5.54"
         },
         "32.01": {
-            "Internal Resistance (mΩ)": "3.65",
-            "Cable length (mm)": "not published"
+            "Internal Resistance (mΩ)": "3.65"
         },
-        "10.93": {
-            "Internal Resistance (mΩ)": "25.68",
-            "Cable length (mm)": "not published"
+        "44.77": {
+            "Internal Resistance (mΩ)": "2.04"
+        },
+        "64.01": {
+            "Internal Resistance (mΩ)": "1.11"
         }
     }
 }
