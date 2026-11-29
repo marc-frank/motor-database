@@ -1,0 +1,50 @@
+{
+    "Image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/4aYd5IVsFO72KFu4YNzGXX/en-US/SIMOTICS-EE-Family-v2-frei-rgb-4zu3.png",
+    "Manufacturer": "Siemens",
+    "Name": "SIMOTICS E-1EE114 (ECI-42.40)",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "223",
+        "114"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class E",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "650.0",
+    "Weight (excl. Cable) (g)": "650.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Intercontec 915 rotatable plug (12+3 pin)",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.siemens.com/en-us/products/sinamics/drive-system-simotics-e/",
+    "Per-KV Values": {
+        "223": {
+            "Internal Resistance (mΩ)": "390.0"
+        },
+        "114": {
+            "Internal Resistance (mΩ)": "1500.0"
+        }
+    }
+}
