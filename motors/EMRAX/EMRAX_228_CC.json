@@ -1,0 +1,66 @@
+{
+    "Image": "https://emrax.com/wp-content/uploads/2024/09/228.png",
+    "Manufacturer": "EMRAX",
+    "Name": "EMRAX 228 CC",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Axial",
+    "KV (RPM/V)": [
+        "7.13",
+        "10.14",
+        "15.53",
+        "20.15",
+        "28.19",
+        "40.30"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "not published",
+    "Base Type": "not published",
+    "Base Material": "Aluminium",
+    "Bell Type": "Assembled Bell",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "13200.0",
+    "Weight (excl. Cable) (g)": "13200.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "ring lug",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "30.0, 30.0",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Steel",
+    "Shaft Retention": "Lock Nut",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "62.0, 62.0",
+    "Bearing Inner Diameter": "30.0, 30.0",
+    "Bearing Thickness": "16.0, 23.8",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "75.0, 78.0",
+    "Number of Mounting Screws": "6, 16",
+    "Mounting Screw Thread": "M8, M8",
+    "Link": "https://emrax.com/e-motors/emrax-228/",
+    "Per-KV Values": {
+        "7.13": {
+            "Internal Resistance (mΩ)": "33.17"
+        },
+        "10.14": {
+            "Internal Resistance (mΩ)": "16.09"
+        },
+        "15.53": {
+            "Internal Resistance (mΩ)": "6.95"
+        },
+        "20.15": {
+            "Internal Resistance (mΩ)": "5.31"
+        },
+        "28.19": {
+            "Internal Resistance (mΩ)": "2.55"
+        },
+        "40.30": {
+            "Internal Resistance (mΩ)": "1.36"
+        }
+    }
+}
