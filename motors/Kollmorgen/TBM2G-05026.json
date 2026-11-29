@@ -10,9 +10,9 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "43",
-        "87",
-        "150"
+        "61",
+        "123",
+        "212"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "",
@@ -41,15 +41,15 @@
     "Mounting Screw Thread": "not published",
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
     "Per-KV Values": {
-        "43": {
+        "61": {
             "Internal Resistance (mΩ)": "2970.0",
             "Winding Type": "Winding A"
         },
-        "87": {
+        "123": {
             "Internal Resistance (mΩ)": "740.0",
             "Winding Type": "Winding C"
         },
-        "150": {
+        "212": {
             "Internal Resistance (mΩ)": "250.0",
             "Winding Type": "Winding D"
         }

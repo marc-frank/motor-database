@@ -10,9 +10,9 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "14",
-        "29",
-        "55"
+        "19",
+        "41",
+        "78"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "",
@@ -41,15 +41,15 @@
     "Mounting Screw Thread": "not published",
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
-        "14": {
+        "19": {
             "Internal Resistance (mΩ)": "21050.0",
             "Winding Type": "Winding A"
         },
-        "29": {
+        "41": {
             "Internal Resistance (mΩ)": "4530.0",
             "Winding Type": "Winding B"
         },
-        "55": {
+        "78": {
             "Internal Resistance (mΩ)": "1260.0",
             "Winding Type": "Winding C"
         }
