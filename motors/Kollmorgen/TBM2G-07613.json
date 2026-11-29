@@ -15,14 +15,14 @@
         "182"
     ],
     "Internal Resistance (mΩ)": "",
-    "Winding Type": "",
+    "Winding Type": "not published",
     "Enamel Type": "Varnish coated copper coils",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "321.0",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "321.0",
     "Cable length (mm)": "500.0",
     "Cable Gauge (AWG)": "18",
     "Connector": "not published",
@@ -42,16 +42,13 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
     "Per-KV Values": {
         "52": {
-            "Internal Resistance (mΩ)": "1640.0",
-            "Winding Type": "Winding A"
+            "Internal Resistance (mΩ)": "1640.0"
         },
         "105": {
-            "Internal Resistance (mΩ)": "409.0",
-            "Winding Type": "Winding C"
+            "Internal Resistance (mΩ)": "409.0"
         },
         "182": {
-            "Internal Resistance (mΩ)": "136.0",
-            "Winding Type": "Winding D"
+            "Internal Resistance (mΩ)": "136.0"
         }
     }
 }

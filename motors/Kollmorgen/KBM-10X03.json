@@ -16,14 +16,14 @@
         "61"
     ],
     "Internal Resistance (mΩ)": "",
-    "Winding Type": "",
+    "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "860.0",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "860.0",
     "Cable length (mm)": "400.0",
     "Cable Gauge (AWG)": "22",
     "Connector": "not published",
@@ -43,20 +43,16 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "21": {
-            "Internal Resistance (mΩ)": "21240.0",
-            "Winding Type": "Winding A"
+            "Internal Resistance (mΩ)": "21240.0"
         },
         "32": {
-            "Internal Resistance (mΩ)": "8520.0",
-            "Winding Type": "Winding B"
+            "Internal Resistance (mΩ)": "8520.0"
         },
         "40": {
-            "Internal Resistance (mΩ)": "5380.0",
-            "Winding Type": "Winding C"
+            "Internal Resistance (mΩ)": "5380.0"
         },
         "61": {
-            "Internal Resistance (mΩ)": "2290.0",
-            "Winding Type": "Winding D"
+            "Internal Resistance (mΩ)": "2290.0"
         }
     }
 }
