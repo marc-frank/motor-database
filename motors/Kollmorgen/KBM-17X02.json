@@ -1,0 +1,62 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/KBM_Series_Frameless_LARGE.jpg",
+    "Manufacturer": "Kollmorgen",
+    "Name": "KBM-17X02",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "84.96",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5",
+        "9",
+        "16",
+        "19"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "Encapsulated stator windings",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1760.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "400.0",
+    "Cable Gauge (AWG)": "18",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "30.01",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Cold-rolled Steel (rotor hub)",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB)",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
+    "Per-KV Values": {
+        "5": {
+            "Internal Resistance (mΩ)": "27860.0",
+            "Winding Type": "Winding A"
+        },
+        "9": {
+            "Internal Resistance (mΩ)": "7580.0",
+            "Winding Type": "Winding B"
+        },
+        "16": {
+            "Internal Resistance (mΩ)": "2490.0",
+            "Winding Type": "Winding C"
+        },
+        "19": {
+            "Internal Resistance (mΩ)": "1560.0",
+            "Winding Type": "Winding D"
+        }
+    }
+}

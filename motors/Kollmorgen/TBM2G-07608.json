@@ -1,0 +1,57 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/kollmorgen-tbm2g-frameless-motor.png",
+    "Manufacturer": "Kollmorgen",
+    "Name": "TBM2G-07608",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "76.0",
+    "Stator Height (mm)": "8.2",
+    "Stator Configuration": "not published",
+    "Stator Material": "Electrical Steel",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "54",
+        "108",
+        "188"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "Varnish coated copper coils",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "236.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "500.0",
+    "Cable Gauge (AWG)": "18",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "38.0",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "400 Series Stainless Steel (rotor yoke)",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB ring magnet, epoxy coated)",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
+    "Per-KV Values": {
+        "54": {
+            "Internal Resistance (mΩ)": "1270.0",
+            "Winding Type": "Winding A"
+        },
+        "108": {
+            "Internal Resistance (mΩ)": "318.0",
+            "Winding Type": "Winding C"
+        },
+        "188": {
+            "Internal Resistance (mΩ)": "106.0",
+            "Winding Type": "Winding D"
+        }
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/KBM_Series_Frameless_LARGE.jpg",
+    "Manufacturer": "Kollmorgen",
+    "Name": "KBM-10X01",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "59.96",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "39",
+        "74",
+        "114"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "",
+    "Enamel Type": "Encapsulated stator windings",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "390.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "400.0",
+    "Cable Gauge (AWG)": "22",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "16.01",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Cold-rolled Steel (rotor hub)",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB)",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
+    "Per-KV Values": {
+        "39": {
+            "Internal Resistance (mΩ)": "12440.0",
+            "Winding Type": "Winding A"
+        },
+        "74": {
+            "Internal Resistance (mΩ)": "3280.0",
+            "Winding Type": "Winding B"
+        },
+        "114": {
+            "Internal Resistance (mΩ)": "1410.0",
+            "Winding Type": "Winding C"
+        }
+    }
+}
