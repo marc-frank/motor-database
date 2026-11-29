@@ -12,7 +12,7 @@
     "KV (RPM/V)": [
         "not published"
     ],
-    "Internal Resistance (mΩ)": "1860.0, 1890.0",
+    "Internal Resistance (mΩ)": "1860.0",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -20,7 +20,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "300.0",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "300.0",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
