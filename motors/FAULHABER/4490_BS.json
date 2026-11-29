@@ -1,0 +1,54 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/0d/68/4c/1755609742/4490_BS_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "4490 BS",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "227",
+        "162",
+        "126"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminium, black anodized",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "742.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "322.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "6.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.faulhaber.com/en/products/series/4490bs/",
+    "Per-KV Values": {
+        "227": {
+            "Internal Resistance (mΩ)": "660.0"
+        },
+        "162": {
+            "Internal Resistance (mΩ)": "1310.0"
+        },
+        "126": {
+            "Internal Resistance (mΩ)": "2100.0"
+        }
+    }
+}

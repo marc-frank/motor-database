@@ -1,0 +1,46 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/75/dc/93/1755609712/0308_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "0308 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "29800"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Nickel alloy",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "0.35",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "75.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Flex print",
+    "Shaft Diameter (external) (mm)": "0.6",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ruby Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.faulhaber.com/en/products/series/0308b/",
+    "Per-KV Values": {
+        "29800": {
+            "Internal Resistance (mΩ)": "34000.0"
+        }
+    }
+}

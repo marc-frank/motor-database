@@ -1,0 +1,50 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/4e/02/36/1755609756/2610_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "2610 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Axial",
+    "KV (RPM/V)": [
+        "1085",
+        "543"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Plastic",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "20.1",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "150.0",
+    "Cable Gauge (AWG)": "28",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "1.5",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "30.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.faulhaber.com/en/products/series/2610b/",
+    "Per-KV Values": {
+        "1085": {
+            "Internal Resistance (mΩ)": "6970.0"
+        },
+        "543": {
+            "Internal Resistance (mΩ)": "28200.0"
+        }
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/11/a7/74/1755609736/3268_BX4_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "3268 BX4",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "278",
+        "220",
+        "185",
+        "148",
+        "124",
+        "111"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Stainless Steel",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "290.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "184.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.faulhaber.com/en/products/series/3268bx4/",
+    "Per-KV Values": {
+        "278": {
+            "Internal Resistance (mΩ)": "920.0"
+        },
+        "220": {
+            "Internal Resistance (mΩ)": "1470.0"
+        },
+        "185": {
+            "Internal Resistance (mΩ)": "2080.0"
+        },
+        "148": {
+            "Internal Resistance (mΩ)": "3230.0"
+        },
+        "124": {
+            "Internal Resistance (mΩ)": "4830.0"
+        },
+        "111": {
+            "Internal Resistance (mΩ)": "6060.0"
+        }
+    }
+}

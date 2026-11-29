@@ -1,0 +1,58 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/08/f7/aa/1755609734/3056_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "3056 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "742",
+        "343",
+        "251",
+        "188"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminium, black anodized",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "192.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "315.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Samarium Cobalt",
+    "Mounting Pattern Diameter (mm)": "19.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.faulhaber.com/en/products/series/3056b/",
+    "Per-KV Values": {
+        "742": {
+            "Internal Resistance (mΩ)": "1500.0"
+        },
+        "343": {
+            "Internal Resistance (mΩ)": "6400.0"
+        },
+        "251": {
+            "Internal Resistance (mΩ)": "12300.0"
+        },
+        "188": {
+            "Internal Resistance (mΩ)": "23600.0"
+        }
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/35/25/b4/1755609738/3274_BP4_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "3274 BP4",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "680",
+        "465",
+        "340",
+        "233",
+        "170"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Stainless Steel",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "325.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "200.0",
+    "Cable Gauge (AWG)": "18",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.faulhaber.com/en/products/series/3274bp4/",
+    "Per-KV Values": {
+        "680": {
+            "Internal Resistance (mΩ)": "63.0"
+        },
+        "465": {
+            "Internal Resistance (mΩ)": "139.0"
+        },
+        "340": {
+            "Internal Resistance (mΩ)": "253.0"
+        },
+        "233": {
+            "Internal Resistance (mΩ)": "557.0"
+        },
+        "170": {
+            "Internal Resistance (mΩ)": "1010.0"
+        }
+    }
+}

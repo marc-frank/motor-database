@@ -1,0 +1,50 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/96/c0/a1/1755609714/0620_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "0620 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "8761",
+        "3386"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminium, black anodized",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "2.5",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "80.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Flex print",
+    "Shaft Diameter (external) (mm)": "1.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "1",
+    "Mounting Screw Thread": "M4.5x0.5",
+    "Link": "https://www.faulhaber.com/en/products/series/0620b/",
+    "Per-KV Values": {
+        "8761": {
+            "Internal Resistance (mΩ)": "8800.0"
+        },
+        "3386": {
+            "Internal Resistance (mΩ)": "60200.0"
+        }
+    }
+}

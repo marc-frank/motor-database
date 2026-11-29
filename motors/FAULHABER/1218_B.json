@@ -1,0 +1,50 @@
+{
+    "Image": "https://eshop.faulhaber.com/media/6b/36/7a/1755609717/1218_B_P.jpg",
+    "Manufacturer": "FAULHABER",
+    "Name": "1218 B",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5276",
+        "2721"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminium, black anodized",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "8.3",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "80.0",
+    "Cable Gauge (AWG)": "30",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "1.2",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "1",
+    "Mounting Screw Thread": "M5.5x0.5",
+    "Link": "https://www.faulhaber.com/en/products/series/1218b/",
+    "Per-KV Values": {
+        "5276": {
+            "Internal Resistance (mΩ)": "3140.0"
+        },
+        "2721": {
+            "Internal Resistance (mΩ)": "12000.0"
+        }
+    }
+}
