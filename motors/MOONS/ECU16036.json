@@ -1,0 +1,66 @@
+{
+    "Image": "https://shop.mev-elektronik.com/wp-content/uploads/ecu16036.jpg",
+    "Manufacturer": "MOONS'",
+    "Name": "ECU16036",
+    "Price ($)": "163.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1240",
+        "935",
+        "620",
+        "490"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "",
+    "Cable length (mm)": "155.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "2.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "10.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.moonsindustries.com/series/ecu16036-slotless-bldc-motors-a060103",
+    "Per-KV Values": {
+        "1240": {
+            "Internal Resistance (mΩ)": "1650.0",
+            "Weight (incl. Cable) (g)": "45.0",
+            "Weight (excl. Cable) (g)": "45.0"
+        },
+        "935": {
+            "Internal Resistance (mΩ)": "2990.0",
+            "Weight (incl. Cable) (g)": "45.0",
+            "Weight (excl. Cable) (g)": "45.0"
+        },
+        "620": {
+            "Internal Resistance (mΩ)": "6300.0",
+            "Weight (incl. Cable) (g)": "45.0",
+            "Weight (excl. Cable) (g)": "45.0"
+        },
+        "490": {
+            "Internal Resistance (mΩ)": "11200.0",
+            "Weight (incl. Cable) (g)": "49.0",
+            "Weight (excl. Cable) (g)": "49.0"
+        }
+    }
+}

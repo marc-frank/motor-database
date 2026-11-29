@@ -1,0 +1,52 @@
+{
+    "Image": "https://www.moonsindustries.com/medias/en-A060122-1.jpg?context=bWFzdGVyfGltYWdlc3wyNDgzMjR8aW1hZ2UvanBlZ3xpbWFnZXMvaDQwL2hhZC84ODUwMDA4OTY1MTUwLmpwZ3xjOTliNzgxYTQ3MzZjODVjMTUzYTA5NDk2MjA0MTc0Yzg4ZmM3YTNhNzEzYjI2NTMyNDYxNzkzM2QwZGRkYWU5",
+    "Manufacturer": "MOONS'",
+    "Name": "ECT22035",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1035",
+        "525"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "73.0",
+    "Weight (excl. Cable) (g)": "73.0",
+    "Cable length (mm)": "200.0",
+    "Cable Gauge (AWG)": "18",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "17.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.moonsindustries.com/series/ect22035-high-torque-slotless-brushless-dc-motors-a060122",
+    "Per-KV Values": {
+        "1035": {
+            "Price ($)": "353.00",
+            "Internal Resistance (mΩ)": "836.0"
+        },
+        "525": {
+            "Price ($)": "332.00",
+            "Internal Resistance (mΩ)": "2900.0"
+        }
+    }
+}
