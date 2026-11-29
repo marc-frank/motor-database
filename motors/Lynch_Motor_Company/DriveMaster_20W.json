@@ -8,14 +8,14 @@
     "Stator Configuration": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
-    "Flux Direction": "not published",
+    "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "not published"
     ],
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Base Type": "not published",
+    "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
