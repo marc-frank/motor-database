@@ -22,7 +22,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
@@ -43,15 +43,18 @@
     "Per-KV Values": {
         "28": {
             "Internal Resistance (mΩ)": "320.0",
-            "Weight (incl. Cable) (g)": "1760.0"
+            "Weight (incl. Cable) (g)": "1760.0",
+            "Weight (excl. Cable) (g)": "1760.0"
         },
         "14": {
             "Internal Resistance (mΩ)": "1560.0",
-            "Weight (incl. Cable) (g)": "1710.0"
+            "Weight (incl. Cable) (g)": "1710.0",
+            "Weight (excl. Cable) (g)": "1710.0"
         },
         "9": {
             "Internal Resistance (mΩ)": "2860.0",
-            "Weight (incl. Cable) (g)": "1730.0"
+            "Weight (incl. Cable) (g)": "1730.0",
+            "Weight (excl. Cable) (g)": "1730.0"
         }
     }
 }
