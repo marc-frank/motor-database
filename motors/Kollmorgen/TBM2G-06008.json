@@ -1,0 +1,54 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/kollmorgen-tbm2g-frameless-motor.png",
+    "Manufacturer": "Kollmorgen",
+    "Name": "TBM2G-06008",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "60.0",
+    "Stator Height (mm)": "8.2",
+    "Stator Configuration": "not published",
+    "Stator Material": "Electrical Steel",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "123",
+        "246",
+        "426"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Varnish coated copper coils",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "139.0",
+    "Weight (excl. Cable) (g)": "139.0",
+    "Cable length (mm)": "500.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "30.0",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "400 Series Stainless Steel (rotor yoke)",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB ring magnet, epoxy coated)",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
+    "Per-KV Values": {
+        "123": {
+            "Internal Resistance (mΩ)": "1600.0"
+        },
+        "246": {
+            "Internal Resistance (mΩ)": "400.0"
+        },
+        "426": {
+            "Internal Resistance (mΩ)": "133.0"
+        }
+    }
+}
