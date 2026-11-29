@@ -1,0 +1,60 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845945962526/EC-i-52-606793-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC-i 52 200 W High Torque",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "140",
+        "103",
+        "83.3"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Steel",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1150.0",
+    "Weight (excl. Cable) (g)": "1150.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "Molex 39-01-2040 (motor), Molex 43025-0600 (Hall)",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "",
+    "Per-KV Values": {
+        "140": {
+            "Internal Resistance (mΩ)": "117.0",
+            "Price ($)": "664.00",
+            "Link": "https://www.maxongroup.com/maxon/view/product/606793"
+        },
+        "103": {
+            "Internal Resistance (mΩ)": "176.0",
+            "Price ($)": "664.00",
+            "Link": "https://www.maxongroup.com/maxon/view/product/596099"
+        },
+        "83.3": {
+            "Internal Resistance (mΩ)": "236.0",
+            "Price ($)": "664.00",
+            "Link": "https://www.maxongroup.com/maxon/view/product/634043"
+        }
+    }
+}
