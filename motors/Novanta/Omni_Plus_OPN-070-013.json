@@ -12,8 +12,8 @@
     "KV (RPM/V)": [
         "245",
         "145",
-        "80",
-        "25"
+        "80.0",
+        "25.3"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
@@ -48,10 +48,10 @@
         "145": {
             "Internal Resistance (mΩ)": "219.0"
         },
-        "80": {
+        "80.0": {
             "Internal Resistance (mΩ)": "740.0"
         },
-        "25": {
+        "25.3": {
             "Internal Resistance (mΩ)": "6740.0"
         }
     }

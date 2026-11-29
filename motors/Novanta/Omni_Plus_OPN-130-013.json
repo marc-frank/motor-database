@@ -10,9 +10,9 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "36",
-        "22",
-        "13"
+        "36.4",
+        "21.5",
+        "12.9"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
@@ -41,13 +41,13 @@
     "Mounting Screw Thread": "not published",
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
-        "36": {
+        "36.4": {
             "Internal Resistance (mΩ)": "213.0"
         },
-        "22": {
+        "21.5": {
             "Internal Resistance (mΩ)": "564.0"
         },
-        "13": {
+        "12.9": {
             "Internal Resistance (mΩ)": "1640.0"
         }
     }

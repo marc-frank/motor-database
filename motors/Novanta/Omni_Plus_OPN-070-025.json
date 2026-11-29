@@ -11,8 +11,8 @@
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "115",
-        "69",
-        "40"
+        "69.4",
+        "39.8"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
@@ -44,10 +44,10 @@
         "115": {
             "Internal Resistance (mΩ)": "163.0"
         },
-        "69": {
+        "69.4": {
             "Internal Resistance (mΩ)": "389.0"
         },
-        "40": {
+        "39.8": {
             "Internal Resistance (mΩ)": "1150.0"
         }
     }

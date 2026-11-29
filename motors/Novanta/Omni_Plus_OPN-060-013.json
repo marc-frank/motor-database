@@ -13,7 +13,7 @@
         "278",
         "143",
         "105",
-        "49"
+        "49.3"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
@@ -51,7 +51,7 @@
         "105": {
             "Internal Resistance (mΩ)": "573.0"
         },
-        "49": {
+        "49.3": {
             "Internal Resistance (mΩ)": "3330.0"
         }
     }
