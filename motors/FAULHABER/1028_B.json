@@ -5,7 +5,7 @@
     "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
-    "Stator Configuration": "Slotless, 2P",
+    "Stator Configuration": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -24,7 +24,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "80.0",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "Flexboard (12-pole, 0.5 mm pitch)",
+    "Connector": "Flex print",
     "Shaft Diameter (external) (mm)": "1.2",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -36,8 +36,8 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "Neodymium",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Number of Mounting Screws": "1",
+    "Mounting Screw Thread": "M5.5x0.5",
     "Link": "https://www.faulhaber.com/en/products/series/1028b/",
     "Per-KV Values": {
         "5426": {
