@@ -15,11 +15,11 @@
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Base Type": "not published",
+    "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Weight (incl. Cable) (g)": "not published",
+    "Weight (incl. Cable) (g)": "28200.0",
     "Weight (excl. Cable) (g)": "28200.0",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
@@ -36,6 +36,6 @@
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "294.0",
     "Number of Mounting Screws": "8",
-    "Mounting Screw Thread": "not published",
+    "Mounting Screw Thread": "Unthreaded",
     "Link": "https://yasa.com/yasa-p400-r/"
 }
