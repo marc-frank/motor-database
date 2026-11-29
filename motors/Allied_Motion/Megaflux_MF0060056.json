@@ -1,0 +1,57 @@
+{
+    "Image": "https://www.alliedmotion.com/wp-content/uploads/products/megaflux-frameless-direct-drive-brushless-torque-motors.jpg",
+    "Manufacturer": "Allied Motion",
+    "Name": "Megaflux MF0060056",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "60.35",
+    "Stator Height (mm)": "55.2",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "45",
+        "23",
+        "15"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "36.195",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.alliedmotion.com/brushless-motors/brushless-direct-drive-torque-motors/megaflux-frameless-direct-drive-torque-motors/",
+    "Per-KV Values": {
+        "45": {
+            "Internal Resistance (mΩ)": "1020.0",
+            "Weight (incl. Cable) (g)": "700.0"
+        },
+        "23": {
+            "Internal Resistance (mΩ)": "4010.0",
+            "Weight (incl. Cable) (g)": "700.0"
+        },
+        "15": {
+            "Internal Resistance (mΩ)": "9330.0",
+            "Weight (incl. Cable) (g)": "700.0"
+        }
+    }
+}
