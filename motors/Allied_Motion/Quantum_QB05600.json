@@ -1,0 +1,60 @@
+{
+    "Image": "https://www.alliedmotion.com/wp-content/uploads/2021/05/Quantu-NEMA-Brushless-Servo-Motor.jpg",
+    "Manufacturer": "Allied Motion",
+    "Name": "Quantum QB05600",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "72",
+        "39",
+        "20"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "",
+    "Cable length (mm)": "304.8",
+    "Cable Gauge (AWG)": "12",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "28.57",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium Iron Boron",
+    "Mounting Pattern Diameter (mm)": "165.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.alliedmotion.com/brushless-motors/brushless-servo-motors/quantum-nema-brushless-servo-motors/",
+    "Per-KV Values": {
+        "72": {
+            "Internal Resistance (mΩ)": "60.0",
+            "Weight (incl. Cable) (g)": "5340.0",
+            "Weight (excl. Cable) (g)": "5340.0"
+        },
+        "39": {
+            "Internal Resistance (mΩ)": "190.0",
+            "Weight (incl. Cable) (g)": "5330.0",
+            "Weight (excl. Cable) (g)": "5330.0"
+        },
+        "20": {
+            "Internal Resistance (mΩ)": "710.0",
+            "Weight (incl. Cable) (g)": "5290.0",
+            "Weight (excl. Cable) (g)": "5290.0"
+        }
+    }
+}
