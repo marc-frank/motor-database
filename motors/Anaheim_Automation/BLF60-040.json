@@ -1,0 +1,70 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/l/blf60s-040-400-watt-single-shaft-brushless-dc-motor-front_1.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLF60-040",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "250",
+        "123",
+        "35",
+        "167"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class F (155 °C)",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Aluminum",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1397.1",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "350.0",
+    "Cable Gauge (AWG)": "",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "14.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "70.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "250": {
+            "Price ($)": "239.00",
+            "Internal Resistance (mΩ)": "100.0",
+            "Cable Gauge (AWG)": "14",
+            "Link": "https://anaheimautomation.com/blf60s-040-24v-3000.html"
+        },
+        "123": {
+            "Price ($)": "239.00",
+            "Internal Resistance (mΩ)": "370.0",
+            "Cable Gauge (AWG)": "16",
+            "Link": "https://anaheimautomation.com/blf60s-040-48v-3000.html"
+        },
+        "35": {
+            "Price ($)": "254.00",
+            "Internal Resistance (mΩ)": "4900.0",
+            "Cable Gauge (AWG)": "16",
+            "Link": "https://anaheimautomation.com/blf60s-040-170v-3000.html"
+        },
+        "167": {
+            "Price ($)": "239.00",
+            "Internal Resistance (mΩ)": "230.0",
+            "Cable Gauge (AWG)": "16",
+            "Link": "https://anaheimautomation.com/blf60d-040-36v-3000.html"
+        }
+    }
+}

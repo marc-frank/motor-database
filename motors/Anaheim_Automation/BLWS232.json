@@ -1,0 +1,84 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/l/blws232s-36v-4000_1000x1000.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLWS232",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "62",
+        "250",
+        "105",
+        "222",
+        "333",
+        "2381",
+        "159"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "499.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "330.2",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "6.35",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "47.2",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "62": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "22000.0",
+            "Link": "https://anaheimautomation.com/blws232s-12v-500.html"
+        },
+        "250": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "820.0",
+            "Link": "https://anaheimautomation.com/blws232s-24v-4000.html"
+        },
+        "105": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "6880.0",
+            "Link": "https://anaheimautomation.com/blws232s-24v-1350.html"
+        },
+        "222": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "2400.0",
+            "Link": "https://anaheimautomation.com/blws232s-36v-4000.html"
+        },
+        "333": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "240.0",
+            "Link": "https://anaheimautomation.com/blws232s-47v-12000.html"
+        },
+        "2381": {
+            "Price ($)": "96.00",
+            "Internal Resistance (mΩ)": "41.0",
+            "Link": "https://anaheimautomation.com/blws232d-12v-9700.html"
+        },
+        "159": {
+            "Price ($)": "69.00",
+            "Internal Resistance (mΩ)": "3850.0",
+            "Link": "https://anaheimautomation.com/blws232d-48v-4000.html"
+        }
+    }
+}

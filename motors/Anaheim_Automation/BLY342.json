@@ -1,0 +1,78 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLY342S-48-3200_Brushless_DC_Motors__300x200__1_2.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLY342",
+    "Price ($)": "182.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "469",
+        "218",
+        "196",
+        "116",
+        "45",
+        "35"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "12.7",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "69.6",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "469": {
+            "Internal Resistance (mΩ)": "24.0",
+            "Weight (incl. Cable) (g)": "1601.2",
+            "Link": "https://anaheimautomation.com/bly342s-12v-3000.html"
+        },
+        "218": {
+            "Internal Resistance (mΩ)": "66.0",
+            "Weight (incl. Cable) (g)": "1850.7",
+            "Link": "https://anaheimautomation.com/bly342s-24v-3000.html"
+        },
+        "196": {
+            "Internal Resistance (mΩ)": "120.0",
+            "Weight (incl. Cable) (g)": "1850.7",
+            "Link": "https://anaheimautomation.com/bly342s-30v-3000.html"
+        },
+        "116": {
+            "Internal Resistance (mΩ)": "180.0",
+            "Weight (incl. Cable) (g)": "1850.7",
+            "Link": "https://anaheimautomation.com/bly342s-48v-3200.html"
+        },
+        "45": {
+            "Internal Resistance (mΩ)": "800.0",
+            "Weight (incl. Cable) (g)": "1850.7",
+            "Link": "https://anaheimautomation.com/bly342s-48v-1000.html"
+        },
+        "35": {
+            "Internal Resistance (mΩ)": "3260.0",
+            "Weight (incl. Cable) (g)": "1850.7",
+            "Link": "https://anaheimautomation.com/bly342s-160v-3000.html"
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLU06-SL__300x200__1.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLU061",
+    "Price ($)": "84.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "917",
+        "935"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "27.2",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "40.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "13.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "917": {
+            "Internal Resistance (mΩ)": "25200.0",
+            "Link": "https://anaheimautomation.com/blu061s-09v-6200-sl.html"
+        },
+        "935": {
+            "Internal Resistance (mΩ)": "25500.0",
+            "Link": "https://anaheimautomation.com/blu061s-12v-8500-sl.html"
+        }
+    }
+}

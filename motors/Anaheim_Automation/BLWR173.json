@@ -1,0 +1,60 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLWR171S-12V-5000__300x200__1_5.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLWR173",
+    "Price ($)": "95.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "654",
+        "323",
+        "179"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Wye",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "2",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "654": {
+            "Internal Resistance (mΩ)": "190.0",
+            "Weight (incl. Cable) (g)": "698.5",
+            "Link": "https://anaheimautomation.com/blwr173s-12v-4000.html"
+        },
+        "323": {
+            "Internal Resistance (mΩ)": "710.0",
+            "Weight (incl. Cable) (g)": "698.5",
+            "Link": "https://anaheimautomation.com/blwr173s-24v-4000.html"
+        },
+        "179": {
+            "Internal Resistance (mΩ)": "2180.0",
+            "Weight (incl. Cable) (g)": "544.3",
+            "Link": "https://anaheimautomation.com/blwr173s-24v-2000.html"
+        }
+    }
+}
