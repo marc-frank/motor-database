@@ -15,7 +15,7 @@
         "2600"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Winding Type": "not published",
+    "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
@@ -23,14 +23,14 @@
     "Bell Material": "not published",
     "Weight (incl. Cable) (g)": "29.0",
     "Weight (excl. Cable) (g)": "29.0",
-    "Cable length (mm)": "not published",
-    "Cable Gauge (AWG)": "not published",
+    "Cable length (mm)": "none",
+    "Cable Gauge (AWG)": "none",
     "Connector": "none",
-    "Shaft Diameter (external) (mm)": "",
-    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "4.0",
     "Shaft Type": "Hollow",
-    "Shaft Material": "not published",
-    "Shaft Retention": "not published",
+    "Shaft Material": "Steel",
+    "Shaft Retention": "Clip",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -43,18 +43,15 @@
     "Per-KV Values": {
         "2300": {
             "Price ($)": "13.99",
-            "Shaft Diameter (external) (mm)": "5.0",
             "Link": "https://www.getfpv.com/ldpower-fr2305-2300kv-brushless-motor.html"
         },
         "2450": {
             "Price ($)": "11.99",
-            "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://www.getfpv.com/ldpower-fr2305-2450kv-brushless-motor.html"
         },
         "2600": {
             "Price ($)": "6.87",
-            "Shaft Diameter (external) (mm)": "not published",
-            "Link": "https://www.getfpv.com/discontinued/ldpower-fr2305-2600kv-brushless-motor.html"
+            "Link": "https://www.getfpv.com/ldpower-fr2305-2600kv-brushless-motor.html"
         }
     }
 }
