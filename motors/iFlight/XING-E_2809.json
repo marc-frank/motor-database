@@ -50,12 +50,16 @@
     "Link": "https://shop.iflight.com/motors-cat88/XING-E-2809-Cinelifter-Motor-Pro2064",
     "Per-KV Values": {
         "800": {
-            "Weight (incl. Cable) (g)": "61.0",
-            "Internal Resistance (mΩ)": "129.3"
+            "Internal Resistance (mΩ)": "129.3",
+            "Peak Current (A)": "25.63",
+            "Peak Power (W)": "610.3",
+            "Weight (incl. Cable) (g)": "61.0"
         },
         "1250": {
-            "Weight (incl. Cable) (g)": "60.4",
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Peak Current (A)": "49.23",
+            "Peak Power (W)": "1147.1",
+            "Weight (incl. Cable) (g)": "60.4"
         }
     }
 }

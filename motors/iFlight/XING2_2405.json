@@ -50,12 +50,16 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing2-2405-4s-6s-fpv-motor-unibell-pro1478",
     "Per-KV Values": {
         "1800": {
-            "Weight (incl. Cable) (g)": "30.7",
-            "Internal Resistance (mΩ)": "82.6"
+            "Internal Resistance (mΩ)": "82.6",
+            "Peak Current (A)": "35.63",
+            "Peak Power (W)": "855.0",
+            "Weight (incl. Cable) (g)": "30.7"
         },
         "1950": {
-            "Weight (incl. Cable) (g)": "31.4",
-            "Internal Resistance (mΩ)": "69.4"
+            "Internal Resistance (mΩ)": "69.4",
+            "Peak Current (A)": "41.32",
+            "Peak Power (W)": "992.0",
+            "Weight (incl. Cable) (g)": "31.4"
         }
     }
 }

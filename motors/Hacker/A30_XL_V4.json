@@ -22,7 +22,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "650.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -51,19 +51,19 @@
     "Link": "",
     "Per-KV Values": {
         "700": {
+            "Price ($)": "119.00",
             "Internal Resistance (mΩ)": "34",
-            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A30/A30/A30-12-XL-V4-kv700.htm?ProdNr=15716108&a=article&p=6514",
-            "Price ($)": "119.00"
+            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A30/A30/A30-12-XL-V4-kv700.htm?ProdNr=15716108&a=article&p=6514"
         },
         "900": {
+            "Price ($)": "119.00",
             "Internal Resistance (mΩ)": "24",
-            "Link": "https://www.hacker-motor-shop.com/Brushless-Motors/Hacker-Outrunner/Hacker-A30/A30/A30-10-XL-V4-kv900.htm?ProdNr=15716109&a=article&p=6514&shop=hacker_e",
-            "Price ($)": "119.00"
+            "Link": "https://www.hacker-motor-shop.com/Brushless-Motors/Hacker-Outrunner/Hacker-A30/A30/A30-10-XL-V4-kv900.htm?ProdNr=15716109&a=article&p=6514&shop=hacker_e"
         },
         "1100": {
+            "Price ($)": "114.85",
             "Internal Resistance (mΩ)": "15",
-            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A30/A30/A30-8-XL-V4-kv1100.htm?a=article&ProdNr=15716107&p=6514",
-            "Price ($)": "114.85"
+            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A30/A30/A30-8-XL-V4-kv1100.htm?a=article&ProdNr=15716107&p=6514"
         }
     }
 }

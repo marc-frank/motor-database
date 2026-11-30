@@ -50,10 +50,14 @@
     "Link": "https://shop.iflight.com/motors-cat88/XING-1002-FPV-Motor-Pro1979",
     "Per-KV Values": {
         "19000": {
-            "Internal Resistance (mΩ)": "86.0"
+            "Internal Resistance (mΩ)": "86.0",
+            "Peak Current (A)": "5.3",
+            "Peak Power (W)": "19.0"
         },
         "22000": {
-            "Internal Resistance (mΩ)": "70.0"
+            "Internal Resistance (mΩ)": "70.0",
+            "Peak Current (A)": "7.8",
+            "Peak Power (W)": "28.0"
         }
     }
 }

@@ -50,10 +50,14 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing2-2306-4s-6s-fpv-motor-unibell-pro1465",
     "Per-KV Values": {
         "1755": {
-            "Internal Resistance (mΩ)": "76.4"
+            "Internal Resistance (mΩ)": "76.4",
+            "Peak Current (A)": "36.21",
+            "Peak Power (W)": "869.0"
         },
         "2555": {
-            "Internal Resistance (mΩ)": "50.0"
+            "Internal Resistance (mΩ)": "50.0",
+            "Peak Current (A)": "51.3",
+            "Peak Power (W)": "820.8"
         }
     }
 }

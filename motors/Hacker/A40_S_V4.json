@@ -25,7 +25,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "900.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -54,40 +54,40 @@
     "Link": "https://www.hacker-motor-shop.com/A40-10S-V4-kv1600.htm?a=article&ProdNr=33726610&p=310",
     "Per-KV Values": {
         "530": {
+            "Price ($)": "155.00",
             "Internal Resistance (mΩ)": "40",
             "Weight (incl. Cable) (g)": "198",
-            "Price ($)": "155.00",
             "Shaft Diameter (external) (mm)": "not published"
         },
         "610": {
+            "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "31",
             "Weight (incl. Cable) (g)": "198",
-            "Shaft Diameter (external) (mm)": "5.0",
-            "Price ($)": "150.95"
+            "Shaft Diameter (external) (mm)": "5.0"
         },
         "750": {
+            "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "21",
             "Weight (incl. Cable) (g)": "198",
-            "Shaft Diameter (external) (mm)": "5.0",
-            "Price ($)": "150.95"
+            "Shaft Diameter (external) (mm)": "5.0"
         },
         "1000": {
+            "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "26",
             "Weight (incl. Cable) (g)": "190",
-            "Shaft Diameter (external) (mm)": "5.0",
-            "Price ($)": "150.95"
+            "Shaft Diameter (external) (mm)": "5.0"
         },
         "1350": {
+            "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "18",
             "Weight (incl. Cable) (g)": "190",
-            "Shaft Diameter (external) (mm)": "5.0",
-            "Price ($)": "150.95"
+            "Shaft Diameter (external) (mm)": "5.0"
         },
         "1600": {
+            "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "14",
             "Weight (incl. Cable) (g)": "190",
-            "Shaft Diameter (external) (mm)": "5.0",
-            "Price ($)": "150.95"
+            "Shaft Diameter (external) (mm)": "5.0"
         }
     }
 }

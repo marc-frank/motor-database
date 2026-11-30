@@ -21,7 +21,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "55.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -50,14 +50,14 @@
     "Link": "",
     "Per-KV Values": {
         "2320": {
+            "Price ($)": "49.00",
             "Internal Resistance (mΩ)": "289",
-            "Link": "https://www.hacker-motor-shop.com/Brushless-Motors/Hacker-Outrunner/Hacker-A10/A10/A10-15S-kv2320.htm?ProdNr=97100008&a=article&p=1159&shop=hacker_e",
-            "Price ($)": "49.00"
+            "Link": "https://www.hacker-motor-shop.com/Brushless-Motors/Hacker-Outrunner/Hacker-A10/A10/A10-15S-kv2320.htm?ProdNr=97100008&a=article&p=1159&shop=hacker_e"
         },
         "2900": {
+            "Price ($)": "44.84",
             "Internal Resistance (mΩ)": "185",
-            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A10/A10/A10-12S-kv2900.htm?a=article&ProdNr=97100006&p=1159",
-            "Price ($)": "44.84"
+            "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A10/A10/A10-12S-kv2900.htm?a=article&ProdNr=97100006&p=1159"
         }
     }
 }

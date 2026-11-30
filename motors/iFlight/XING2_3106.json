@@ -53,7 +53,9 @@
             "Internal Resistance (mΩ)": "64.5"
         },
         "1500": {
-            "Internal Resistance (mΩ)": "45.3"
+            "Internal Resistance (mΩ)": "45.3",
+            "Peak Current (A)": "68.5",
+            "Peak Power (W)": "1644.0"
         }
     }
 }

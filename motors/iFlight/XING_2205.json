@@ -51,18 +51,25 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing-2205-fpv-nextgen-motor-black-pro1521",
     "Per-KV Values": {
         "2300": {
-            "Weight (incl. Cable) (g)": "23.7",
             "Internal Resistance (mΩ)": "72.41",
+            "Peak Current (A)": "17.91",
+            "Peak Power (W)": "451.33",
+            "Weight (incl. Cable) (g)": "23.7",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "2450": {
-            "Weight (incl. Cable) (g)": "25.3",
             "Internal Resistance (mΩ)": "77.4",
+            "Peak Current (A)": "38.43",
+            "Peak Power (W)": "910.0",
+            "Weight (incl. Cable) (g)": "25.3",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "3200": {
-            "Weight (incl. Cable) (g)": "24.6",
             "Internal Resistance (mΩ)": "50.63",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "33.06",
+            "Peak Power (W)": "548.1",
+            "Weight (incl. Cable) (g)": "24.6",
             "Shaft Diameter (external) (mm)": "4.0"
         }
     }

@@ -22,7 +22,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "75.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -51,16 +51,16 @@
     "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A10/A10/A10-7L-kv2200.htm?a=article&ProdNr=97100007&p=1159",
     "Per-KV Values": {
         "1300": {
-            "Internal Resistance (mΩ)": "280",
-            "Price ($)": "51.40"
+            "Price ($)": "51.40",
+            "Internal Resistance (mΩ)": "280"
         },
         "1700": {
-            "Internal Resistance (mΩ)": "180",
-            "Price ($)": "51.40"
+            "Price ($)": "51.40",
+            "Internal Resistance (mΩ)": "180"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "110",
-            "Price ($)": "55.00"
+            "Price ($)": "55.00",
+            "Internal Resistance (mΩ)": "110"
         }
     }
 }

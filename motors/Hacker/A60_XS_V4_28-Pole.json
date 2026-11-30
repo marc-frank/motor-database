@@ -57,11 +57,13 @@
         },
         "370": {
             "Internal Resistance (mΩ)": "15",
+            "Peak Power (W)": "2300.0",
             "Weight (incl. Cable) (g)": "446",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A60/A60-Motormodelle/A60-6XS-V4-28-Pole-kv370.htm?ProdNr=33726634&a=article&p=7013"
         },
         "420": {
             "Internal Resistance (mΩ)": "12",
+            "Peak Power (W)": "2200.0",
             "Weight (incl. Cable) (g)": "446",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A60/A60-Motormodelle/A60-5XS-V4-28-Pole-kv420.htm?a=article&ProdNr=33726633&p=7013"
         }
