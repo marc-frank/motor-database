@@ -6,6 +6,7 @@
 
     // Order and grouping of fields in the details panel. Anything not listed lands in "Other".
     var GROUPS = [
+        ["Use", ["Application"]],
         ["Stator", ["Stator Diameter (mm)", "Stator Height (mm)", "Stator Configuration", "Stator Material", "Stator Lamination Thickness (mm)", "Flux Direction"]],
         ["Electrical", ["KV (RPM/V)", "Internal Resistance (mΩ)", "Winding Type", "Enamel Type", "Magnet Type"]],
         ["Construction", ["Base Type", "Base Material", "Bell Type", "Bell Material"]],
@@ -17,7 +18,7 @@
     ];
 
     // Columns kept to the left of the spec columns, in this order.
-    var LEAD_KEYS = ["KV (RPM/V)", "Price ($)"];
+    var LEAD_KEYS = ["Application", "KV (RPM/V)", "Price ($)"];
 
     var MOTOR_ICON =
         '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4" stroke="currentColor" stroke-width="1.5"/></svg>';
