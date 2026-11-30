@@ -34,7 +34,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
-    "Gear Ratio": "",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -46,28 +46,28 @@
     "Link": "",
     "Per-KV Values": {
         "696": {
-            "Internal Resistance (mΩ)": "222.0",
             "Price ($)": "326.10",
+            "Internal Resistance (mΩ)": "222.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539480"
         },
         "464": {
-            "Internal Resistance (mΩ)": "435.0",
             "Price ($)": "326.10",
+            "Internal Resistance (mΩ)": "435.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539481"
         },
         "359": {
-            "Internal Resistance (mΩ)": "775.0",
             "Price ($)": "326.10",
+            "Internal Resistance (mΩ)": "775.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539482"
         },
         "232": {
-            "Internal Resistance (mΩ)": "1650.0",
             "Price ($)": "326.10",
+            "Internal Resistance (mΩ)": "1650.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539483"
         },
         "180": {
-            "Internal Resistance (mΩ)": "3010.0",
             "Price ($)": "326.10",
+            "Internal Resistance (mΩ)": "3010.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539484"
         }
     }
