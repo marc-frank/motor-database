@@ -30,7 +30,7 @@
     "Cable Gauge (AWG)": "not published",
     "Connector": "Plug (on body); CAN connector on CO version",
     "Sensors": "Hall",
-    "Integrated Controller": "Motor Controller (dMove CO/IO)",
+    "Integrated Controller": "Servo Drive (4Q controller, CANopen/IO)",
     "Shaft Diameter (external) (mm)": "6.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

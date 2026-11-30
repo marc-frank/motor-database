@@ -30,7 +30,7 @@
     "Cable Gauge (AWG)": "24",
     "Connector": "none",
     "Sensors": "Hall",
-    "Integrated Controller": "Motor Controller (dGo)",
+    "Integrated Controller": "Motor Controller (integrated commutation electronics)",
     "Shaft Diameter (external) (mm)": "3.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
