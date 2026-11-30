@@ -23,7 +23,7 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "35.0",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "148.0",
@@ -48,18 +48,22 @@
     "Per-KV Values": {
         "860": {
             "Internal Resistance (mΩ)": "33.0",
+            "Length (mm)": "44.0",
             "Link": "https://www.modelmotors.cz/product/detail/388/"
         },
         "990": {
             "Internal Resistance (mΩ)": "24.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/386/"
         },
         "1200": {
             "Internal Resistance (mΩ)": "16.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/384/"
         },
         "1500": {
             "Internal Resistance (mΩ)": "10.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/380/"
         }
     }

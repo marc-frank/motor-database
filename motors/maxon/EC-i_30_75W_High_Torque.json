@@ -24,9 +24,9 @@
     "Base Material": "Steel",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "30.0",
+    "Length (mm)": "64.0",
+    "Overall Length (mm)": "99.0",
     "Weight (incl. Cable) (g)": "242.0",
     "Weight (excl. Cable) (g)": "242.0",
     "Cable length (mm)": "300.0",
@@ -48,28 +48,28 @@
     "Link": "",
     "Per-KV Values": {
         "668": {
-            "Internal Resistance (mΩ)": "117.0",
             "Price ($)": "383.88",
+            "Internal Resistance (mΩ)": "117.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539485"
         },
         "446": {
-            "Internal Resistance (mΩ)": "216.0",
             "Price ($)": "383.88",
+            "Internal Resistance (mΩ)": "216.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539486"
         },
         "334": {
-            "Internal Resistance (mΩ)": "376.0",
             "Price ($)": "383.88",
+            "Internal Resistance (mΩ)": "376.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539487"
         },
         "223": {
-            "Internal Resistance (mΩ)": "773.0",
             "Price ($)": "383.88",
+            "Internal Resistance (mΩ)": "773.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539488"
         },
         "173": {
-            "Internal Resistance (mΩ)": "1370.0",
             "Price ($)": "383.88",
+            "Internal Resistance (mΩ)": "1370.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539489"
         }
     }

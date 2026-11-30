@@ -23,7 +23,7 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "192.0",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "22900.0",
@@ -47,16 +47,20 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "4.5": {
-            "Internal Resistance (mΩ)": "950.0"
+            "Internal Resistance (mΩ)": "950.0",
+            "Length (mm)": "203.05"
         },
         "6.8": {
-            "Internal Resistance (mΩ)": "405.0"
+            "Internal Resistance (mΩ)": "405.0",
+            "Length (mm)": "203.05"
         },
         "7.8": {
-            "Internal Resistance (mΩ)": "315.0"
+            "Internal Resistance (mΩ)": "315.0",
+            "Length (mm)": "190.15"
         },
         "13.6": {
-            "Internal Resistance (mΩ)": "104.0"
+            "Internal Resistance (mΩ)": "104.0",
+            "Length (mm)": "190.15"
         }
     }
 }

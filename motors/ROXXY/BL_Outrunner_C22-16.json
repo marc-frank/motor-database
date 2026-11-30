@@ -22,7 +22,7 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "22.0",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "19.0",
@@ -47,14 +47,17 @@
     "Per-KV Values": {
         "2570": {
             "Price ($)": "41.02",
+            "Length (mm)": "15.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2216-18-p4787/"
         },
         "1800": {
             "Price ($)": "38.29",
+            "Length (mm)": "15.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2216-25-p4788/"
         },
         "800": {
             "Price ($)": "43.21",
+            "Length (mm)": "15.5",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c22-16-55-800kv-p4822/"
         }
     }

@@ -22,9 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "60.0",
+    "Length (mm)": "38.0",
+    "Overall Length (mm)": "61.1",
     "Weight (incl. Cable) (g)": "355.0",
     "Weight (excl. Cable) (g)": "355.0",
     "Cable length (mm)": "0.0",
@@ -46,18 +46,18 @@
     "Link": "",
     "Per-KV Values": {
         "318": {
-            "Internal Resistance (mΩ)": "106.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "106.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625854"
         },
         "182": {
-            "Internal Resistance (mΩ)": "288.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "288.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625855"
         },
         "84.8": {
-            "Internal Resistance (mΩ)": "1090.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "1090.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625856"
         }
     }

@@ -23,7 +23,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Length (mm)": "21.0",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -47,6 +47,7 @@
     "Per-KV Values": {
         "1525": {
             "Internal Resistance (mΩ)": "247.0",
+            "Outer Diameter (mm)": "27.5",
             "Weight (incl. Cable) (g)": "20.0",
             "Shaft Type": "Solid",
             "Mounting Pattern Diameter (mm)": "34.9",
@@ -56,6 +57,7 @@
         },
         "1720": {
             "Internal Resistance (mΩ)": "199.0",
+            "Outer Diameter (mm)": "27.5",
             "Weight (incl. Cable) (g)": "20.0",
             "Shaft Type": "Solid",
             "Mounting Pattern Diameter (mm)": "34.9",
@@ -65,6 +67,7 @@
         },
         "2300": {
             "Internal Resistance (mΩ)": "106.0",
+            "Outer Diameter (mm)": "27.7",
             "Weight (incl. Cable) (g)": "19.0",
             "Shaft Type": "Hollow",
             "Mounting Pattern Diameter (mm)": "16.0, 19.0",
