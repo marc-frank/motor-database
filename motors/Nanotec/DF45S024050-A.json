@@ -30,7 +30,7 @@
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST VH (motor), JST PH (Hall)",
     "Sensors": "Hall",
-    "Integrated Controller": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
