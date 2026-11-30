@@ -1,0 +1,81 @@
+{
+    "Image": "https://static.wixstatic.com/media/152329_dc93e1060df149069c30b6f09dd81747~mv2.jpg",
+    "Manufacturer": "Karearea",
+    "Name": "New TOA Lite 2207",
+    "Application": "FPV Drone",
+    "Price ($)": "24.99",
+    "Stator Diameter (mm)": "22.0",
+    "Stator Height (mm)": "7.0",
+    "Stator Configuration": "12N14P",
+    "Pole Count": "14",
+    "Stator Material": "Kawasaki Steel",
+    "Stator Lamination Thickness (mm)": "0.15",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1850",
+        "2250",
+        "2450",
+        "2650"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
+    "Winding Type": "Single Strand",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "Naked Bottom",
+    "Base Material": "not published",
+    "Bell Type": "Unibell",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "not published",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "31.77",
+    "Cable length (mm)": "150.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "4.0",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Titanium",
+    "Shaft Retention": "Screw",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "9.0",
+    "Bearing Inner Diameter": "4.0",
+    "Bearing Thickness": "4.0",
+    "Magnet Type": "N52SH",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kareareadrone.com/new-toa-lite-2207",
+    "Per-KV Values": {
+        "1850": {
+            "Cell Count (S)": "2-8"
+        },
+        "2250": {
+            "Cell Count (S)": "2-6"
+        },
+        "2450": {
+            "Cell Count (S)": "2-6"
+        },
+        "2650": {
+            "Cell Count (S)": "2-5"
+        }
+    }
+}
