@@ -68,7 +68,7 @@ COOLING = ("Air", "Liquid", "Oil", "Conduction")
 FORMATS = {
     "Insulation Class": (one_of(INSULATION_CLASSES), f"one of {list(INSULATION_CLASSES)}"),
     "Max Winding Temperature (°C)": (NUMBER, 'a number in °C with a decimal place, e.g. "155.0"'),
-    "IP Rating": (r"IP[0-9X]{2}K?(?:, IP[0-9X]{2}K?)*", 'an IP code such as "IP65", "IPX7" or "IP69K" (several comma-separated)'),
+    "IP Rating": (r"IP[0-9X]K?[0-9X]K?(?:, IP[0-9X]K?[0-9X]K?)*", 'an IP code such as "IP65", "IPX7", "IP69K" or "IP6K9K" (several comma-separated)'),
     "Cooling": (one_of(COOLING, several=True), f"one or more of {list(COOLING)}, comma-separated"),
     "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
     "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
