@@ -50,7 +50,9 @@
             "Internal Resistance (mΩ)": "64.5"
         },
         "1500": {
-            "Internal Resistance (mΩ)": "45.3"
+            "Internal Resistance (mΩ)": "45.3",
+            "Outer Diameter (mm)": "38.6",
+            "Length (mm)": "21.0"
         }
     }
 }
