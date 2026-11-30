@@ -973,8 +973,18 @@
             "error",
             function (e) {
                 if (e.target.tagName === "IMG" && e.target.parentNode.classList.contains("thumb")) {
+                    e.target.parentNode.classList.add("no-image");
                     e.target.parentNode.innerHTML = MOTOR_ICON;
                 }
+            },
+            true
+        );
+        // Details photo: size it from its own aspect ratio (see .hero .thumb img).
+        $("dBody").addEventListener(
+            "load",
+            function (e) {
+                var im = e.target;
+                if (im.tagName === "IMG" && im.naturalWidth && im.naturalHeight) im.style.setProperty("--ar", im.naturalWidth / im.naturalHeight);
             },
             true
         );

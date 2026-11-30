@@ -759,17 +759,30 @@ main {
     margin-bottom: 20px;
 }
 
+/* The whole photo at its own aspect ratio, as large as the panel allows: the full panel width, or for
+   tall photos 70% of the window height. --ar (width / height) is set when the photo loads. */
 .hero .thumb {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 3;
-    max-height: 360px;
+    display: flex;
+    justify-content: center;
+    background: none;
+    border-radius: 0;
+}
+
+.hero .thumb img {
+    display: block;
+    width: min(100%, calc(70vh * var(--ar, 1)));
+    height: auto;
     border-radius: var(--radius);
+    background: #fff;
 }
 
 .hero .thumb.no-image {
-    aspect-ratio: auto;
     height: 120px;
+    align-items: center;
+    background: var(--surface-2);
+    border-radius: var(--radius);
 }
 
 .hero .thumb svg {
