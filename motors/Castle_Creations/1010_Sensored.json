@@ -22,9 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "58.4",
+    "Overall Length (mm)": "73.4",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -48,13 +48,13 @@
     "Per-KV Values": {
         "4400": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0098-00.jpg",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-4400kv-motor-060-0098-00",
-            "Weight (incl. Cable) (g)": "146.5"
+            "Weight (incl. Cable) (g)": "146.5",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-4400kv-motor-060-0098-00"
         },
         "5600": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0099-00.jpg",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-5600kv-motor-060-0099-00",
-            "Weight (incl. Cable) (g)": "144.6"
+            "Weight (incl. Cable) (g)": "144.6",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-5600kv-motor-060-0099-00"
         }
     }
 }

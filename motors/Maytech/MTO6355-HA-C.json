@@ -22,9 +22,9 @@
     "Base Material": "Al 6063",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Stainless Steel",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "62.6",
+    "Length (mm)": "54.0",
+    "Overall Length (mm)": "87.0",
     "Weight (incl. Cable) (g)": "605.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -35,7 +35,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Stainless Steel",
     "Shaft Retention": "Clip",
-    "Gear Ratio": "",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,12 +47,12 @@
     "Link": "https://maytech.cn/products/brushless-hall-sensor-motor-mto6355-170-ha-c",
     "Per-KV Values": {
         "50": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "81.30"
+            "Price ($)": "81.30",
+            "Internal Resistance (mΩ)": "not published"
         },
         "170": {
-            "Internal Resistance (mΩ)": "44.1",
-            "Price ($)": "69.30"
+            "Price ($)": "69.30",
+            "Internal Resistance (mΩ)": "44.1"
         }
     }
 }

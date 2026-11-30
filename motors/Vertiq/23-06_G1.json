@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "23.0",
     "Stator Height (mm)": "6.0",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -22,9 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "28.4",
+    "Length (mm)": "22.0",
+    "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "not published",
     "Weight (excl. Cable) (g)": "37.4",
     "Cable length (mm)": "150.0",
@@ -47,12 +47,12 @@
     "Link": "https://www.vertiq.co/23-06-g1",
     "Per-KV Values": {
         "220": {
-            "Internal Resistance (mΩ)": "4700.0",
-            "Price ($)": "130.48"
+            "Price ($)": "130.48",
+            "Internal Resistance (mΩ)": "4700.0"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "38.0",
-            "Price ($)": "130.33"
+            "Price ($)": "130.33",
+            "Internal Resistance (mΩ)": "38.0"
         }
     }
 }
