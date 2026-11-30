@@ -74,7 +74,7 @@
             "Peak Current (A)": "46.0",
             "Continuous Power (W)": "148.0",
             "Weight (incl. Cable) (g)": "1610.0",
-            "Weight (excl. Cable) (g)": "1610.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "85": {
             "Back-EMF Constant (V/krpm)": "11.7",
@@ -86,7 +86,7 @@
             "Peak Current (A)": "38.0",
             "Continuous Power (W)": "226.0",
             "Weight (incl. Cable) (g)": "1620.0",
-            "Weight (excl. Cable) (g)": "1620.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "61": {
             "Back-EMF Constant (V/krpm)": "16.4",
@@ -98,7 +98,7 @@
             "Peak Current (A)": "28.0",
             "Continuous Power (W)": "385.0",
             "Weight (incl. Cable) (g)": "1610.0",
-            "Weight (excl. Cable) (g)": "1610.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
