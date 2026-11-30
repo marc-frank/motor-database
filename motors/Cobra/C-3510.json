@@ -20,9 +20,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,18 +56,24 @@
         "1200": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/3/5/3510-16-l_2.jpg",
             "Internal Resistance (mΩ)": "28.0",
+            "Continuous Current (A)": "42.0",
+            "Continuous Power (W)": "620.0",
             "Winding Type": "Delta (16D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3510-16-brushless-motor-kv-1200.html"
         },
         "1000": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/3/5/3510-20-l_2.jpg",
             "Internal Resistance (mΩ)": "40.0",
+            "Continuous Current (A)": "32.0",
+            "Continuous Power (W)": "590.0",
             "Winding Type": "Delta (20D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3510-20-brushless-motor-kv-1000.html"
         },
         "820": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/3/5/3510-24-l_2.jpg",
             "Internal Resistance (mΩ)": "53.0",
+            "Continuous Current (A)": "26.0",
+            "Continuous Power (W)": "480.0",
             "Winding Type": "Delta (24D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3510-24-brushless-motor-kv-820.html"
         }

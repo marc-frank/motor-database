@@ -56,6 +56,8 @@
         "22000": {
             "Image": "https://img.staticdj.com/7c6233ddfff3a1444a6a85a11454bc14.jpeg",
             "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "4.4",
+            "Peak Power (W)": "18.1",
             "Outer Diameter (mm)": "10.6",
             "Length (mm)": "7.2",
             "Overall Length (mm)": "12.2",
@@ -67,6 +69,9 @@
         "25000": {
             "Image": "https://img.staticdj.com/708538c09a5fbc79cdc14a48cb32e3b4.jpeg",
             "Internal Resistance (mΩ)": "180.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "5.39",
+            "Peak Power (W)": "22.3",
             "Weight (incl. Cable) (g)": "1.91",
             "Cable length (mm)": "33.5",
             "Connector": "JST-1.25",
@@ -75,6 +80,8 @@
         "27000": {
             "Image": "https://www.tmotorhobby.com/images/202312/source_img/1335_P_1701744012573.jpg",
             "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "5.65",
+            "Peak Power (W)": "21.0",
             "Outer Diameter (mm)": "10.6",
             "Length (mm)": "7.2",
             "Overall Length (mm)": "12.2",

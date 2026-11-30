@@ -56,11 +56,13 @@
     "Per-KV Values": {
         "135": {
             "Internal Resistance (mΩ)": "21",
+            "Peak Power (W)": "4500.0",
             "Shaft Diameter (external) (mm)": "not published",
             "Link": "https://www.hacker-motor-shop.com/Q80-11M-V2-kv135.htm?ProdNr=37418023&a=article&p=2986"
         },
         "160": {
             "Internal Resistance (mΩ)": "15",
+            "Peak Power (W)": "5500.0",
             "Shaft Diameter (external) (mm)": "not published",
             "Link": "https://www.hacker-motor-shop.com/Q80-9M-V2-kv160.htm?ProdNr=37418022&a=article&p=2986"
         },
@@ -71,6 +73,7 @@
         },
         "210": {
             "Internal Resistance (mΩ)": "10",
+            "Peak Power (W)": "5500.0",
             "Shaft Diameter (external) (mm)": "not published",
             "Link": "https://www.hacker-motor-shop.com/Q80-7M-V2-kv210.htm?a=article&ProdNr=37418020&p=2986"
         }

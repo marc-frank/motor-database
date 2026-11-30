@@ -59,18 +59,21 @@
         "530": {
             "Price ($)": "155.00",
             "Internal Resistance (mΩ)": "40",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "not published"
         },
         "610": {
             "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "31",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "750": {
             "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "21",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "5.0"
         },
@@ -83,12 +86,14 @@
         "1350": {
             "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "18",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "190",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "1600": {
             "Price ($)": "150.95",
             "Internal Resistance (mΩ)": "14",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "190",
             "Shaft Diameter (external) (mm)": "5.0"
         }

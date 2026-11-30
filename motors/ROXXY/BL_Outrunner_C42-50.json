@@ -23,7 +23,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,6 +56,10 @@
     "Per-KV Values": {
         "1000": {
             "Price ($)": "95.72",
+            "Rated Voltage (V)": "10.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "80.0",
+            "Continuous Power (W)": "950.0",
             "Outer Diameter (mm)": "42.5",
             "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
@@ -63,6 +67,10 @@
         },
         "800": {
             "Price ($)": "92.43",
+            "Rated Voltage (V)": "10.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "70.0",
+            "Continuous Power (W)": "850.0",
             "Outer Diameter (mm)": "42.5",
             "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
@@ -70,6 +78,10 @@
         },
         "720": {
             "Price ($)": "91.34",
+            "Rated Voltage (V)": "10.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "60.0",
+            "Continuous Power (W)": "810.0",
             "Outer Diameter (mm)": "42.5",
             "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
@@ -77,6 +89,7 @@
         },
         "620": {
             "Price ($)": "51.30",
+            "Continuous Power (W)": "800.0",
             "Outer Diameter (mm)": "43.0",
             "Weight (incl. Cable) (g)": "not published",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c42-50-620kv-antaris-p6532/"

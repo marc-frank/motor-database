@@ -59,11 +59,13 @@
         },
         "1700": {
             "Price ($)": "51.40",
-            "Internal Resistance (mΩ)": "180"
+            "Internal Resistance (mΩ)": "180",
+            "Peak Power (W)": "75.0"
         },
         "2200": {
             "Price ($)": "55.00",
-            "Internal Resistance (mΩ)": "110"
+            "Internal Resistance (mΩ)": "110",
+            "Peak Power (W)": "75.0"
         }
     }
 }

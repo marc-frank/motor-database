@@ -21,9 +21,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,6 +57,8 @@
         "1450": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2820-8-v2b-l.jpg",
             "Internal Resistance (mΩ)": "20.0",
+            "Continuous Current (A)": "55.0",
+            "Continuous Power (W)": "810.0",
             "Winding Type": "Delta (8D)",
             "Weight (incl. Cable) (g)": "139.0",
             "Cable Gauge (AWG)": "14",
@@ -65,6 +67,8 @@
         "1170": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2820-10-v2b-l.jpg",
             "Internal Resistance (mΩ)": "27.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "660.0",
             "Winding Type": "Delta (10D)",
             "Weight (incl. Cable) (g)": "142.0",
             "Cable Gauge (AWG)": "not published",
@@ -73,6 +77,8 @@
         "970": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2820-12-v2b-l.jpg",
             "Internal Resistance (mΩ)": "39.0",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "590.0",
             "Winding Type": "Delta (12D)",
             "Weight (incl. Cable) (g)": "138.0",
             "Cable Gauge (AWG)": "not published",
@@ -81,6 +87,8 @@
         "840": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2820-14-v2b-l.jpg",
             "Internal Resistance (mΩ)": "47.0",
+            "Continuous Current (A)": "36.0",
+            "Continuous Power (W)": "530.0",
             "Winding Type": "Delta (14D)",
             "Weight (incl. Cable) (g)": "140.0",
             "Cable Gauge (AWG)": "not published",

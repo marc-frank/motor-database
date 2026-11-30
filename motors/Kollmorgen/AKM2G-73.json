@@ -17,12 +17,12 @@
         "7.1"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -55,14 +55,23 @@
     "Per-KV Values": {
         "3.0": {
             "Internal Resistance (mΩ)": "1240.0",
+            "Continuous Current (A)": "11.6",
+            "Peak Current (A)": "29.0",
+            "Continuous Power (W)": "6890.0",
             "Length (mm)": "237.00"
         },
         "4.5": {
             "Internal Resistance (mΩ)": "537.0",
+            "Continuous Current (A)": "17.6",
+            "Peak Current (A)": "43.9",
+            "Continuous Power (W)": "9300.0",
             "Length (mm)": "237.00"
         },
         "7.1": {
             "Internal Resistance (mΩ)": "217.0",
+            "Continuous Current (A)": "27.4",
+            "Peak Current (A)": "68.5",
+            "Continuous Power (W)": "10300.0",
             "Length (mm)": "212.20"
         }
     }

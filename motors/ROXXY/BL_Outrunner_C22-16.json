@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,16 +55,25 @@
     "Per-KV Values": {
         "2570": {
             "Price ($)": "41.02",
+            "Rated Voltage (V)": "7.0-12.0",
+            "Peak Current (A)": "13.0",
+            "Continuous Power (W)": "65.0",
             "Length (mm)": "15.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2216-18-p4787/"
         },
         "1800": {
             "Price ($)": "38.29",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Peak Current (A)": "11.0",
+            "Continuous Power (W)": "55.0",
             "Length (mm)": "15.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2216-25-p4788/"
         },
         "800": {
             "Price ($)": "43.21",
+            "Rated Voltage (V)": "10.0-24.0",
+            "Peak Current (A)": "5.3",
+            "Continuous Power (W)": "45.0",
             "Length (mm)": "15.5",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c22-16-55-800kv-p4822/"
         }

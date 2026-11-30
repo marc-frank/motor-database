@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,12 +55,16 @@
         "750": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4006-24-l.jpg",
             "Internal Resistance (mΩ)": "62.0",
+            "Continuous Current (A)": "24.0",
+            "Continuous Power (W)": "355.0",
             "Winding Type": "Wye (24Y)",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4006-24-multirotor-motor-kv-750.html"
         },
         "500": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4006-36-l.jpg",
             "Internal Resistance (mΩ)": "112.0",
+            "Continuous Current (A)": "19.0",
+            "Continuous Power (W)": "420.0",
             "Winding Type": "Wye (36Y)",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4006-36-multirotor-motor-kv-500.html"
         }

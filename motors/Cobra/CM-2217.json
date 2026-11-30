@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,6 +55,8 @@
         "950": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-2217-20-l.jpg",
             "Internal Resistance (mΩ)": "125.0",
+            "Continuous Current (A)": "20.0",
+            "Continuous Power (W)": "300.0",
             "Winding Type": "Delta (20D)",
             "Weight (incl. Cable) (g)": "76.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-2217-20-brushless-motor-kv-950.html"
@@ -62,6 +64,8 @@
         "695": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-2217-26-l.jpg",
             "Internal Resistance (mΩ)": "179.0",
+            "Continuous Current (A)": "16.0",
+            "Continuous Power (W)": "235.0",
             "Winding Type": "Delta (26D)",
             "Weight (incl. Cable) (g)": "81.2",
             "Link": "https://innov8tivedesigns.com/cobra-cm-2217-26-brushless-motor-kv-695.html"

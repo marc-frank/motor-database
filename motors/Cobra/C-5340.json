@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,12 +55,16 @@
         "200": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/5/3/5340-16-l.jpg",
             "Internal Resistance (mΩ)": "25.0",
+            "Continuous Current (A)": "64.0",
+            "Continuous Power (W)": "2840.0",
             "Winding Type": "Delta (16D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-5340-16-brushless-motor-kv-200.html"
         },
         "160": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/5/3/5340-20-l.jpg",
             "Internal Resistance (mΩ)": "35.0",
+            "Continuous Current (A)": "54.0",
+            "Continuous Power (W)": "2400.0",
             "Winding Type": "Delta (20D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-5340-20-brushless-motor-kv-160.html"
         }

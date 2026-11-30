@@ -18,10 +18,10 @@
         "600"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "",
@@ -56,21 +56,33 @@
     "Per-KV Values": {
         "300": {
             "Internal Resistance (mΩ)": "43.0",
+            "Continuous Current (A)": "58.0",
+            "Continuous Power (W)": "3000.0",
+            "Peak Power (W)": "4500.0",
             "Winding Type": "Wye (4Y)",
             "Weight (incl. Cable) (g)": "495.0"
         },
         "400": {
             "Internal Resistance (mΩ)": "23.0",
+            "Continuous Current (A)": "78.0",
+            "Continuous Power (W)": "3500.0",
+            "Peak Power (W)": "5300.0",
             "Winding Type": "Wye (3Y)",
             "Weight (incl. Cable) (g)": "483.0"
         },
         "480": {
             "Internal Resistance (mΩ)": "20.0",
+            "Continuous Current (A)": "85.0",
+            "Continuous Power (W)": "3800.0",
+            "Peak Power (W)": "5600.0",
             "Winding Type": "Wye (2.5Y)",
             "Weight (incl. Cable) (g)": "473.0"
         },
         "600": {
             "Internal Resistance (mΩ)": "12.0",
+            "Continuous Current (A)": "110.0",
+            "Continuous Power (W)": "4000.0",
+            "Peak Power (W)": "5800.0",
             "Winding Type": "Wye (2Y)",
             "Weight (incl. Cable) (g)": "477.0"
         }

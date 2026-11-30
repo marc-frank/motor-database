@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "92.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -55,6 +55,7 @@
     "Per-KV Values": {
         "286": {
             "Internal Resistance (mΩ)": "350.0",
+            "Rated Voltage (V)": "24.0",
             "Length (mm)": "73.66",
             "Overall Length (mm)": "94.23",
             "Weight (incl. Cable) (g)": "748.4",
@@ -62,6 +63,7 @@
         },
         "208": {
             "Internal Resistance (mΩ)": "580.0",
+            "Rated Voltage (V)": "36.0",
             "Length (mm)": "73.66",
             "Overall Length (mm)": "94.23",
             "Weight (incl. Cable) (g)": "748.4",
@@ -69,6 +71,7 @@
         },
         "164": {
             "Internal Resistance (mΩ)": "1200.0",
+            "Rated Voltage (V)": "48.0",
             "Length (mm)": "73.41",
             "Weight (incl. Cable) (g)": "698.5",
             "Link": "https://anaheimautomation.com/blws233d-48v-4000.html"

@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,12 +55,16 @@
         "650": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-3515-20-l_3.jpg",
             "Internal Resistance (mΩ)": "58.0",
+            "Continuous Current (A)": "34.0",
+            "Continuous Power (W)": "630.0",
             "Winding Type": "Delta (20D)",
             "Link": "https://innov8tivedesigns.com/cobra-cm-3515-20-brushless-motor-kv-650.html"
         },
         "385": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-3515-34-l_2.jpg",
             "Internal Resistance (mΩ)": "133.0",
+            "Continuous Current (A)": "24.0",
+            "Continuous Power (W)": "530.0",
             "Winding Type": "Delta (34D)",
             "Link": "https://innov8tivedesigns.com/cobra-cm-3515-34-brushless-motor-kv-385.html"
         }

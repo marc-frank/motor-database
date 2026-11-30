@@ -57,6 +57,8 @@
         },
         "1500": {
             "Internal Resistance (mΩ)": "45.3",
+            "Peak Current (A)": "68.5",
+            "Peak Power (W)": "1644.0",
             "Outer Diameter (mm)": "38.6",
             "Length (mm)": "21.0"
         }

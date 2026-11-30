@@ -54,10 +54,14 @@
     "Per-KV Values": {
         "1300": {
             "Internal Resistance (mΩ)": "72.29",
+            "Peak Current (A)": "48.33",
+            "Peak Power (W)": "1132.9",
             "Weight (incl. Cable) (g)": "54.3"
         },
         "1800": {
             "Internal Resistance (mΩ)": "48.5",
+            "Peak Current (A)": "72.3",
+            "Peak Power (W)": "1681.0",
             "Weight (incl. Cable) (g)": "53.3"
         }
     }

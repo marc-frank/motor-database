@@ -18,12 +18,12 @@
         "850"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "7.0-15.0",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,6 +56,9 @@
     "Per-KV Values": {
         "1120": {
             "Price ($)": "48.57",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "26.0",
+            "Continuous Power (W)": "310.0",
             "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
@@ -63,6 +66,9 @@
         },
         "880": {
             "Price ($)": "48.57",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "22.0",
+            "Continuous Power (W)": "260.0",
             "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
@@ -70,6 +76,9 @@
         },
         "750": {
             "Price ($)": "48.57",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "19.0",
+            "Continuous Power (W)": "230.0",
             "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
@@ -77,6 +86,7 @@
         },
         "850": {
             "Price ($)": "49.23",
+            "Continuous Power (W)": "250.0",
             "Weight (incl. Cable) (g)": "not published",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-motor-easyglider-4-c28-34-850-p6901/"

@@ -16,11 +16,11 @@
         "1400"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,6 +55,8 @@
         "1400": {
             "Price ($)": "74.39",
             "Internal Resistance (mΩ)": "260.0",
+            "Peak Current (A)": "8.5",
+            "Peak Power (W)": "80.0",
             "Outer Diameter (mm)": "27.5",
             "Length (mm)": "23.0",
             "Weight (incl. Cable) (g)": "27.4",
@@ -65,6 +67,8 @@
         "2300": {
             "Price ($)": "78.76",
             "Internal Resistance (mΩ)": "102.0",
+            "Peak Current (A)": "12.0",
+            "Peak Power (W)": "110.0",
             "Outer Diameter (mm)": "27.7",
             "Length (mm)": "21.0",
             "Weight (incl. Cable) (g)": "22.5",

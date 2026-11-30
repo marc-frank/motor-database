@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "77.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -54,6 +54,8 @@
     "Per-KV Values": {
         "323": {
             "Internal Resistance (mΩ)": "460.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.9",
             "Overall Length (mm)": "102.87",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
@@ -61,6 +63,8 @@
         },
         "53": {
             "Internal Resistance (mΩ)": "26670.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "0.7",
             "Mounting Pattern Diameter (mm)": "43.8",
             "Mounting Screw Thread": "M3",
             "Link": "https://anaheimautomation.com/bly173d-160v-4000.html"
