@@ -12,13 +12,13 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "162.5"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "not published",
     "Rated Torque (Nm)": "not published",
-    "Peak Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "0.1",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "not published",
