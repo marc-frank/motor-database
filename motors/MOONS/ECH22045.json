@@ -72,7 +72,7 @@
             "Rated Voltage (V)": "18.0",
             "Continuous Current (A)": "4.65",
             "Weight (incl. Cable) (g)": "96.0",
-            "Weight (excl. Cable) (g)": "96.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "1740": {
             "Torque Constant (Nm/A)": "0.00549",
@@ -81,7 +81,7 @@
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "4.01",
             "Weight (incl. Cable) (g)": "97.0",
-            "Weight (excl. Cable) (g)": "97.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "1050": {
             "Torque Constant (Nm/A)": "0.00909",
@@ -90,7 +90,7 @@
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "2.57",
             "Weight (incl. Cable) (g)": "98.0",
-            "Weight (excl. Cable) (g)": "98.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "800": {
             "Torque Constant (Nm/A)": "0.01194",
@@ -99,7 +99,7 @@
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "1.99",
             "Weight (incl. Cable) (g)": "98.0",
-            "Weight (excl. Cable) (g)": "98.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }

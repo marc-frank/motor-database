@@ -73,7 +73,7 @@
             "Rated Voltage (V)": "48.0",
             "Peak Current (A)": "79.0",
             "Weight (incl. Cable) (g)": "420.0",
-            "Weight (excl. Cable) (g)": "420.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "29.4": {
             "Back-EMF Constant (V/krpm)": "34.0",
@@ -84,7 +84,7 @@
             "Rated Voltage (V)": "150.0",
             "Peak Current (A)": "40.0",
             "Weight (incl. Cable) (g)": "430.0",
-            "Weight (excl. Cable) (g)": "430.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "18.9": {
             "Back-EMF Constant (V/krpm)": "53.0",
@@ -95,7 +95,7 @@
             "Rated Voltage (V)": "300.0",
             "Peak Current (A)": "26.0",
             "Weight (incl. Cable) (g)": "420.0",
-            "Weight (excl. Cable) (g)": "420.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
