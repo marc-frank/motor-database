@@ -12,11 +12,11 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Axial",
     "KV (RPM/V)": [
-        "18.36",
-        "12.40",
-        "9.27",
-        "7.40",
-        "6.16"
+        "18.4",
+        "12.4",
+        "9.3",
+        "7.4",
+        "6.2"
     ],
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "RMS",
@@ -66,7 +66,7 @@
     "Mounting Screw Thread": "M10",
     "Link": "https://turntide.com/products/motors",
     "Per-KV Values": {
-        "18.36": {
+        "18.4": {
             "Back-EMF Constant (V/krpm)": "54.45",
             "Torque Constant (Nm/A)": "0.79",
             "Rated Torque (Nm)": "285.0",
@@ -77,7 +77,7 @@
             "Continuous Power (W)": "109000.0",
             "Peak Power (W)": "295000.0"
         },
-        "12.40": {
+        "12.4": {
             "Back-EMF Constant (V/krpm)": "80.63",
             "Torque Constant (Nm/A)": "1.18",
             "Rated Torque (Nm)": "277.0",
@@ -88,7 +88,7 @@
             "Continuous Power (W)": "85000.0",
             "Peak Power (W)": "322000.0"
         },
-        "9.27": {
+        "9.3": {
             "Back-EMF Constant (V/krpm)": "107.86",
             "Torque Constant (Nm/A)": "1.58",
             "Rated Torque (Nm)": "285.0",
@@ -99,7 +99,7 @@
             "Continuous Power (W)": "104000.0",
             "Peak Power (W)": "278000.0"
         },
-        "7.40": {
+        "7.4": {
             "Back-EMF Constant (V/krpm)": "135.09",
             "Torque Constant (Nm/A)": "1.99",
             "Rated Torque (Nm)": "285.0",
@@ -110,7 +110,7 @@
             "Continuous Power (W)": "88000.0",
             "Peak Power (W)": "241000.0"
         },
-        "6.16": {
+        "6.2": {
             "Back-EMF Constant (V/krpm)": "162.32",
             "Torque Constant (Nm/A)": "2.40",
             "Rated Torque (Nm)": "285.0",
