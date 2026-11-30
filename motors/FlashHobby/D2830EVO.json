@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -56,16 +62,24 @@
     "Link": "https://www.flashhobby.com/2830-evo-fixed-wing-motor.html",
     "Per-KV Values": {
         "750": {
-            "Internal Resistance (mΩ)": "168.5"
+            "Internal Resistance (mΩ)": "168.5",
+            "Peak Current (A)": "10.78",
+            "Peak Power (W)": "175.4"
         },
         "850": {
-            "Internal Resistance (mΩ)": "145.4"
+            "Internal Resistance (mΩ)": "145.4",
+            "Peak Current (A)": "15.87",
+            "Peak Power (W)": "195.0"
         },
         "1000": {
-            "Internal Resistance (mΩ)": "92.8"
+            "Internal Resistance (mΩ)": "92.8",
+            "Peak Current (A)": "16.8",
+            "Peak Power (W)": "196.6"
         },
         "1300": {
-            "Internal Resistance (mΩ)": "63.0"
+            "Internal Resistance (mΩ)": "63.0",
+            "Peak Current (A)": "28.3",
+            "Peak Power (W)": "324.4"
         }
     }
 }

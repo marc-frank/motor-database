@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "14.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "2220.0",
+    "Peak Power (W)": "3108.0",
     "Winding Type": "",
     "Enamel Type": "Winding wire rated 250 °C",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,14 @@
     "Link": "",
     "Per-KV Values": {
         "250": {
+            "Continuous Current (A)": "45.0",
+            "Peak Current (A)": "70.0",
             "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_42_series/A_4225_250/"
         },
         "500": {
+            "Continuous Current (A)": "100.0",
+            "Peak Current (A)": "140.0",
             "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_42_series/A_4225_500_v2/"
         }

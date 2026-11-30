@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "4000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -55,13 +61,16 @@
     "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektromotor-a50-10l-turnado-v3-kv430-htm.htm?a=article&ProdNr=15726743&p=4206",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "26"
+            "Internal Resistance (mΩ)": "26",
+            "Peak Current (A)": "80.0"
         },
         "450": {
-            "Internal Resistance (mΩ)": "19"
+            "Internal Resistance (mΩ)": "19",
+            "Peak Current (A)": "80.0"
         },
         "530": {
-            "Internal Resistance (mΩ)": "15"
+            "Internal Resistance (mΩ)": "15",
+            "Peak Current (A)": "85.0"
         }
     }
 }

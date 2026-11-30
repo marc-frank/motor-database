@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "Wire insulation class C (220 °C)",
     "Base Type": "Naked Bottom",
@@ -55,10 +61,16 @@
     "Per-KV Values": {
         "900": {
             "Internal Resistance (mΩ)": "41.0",
+            "Peak Current (A)": "81.0",
+            "Continuous Power (W)": "300.0",
+            "Peak Power (W)": "1940.0",
             "Weight (incl. Cable) (g)": "125.0"
         },
         "1050": {
             "Internal Resistance (mΩ)": "31.0",
+            "Peak Current (A)": "70.0",
+            "Continuous Power (W)": "416.0",
+            "Peak Power (W)": "1675.0",
             "Weight (incl. Cable) (g)": "126.0"
         }
     }

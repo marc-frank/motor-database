@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "400.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Strip",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -58,19 +64,31 @@
             "Price ($)": "3499.99",
             "Torque Constant (Nm/A)": "0.185",
             "Rated Torque (Nm)": "36.4",
-            "Internal Resistance (mΩ)": "16.0"
+            "Internal Resistance (mΩ)": "16.0",
+            "Rated Voltage (V)": "84.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "14000.0",
+            "Peak Power (W)": "29040.0"
         },
         "60": {
             "Price ($)": "not published",
             "Torque Constant (Nm/A)": "0.15",
             "Rated Torque (Nm)": "31.5",
-            "Internal Resistance (mΩ)": "23.0"
+            "Internal Resistance (mΩ)": "23.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "8000.0",
+            "Peak Power (W)": "16080.0"
         },
         "81": {
             "Price ($)": "not published",
             "Torque Constant (Nm/A)": "0.113",
             "Rated Torque (Nm)": "28.0",
-            "Internal Resistance (mΩ)": "21.5"
+            "Internal Resistance (mΩ)": "21.5",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "220.0",
+            "Continuous Power (W)": "10000.0",
+            "Peak Power (W)": "18000.0"
         }
     }
 }

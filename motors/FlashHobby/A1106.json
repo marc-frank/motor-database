@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "12.0",
+    "Cell Count (S)": "3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,7 +60,8 @@
     "Link": "https://www.flashhobby.com/a1106-brushless-dc-motor.html",
     "Per-KV Values": {
         "4500": {
-            "Price ($)": "10.99"
+            "Price ($)": "10.99",
+            "Continuous Power (W)": "15.0"
         },
         "6500": {
             "Price ($)": "11.99"

@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 200 °C",
     "Base Type": "Naked Bottom",
@@ -61,6 +67,10 @@
             "Pole Count": "28",
             "Torque Constant (Nm/A)": "0.0434",
             "Internal Resistance (mΩ)": "78.0",
+            "Rated Voltage (V)": "22.2-52.2",
+            "Cell Count (S)": "6-12",
+            "Continuous Current (A)": "44.0",
+            "Continuous Power (W)": "1955.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-220"
         },
         "330": {
@@ -70,6 +80,10 @@
             "Pole Count": "22",
             "Torque Constant (Nm/A)": "0.0289",
             "Internal Resistance (mΩ)": "44.0",
+            "Rated Voltage (V)": "14.8-34.8",
+            "Cell Count (S)": "4-8",
+            "Continuous Current (A)": "62.0",
+            "Continuous Power (W)": "1835.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-330"
         },
         "435": {
@@ -79,6 +93,10 @@
             "Pole Count": "22",
             "Torque Constant (Nm/A)": "0.0220",
             "Internal Resistance (mΩ)": "31.0",
+            "Rated Voltage (V)": "14.8-34.8",
+            "Cell Count (S)": "4-8",
+            "Continuous Current (A)": "72.0",
+            "Continuous Power (W)": "1595.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-435"
         }
     }

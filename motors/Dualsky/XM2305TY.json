@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,13 +61,19 @@
     "Link": "https://www.dualsky.com/Xmotor_Outrunners/1f30e673-a4fa-aa4d-f69a-563ea6fd553b.shtml",
     "Per-KV Values": {
         "2370": {
-            "Internal Resistance (mΩ)": "48.2"
+            "Internal Resistance (mΩ)": "48.2",
+            "Peak Current (A)": "30.0",
+            "Peak Power (W)": "240.0"
         },
         "1830": {
-            "Internal Resistance (mΩ)": "77"
+            "Internal Resistance (mΩ)": "77",
+            "Peak Current (A)": "24.0",
+            "Peak Power (W)": "192.0"
         },
         "1550": {
-            "Internal Resistance (mΩ)": "117"
+            "Internal Resistance (mΩ)": "117",
+            "Peak Current (A)": "19.7",
+            "Peak Power (W)": "236.0"
         }
     }
 }

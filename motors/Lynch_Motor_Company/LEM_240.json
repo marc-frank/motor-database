@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "61.9",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "12.41",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "300.0",
+    "Peak Current (A)": "360.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -52,5 +58,19 @@
     "Mounting Pattern Diameter (mm)": "194.0, 75.0",
     "Number of Mounting Screws": "4, 4",
     "Mounting Screw Thread": "M6, M8",
-    "Link": "https://www.lynchmotors.co.uk/products/lynch-electric-motor-lem-240"
+    "Link": "https://www.lynchmotors.co.uk/products/lynch-electric-motor-lem-240",
+    "Per-KV Values": {
+        "40": {
+            "Rated Voltage (V)": "24.0",
+            "Peak Power (W)": "7780.0"
+        },
+        "41": {
+            "Rated Voltage (V)": "48.0",
+            "Peak Power (W)": "15720.0"
+        },
+        "43": {
+            "Rated Voltage (V)": "72.0",
+            "Peak Power (W)": "24110.0"
+        }
+    }
 }

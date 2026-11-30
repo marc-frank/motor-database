@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -60,28 +66,40 @@
             "Torque Constant (Nm/A)": "0.039",
             "Rated Torque (Nm)": "0.623",
             "Peak Torque (Nm)": "1.87",
-            "Internal Resistance (mΩ)": "102.0"
+            "Internal Resistance (mΩ)": "102.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "17.3",
+            "Peak Current (A)": "52.0"
         },
         "145": {
             "Back-EMF Constant (V/krpm)": "6.91",
             "Torque Constant (Nm/A)": "0.066",
             "Rated Torque (Nm)": "0.71",
             "Peak Torque (Nm)": "1.93",
-            "Internal Resistance (mΩ)": "219.0"
+            "Internal Resistance (mΩ)": "219.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "11.9",
+            "Peak Current (A)": "33.0"
         },
         "80.0": {
             "Back-EMF Constant (V/krpm)": "12.5",
             "Torque Constant (Nm/A)": "0.119",
             "Rated Torque (Nm)": "0.695",
             "Peak Torque (Nm)": "1.77",
-            "Internal Resistance (mΩ)": "740.0"
+            "Internal Resistance (mΩ)": "740.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "6.44",
+            "Peak Current (A)": "16.8"
         },
         "25.3": {
             "Back-EMF Constant (V/krpm)": "39.5",
             "Torque Constant (Nm/A)": "0.377",
             "Rated Torque (Nm)": "0.7",
             "Peak Torque (Nm)": "1.53",
-            "Internal Resistance (mΩ)": "6740.0"
+            "Internal Resistance (mΩ)": "6740.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.13",
+            "Peak Current (A)": "5.0"
         }
     }
 }

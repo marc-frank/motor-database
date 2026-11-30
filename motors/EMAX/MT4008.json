@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -52,5 +58,16 @@
     "Mounting Pattern Diameter (mm)": "19.0, 25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/emx-mt-0081-mt4008-380kv-470kv-600kvcw-ccw-thread"
+    "Link": "https://shop.emaxmodel.com/products/emx-mt-0081-mt4008-380kv-470kv-600kvcw-ccw-thread",
+    "Per-KV Values": {
+        "380": {
+            "Cell Count (S)": "4-6"
+        },
+        "470": {
+            "Cell Count (S)": "4"
+        },
+        "600": {
+            "Cell Count (S)": "3-4"
+        }
+    }
 }

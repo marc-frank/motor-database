@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "0.01059",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -58,6 +64,9 @@
             "Torque Constant (Nm/A)": "0.007062",
             "Rated Torque (Nm)": "0.007062",
             "Internal Resistance (mΩ)": "1300.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.7",
+            "Continuous Power (W)": "35.0",
             "Link": "https://anaheimautomation.com/blu063s-24v-32000-sl.html"
         },
         "1266": {
@@ -65,6 +74,9 @@
             "Torque Constant (Nm/A)": "0.007556",
             "Rated Torque (Nm)": "0.012",
             "Internal Resistance (mΩ)": "2300.0",
+            "Rated Voltage (V)": "32.0",
+            "Continuous Current (A)": "2.5",
+            "Continuous Power (W)": "40.0",
             "Link": "https://anaheimautomation.com/blu063s-32v-32000-sl.html"
         }
     }

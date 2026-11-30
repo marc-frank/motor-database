@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -60,28 +66,44 @@
             "Torque Constant (Nm/A)": "2.47",
             "Rated Torque (Nm)": "11.7",
             "Peak Torque (Nm)": "29.6",
-            "Internal Resistance (mΩ)": "4130.0"
+            "Internal Resistance (mΩ)": "4130.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "4.9",
+            "Peak Current (A)": "14.6",
+            "Continuous Power (W)": "2080.0"
         },
         "12.2": {
             "Back-EMF Constant (V/krpm)": "82.1",
             "Torque Constant (Nm/A)": "1.28",
             "Rated Torque (Nm)": "12.0",
             "Peak Torque (Nm)": "29.9",
-            "Internal Resistance (mΩ)": "1080.0"
+            "Internal Resistance (mΩ)": "1080.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "9.6",
+            "Peak Current (A)": "28.7",
+            "Continuous Power (W)": "3650.0"
         },
         "17.0": {
             "Back-EMF Constant (V/krpm)": "58.8",
             "Torque Constant (Nm/A)": "0.91",
             "Rated Torque (Nm)": "12.0",
             "Peak Torque (Nm)": "30.0",
-            "Internal Resistance (mΩ)": "570.0"
+            "Internal Resistance (mΩ)": "570.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "13.4",
+            "Peak Current (A)": "40.3",
+            "Continuous Power (W)": "3420.0"
         },
         "23.7": {
             "Back-EMF Constant (V/krpm)": "42.2",
             "Torque Constant (Nm/A)": "0.66",
             "Rated Torque (Nm)": "12.1",
             "Peak Torque (Nm)": "30.2",
-            "Internal Resistance (mΩ)": "300.0"
+            "Internal Resistance (mΩ)": "300.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "18.8",
+            "Peak Current (A)": "56.5",
+            "Continuous Power (W)": "3700.0"
         }
     }
 }

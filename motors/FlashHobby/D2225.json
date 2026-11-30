@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.4-11.1",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -52,5 +58,16 @@
     "Mounting Pattern Diameter (mm)": "12.0",
     "Number of Mounting Screws": "2",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/d2225-fixed-wing-motor.html"
+    "Link": "https://www.flashhobby.com/d2225-fixed-wing-motor.html",
+    "Per-KV Values": {
+        "2000": {
+            "Peak Power (W)": "120.0"
+        },
+        "1600": {
+            "Peak Power (W)": "90.0"
+        },
+        "1350": {
+            "Peak Power (W)": "105.0"
+        }
+    }
 }

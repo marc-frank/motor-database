@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,13 +61,19 @@
     "Link": "https://en.rcsunnysky.com/x-fixedwingseries/63.html",
     "Per-KV Values": {
         "1450": {
-            "Internal Resistance (mΩ)": "120.0"
+            "Internal Resistance (mΩ)": "120.0",
+            "Peak Current (A)": "20.0",
+            "Peak Power (W)": "168.0"
         },
         "1620": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Peak Current (A)": "23.0",
+            "Peak Power (W)": "235.0"
         },
         "1850": {
-            "Internal Resistance (mΩ)": "64.5"
+            "Internal Resistance (mΩ)": "64.5",
+            "Peak Current (A)": "25.0",
+            "Peak Power (W)": "210.0"
         }
     }
 }

@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://www.racedayquads.com/products/rcinpower-gts-v2-1202-5-11500kv-motor",
     "Per-KV Values": {
         "6000": {
-            "Internal Resistance (mΩ)": "300.0"
+            "Internal Resistance (mΩ)": "300.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "6.2",
+            "Continuous Power (W)": "70.0"
         },
         "11500": {
-            "Internal Resistance (mΩ)": "135.0"
+            "Internal Resistance (mΩ)": "135.0",
+            "Cell Count (S)": "1-2",
+            "Peak Current (A)": "12.0",
+            "Continuous Power (W)": "88.0"
         }
     }
 }

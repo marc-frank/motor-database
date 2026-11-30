@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,14 @@
     "Link": "https://en.rcsunnysky.com/r-fpvracingmachineseries/1063.html",
     "Per-KV Values": {
         "2300": {
-            "Internal Resistance (mΩ)": "51.9"
+            "Internal Resistance (mΩ)": "51.9",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "705.0"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "42.0"
+            "Internal Resistance (mΩ)": "42.0",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "756.0"
         }
     }
 }

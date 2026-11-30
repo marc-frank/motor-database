@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-5",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -51,5 +57,13 @@
     "Mounting Pattern Diameter (mm)": "30.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://shop.emaxmodel.com/products/gt3526"
+    "Link": "https://shop.emaxmodel.com/products/gt3526",
+    "Per-KV Values": {
+        "710": {
+            "Peak Current (A)": "57.0"
+        },
+        "870": {
+            "Peak Current (A)": "69.0"
+        }
+    }
 }

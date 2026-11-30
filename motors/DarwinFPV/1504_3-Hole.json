@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "16.0",
+    "Cell Count (S)": "4",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,14 @@
     "Link": "https://darwinfpv.com/products/darwinfpv-1504-3800kv-4650kv-blushless-motor",
     "Per-KV Values": {
         "3800": {
-            "Internal Resistance (mΩ)": "210.0"
+            "Internal Resistance (mΩ)": "210.0",
+            "Peak Current (A)": "8.1",
+            "Peak Power (W)": "97.2"
         },
         "4650": {
-            "Internal Resistance (mΩ)": "153.0"
+            "Internal Resistance (mΩ)": "153.0",
+            "Peak Current (A)": "19.19",
+            "Peak Power (W)": "306.75"
         }
     }
 }

@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -51,5 +57,12 @@
     "Mounting Pattern Diameter (mm)": "65.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M6",
-    "Link": "https://maytech.cn/products/maytech-23kw-powerful-marine-engine-120180"
+    "Link": "https://maytech.cn/products/maytech-23kw-powerful-marine-engine-120180",
+    "Per-KV Values": {
+        "120": {
+            "Cell Count (S)": "8-18",
+            "Peak Current (A)": "340.0",
+            "Peak Power (W)": "23300.0"
+        }
+    }
 }

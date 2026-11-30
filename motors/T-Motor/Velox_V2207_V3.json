@@ -24,6 +24,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,18 +63,33 @@
     "Link": "https://www.t-hobby.com/products/tmotor-velox-v2207-v3-motor",
     "Per-KV Values": {
         "1500": {
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "33.3",
+            "Peak Power (W)": "1915.1",
             "Weight (incl. Cable) (g)": "34.6"
         },
         "1750": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "34.6",
+            "Peak Power (W)": "814.3",
             "Weight (incl. Cable) (g)": "37.3"
         },
         "1950": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "1050.5",
             "Weight (incl. Cable) (g)": "37.1"
         },
         "2050": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "49.5",
+            "Peak Power (W)": "1153.4",
             "Weight (incl. Cable) (g)": "36.8"
         },
         "2550": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "41.8",
+            "Peak Power (W)": "642.5",
             "Weight (incl. Cable) (g)": "36.5"
         }
     }

@@ -24,6 +24,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "950.0",
+    "Peak Power (W)": "1900.0",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "Naked Bottom",
@@ -59,26 +65,31 @@
         "1380": {
             "Torque Constant (Nm/A)": "0.006934",
             "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "44.0",
             "Winding Type": "Wye (2Y)"
         },
         "1850": {
             "Torque Constant (Nm/A)": "0.005172",
             "Internal Resistance (mΩ)": "8.0",
+            "Peak Current (A)": "59.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "2750": {
             "Torque Constant (Nm/A)": "0.003479",
             "Internal Resistance (mΩ)": "6.0",
+            "Peak Current (A)": "87.0",
             "Winding Type": "Wye (1Y)"
         },
         "3300": {
             "Torque Constant (Nm/A)": "0.0029",
             "Internal Resistance (mΩ)": "4.0",
+            "Peak Current (A)": "105.0",
             "Winding Type": "Delta (1.5D)"
         },
         "4875": {
             "Torque Constant (Nm/A)": "0.001963",
             "Internal Resistance (mΩ)": "3.0",
+            "Peak Current (A)": "154.0",
             "Winding Type": "Delta (1D)"
         }
     }

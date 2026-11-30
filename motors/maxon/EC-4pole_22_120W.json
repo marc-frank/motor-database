@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,24 +65,32 @@
             "Torque Constant (Nm/A)": "0.0102",
             "Rated Torque (Nm)": "0.054",
             "Internal Resistance (mΩ)": "209.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "5.55",
             "Link": "https://www.maxongroup.com/maxon/view/product/311535"
         },
         "705": {
             "Torque Constant (Nm/A)": "0.0135",
             "Rated Torque (Nm)": "0.0546",
             "Internal Resistance (mΩ)": "341.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.21",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/311536"
         },
         "497": {
             "Torque Constant (Nm/A)": "0.0192",
             "Rated Torque (Nm)": "0.054",
             "Internal Resistance (mΩ)": "634.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.95",
             "Link": "https://www.maxongroup.com/maxon/view/product/311537"
         },
         "352": {
             "Torque Constant (Nm/A)": "0.0271",
             "Rated Torque (Nm)": "0.0545",
             "Internal Resistance (mΩ)": "1270.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.1",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/311538"
         }
     }

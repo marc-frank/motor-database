@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,18 @@
     "Link": "https://newbeedrone.com/collections/all/products/newbeedrone-flow-1408-racing-and-freestyle-fpv-micro-motor-2350kv-t-mount",
     "Per-KV Values": {
         "2350": {
-            "Internal Resistance (mΩ)": "185"
+            "Internal Resistance (mΩ)": "185",
+            "Rated Voltage (V)": "25.2",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "8.84",
+            "Peak Power (W)": "212.25"
         },
         "4150": {
-            "Internal Resistance (mΩ)": "80"
+            "Internal Resistance (mΩ)": "80",
+            "Rated Voltage (V)": "16.8",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "36.03",
+            "Peak Power (W)": "577.7"
         }
     }
 }

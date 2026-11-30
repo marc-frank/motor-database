@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "0.29",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
     "Base Type": "Closed Bottom",
@@ -56,11 +62,15 @@
         "317": {
             "Back-EMF Constant (V/krpm)": "3.15",
             "Internal Resistance (mΩ)": "180.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.9",
             "Cable Gauge (AWG)": "18"
         },
         "156": {
             "Back-EMF Constant (V/krpm)": "6.4",
             "Internal Resistance (mΩ)": "760.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.0",
             "Cable Gauge (AWG)": "20"
         }
     }

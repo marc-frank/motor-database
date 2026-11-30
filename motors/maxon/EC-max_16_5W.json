@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "5.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,24 +65,32 @@
             "Torque Constant (Nm/A)": "0.00308",
             "Rated Torque (Nm)": "0.00333",
             "Internal Resistance (mΩ)": "2380.0",
+            "Rated Voltage (V)": "4.5",
+            "Continuous Current (A)": "1.18",
             "Link": "https://www.maxongroup.com/maxon/view/product/283825"
         },
         "2450": {
             "Torque Constant (Nm/A)": "0.0039",
             "Rated Torque (Nm)": "0.0032",
             "Internal Resistance (mΩ)": "4040.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.903",
             "Link": "https://www.maxongroup.com/maxon/view/product/283826"
         },
         "1530": {
             "Torque Constant (Nm/A)": "0.00626",
             "Rated Torque (Nm)": "0.00329",
             "Internal Resistance (mΩ)": "9990.0",
+            "Rated Voltage (V)": "9.0",
+            "Continuous Current (A)": "0.574",
             "Link": "https://www.maxongroup.com/maxon/view/product/283827"
         },
         "1220": {
             "Torque Constant (Nm/A)": "0.0078",
             "Rated Torque (Nm)": "0.00323",
             "Internal Resistance (mΩ)": "15700.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.456",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax16/283828"
         }
     }

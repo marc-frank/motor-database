@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "Winding wire rated to 260 °C",
     "Base Type": "Naked Bottom",
@@ -53,5 +59,19 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://geprc.com/product/gr2207-5/"
+    "Link": "https://geprc.com/product/gr2207-5/",
+    "Per-KV Values": {
+        "1700": {
+            "Cell Count (S)": "6"
+        },
+        "1920": {
+            "Cell Count (S)": "6"
+        },
+        "2400": {
+            "Cell Count (S)": "4"
+        },
+        "2750": {
+            "Cell Count (S)": "4"
+        }
+    }
 }

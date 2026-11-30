@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -54,9 +60,13 @@
     "Link": "https://www.t-hobby.com/products/slattfpv-2306-3-fpv-freestyle-motor",
     "Per-KV Values": {
         "1700": {
+            "Peak Current (A)": "34.7",
+            "Peak Power (W)": "856.7",
             "Weight (incl. Cable) (g)": "34.1"
         },
         "2500": {
+            "Peak Current (A)": "38.7",
+            "Peak Power (W)": "629.3",
             "Weight (incl. Cable) (g)": "33.8"
         }
     }

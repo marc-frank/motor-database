@@ -29,6 +29,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "150.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -65,60 +71,80 @@
             "Torque Constant (Nm/A)": "0.0115",
             "Rated Torque (Nm)": "0.174",
             "Internal Resistance (mΩ)": "101.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "16.2",
             "Link": "https://www.maxongroup.com/maxon/view/product/136202"
         },
         "478": {
             "Torque Constant (Nm/A)": "0.02",
             "Rated Torque (Nm)": "0.186",
             "Internal Resistance (mΩ)": "275.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "9.65",
             "Link": "https://www.maxongroup.com/maxon/view/product/136196"
         },
         "579": {
             "Torque Constant (Nm/A)": "0.0165",
             "Rated Torque (Nm)": "0.171",
             "Internal Resistance (mΩ)": "193.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "11.2",
             "Link": "https://www.maxongroup.com/maxon/view/product/136203"
         },
         "334": {
             "Torque Constant (Nm/A)": "0.0286",
             "Rated Torque (Nm)": "0.184",
             "Internal Resistance (mΩ)": "552.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "6.72",
             "Link": "https://www.maxongroup.com/maxon/view/product/136197"
         },
         "445": {
             "Torque Constant (Nm/A)": "0.0214",
             "Rated Torque (Nm)": "0.169",
             "Internal Resistance (mΩ)": "321.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "8.55",
             "Link": "https://www.maxongroup.com/maxon/view/product/136204"
         },
         "257": {
             "Torque Constant (Nm/A)": "0.0371",
             "Rated Torque (Nm)": "0.183",
             "Internal Resistance (mΩ)": "936.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.13",
             "Link": "https://www.maxongroup.com/maxon/view/product/136198"
         },
         "263": {
             "Torque Constant (Nm/A)": "0.0363",
             "Rated Torque (Nm)": "0.179",
             "Internal Resistance (mΩ)": "836.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "5.29",
             "Link": "https://www.maxongroup.com/maxon/view/product/136205"
         },
         "152": {
             "Torque Constant (Nm/A)": "0.0628",
             "Rated Torque (Nm)": "0.191",
             "Internal Resistance (mΩ)": "2480.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "3.14",
             "Link": "https://www.maxongroup.com/maxon/view/product/136200"
         },
         "214": {
             "Torque Constant (Nm/A)": "0.0445",
             "Rated Torque (Nm)": "0.174",
             "Internal Resistance (mΩ)": "1290.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "4.21",
             "Link": "https://www.maxongroup.com/maxon/view/product/136206"
         },
         "124": {
             "Torque Constant (Nm/A)": "0.0771",
             "Rated Torque (Nm)": "0.187",
             "Internal Resistance (mΩ)": "3850.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.52",
             "Link": "https://www.maxongroup.com/maxon/view/product/136201"
         }
     }

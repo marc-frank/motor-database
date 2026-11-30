@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class C (220 °C)",
     "Base Type": "Closed Bottom",
@@ -54,10 +60,14 @@
     "Link": "https://store.tmotor.com/product/mn505-s-kv320-motor-navigator-type.html",
     "Per-KV Values": {
         "320": {
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Peak Current (A)": "55.0",
+            "Peak Power (W)": "1300.0"
         },
         "380": {
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Peak Current (A)": "50.0",
+            "Peak Power (W)": "1200.0"
         }
     }
 }

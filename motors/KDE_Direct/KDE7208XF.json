@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "22.2-52.2",
+    "Cell Count (S)": "6-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 240 °C",
     "Base Type": "Naked Bottom",
@@ -57,12 +63,16 @@
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE7208XF-110_Rendering_b35f37e5-2fec-4593-8e8b-d8cc3f369d49.JPG",
             "Torque Constant (Nm/A)": "0.0868",
             "Internal Resistance (mΩ)": "171.0",
+            "Continuous Current (A)": "34.0",
+            "Continuous Power (W)": "2225.0",
             "Link": "https://www.kdedirect.com/products/kde7208xf-110"
         },
         "135": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE7208XF-135_Rendering_ff0e80a5-329f-4d21-971d-072c0ce116bd.JPG",
             "Torque Constant (Nm/A)": "0.0707",
             "Internal Resistance (mΩ)": "113.0",
+            "Continuous Current (A)": "38.0",
+            "Continuous Power (W)": "2145.0",
             "Link": "https://www.kdedirect.com/products/kde7208xf-135"
         }
     }

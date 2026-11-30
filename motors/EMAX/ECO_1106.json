@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://shop.emaxmodel.com/products/emax-eco-micro-1106-2-3s-4500kv-6000kv-cw-brushless-motor-for-fpv-racing-rc-drone",
     "Per-KV Values": {
         "4500": {
-            "Internal Resistance (mΩ)": "300.0"
+            "Internal Resistance (mΩ)": "300.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "11.6",
+            "Peak Power (W)": "146.0"
         },
         "6000": {
-            "Internal Resistance (mΩ)": "190.0"
+            "Internal Resistance (mΩ)": "190.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "12.0",
+            "Peak Power (W)": "100.0"
         }
     }
 }

@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,16 +63,19 @@
         "1500": {
             "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/353605-1500KV-Tornado-Thumper-V3-Brushless-Outrunner-RC-Motor.png",
             "Price ($)": "35.42",
+            "Peak Current (A)": "55.0",
             "Link": "https://overlander.co.uk/product/3536-05-1500kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
         },
         "1300": {
             "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/Untitled-design-4.png",
             "Price ($)": "36.71",
+            "Peak Current (A)": "50.0",
             "Link": "https://overlander.co.uk/product/3536-06-1300kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
         },
         "1050": {
             "Image": "https://overlander.co.uk/wp-content/uploads/2024/07/353608-1050KV-Tornado-Thumper-V3-Brushless-Outrunner-RC-Motor.png",
             "Price ($)": "35.42",
+            "Peak Current (A)": "38.0",
             "Link": "https://overlander.co.uk/product/3536-08-1050kv-tornado-thumper-v3-brushless-outrunner-rc-motor/"
         }
     }

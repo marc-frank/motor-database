@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -52,5 +58,16 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.happymodel.cn/index.php/2020/09/29/happymodel-ex1202-5-kv6400-kv11000-brushless-motors/"
+    "Link": "https://www.happymodel.cn/index.php/2020/09/29/happymodel-ex1202-5-kv6400-kv11000-brushless-motors/",
+    "Per-KV Values": {
+        "6400": {
+            "Cell Count (S)": "2-3"
+        },
+        "8000": {
+            "Cell Count (S)": "2-3"
+        },
+        "11000": {
+            "Cell Count (S)": "1"
+        }
+    }
 }

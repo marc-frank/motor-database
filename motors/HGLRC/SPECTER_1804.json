@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated 260 °C",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://www.hglrc.com/products/hglrc-specter-1804-3500kv-brushless-motor",
     "Per-KV Values": {
         "2450": {
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "14.0",
+            "Peak Power (W)": "432.0",
             "Cable length (mm)": "150.0",
             "Cable Gauge (AWG)": "26"
         },
         "3500": {
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "24.5",
+            "Peak Power (W)": "392.0",
             "Cable length (mm)": "160.0",
             "Cable Gauge (AWG)": "24"
         }

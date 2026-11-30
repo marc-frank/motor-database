@@ -25,6 +25,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -60,6 +66,8 @@
         "850": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-12-v2-l.jpg",
             "Internal Resistance (mΩ)": "14.0",
+            "Continuous Current (A)": "75.0",
+            "Continuous Power (W)": "1390.0",
             "Winding Type": "Delta (12D)",
             "Weight (incl. Cable) (g)": "293.0",
             "Cable Gauge (AWG)": "14",
@@ -68,6 +76,8 @@
         "710": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-14-v2-l.jpg",
             "Internal Resistance (mΩ)": "18.0",
+            "Continuous Current (A)": "68.0",
+            "Continuous Power (W)": "1510.0",
             "Winding Type": "Delta (14D)",
             "Weight (incl. Cable) (g)": "293.0",
             "Cable Gauge (AWG)": "not published",
@@ -76,6 +86,8 @@
         "610": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-16-v2-l.jpg",
             "Internal Resistance (mΩ)": "24.0",
+            "Continuous Current (A)": "62.0",
+            "Continuous Power (W)": "1380.0",
             "Winding Type": "Delta (16D)",
             "Weight (incl. Cable) (g)": "290.0",
             "Cable Gauge (AWG)": "not published",
@@ -84,6 +96,8 @@
         "540": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-18-v2-l.jpg",
             "Internal Resistance (mΩ)": "30.0",
+            "Continuous Current (A)": "54.0",
+            "Continuous Power (W)": "1600.0",
             "Winding Type": "Delta (18D)",
             "Weight (incl. Cable) (g)": "290.0",
             "Cable Gauge (AWG)": "not published",
@@ -92,6 +106,8 @@
         "480": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-20-v2-l_1.jpg",
             "Internal Resistance (mΩ)": "54.0",
+            "Continuous Current (A)": "48.0",
+            "Continuous Power (W)": "1420.0",
             "Winding Type": "Delta (20D)",
             "Weight (incl. Cable) (g)": "290.0",
             "Cable Gauge (AWG)": "not published",
@@ -100,6 +116,8 @@
         "430": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-4120-22-v2-l.jpg",
             "Internal Resistance (mΩ)": "40.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "1330.0",
             "Winding Type": "Delta (22D)",
             "Weight (incl. Cable) (g)": "290.0",
             "Cable Gauge (AWG)": "not published",

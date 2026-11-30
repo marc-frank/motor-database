@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 220 °C",
     "Base Type": "Naked Bottom",
@@ -54,9 +60,15 @@
     "Link": "https://www.flyfish-rc.com/collections/flash-series/products/flash-1804-2450kv-3500kv-freestyle-motor",
     "Per-KV Values": {
         "2450": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "15.48",
+            "Peak Power (W)": "369.5",
             "Weight (incl. Cable) (g)": "14"
         },
         "3500": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "20.73",
+            "Peak Power (W)": "325.47",
             "Weight (incl. Cable) (g)": "16.5"
         }
     }

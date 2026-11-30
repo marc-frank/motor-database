@@ -30,6 +30,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "1200.0",
+    "Peak Power (W)": "2400.0",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "Naked Bottom",
@@ -65,56 +71,67 @@
         "340": {
             "Torque Constant (Nm/A)": "0.028142",
             "Internal Resistance (mΩ)": "79.0",
+            "Peak Current (A)": "23.0",
             "Winding Type": "Wye (3Y)"
         },
         "370": {
             "Torque Constant (Nm/A)": "0.025861",
             "Internal Resistance (mΩ)": "67.0",
+            "Peak Current (A)": "25.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "408": {
             "Torque Constant (Nm/A)": "0.023452",
             "Internal Resistance (mΩ)": "55.0",
+            "Peak Current (A)": "28.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "453": {
             "Torque Constant (Nm/A)": "0.021122",
             "Internal Resistance (mΩ)": "45.0",
+            "Peak Current (A)": "31.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "510": {
             "Torque Constant (Nm/A)": "0.018762",
             "Internal Resistance (mΩ)": "35.0",
+            "Peak Current (A)": "35.0",
             "Winding Type": "Wye (2Y)"
         },
         "582": {
             "Torque Constant (Nm/A)": "0.016441",
             "Internal Resistance (mΩ)": "27.0",
+            "Peak Current (A)": "40.0",
             "Winding Type": "Wye (1.75Y)"
         },
         "680": {
             "Torque Constant (Nm/A)": "0.014071",
             "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "47.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "816": {
             "Torque Constant (Nm/A)": "0.011726",
             "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "56.0",
             "Winding Type": "Wye (1.25Y)"
         },
         "1020": {
             "Torque Constant (Nm/A)": "0.009381",
             "Internal Resistance (mΩ)": "9.0",
+            "Peak Current (A)": "70.0",
             "Winding Type": "Wye (1Y)"
         },
         "1360": {
             "Torque Constant (Nm/A)": "0.007036",
             "Internal Resistance (mΩ)": "5.0",
+            "Peak Current (A)": "93.0",
             "Winding Type": "Wye (0.75Y)"
         },
         "2040": {
             "Torque Constant (Nm/A)": "0.00469",
             "Internal Resistance (mΩ)": "2.0",
+            "Peak Current (A)": "140.0",
             "Winding Type": "Wye (0.5Y)"
         }
     }

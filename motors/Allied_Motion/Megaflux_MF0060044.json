@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -60,6 +66,8 @@
             "Rated Torque (Nm)": "1.00",
             "Peak Torque (Nm)": "10.3",
             "Internal Resistance (mΩ)": "850.0",
+            "Rated Voltage (V)": "48.0",
+            "Peak Current (A)": "56.0",
             "Weight (incl. Cable) (g)": "560.0",
             "Weight (excl. Cable) (g)": "560.0"
         },
@@ -69,6 +77,8 @@
             "Rated Torque (Nm)": "1.01",
             "Peak Torque (Nm)": "14.3",
             "Internal Resistance (mΩ)": "3340.0",
+            "Rated Voltage (V)": "150.0",
+            "Peak Current (A)": "39.0",
             "Weight (incl. Cable) (g)": "560.0",
             "Weight (excl. Cable) (g)": "560.0"
         },
@@ -78,6 +88,8 @@
             "Rated Torque (Nm)": "1.00",
             "Peak Torque (Nm)": "14.3",
             "Internal Resistance (mΩ)": "7700.0",
+            "Rated Voltage (V)": "300.0",
+            "Peak Current (A)": "47.0",
             "Weight (incl. Cable) (g)": "560.0",
             "Weight (excl. Cable) (g)": "560.0"
         }

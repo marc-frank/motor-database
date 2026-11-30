@@ -114,6 +114,21 @@ Consistent values keep sorting and filtering on the website working.
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
 
+### Voltage, current and power ratings
+
+- **`Rated Voltage (V)`**: the rated or nominal operating voltage, a number such as `"48.0"`, or the range the maker gives: `"24.0-48.0"`.
+- **`Cell Count (S)`**: the LiPo cell count a hobby motor is rated for, a whole number or a range: `"6"`, `"4-6"` (from "4-6S" or "Lipo cells: 4-6S"). Fill it as published; don't convert it to or from `Rated Voltage (V)`.
+- **`Continuous Current (A)`** and **`Continuous Power (W)`**: the rated or maximum continuous values.
+- **`Peak Current (A)`** and **`Peak Power (W)`**: the peak, burst or "max" values. Store the number as published, whatever its duration (FPV makers' "max current" is usually a few seconds; industrial makers' peak is often 1-3 s). If the maker states the duration, mention it in the pull request, not in the value.
+- FPV and RC makers often publish only a "max current" and "max power": that's the peak pair. Use the continuous fields only for values the maker calls continuous or rated.
+- These usually differ per KV, so set them in `Per-KV Values` when they do.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Cell Count (S)`: `"4-6S"` | `"4-6"` |
+| `Rated Voltage (V)`: `"24-48 V"` | `"24.0-48.0"` |
+| `Peak Current (A)`: `"45A (10s)"` | `"45.0"` (duration in the pull request) |
+
 ### Back-EMF and torque
 
 `KV (RPM/V)` stays the field for comparing motors. Many industrial, robotics and EV makers publish a back-EMF constant (Ke) or torque constant (Kt) instead of, or as well as, KV. Store those as published, in their own fields:

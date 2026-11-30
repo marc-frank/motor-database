@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated 180 °C",
     "Base Type": "Naked Bottom",
@@ -55,13 +61,22 @@
     "Link": "https://www.mad-motor.com/products/mad-components-shadow-xc3000-fpv-racing-drone-motor?VariantsId=10326",
     "Per-KV Values": {
         "650": {
-            "Internal Resistance (mΩ)": "112.0"
+            "Internal Resistance (mΩ)": "112.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "28.2",
+            "Peak Power (W)": "1330.0"
         },
         "920": {
-            "Internal Resistance (mΩ)": "67.5"
+            "Internal Resistance (mΩ)": "67.5",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "39.6",
+            "Peak Power (W)": "1088.0"
         },
         "1200": {
-            "Internal Resistance (mΩ)": "39.0"
+            "Internal Resistance (mΩ)": "39.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "42.0",
+            "Peak Power (W)": "981.0"
         }
     }
 }

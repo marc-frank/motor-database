@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -54,10 +60,12 @@
     "Link": "https://www.mepsking.shop/meps-sz2004-v2-fpv-drone-motor-for-35inch-cinewhoop-long-range.html",
     "Per-KV Values": {
         "1800": {
-            "Internal Resistance (mΩ)": "188"
+            "Internal Resistance (mΩ)": "188",
+            "Cell Count (S)": "6"
         },
         "3000": {
-            "Internal Resistance (mΩ)": "79"
+            "Internal Resistance (mΩ)": "79",
+            "Cell Count (S)": "4"
         }
     }
 }

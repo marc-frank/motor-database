@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "1.271",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "400.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -60,6 +66,7 @@
             "Back-EMF Constant (V/krpm)": "4.0",
             "Torque Constant (Nm/A)": "0.05367",
             "Internal Resistance (mΩ)": "100.0",
+            "Rated Voltage (V)": "24.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "14",
             "Link": "https://anaheimautomation.com/blf60s-040-24v-3000.html"
@@ -69,6 +76,7 @@
             "Back-EMF Constant (V/krpm)": "8.1",
             "Torque Constant (Nm/A)": "0.1102",
             "Internal Resistance (mΩ)": "370.0",
+            "Rated Voltage (V)": "48.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60s-040-48v-3000.html"
@@ -78,6 +86,7 @@
             "Back-EMF Constant (V/krpm)": "28.6",
             "Torque Constant (Nm/A)": "0.37",
             "Internal Resistance (mΩ)": "4900.0",
+            "Rated Voltage (V)": "170.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60s-040-170v-3000.html"
@@ -87,6 +96,7 @@
             "Back-EMF Constant (V/krpm)": "6.0",
             "Torque Constant (Nm/A)": "0.01907",
             "Internal Resistance (mΩ)": "230.0",
+            "Rated Voltage (V)": "36.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60d-040-36v-3000.html"
         }

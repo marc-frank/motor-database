@@ -66,6 +66,12 @@ CONTROLLERS = ("none", "ESC", "Servo Drive", "Inverter", "Motor Controller")
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Rated Voltage (V)": (f"{NUMBER}(?:-{NUMBER})?", 'a number in V with a decimal place or a range, e.g. "48.0" or "24.0-48.0"'),
+    "Cell Count (S)": (f"{COUNT}(?:-{COUNT})?", 'a whole number or a range, e.g. "6" or "4-6"'),
+    "Continuous Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "30.0"'),
+    "Peak Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "45.0"'),
+    "Continuous Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "500.0"'),
+    "Peak Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "1000.0"'),
     "Back-EMF Constant (V/krpm)": (NUMBER, 'a number in V/krpm with a decimal place, e.g. "6.8"'),
     "Back-EMF Basis": (one_of(("RMS", "Peak")), '"RMS" or "Peak"'),
     "Torque Constant (Nm/A)": (NUMBER, 'a number in Nm/A with a decimal place, e.g. "0.065"'),

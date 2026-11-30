@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "Winding wire rated 220 °C",
     "Base Type": "Naked Bottom",
@@ -55,13 +61,19 @@
     "Link": "https://rcdrone.top/products/surpass-hobby-bat-b3110-brushless-motor-for-6-8-inch-fpv-drones",
     "Per-KV Values": {
         "800": {
-            "Internal Resistance (mΩ)": "83.0"
+            "Internal Resistance (mΩ)": "83.0",
+            "Peak Current (A)": "48.0",
+            "Peak Power (W)": "1584.0"
         },
         "1280": {
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Peak Current (A)": "75.0",
+            "Peak Power (W)": "1700.0"
         },
         "1580": {
-            "Internal Resistance (mΩ)": "41.0"
+            "Internal Resistance (mΩ)": "41.0",
+            "Peak Current (A)": "64.0",
+            "Peak Power (W)": "1550.0"
         }
     }
 }

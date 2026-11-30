@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 220 °C",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://www.mepsking.shop/sz1507-5-motor-for-3inch-drone.html",
     "Per-KV Values": {
         "2680": {
-            "Internal Resistance (mΩ)": "150"
+            "Internal Resistance (mΩ)": "150",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "21.2",
+            "Peak Power (W)": "527.7"
         },
         "3800": {
-            "Internal Resistance (mΩ)": "100"
+            "Internal Resistance (mΩ)": "100",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "30.1",
+            "Peak Power (W)": "493.7"
         }
     }
 }

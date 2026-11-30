@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -58,24 +64,32 @@
         "780": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3525-10-v2-l.jpg",
             "Internal Resistance (mΩ)": "23.0",
+            "Continuous Current (A)": "62.0",
+            "Continuous Power (W)": "1380.0",
             "Winding Type": "Delta (10D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3525-10-brushless-motor-kv-780.html"
         },
         "650": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3525-12-v2-l.jpg",
             "Internal Resistance (mΩ)": "30.0",
+            "Continuous Current (A)": "52.0",
+            "Continuous Power (W)": "1150.0",
             "Winding Type": "Delta (12D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3525-12-brushless-motor-kv-650.html"
         },
         "560": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3525-14-v2-l.jpg",
             "Internal Resistance (mΩ)": "37.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "1000.0",
             "Winding Type": "Delta (14D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3525-14-brushless-motor-kv-560.html"
         },
         "430": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3525-18-v2-l.jpg",
             "Internal Resistance (mΩ)": "58.0",
+            "Continuous Current (A)": "38.0",
+            "Continuous Power (W)": "1120.0",
             "Winding Type": "Delta (18D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3525-18-brushless-motor-kv-430.html"
         }

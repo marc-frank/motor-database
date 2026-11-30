@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -59,21 +65,33 @@
             "Torque Constant (Nm/A)": "2.87",
             "Rated Torque (Nm)": "16.2",
             "Peak Torque (Nm)": "41.8",
-            "Internal Resistance (mΩ)": "3150.0"
+            "Internal Resistance (mΩ)": "3150.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "5.69",
+            "Peak Current (A)": "17.1",
+            "Continuous Power (W)": "3320.0"
         },
         "11.5": {
             "Back-EMF Constant (V/krpm)": "87.1",
             "Torque Constant (Nm/A)": "1.29",
             "Rated Torque (Nm)": "16.0",
             "Peak Torque (Nm)": "41.4",
-            "Internal Resistance (mΩ)": "635.0"
+            "Internal Resistance (mΩ)": "635.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "12.5",
+            "Peak Current (A)": "37.6",
+            "Continuous Power (W)": "4610.0"
         },
         "13.0": {
             "Back-EMF Constant (V/krpm)": "77.1",
             "Torque Constant (Nm/A)": "1.14",
             "Rated Torque (Nm)": "16.1",
             "Peak Torque (Nm)": "41.4",
-            "Internal Resistance (mΩ)": "500.0"
+            "Internal Resistance (mΩ)": "500.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "14.2",
+            "Peak Current (A)": "42.5",
+            "Continuous Power (W)": "4900.0"
         }
     }
 }

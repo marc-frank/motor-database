@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "Winding wire rated 180 °C",
     "Base Type": "Naked Bottom",
@@ -55,11 +61,15 @@
     "Per-KV Values": {
         "690": {
             "Internal Resistance (mΩ)": "22.0",
+            "Continuous Current (A)": "60.0",
+            "Continuous Power (W)": "1025.0",
             "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3032-690KV/"
         },
         "880": {
             "Internal Resistance (mΩ)": "12.0",
+            "Continuous Current (A)": "70.0",
+            "Continuous Power (W)": "1050.0",
             "Winding Type": "Delta (6D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3032-880KV/"
         }

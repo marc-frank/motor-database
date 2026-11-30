@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://geprc.com/product/geprc-speedx2-1303-5-3800kv-5500kv-motor/",
     "Per-KV Values": {
         "3800": {
-            "Internal Resistance (mΩ)": "450.0"
+            "Internal Resistance (mΩ)": "450.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "6.3",
+            "Peak Power (W)": "139.9"
         },
         "5500": {
-            "Internal Resistance (mΩ)": "280.0"
+            "Internal Resistance (mΩ)": "280.0",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "8.7",
+            "Peak Power (W)": "128.8"
         }
     }
 }

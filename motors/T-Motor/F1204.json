@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,14 @@
     "Link": "https://www.t-hobby.com/products/brushless-micro-motor-f1204",
     "Per-KV Values": {
         "5000": {
-            "Internal Resistance (mΩ)": "240.0"
+            "Internal Resistance (mΩ)": "240.0",
+            "Peak Current (A)": "6.0",
+            "Peak Power (W)": "72.0"
         },
         "6500": {
-            "Internal Resistance (mΩ)": "140.0"
+            "Internal Resistance (mΩ)": "140.0",
+            "Peak Current (A)": "7.0",
+            "Peak Power (W)": "60.0"
         }
     }
 }

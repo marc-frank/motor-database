@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -59,6 +65,8 @@
             "Image": "https://innov8tivedesigns.com/media/catalog/product/2/2/2203-28-e36-l_1.jpg",
             "Price ($)": "19.99",
             "Internal Resistance (mΩ)": "98.0",
+            "Continuous Current (A)": "15.0",
+            "Continuous Power (W)": "110.0",
             "Winding Type": "Delta (28D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-2203-28-brushless-motor-kv-2800-e36-f1s-1.html"
         },
@@ -66,6 +74,8 @@
             "Image": "https://innov8tivedesigns.com/media/catalog/product/2/2/2203-34-l_1.jpg",
             "Price ($)": "18.99",
             "Internal Resistance (mΩ)": "102.0",
+            "Continuous Current (A)": "10.0",
+            "Continuous Power (W)": "75.0",
             "Winding Type": "Delta (34D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-2203-34-brushless-motor-kv-2300.html"
         },
@@ -73,6 +83,8 @@
             "Image": "https://innov8tivedesigns.com/media/catalog/product/2/2/2203-46-l_1.jpg",
             "Price ($)": "18.99",
             "Internal Resistance (mΩ)": "179.0",
+            "Continuous Current (A)": "8.0",
+            "Continuous Power (W)": "60.0",
             "Winding Type": "Delta (46D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-2203-46-brushless-motor-kv-1720.html"
         },
@@ -80,6 +92,8 @@
             "Image": "https://innov8tivedesigns.com/media/catalog/product/2/2/2203-52-l_1_1.jpg",
             "Price ($)": "18.99",
             "Internal Resistance (mΩ)": "238.0",
+            "Continuous Current (A)": "7.0",
+            "Continuous Power (W)": "80.0",
             "Winding Type": "Delta (52D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-2203-52-brushless-motor-kv-1540.html"
         }

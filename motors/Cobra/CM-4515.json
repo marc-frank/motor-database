@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,6 +62,8 @@
         "435": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4515-18-l.jpg",
             "Internal Resistance (mΩ)": "34.0",
+            "Continuous Current (A)": "54.0",
+            "Continuous Power (W)": "1200.0",
             "Winding Type": "Delta (18D)",
             "Weight (incl. Cable) (g)": "273.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4515-18-brushless-motor-kv-435.html"
@@ -63,6 +71,8 @@
         "325": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4515-24-l.jpg",
             "Internal Resistance (mΩ)": "54.0",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "890.0",
             "Winding Type": "Delta (24D)",
             "Weight (incl. Cable) (g)": "271.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4515-24-brushless-motor-kv-325.html"

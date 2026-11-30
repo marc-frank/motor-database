@@ -24,6 +24,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -61,6 +67,8 @@
             "Torque Constant (Nm/A)": "0.03898",
             "Rated Torque (Nm)": "0.4378",
             "Internal Resistance (mΩ)": "200.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "184.0",
             "Link": "https://anaheimautomation.com/blws235s-24v-4000.html"
         },
         "29": {
@@ -68,6 +76,8 @@
             "Torque Constant (Nm/A)": "0.42",
             "Rated Torque (Nm)": "0.226",
             "Internal Resistance (mΩ)": "18000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "5.7",
             "Link": "https://anaheimautomation.com/blws235s-24v-500.html"
         },
         "435": {
@@ -75,6 +85,8 @@
             "Torque Constant (Nm/A)": "0.03199",
             "Rated Torque (Nm)": "0.175",
             "Internal Resistance (mΩ)": "90.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "183.0",
             "Link": "https://anaheimautomation.com/blws235s-36v-10000.html"
         },
         "217": {
@@ -82,6 +94,8 @@
             "Torque Constant (Nm/A)": "0.06299",
             "Rated Torque (Nm)": "0.4378",
             "Internal Resistance (mΩ)": "380.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "184.0",
             "Link": "https://anaheimautomation.com/blws235s-36v-4000.html"
         },
         "38": {
@@ -89,6 +103,8 @@
             "Torque Constant (Nm/A)": "0.33",
             "Rated Torque (Nm)": "0.5014",
             "Internal Resistance (mΩ)": "11000.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Power (W)": "157.0",
             "Link": "https://anaheimautomation.com/blws235s-160v-3000.html"
         }
     }

@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "40.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,24 +65,32 @@
             "Torque Constant (Nm/A)": "0.0033",
             "Rated Torque (Nm)": "0.00895",
             "Internal Resistance (mΩ)": "512.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "2.78",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16M1KN40N1IL1D493A"
         },
         "2300": {
             "Torque Constant (Nm/A)": "0.00416",
             "Rated Torque (Nm)": "0.00856",
             "Internal Resistance (mΩ)": "841.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.11",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16M1KN40N1IL1D516A"
         },
         "1480": {
             "Torque Constant (Nm/A)": "0.00646",
             "Rated Torque (Nm)": "0.00879",
             "Internal Resistance (mΩ)": "1920.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.4",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16M1KN40N1IL1D560A"
         },
         "1110": {
             "Torque Constant (Nm/A)": "0.00861",
             "Rated Torque (Nm)": "0.00883",
             "Internal Resistance (mΩ)": "3350.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.05",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16M1KN40N1IL1D589A"
         }
     }

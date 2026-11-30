@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "4.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "2400.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -54,10 +60,12 @@
     "Link": "https://plettenbergmotors.com/product/nova-4-en/",
     "Per-KV Values": {
         "279": {
-            "Internal Resistance (mΩ)": "27.0"
+            "Internal Resistance (mΩ)": "27.0",
+            "Rated Voltage (V)": "15.0-36.0"
         },
         "186": {
-            "Internal Resistance (mΩ)": "59.0"
+            "Internal Resistance (mΩ)": "59.0",
+            "Rated Voltage (V)": "15.0-60.0"
         }
     }
 }

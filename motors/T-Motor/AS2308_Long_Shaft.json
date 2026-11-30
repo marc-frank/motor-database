@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://www.t-hobby.com/products/fixed-wing-brushless-motor-as2308-long-shaft",
     "Per-KV Values": {
         "1450": {
-            "Internal Resistance (mΩ)": "88.0"
+            "Internal Resistance (mΩ)": "88.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "24.0",
+            "Peak Power (W)": "275.0"
         },
         "2600": {
-            "Internal Resistance (mΩ)": "29.5"
+            "Internal Resistance (mΩ)": "29.5",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "29.0",
+            "Peak Power (W)": "326.0"
         }
     }
 }

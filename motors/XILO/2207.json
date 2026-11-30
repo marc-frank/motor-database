@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,6 +62,7 @@
     "Per-KV Values": {
         "1750": {
             "Price ($)": "14.99",
+            "Cell Count (S)": "2-6",
             "Link": "https://www.getfpv.com/xilo-2207-1750kv-motor.html"
         },
         "2250": {
@@ -64,6 +71,7 @@
         },
         "2550": {
             "Price ($)": "18.99",
+            "Cell Count (S)": "2-4",
             "Link": "https://www.getfpv.com/xilo-2207-2550kv-motor.html"
         }
     }

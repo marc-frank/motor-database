@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,11 +61,19 @@
     "Per-KV Values": {
         "360": {
             "Internal Resistance (mΩ)": "152.0",
+            "Continuous Current (A)": "30.0",
+            "Peak Current (A)": "42.0",
+            "Continuous Power (W)": "1110.0",
+            "Peak Power (W)": "1554.0",
             "Winding Type": "Wye (11Y), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/mii-40/MII_4010_360/"
         },
         "400": {
             "Internal Resistance (mΩ)": "135.0",
+            "Continuous Current (A)": "40.0",
+            "Peak Current (A)": "56.0",
+            "Continuous Power (W)": "1480.0",
+            "Peak Power (W)": "2070.0",
             "Winding Type": "Wye (10Y), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/mii-40/mii_4010_400/"
         }

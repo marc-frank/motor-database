@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "3.199",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "1000.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -58,6 +64,7 @@
             "Back-EMF Constant (V/krpm)": "8.2",
             "Torque Constant (Nm/A)": "0.1109",
             "Internal Resistance (mΩ)": "60.0",
+            "Rated Voltage (V)": "48.0",
             "Cable Gauge (AWG)": "13",
             "Link": "https://anaheimautomation.com/blf80s-100-48v-3000.html"
         },
@@ -66,6 +73,7 @@
             "Back-EMF Constant (V/krpm)": "27.2",
             "Torque Constant (Nm/A)": "0.3679",
             "Internal Resistance (mΩ)": "625.0",
+            "Rated Voltage (V)": "170.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf80s-100-170v-3000.html"
         }

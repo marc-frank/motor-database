@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Varnish coated copper coils",
     "Base Type": "not published",
@@ -59,21 +65,30 @@
             "Torque Constant (Nm/A)": "0.252",
             "Rated Torque (Nm)": "0.85",
             "Peak Torque (Nm)": "2.14",
-            "Internal Resistance (mΩ)": "1780.0"
+            "Internal Resistance (mΩ)": "1780.0",
+            "Continuous Current (A)": "3.76",
+            "Peak Current (A)": "11.2",
+            "Continuous Power (W)": "139.0"
         },
         "131": {
             "Back-EMF Constant (V/krpm)": "7.62",
             "Torque Constant (Nm/A)": "0.126",
             "Rated Torque (Nm)": "0.86",
             "Peak Torque (Nm)": "2.19",
-            "Internal Resistance (mΩ)": "427.0"
+            "Internal Resistance (mΩ)": "427.0",
+            "Continuous Current (A)": "7.67",
+            "Peak Current (A)": "22.9",
+            "Continuous Power (W)": "315.0"
         },
         "227": {
             "Back-EMF Constant (V/krpm)": "4.40",
             "Torque Constant (Nm/A)": "0.073",
             "Rated Torque (Nm)": "0.86",
             "Peak Torque (Nm)": "2.19",
-            "Internal Resistance (mΩ)": "142.0"
+            "Internal Resistance (mΩ)": "142.0",
+            "Continuous Current (A)": "13.3",
+            "Peak Current (A)": "39.7",
+            "Continuous Power (W)": "561.0"
         }
     }
 }

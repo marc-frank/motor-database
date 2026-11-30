@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,16 +63,22 @@
     "Per-KV Values": {
         "8000": {
             "Price ($)": "10.00",
+            "Rated Voltage (V)": "3.7-11.1",
+            "Cell Count (S)": "3",
             "Weight (incl. Cable) (g)": "3.8",
             "Cable length (mm)": "35"
         },
         "11000": {
             "Price ($)": "10.00",
+            "Rated Voltage (V)": "3.7-7.4",
+            "Cell Count (S)": "2",
             "Weight (incl. Cable) (g)": "3.3",
             "Cable length (mm)": "32"
         },
         "15000": {
             "Price ($)": "10.00",
+            "Rated Voltage (V)": "3.7",
+            "Cell Count (S)": "1",
             "Weight (incl. Cable) (g)": "3.7",
             "Cable length (mm)": "45"
         },

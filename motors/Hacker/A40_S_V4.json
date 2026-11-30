@@ -25,6 +25,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -61,6 +67,7 @@
             "Price ($)": "155.00",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "40",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "not published"
         },
@@ -68,6 +75,7 @@
             "Price ($)": "150.95",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "31",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "5.0"
         },
@@ -75,6 +83,7 @@
             "Price ($)": "150.95",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "21",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "198",
             "Shaft Diameter (external) (mm)": "5.0"
         },
@@ -89,6 +98,7 @@
             "Price ($)": "150.95",
             "Pole Count": "8",
             "Internal Resistance (mΩ)": "18",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "190",
             "Shaft Diameter (external) (mm)": "5.0"
         },
@@ -96,6 +106,7 @@
             "Price ($)": "150.95",
             "Pole Count": "8",
             "Internal Resistance (mΩ)": "14",
+            "Peak Power (W)": "900.0",
             "Weight (incl. Cable) (g)": "190",
             "Shaft Diameter (external) (mm)": "5.0"
         }

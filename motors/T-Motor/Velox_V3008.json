@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -55,12 +61,18 @@
     "Link": "https://www.t-hobby.com/products/cinematic-fpv-drone-motor-v3008",
     "Per-KV Values": {
         "1155": {
+            "Peak Current (A)": "53.9",
+            "Peak Power (W)": "1314.4",
             "Weight (incl. Cable) (g)": "69.2"
         },
         "1350": {
+            "Peak Current (A)": "69.7",
+            "Peak Power (W)": "1680.9",
             "Weight (incl. Cable) (g)": "70.0"
         },
         "1500": {
+            "Peak Current (A)": "76.4",
+            "Peak Power (W)": "1833.9",
             "Weight (incl. Cable) (g)": "69.1"
         }
     }

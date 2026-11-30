@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "5-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -54,10 +60,14 @@
     "Link": "https://www.flashhobby.com/d4260evo-fixed-wing-motor.html",
     "Per-KV Values": {
         "600": {
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Peak Current (A)": "59.92",
+            "Peak Power (W)": "1272.7"
         },
         "800": {
-            "Internal Resistance (mΩ)": "21.2"
+            "Internal Resistance (mΩ)": "21.2",
+            "Peak Current (A)": "64.39",
+            "Peak Power (W)": "1354.0"
         }
     }
 }

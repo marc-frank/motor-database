@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -59,6 +65,8 @@
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "37.0",
+            "Continuous Current (A)": "65.0",
+            "Continuous Power (W)": "2700.0",
             "Winding Type": "Delta (15D), Multi Strand",
             "Weight (incl. Cable) (g)": "450.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-250/"
@@ -67,6 +75,8 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "31.0",
+            "Continuous Current (A)": "65.0",
+            "Continuous Power (W)": "2400.0",
             "Winding Type": "Delta (14D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-330/"
@@ -75,6 +85,8 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "25.0",
+            "Continuous Current (A)": "70.0",
+            "Continuous Power (W)": "2600.0",
             "Winding Type": "Delta (12D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-380/"
@@ -83,6 +95,8 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "26.0",
+            "Continuous Current (A)": "80.0",
+            "Continuous Power (W)": "2960.0",
             "Winding Type": "Delta (11D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-450/"

@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "50.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,24 +65,32 @@
             "Torque Constant (Nm/A)": "0.00255",
             "Rated Torque (Nm)": "0.00834",
             "Internal Resistance (mΩ)": "321.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "3.35",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D419A"
         },
         "2750": {
             "Torque Constant (Nm/A)": "0.00348",
             "Rated Torque (Nm)": "0.00858",
             "Internal Resistance (mΩ)": "532.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.52",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D450A"
         },
         "1870": {
             "Torque Constant (Nm/A)": "0.0051",
             "Rated Torque (Nm)": "0.00827",
             "Internal Resistance (mΩ)": "1150.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.66",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D488A"
         },
         "1290": {
             "Torque Constant (Nm/A)": "0.00742",
             "Rated Torque (Nm)": "0.0085",
             "Internal Resistance (mΩ)": "2360.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.17",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D526A"
         }
     }

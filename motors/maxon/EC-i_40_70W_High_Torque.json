@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "70.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,6 +65,8 @@
             "Torque Constant (Nm/A)": "0.0217",
             "Rated Torque (Nm)": "0.0974",
             "Internal Resistance (mΩ)": "196.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "4.62",
             "Link": "https://www.maxongroup.com/maxon/view/product/496654"
         },
         "207": {
@@ -66,6 +74,8 @@
             "Torque Constant (Nm/A)": "0.0461",
             "Rated Torque (Nm)": "0.122",
             "Internal Resistance (mΩ)": "582.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.62",
             "Link": "https://www.maxongroup.com/maxon/view/product/496655"
         },
         "104": {
@@ -73,6 +83,8 @@
             "Torque Constant (Nm/A)": "0.0921",
             "Rated Torque (Nm)": "0.148",
             "Internal Resistance (mΩ)": "2240.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.54",
             "Link": "https://www.maxongroup.com/maxon/view/product/496656"
         }
     }

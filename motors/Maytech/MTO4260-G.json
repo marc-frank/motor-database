@@ -24,6 +24,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,19 +63,23 @@
     "Link": "https://maytech.cn/products/maytech-4260-brushless-sensorless-motor-600-750-850kv-for-rc-airplane-helicopter",
     "Per-KV Values": {
         "190": {
-            "Price ($)": "75.00"
+            "Price ($)": "75.00",
+            "Cell Count (S)": "3-6"
         },
         "600": {
-            "Price ($)": "59.60"
+            "Price ($)": "59.60",
+            "Cell Count (S)": "3-6"
         },
         "750": {
-            "Price ($)": "59.60"
+            "Price ($)": "59.60",
+            "Cell Count (S)": "3-6"
         },
         "800": {
             "Price ($)": "59.60"
         },
         "850": {
-            "Price ($)": "59.60"
+            "Price ($)": "59.60",
+            "Cell Count (S)": "3-6"
         }
     }
 }

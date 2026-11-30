@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -56,7 +62,9 @@
     "Link": "https://www.brotherhobby.com/tornado-t10-5215-pro-motor-x-class-p00161p1.html",
     "Per-KV Values": {
         "330": {
-            "Internal Resistance (mΩ)": "47.75"
+            "Internal Resistance (mΩ)": "47.75",
+            "Peak Current (A)": "41.18",
+            "Peak Power (W)": "892.84"
         },
         "170": {
             "Internal Resistance (mΩ)": "not published"

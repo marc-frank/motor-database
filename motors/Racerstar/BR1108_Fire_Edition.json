@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -51,5 +57,15 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.racerstar.com/Racerstar-1108-BR1108-Fire-Edition-4000KV-6800KV-Brushless-Motor-For-RC-Drone-p-276.html"
+    "Link": "https://www.racerstar.com/Racerstar-1108-BR1108-Fire-Edition-4000KV-6800KV-Brushless-Motor-For-RC-Drone-p-276.html",
+    "Per-KV Values": {
+        "4000": {
+            "Rated Voltage (V)": "7.4-11.1",
+            "Cell Count (S)": "2-3"
+        },
+        "6800": {
+            "Rated Voltage (V)": "3.7-7.4",
+            "Cell Count (S)": "1-2"
+        }
+    }
 }

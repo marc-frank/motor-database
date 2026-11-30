@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -58,6 +64,8 @@
             "Torque Constant (Nm/A)": "0.068",
             "Rated Torque (Nm)": "0.05508",
             "Internal Resistance (mΩ)": "6200.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "11.5",
             "Link": "https://anaheimautomation.com/blws231s-24v-2000.html"
         },
         "182": {
@@ -65,6 +73,8 @@
             "Torque Constant (Nm/A)": "0.05296",
             "Rated Torque (Nm)": "0.05649",
             "Internal Resistance (mΩ)": "4200.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "23.0",
             "Link": "https://anaheimautomation.com/blws231s-36v-4000.html"
         }
     }

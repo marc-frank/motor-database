@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -54,10 +60,16 @@
     "Link": "https://www.t-hobby.com/products/cinewhoops-drones-fpv-brushless-motor-f2004",
     "Per-KV Values": {
         "1700": {
-            "Internal Resistance (mΩ)": "221.0"
+            "Internal Resistance (mΩ)": "221.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "21.2",
+            "Peak Power (W)": "503.0"
         },
         "3000": {
-            "Internal Resistance (mΩ)": "90.0"
+            "Internal Resistance (mΩ)": "90.0",
+            "Cell Count (S)": "4-5",
+            "Peak Current (A)": "30.1",
+            "Peak Power (W)": "460.0"
         }
     }
 }

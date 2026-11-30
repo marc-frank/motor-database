@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "1.0",
     "Peak Torque (Nm)": "2.9",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "24.0",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class H (180 °C)",
     "Base Type": "Closed Bottom",
@@ -56,12 +62,18 @@
         "30": {
             "Back-EMF Constant (V/krpm)": "35.27",
             "Torque Constant (Nm/A)": "0.356",
-            "Internal Resistance (mΩ)": "1800.0"
+            "Internal Resistance (mΩ)": "1800.0",
+            "Continuous Current (A)": "2.8",
+            "Peak Current (A)": "8.2",
+            "Continuous Power (W)": "48.0"
         },
         "60": {
             "Back-EMF Constant (V/krpm)": "17.47",
             "Torque Constant (Nm/A)": "0.178",
-            "Internal Resistance (mΩ)": "450.0"
+            "Internal Resistance (mΩ)": "450.0",
+            "Continuous Current (A)": "5.6",
+            "Peak Current (A)": "16.3",
+            "Continuous Power (W)": "106.0"
         }
     }
 }

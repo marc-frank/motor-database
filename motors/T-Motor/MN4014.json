@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-8",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -54,10 +60,14 @@
     "Link": "https://store.tmotor.com/product/mn4014-kv330-motor-navigator-type.html",
     "Per-KV Values": {
         "330": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Continuous Current (A)": "25.0",
+            "Peak Power (W)": "750.0"
         },
         "400": {
-            "Internal Resistance (mΩ)": "67.0"
+            "Internal Resistance (mΩ)": "67.0",
+            "Continuous Current (A)": "30.0",
+            "Peak Power (W)": "900.0"
         }
     }
 }

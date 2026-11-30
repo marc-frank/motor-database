@@ -25,6 +25,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -60,32 +66,44 @@
         "2600": {
             "Torque Constant (Nm/A)": "0.00367",
             "Rated Torque (Nm)": "0.0079",
-            "Internal Resistance (mΩ)": "650.0"
+            "Internal Resistance (mΩ)": "650.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "2.33"
         },
         "1925": {
             "Torque Constant (Nm/A)": "0.00496",
             "Rated Torque (Nm)": "0.0081",
-            "Internal Resistance (mΩ)": "1130.0"
+            "Internal Resistance (mΩ)": "1130.0",
+            "Rated Voltage (V)": "9.0",
+            "Continuous Current (A)": "1.76"
         },
         "1340": {
             "Torque Constant (Nm/A)": "0.00713",
             "Rated Torque (Nm)": "0.0081",
-            "Internal Resistance (mΩ)": "2300.0"
+            "Internal Resistance (mΩ)": "2300.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.24"
         },
         "975": {
             "Torque Constant (Nm/A)": "0.00979",
             "Rated Torque (Nm)": "0.0074",
-            "Internal Resistance (mΩ)": "5030.0"
+            "Internal Resistance (mΩ)": "5030.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "0.84"
         },
         "670": {
             "Torque Constant (Nm/A)": "0.01425",
             "Rated Torque (Nm)": "0.008",
-            "Internal Resistance (mΩ)": "8700.0"
+            "Internal Resistance (mΩ)": "8700.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.64"
         },
         "500": {
             "Torque Constant (Nm/A)": "0.0191",
             "Rated Torque (Nm)": "0.0068",
-            "Internal Resistance (mΩ)": "22900.0"
+            "Internal Resistance (mΩ)": "22900.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.39"
         }
     }
 }

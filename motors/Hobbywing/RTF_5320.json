@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "Wire insulation class C (220 °C)",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,18 @@
     "Link": "https://www.hobbywing.com/en/products/rtf-5320",
     "Per-KV Values": {
         "200": {
-            "Internal Resistance (mΩ)": "54.0"
+            "Internal Resistance (mΩ)": "54.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "83.0",
+            "Continuous Power (W)": "1320.0",
+            "Peak Power (W)": "4000.0"
         },
         "350": {
-            "Internal Resistance (mΩ)": "26.0"
+            "Internal Resistance (mΩ)": "26.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "105.0",
+            "Continuous Power (W)": "1520.0",
+            "Peak Power (W)": "3340.0"
         }
     }
 }

@@ -24,6 +24,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -58,22 +64,37 @@
     "Per-KV Values": {
         "250": {
             "Internal Resistance (mΩ)": "67.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "20.0",
+            "Continuous Power (W)": "880.0",
             "Weight (incl. Cable) (g)": "219.0"
         },
         "400": {
             "Internal Resistance (mΩ)": "43.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "20.0",
+            "Continuous Power (W)": "450.0",
             "Weight (incl. Cable) (g)": "219.0"
         },
         "495": {
             "Internal Resistance (mΩ)": "31.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "880.0",
             "Weight (incl. Cable) (g)": "72.0"
         },
         "560": {
             "Internal Resistance (mΩ)": "23.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "880.0",
             "Weight (incl. Cable) (g)": "219.0"
         },
         "780": {
             "Internal Resistance (mΩ)": "12.0",
+            "Cell Count (S)": "3-4",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "600.0",
             "Weight (incl. Cable) (g)": "219.0"
         }
     }

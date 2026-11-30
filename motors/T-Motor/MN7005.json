@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class H (180 °C)",
     "Base Type": "Naked Bottom",
@@ -54,10 +60,16 @@
     "Link": "https://store.tmotor.com/product/mn7005-kv115-motor-antigravity-type.html",
     "Per-KV Values": {
         "115": {
-            "Internal Resistance (mΩ)": "288.0"
+            "Internal Resistance (mΩ)": "288.0",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "15.0",
+            "Peak Power (W)": "750.0"
         },
         "230": {
-            "Internal Resistance (mΩ)": "71.0"
+            "Internal Resistance (mΩ)": "71.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "28.0",
+            "Peak Power (W)": "700.0"
         }
     }
 }

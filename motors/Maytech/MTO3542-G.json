@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -52,5 +58,19 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "not published",
     "Mounting Screw Thread": "not published",
-    "Link": "https://maytech.cn/products/brushless-3542-1000-1255-1455-kv-sensorless-outrunner-motor-with-accessories-for-airplane-helicopter"
+    "Link": "https://maytech.cn/products/brushless-3542-1000-1255-1455-kv-sensorless-outrunner-motor-with-accessories-for-airplane-helicopter",
+    "Per-KV Values": {
+        "1000": {
+            "Peak Current (A)": "37.5",
+            "Peak Power (W)": "543.0"
+        },
+        "1255": {
+            "Peak Current (A)": "45.8",
+            "Peak Power (W)": "664.0"
+        },
+        "1455": {
+            "Peak Current (A)": "47.6",
+            "Peak Power (W)": "690.0"
+        }
+    }
 }

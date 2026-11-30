@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "Winding wire rated 220 °C",
     "Base Type": "Naked Bottom",
@@ -56,14 +62,20 @@
     "Per-KV Values": {
         "1750": {
             "Internal Resistance (mΩ)": "73.8",
+            "Peak Current (A)": "40.1",
+            "Peak Power (W)": "1003.0",
             "Weight (incl. Cable) (g)": "38.0"
         },
         "1950": {
             "Internal Resistance (mΩ)": "66.2",
+            "Peak Current (A)": "48.8",
+            "Peak Power (W)": "1218.0",
             "Weight (incl. Cable) (g)": "37.3"
         },
         "2450": {
             "Internal Resistance (mΩ)": "53.3",
+            "Peak Current (A)": "44.3",
+            "Peak Power (W)": "737.0",
             "Weight (incl. Cable) (g)": "36.1"
         }
     }

@@ -21,6 +21,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -59,6 +65,8 @@
             "Rated Torque (Nm)": "0.004237",
             "Peak Torque (Nm)": "0.012",
             "Internal Resistance (mΩ)": "122000.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Power (W)": "0.2",
             "Link": "https://anaheimautomation.com/blwr093s-12v-500.html"
         },
         "250": {
@@ -67,6 +75,9 @@
             "Rated Torque (Nm)": "0.02189",
             "Peak Torque (Nm)": "0.05014",
             "Internal Resistance (mΩ)": "11800.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.5",
+            "Continuous Power (W)": "8.0",
             "Link": "https://anaheimautomation.com/blwr093s-24v-3500.html"
         }
     }

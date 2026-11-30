@@ -35,6 +35,12 @@
             optional("Rated Torque (Nm)"),
             optional("Peak Torque (Nm)"),
             "Internal Resistance (mΩ)",
+            optional("Rated Voltage (V)"),
+            optional("Cell Count (S)"),
+            optional("Continuous Current (A)"),
+            optional("Peak Current (A)"),
+            optional("Continuous Power (W)"),
+            optional("Peak Power (W)"),
             "Winding Type",
             "Enamel Type",
             "Magnet Type",
@@ -132,6 +138,22 @@
         return /^\s*\d+(\.\d+)?:1\s*$/.test(String(v));
     }
 
+    // A range such as "4-6" or "24.0-48.0" (cell counts, voltages). In a number column it sorts by its
+    // low end and matches a filter when any value in it does: "6" and ">5" both find "4-6".
+    var RANGE = /^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*$/;
+
+    function isRange(v) {
+        return RANGE.test(String(v));
+    }
+
+    // [low, high] of a number or range cell, or null.
+    function span(v) {
+        var m = String(v == null ? "" : v).match(RANGE);
+        if (m) return [parseFloat(m[1]), parseFloat(m[2])];
+        var n = num(v);
+        return n == null ? null : [n, n];
+    }
+
     function fmtNum(v) {
         if (!filled(v)) return "";
         if (!isPureNumber(v)) return String(v);
@@ -212,13 +234,15 @@
         var parts = splitLabel(key);
         var values = rows.map(function (r) { return r[key]; }).filter(known);
         var ratio = values.length > 0 && values.filter(isRatio).length / values.length >= 0.8;
-        var numeric = ratio || (values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8);
+        var range = values.some(isRange) && values.filter(function (v) { return isPureNumber(v) || isRange(v); }).length / values.length >= 0.8;
+        var numeric = ratio || range || (values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8);
         return {
             id: key,
             ratio: ratio,
             label: parts.label,
             unit: parts.unit,
             num: numeric,
+            range: range,
             // Blank and "not published" both sort last, whichever direction.
             value: function (r) {
                 return numeric ? num(r[key]) : known(r[key]) ? String(r[key]).toLowerCase() : null;
@@ -345,6 +369,10 @@
     function numCondition(c, t, val) {
         var n = "(-?\\d+(?:[.,]\\d+)?)";
         var m;
+        // [low, high] of the cell: a range column's "4-6" is [4, 6], any other number v is [v, v].
+        var get = c.range
+            ? function (r) { return span(r[c.id]); }
+            : function (r) { var v = val(r); return v == null ? null : [v, v]; };
         if (new RegExp("^" + n + "$").test(t)) {
             // A bare number means "equals", except for Size, where "22" should find 2205, 2207, …
             if (c.id === "size") return function (r) { return r._size.indexOf(t) !== -1; };
@@ -353,16 +381,16 @@
         if ((m = t.match(new RegExp("^(<=|>=|<|>|=)" + n + "$")))) {
             var x = num(m[2]), op = m[1];
             return function (r) {
-                var v = val(r);
-                if (v == null) return false;
-                return op === "<" ? v < x : op === ">" ? v > x : op === "<=" ? v <= x : op === ">=" ? v >= x : v === x;
+                var s = get(r);
+                if (s == null) return false;
+                return op === "<" ? s[0] < x : op === ">" ? s[1] > x : op === "<=" ? s[0] <= x : op === ">=" ? s[1] >= x : s[0] <= x && x <= s[1];
             };
         }
         if ((m = t.match(new RegExp("^" + n + "-" + n + "$")))) {
             var lo = num(m[1]), hi = num(m[2]);
             return function (r) {
-                var v = val(r);
-                return v != null && v >= lo && v <= hi;
+                var s = get(r);
+                return s != null && s[1] >= lo && s[0] <= hi;
             };
         }
         return null;

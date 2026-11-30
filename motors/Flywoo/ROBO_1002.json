@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -55,10 +61,16 @@
     "Link": "https://flywoo.net/products/flywoo-robo-1002-19800kv-23500kv-fpv-motor-1pc",
     "Per-KV Values": {
         "19800": {
-            "Internal Resistance (mΩ)": "89.0"
+            "Internal Resistance (mΩ)": "89.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "11.8",
+            "Continuous Power (W)": "44.0"
         },
         "23500": {
-            "Internal Resistance (mΩ)": "75.0"
+            "Internal Resistance (mΩ)": "75.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "14.0",
+            "Continuous Power (W)": "52.0"
         },
         "15500": {
             "Internal Resistance (mΩ)": "not published"

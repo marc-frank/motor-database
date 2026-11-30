@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.4-11.1",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -53,5 +59,19 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/d2822-fixed-wing-motor.html"
+    "Link": "https://www.flashhobby.com/d2822-fixed-wing-motor.html",
+    "Per-KV Values": {
+        "2600": {
+            "Peak Power (W)": "260.0"
+        },
+        "1800": {
+            "Peak Power (W)": "180.0"
+        },
+        "1450": {
+            "Peak Power (W)": "160.0"
+        },
+        "1100": {
+            "Peak Power (W)": "102.0"
+        }
+    }
 }

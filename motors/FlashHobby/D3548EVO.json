@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -55,13 +61,22 @@
     "Link": "https://www.flashhobby.com/d3548evo-fixed-wing-motor.html",
     "Per-KV Values": {
         "790": {
-            "Internal Resistance (mΩ)": "34.4"
+            "Internal Resistance (mΩ)": "34.4",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "29.44",
+            "Peak Power (W)": "353.6"
         },
         "900": {
-            "Internal Resistance (mΩ)": "24.0"
+            "Internal Resistance (mΩ)": "24.0",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "55.8",
+            "Peak Power (W)": "1324.1"
         },
         "1150": {
-            "Internal Resistance (mΩ)": "19.0"
+            "Internal Resistance (mΩ)": "19.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "54.62",
+            "Peak Power (W)": "623.8"
         }
     }
 }

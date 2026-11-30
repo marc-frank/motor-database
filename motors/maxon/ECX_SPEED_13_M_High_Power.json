@@ -23,6 +23,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "25.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -59,24 +65,32 @@
             "Torque Constant (Nm/A)": "0.00257",
             "Rated Torque (Nm)": "0.00588",
             "Internal Resistance (mΩ)": "576.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "2.37",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D468A"
         },
         "2790": {
             "Torque Constant (Nm/A)": "0.00342",
             "Rated Torque (Nm)": "0.00584",
             "Internal Resistance (mΩ)": "973.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.76",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D497A"
         },
         "1860": {
             "Torque Constant (Nm/A)": "0.00513",
             "Rated Torque (Nm)": "0.00552",
             "Internal Resistance (mΩ)": "2330.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.12",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D538A"
         },
         "1340": {
             "Torque Constant (Nm/A)": "0.00713",
             "Rated Torque (Nm)": "0.00572",
             "Internal Resistance (mΩ)": "4240.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.831",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D566A"
         }
     }

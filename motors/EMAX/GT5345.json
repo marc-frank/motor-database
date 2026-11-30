@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "8-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -55,13 +61,15 @@
     "Link": "https://shop.emaxmodel.com/products/gt5345",
     "Per-KV Values": {
         "170": {
-            "Price ($)": "38.50"
+            "Price ($)": "38.50",
+            "Peak Current (A)": "80.0"
         },
         "190": {
             "Price ($)": "77.00"
         },
         "220": {
-            "Price ($)": "77.00"
+            "Price ($)": "77.00",
+            "Peak Current (A)": "90.0"
         }
     }
 }

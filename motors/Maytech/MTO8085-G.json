@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -60,7 +66,11 @@
         },
         "160": {
             "Price ($)": "139.60",
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Cell Count (S)": "6-14",
+            "Continuous Current (A)": "64.0",
+            "Peak Current (A)": "90.0",
+            "Peak Power (W)": "5330.0"
         },
         "250": {
             "Price ($)": "139.60",

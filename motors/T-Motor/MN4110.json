@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class C (220 °C)",
     "Base Type": "Closed Bottom",
@@ -55,13 +61,19 @@
     "Link": "https://store.tmotor.com/product/mn4110-motor-navigator-type.html",
     "Per-KV Values": {
         "300": {
-            "Internal Resistance (mΩ)": "135.0"
+            "Internal Resistance (mΩ)": "135.0",
+            "Peak Current (A)": "23.0",
+            "Peak Power (W)": "535.0"
         },
         "340": {
-            "Internal Resistance (mΩ)": "112.0"
+            "Internal Resistance (mΩ)": "112.0",
+            "Peak Current (A)": "30.0",
+            "Peak Power (W)": "700.0"
         },
         "400": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Peak Current (A)": "32.0",
+            "Peak Power (W)": "770.0"
         }
     }
 }

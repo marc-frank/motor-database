@@ -22,6 +22,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "600.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -58,18 +64,24 @@
             "Torque Constant (Nm/A)": "0.0477",
             "Rated Torque (Nm)": "1.52",
             "Internal Resistance (mΩ)": "24.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "29.2",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-S-MOTOR/IDX70SA0STD4Y548B"
         },
         "101": {
             "Torque Constant (Nm/A)": "0.095",
             "Rated Torque (Nm)": "1.49",
             "Internal Resistance (mΩ)": "86.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "14.4",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-S-MOTOR/IDX70SA0STD4Y582B"
         },
         "83.9": {
             "Torque Constant (Nm/A)": "0.114",
             "Rated Torque (Nm)": "1.4",
             "Internal Resistance (mΩ)": "134.0",
+            "Rated Voltage (V)": "60.0",
+            "Continuous Current (A)": "11.4",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-S-MOTOR/IDX70SA0STD4Y636B"
         }
     }
