@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/a89f6d52d8bf33b104ffaebb94c9293d_163c1f03-3ab4-4846-9c88-a8c847dcec9f.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC3536",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -70,31 +70,38 @@
     "Per-KV Values": {
         "1520": {
             "Peak Current (A)": "55.0",
-            "Internal Resistance (mΩ)": "20.7"
+            "Internal Resistance (mΩ)": "20.7",
+            "Price ($)": "38.84"
         },
         "1270": {
             "Peak Current (A)": "48.0",
-            "Internal Resistance (mΩ)": "29.2"
+            "Internal Resistance (mΩ)": "29.2",
+            "Price ($)": "22.99"
         },
         "1100": {
             "Peak Current (A)": "42.0",
-            "Internal Resistance (mΩ)": "37.5"
+            "Internal Resistance (mΩ)": "37.5",
+            "Price ($)": "38.84"
         },
         "960": {
             "Peak Current (A)": "35.0",
-            "Internal Resistance (mΩ)": "47.5"
+            "Internal Resistance (mΩ)": "47.5",
+            "Price ($)": "38.84"
         },
         "780": {
             "Peak Current (A)": "25.0",
-            "Internal Resistance (mΩ)": "79.8"
+            "Internal Resistance (mΩ)": "79.8",
+            "Price ($)": "22.99"
         },
         "660": {
             "Peak Current (A)": "22.0",
-            "Internal Resistance (mΩ)": "102.8"
+            "Internal Resistance (mΩ)": "102.8",
+            "Price ($)": "22.99"
         },
         "560": {
             "Peak Current (A)": "18.0",
-            "Internal Resistance (mΩ)": "137.4"
+            "Internal Resistance (mΩ)": "137.4",
+            "Price ($)": "38.84"
         }
     }
 }

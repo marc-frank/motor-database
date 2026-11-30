@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC6356",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -67,19 +67,23 @@
     "Per-KV Values": {
         "320": {
             "Peak Current (A)": "80.0",
-            "Internal Resistance (mΩ)": "20.2"
+            "Internal Resistance (mΩ)": "20.2",
+            "Price ($)": "99.74"
         },
         "290": {
             "Peak Current (A)": "75.0",
-            "Internal Resistance (mΩ)": "24.5"
+            "Internal Resistance (mΩ)": "24.5",
+            "Price ($)": "99.74"
         },
         "260": {
             "Peak Current (A)": "70.0",
-            "Internal Resistance (mΩ)": "30.5"
+            "Internal Resistance (mΩ)": "30.5",
+            "Price ($)": "64.99"
         },
         "220": {
             "Peak Current (A)": "60.0",
-            "Internal Resistance (mΩ)": "43.5"
+            "Internal Resistance (mΩ)": "43.5",
+            "Price ($)": "99.74"
         }
     }
 }

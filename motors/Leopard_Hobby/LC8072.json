@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/8072_1_43fbf1b1-7424-44b8-98da-6f32a3314b17.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC8072",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -35,7 +35,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "not published",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -67,19 +67,23 @@
     "Per-KV Values": {
         "280": {
             "Peak Current (A)": "120.0",
-            "Internal Resistance (mΩ)": "9.5"
+            "Internal Resistance (mΩ)": "9.5",
+            "Price ($)": "167.99"
         },
         "220": {
             "Peak Current (A)": "110.0",
-            "Internal Resistance (mΩ)": "15.6"
+            "Internal Resistance (mΩ)": "15.6",
+            "Price ($)": "124.99"
         },
         "175": {
             "Peak Current (A)": "90.0",
-            "Internal Resistance (mΩ)": "23.0"
+            "Internal Resistance (mΩ)": "23.0",
+            "Price ($)": "167.99"
         },
         "160": {
             "Peak Current (A)": "75.0",
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Price ($)": "124.99"
         }
     }
 }

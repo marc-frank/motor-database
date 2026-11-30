@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/97b0de51efd20c4fef8f03a57142629b_c81892db-a0c7-43ee-a39d-ade6d2fb982a.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC3542",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -72,39 +72,48 @@
     "Per-KV Values": {
         "1080": {
             "Peak Current (A)": "55.0",
-            "Internal Resistance (mΩ)": "26.0"
+            "Internal Resistance (mΩ)": "26.0",
+            "Price ($)": "45.14"
         },
         "920": {
             "Peak Current (A)": "42.0",
-            "Internal Resistance (mΩ)": "36.5"
+            "Internal Resistance (mΩ)": "36.5",
+            "Price ($)": "45.14"
         },
         "780": {
             "Peak Current (A)": "36.0",
-            "Internal Resistance (mΩ)": "47.2"
+            "Internal Resistance (mΩ)": "47.2",
+            "Price ($)": "45.14"
         },
         "690": {
             "Peak Current (A)": "33.0",
-            "Internal Resistance (mΩ)": "60.9"
+            "Internal Resistance (mΩ)": "60.9",
+            "Price ($)": "45.14"
         },
         "600": {
             "Peak Current (A)": "28.0",
-            "Internal Resistance (mΩ)": "78.5"
+            "Internal Resistance (mΩ)": "78.5",
+            "Price ($)": "45.14"
         },
         "560": {
             "Peak Current (A)": "25.0",
-            "Internal Resistance (mΩ)": "103.5"
+            "Internal Resistance (mΩ)": "103.5",
+            "Price ($)": "45.14"
         },
         "450": {
             "Peak Current (A)": "20.0",
-            "Internal Resistance (mΩ)": "132.5"
+            "Internal Resistance (mΩ)": "132.5",
+            "Price ($)": "26.99"
         },
         "420": {
             "Peak Current (A)": "18.0",
-            "Internal Resistance (mΩ)": "167.1"
+            "Internal Resistance (mΩ)": "167.1",
+            "Price ($)": "45.14"
         },
         "380": {
             "Peak Current (A)": "15.0",
-            "Internal Resistance (mΩ)": "181.5"
+            "Internal Resistance (mΩ)": "181.5",
+            "Price ($)": "45.14"
         }
     }
 }

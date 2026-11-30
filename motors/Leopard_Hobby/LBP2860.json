@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://www.turbines-rc.com/5610-large_default/leopard-lbp2860-b3d-28mm-3400kv-motor.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LBP2860",
     "Application": "RC Car, RC Boat",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -79,77 +79,92 @@
         "5050": {
             "Peak Current (A)": "120.0",
             "Internal Resistance (mΩ)": "5.5",
-            "Winding Type": "Delta (2D)"
+            "Winding Type": "Delta (2D)",
+            "Price ($)": "not published"
         },
         "4050": {
             "Peak Current (A)": "85.0",
             "Internal Resistance (mΩ)": "8.3",
-            "Winding Type": "Delta (2.5D)"
+            "Winding Type": "Delta (2.5D)",
+            "Price ($)": "not published"
         },
         "3400": {
             "Peak Current (A)": "80.0",
             "Internal Resistance (mΩ)": "9.8",
-            "Winding Type": "Delta (3D)"
+            "Winding Type": "Delta (3D)",
+            "Price ($)": "49.90"
         },
         "2910": {
             "Peak Current (A)": "65.0",
             "Internal Resistance (mΩ)": "15.1",
-            "Winding Type": "Delta (3.5D)"
+            "Winding Type": "Delta (3.5D)",
+            "Price ($)": "not published"
         },
         "2730": {
             "Peak Current (A)": "60.0",
             "Internal Resistance (mΩ)": "11.3",
-            "Winding Type": "Wye (2Y)"
+            "Winding Type": "Wye (2Y)",
+            "Price ($)": "not published"
         },
         "2550": {
             "Peak Current (A)": "58.0",
             "Internal Resistance (mΩ)": "17.3",
-            "Winding Type": "Delta (4D)"
+            "Winding Type": "Delta (4D)",
+            "Price ($)": "not published"
         },
         "2260": {
             "Peak Current (A)": "50.0",
             "Internal Resistance (mΩ)": "25.2",
-            "Winding Type": "Delta (4.5D)"
+            "Winding Type": "Delta (4.5D)",
+            "Price ($)": "not published"
         },
         "2190": {
             "Peak Current (A)": "45.0",
             "Internal Resistance (mΩ)": "21.0",
-            "Winding Type": "Wye (2.5Y)"
+            "Winding Type": "Wye (2.5Y)",
+            "Price ($)": "not published"
         },
         "2040": {
             "Peak Current (A)": "47.0",
             "Internal Resistance (mΩ)": "27.6",
-            "Winding Type": "Delta (5D)"
+            "Winding Type": "Delta (5D)",
+            "Price ($)": "not published"
         },
         "1840": {
             "Peak Current (A)": "40.0",
             "Internal Resistance (mΩ)": "24.9",
-            "Winding Type": "Wye (3Y)"
+            "Winding Type": "Wye (3Y)",
+            "Price ($)": "not published"
         },
         "1690": {
             "Peak Current (A)": "38.0",
             "Internal Resistance (mΩ)": "49.0",
-            "Winding Type": "Delta (6D)"
+            "Winding Type": "Delta (6D)",
+            "Price ($)": "not published"
         },
         "1580": {
             "Peak Current (A)": "34.0",
             "Internal Resistance (mΩ)": "37.1",
-            "Winding Type": "Wye (3.5Y)"
+            "Winding Type": "Wye (3.5Y)",
+            "Price ($)": "not published"
         },
         "1380": {
             "Peak Current (A)": "30.0",
             "Internal Resistance (mΩ)": "41.6",
-            "Winding Type": "Wye (4Y)"
+            "Winding Type": "Wye (4Y)",
+            "Price ($)": "not published"
         },
         "1230": {
             "Peak Current (A)": "26.0",
             "Internal Resistance (mΩ)": "58.8",
-            "Winding Type": "Wye (4.5Y)"
+            "Winding Type": "Wye (4.5Y)",
+            "Price ($)": "not published"
         },
         "1100": {
             "Peak Current (A)": "24.0",
             "Internal Resistance (mΩ)": "65.8",
-            "Winding Type": "Wye (5Y)"
+            "Winding Type": "Wye (5Y)",
+            "Price ($)": "not published"
         }
     }
 }

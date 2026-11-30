@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/ae8252a4fea00a5a69927c340769e2a8_c9f00670-7a94-4b5d-8479-c3f445dc4eb0.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC2830",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -67,19 +67,23 @@
     "Per-KV Values": {
         "1290": {
             "Peak Current (A)": "18.0",
-            "Internal Resistance (mΩ)": "83.0"
+            "Internal Resistance (mΩ)": "83.0",
+            "Price ($)": "28.34"
         },
         "980": {
             "Peak Current (A)": "15.0",
-            "Internal Resistance (mΩ)": "157.5"
+            "Internal Resistance (mΩ)": "157.5",
+            "Price ($)": "28.34"
         },
         "830": {
             "Peak Current (A)": "13.0",
-            "Internal Resistance (mΩ)": "177.2"
+            "Internal Resistance (mΩ)": "177.2",
+            "Price ($)": "28.34"
         },
         "730": {
             "Peak Current (A)": "10.0",
-            "Internal Resistance (mΩ)": "277.5"
+            "Internal Resistance (mΩ)": "277.5",
+            "Price ($)": "16.99"
         }
     }
 }

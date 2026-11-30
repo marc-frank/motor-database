@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/4250_1_dc73e832-ee85-41a1-b937-4f42dccbbcac.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC4250",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -71,35 +71,43 @@
     "Per-KV Values": {
         "960": {
             "Peak Current (A)": "75.0",
-            "Internal Resistance (mΩ)": "15.5"
+            "Internal Resistance (mΩ)": "15.5",
+            "Price ($)": "57.74"
         },
         "850": {
             "Peak Current (A)": "68.0",
-            "Internal Resistance (mΩ)": "17.2"
+            "Internal Resistance (mΩ)": "17.2",
+            "Price ($)": "57.74"
         },
         "800": {
             "Peak Current (A)": "65.0",
-            "Internal Resistance (mΩ)": "21.8"
+            "Internal Resistance (mΩ)": "21.8",
+            "Price ($)": "57.74"
         },
         "720": {
             "Peak Current (A)": "55.0",
-            "Internal Resistance (mΩ)": "23.3"
+            "Internal Resistance (mΩ)": "23.3",
+            "Price ($)": "57.74"
         },
         "620": {
             "Peak Current (A)": "48.0",
-            "Internal Resistance (mΩ)": "31.2"
+            "Internal Resistance (mΩ)": "31.2",
+            "Price ($)": "37.99"
         },
         "550": {
             "Peak Current (A)": "42.0",
-            "Internal Resistance (mΩ)": "40.2"
+            "Internal Resistance (mΩ)": "40.2",
+            "Price ($)": "57.74"
         },
         "480": {
             "Peak Current (A)": "35.0",
-            "Internal Resistance (mΩ)": "49.3"
+            "Internal Resistance (mΩ)": "49.3",
+            "Price ($)": "37.99"
         },
         "360": {
             "Peak Current (A)": "28.0",
-            "Internal Resistance (mΩ)": "86.8"
+            "Internal Resistance (mΩ)": "86.8",
+            "Price ($)": "37.99"
         }
     }
 }

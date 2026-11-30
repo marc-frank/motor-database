@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/leopard-lc700-1_d5024664-7d8f-4615-944f-8778bbe7166d.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC700",
     "Application": "RC Helicopter",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -67,17 +67,20 @@
         "500": {
             "Peak Power (W)": "5000.0",
             "Peak Current (A)": "110.0",
-            "Internal Resistance (mΩ)": "23.2"
+            "Internal Resistance (mΩ)": "23.2",
+            "Price ($)": "not published"
         },
         "460": {
             "Peak Power (W)": "4800.0",
             "Peak Current (A)": "105.0",
-            "Internal Resistance (mΩ)": "24.5"
+            "Internal Resistance (mΩ)": "24.5",
+            "Price ($)": "not published"
         },
         "550": {
             "Peak Power (W)": "5000.0",
             "Peak Current (A)": "110.0",
-            "Internal Resistance (mΩ)": "18.5"
+            "Internal Resistance (mΩ)": "18.5",
+            "Price ($)": "68.99"
         }
     }
 }

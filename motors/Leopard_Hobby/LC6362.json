@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/6362_1_84ace6aa-cfbd-4929-939c-97ea66e77dc4.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LC6362",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -69,27 +69,33 @@
     "Per-KV Values": {
         "540": {
             "Peak Current (A)": "100.0",
-            "Internal Resistance (mΩ)": "6.5"
+            "Internal Resistance (mΩ)": "6.5",
+            "Price ($)": "104.99"
         },
         "350": {
             "Peak Current (A)": "90.0",
-            "Internal Resistance (mΩ)": "12.9"
+            "Internal Resistance (mΩ)": "12.9",
+            "Price ($)": "104.99"
         },
         "310": {
             "Peak Current (A)": "85.0",
-            "Internal Resistance (mΩ)": "17.9"
+            "Internal Resistance (mΩ)": "17.9",
+            "Price ($)": "69.99"
         },
         "270": {
             "Peak Current (A)": "80.0",
-            "Internal Resistance (mΩ)": "22.9"
+            "Internal Resistance (mΩ)": "22.9",
+            "Price ($)": "104.99"
         },
         "210": {
             "Peak Current (A)": "70.0",
-            "Internal Resistance (mΩ)": "32.8"
+            "Internal Resistance (mΩ)": "32.8",
+            "Price ($)": "104.99"
         },
         "105": {
             "Peak Current (A)": "40.0",
-            "Internal Resistance (mΩ)": "131.5"
+            "Internal Resistance (mΩ)": "131.5",
+            "Price ($)": "69.99"
         }
     }
 }
