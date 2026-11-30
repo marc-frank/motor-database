@@ -10,7 +10,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "33"
+        "33.4"
     ],
     "Internal Resistance (mΩ)": "80.0",
     "Winding Type": "Wye",
@@ -29,7 +29,7 @@
     "Shaft Type": "Hollow",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
-    "Bearing Type": "Roller Bearing",
+    "Bearing Type": "Crossed Roller Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
