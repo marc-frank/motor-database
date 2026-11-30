@@ -81,7 +81,9 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
   - KV = 1000 / Ke from a published back-EMF constant, or no-load speed ÷ voltage when only that is
     published (not after a gearbox). Keep published decimals.
   - Stator height from a magnet height in the model name (QS Motor "205 50H" → 50.0).
-  - One published weight with no cable to subtract goes in both weight fields.
+  - One published weight on a motor with no cable at all (terminal studs, plug on the housing,
+    sealed unit) goes in both weight fields. A motor with leads puts a single published weight in
+    Weight (incl. Cable) only and sets Weight (excl. Cable) to `"not published"`.
 - Anything else stays empty until a source is found.
 - If no source exists after checking all of the above, use `"not published"`.
 
