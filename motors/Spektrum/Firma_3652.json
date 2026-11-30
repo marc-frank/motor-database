@@ -75,7 +75,7 @@
             "Rated Voltage (V)": "6.0-12.6",
             "Price ($)": "54.46",
             "Link": "https://www.horizonhobby.com/product/spektrum-firma-3300kv-brushless-motor/SPMXSM1300.html",
-            "Shaft Diameter (external) (mm)": "not published"
+            "Shaft Diameter (external) (mm)": "3.175"
         },
         "4000": {
             "Weight (incl. Cable) (g)": "210.0",
@@ -86,7 +86,7 @@
             "Link": "https://www.horizonhobby.com/product/spektrum-firma-4000kv-brushless-motor/SPMXSM1400.html",
             "Shaft Diameter (external) (mm)": "3.175",
             "Outer Diameter (mm)": "not published",
-            "Cell Count (S)": "not published",
+            "Cell Count (S)": "2",
             "Length (mm)": "not published",
             "Peak Power (W)": "not published"
         },
@@ -95,7 +95,7 @@
             "Link": "https://www.horizonhobby.com/product/spektrum-firma-3652-3800kv-4-pole-brushless-motor-promoto-mx-sm/SPMXSM3200.html",
             "Shaft Diameter (external) (mm)": "not published",
             "Outer Diameter (mm)": "not published",
-            "Connector": "not published",
+            "Connector": "bullet",
             "Cell Count (S)": "not published",
             "Weight (incl. Cable) (g)": "not published",
             "Length (mm)": "not published",

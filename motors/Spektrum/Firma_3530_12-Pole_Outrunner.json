@@ -22,7 +22,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
@@ -66,12 +66,14 @@
         "1700": {
             "Rated Voltage (V)": "7.4-14.8",
             "Price ($)": "59.99",
-            "Link": "https://www.horizonhobby.com/product/spektrum-firma-3530-1700kv-12-pole-outrunner-brushless-motor-3.175mm/SPMXSM7000.html"
+            "Link": "https://www.horizonhobby.com/product/spektrum-firma-3530-1700kv-12-pole-outrunner-brushless-motor-3.175mm/SPMXSM7000.html",
+            "Cell Count (S)": "2-4"
         },
         "2200": {
             "Rated Voltage (V)": "7.4-11.1",
             "Price ($)": "94.77",
-            "Link": "https://www.horizonhobby.com/product/spektrum-firma-3530-2200kv-12-pole-outrunner-brushless-motor-3.175mm/SPMXSM7100.html"
+            "Link": "https://www.horizonhobby.com/product/spektrum-firma-3530-2200kv-12-pole-outrunner-brushless-motor-3.175mm/SPMXSM7100.html",
+            "Cell Count (S)": "2-3"
         }
     }
 }

@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "4",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -68,15 +68,13 @@
             "Weight (incl. Cable) (g)": "618.0",
             "Peak Power (W)": "4190.0",
             "Price ($)": "167.76",
-            "Link": "https://www.horizonhobby.com/product/spektrum-firma-4685-1250kv-4-pole-brushless-motor-6.5mm-bullet-8mm-shaft/SPMXSM1205.html",
-            "Pole Count": "4"
+            "Link": "https://www.horizonhobby.com/product/spektrum-firma-4685-1250kv-4-pole-brushless-motor-6.5mm-bullet-8mm-shaft/SPMXSM1205.html"
         },
         "1450": {
             "Length (mm)": "85.0",
             "Weight (incl. Cable) (g)": "775.0",
             "Price ($)": "163.40",
             "Link": "https://www.horizonhobby.com/product/spektrum-firma-4685-1450kv-brushless-motor-8mm/SPMXSM5400.html",
-            "Pole Count": "not published",
             "Peak Power (W)": "not published"
         }
     }
