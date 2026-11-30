@@ -53,16 +53,28 @@
     "Link": "https://www.alliedmotion.com/brushless-motors/brushless-servo-motors/quantum-nema-brushless-servo-motors/",
     "Per-KV Values": {
         "588": {
+            "Back-EMF Constant (V/krpm)": "1.70",
+            "Torque Constant (Nm/A)": "0.016",
+            "Rated Torque (Nm)": "0.06",
+            "Peak Torque (Nm)": "0.39",
             "Internal Resistance (mΩ)": "590.0",
             "Weight (incl. Cable) (g)": "240.0",
             "Weight (excl. Cable) (g)": "240.0"
         },
         "389": {
+            "Back-EMF Constant (V/krpm)": "2.57",
+            "Torque Constant (Nm/A)": "0.025",
+            "Rated Torque (Nm)": "0.05",
+            "Peak Torque (Nm)": "0.39",
             "Internal Resistance (mΩ)": "1490.0",
             "Weight (incl. Cable) (g)": "230.0",
             "Weight (excl. Cable) (g)": "230.0"
         },
         "252": {
+            "Back-EMF Constant (V/krpm)": "3.97",
+            "Torque Constant (Nm/A)": "0.038",
+            "Rated Torque (Nm)": "0.05",
+            "Peak Torque (Nm)": "0.46",
             "Internal Resistance (mΩ)": "3690.0",
             "Weight (incl. Cable) (g)": "230.0",
             "Weight (excl. Cable) (g)": "230.0"

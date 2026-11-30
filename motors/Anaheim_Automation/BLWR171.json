@@ -18,8 +18,8 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.01977",
+    "Peak Torque (Nm)": "0.05932",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
@@ -52,10 +52,14 @@
     "Link": "",
     "Per-KV Values": {
         "826": {
+            "Back-EMF Constant (V/krpm)": "1.21",
+            "Torque Constant (Nm/A)": "0.0161",
             "Internal Resistance (mΩ)": "1080.0",
             "Link": "https://anaheimautomation.com/blwr171s-12v-5000.html"
         },
         "680": {
+            "Back-EMF Constant (V/krpm)": "1.47",
+            "Torque Constant (Nm/A)": "0.02373",
             "Internal Resistance (mΩ)": "1500.0",
             "Link": "https://anaheimautomation.com/blwr171s-12v-4000.html"
         }

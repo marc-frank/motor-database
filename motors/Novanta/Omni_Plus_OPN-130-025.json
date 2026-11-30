@@ -17,7 +17,7 @@
         "7.8"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "Peak",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -53,12 +53,24 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "20.1": {
+            "Back-EMF Constant (V/krpm)": "49.8",
+            "Torque Constant (Nm/A)": "0.476",
+            "Rated Torque (Nm)": "7.25",
+            "Peak Torque (Nm)": "20.6",
             "Internal Resistance (mΩ)": "290.0"
         },
         "13.0": {
+            "Back-EMF Constant (V/krpm)": "77.2",
+            "Torque Constant (Nm/A)": "0.737",
+            "Rated Torque (Nm)": "7.46",
+            "Peak Torque (Nm)": "20.0",
             "Internal Resistance (mΩ)": "661.0"
         },
         "7.8": {
+            "Back-EMF Constant (V/krpm)": "128.0",
+            "Torque Constant (Nm/A)": "1.22",
+            "Rated Torque (Nm)": "7.22",
+            "Peak Torque (Nm)": "18.0",
             "Internal Resistance (mΩ)": "1930.0"
         }
     }

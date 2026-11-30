@@ -18,7 +18,7 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.05649",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
@@ -52,6 +52,9 @@
     "Link": "",
     "Per-KV Values": {
         "278": {
+            "Back-EMF Constant (V/krpm)": "3.6",
+            "Torque Constant (Nm/A)": "0.0346",
+            "Peak Torque (Nm)": "0.1624",
             "Internal Resistance (mΩ)": "2060.0",
             "Length (mm)": "48.4",
             "Overall Length (mm)": "69.0",
@@ -60,6 +63,9 @@
             "Link": "https://anaheimautomation.com/blws65231s-24v-4000.html"
         },
         "182": {
+            "Back-EMF Constant (V/krpm)": "5.5",
+            "Torque Constant (Nm/A)": "0.05296",
+            "Peak Torque (Nm)": "0.1765",
             "Internal Resistance (mΩ)": "4300.0",
             "Length (mm)": "48.0",
             "Overall Length (mm)": "68.6",

@@ -24,7 +24,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
@@ -58,41 +58,62 @@
     "Per-KV Values": {
         "62": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "16.1",
+            "Torque Constant (Nm/A)": "0.193",
+            "Rated Torque (Nm)": "0.04943",
             "Internal Resistance (mΩ)": "22000.0",
             "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-12v-500.html"
         },
         "250": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.0387",
+            "Rated Torque (Nm)": "0.113",
             "Internal Resistance (mΩ)": "820.0",
             "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-24v-4000.html"
         },
         "105": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "9.5",
+            "Torque Constant (Nm/A)": "0.116",
+            "Rated Torque (Nm)": "0.113",
             "Internal Resistance (mΩ)": "6880.0",
             "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-24v-1350.html"
         },
         "222": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "4.5",
+            "Torque Constant (Nm/A)": "0.06002",
+            "Rated Torque (Nm)": "0.09886",
             "Internal Resistance (mΩ)": "2400.0",
             "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-36v-4000.html"
         },
         "333": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "3.0",
+            "Torque Constant (Nm/A)": "0.02895",
+            "Rated Torque (Nm)": "0.09886",
             "Internal Resistance (mΩ)": "240.0",
             "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-47v-12000.html"
         },
         "2381": {
             "Price ($)": "96.00",
+            "Back-EMF Constant (V/krpm)": "0.429",
+            "Torque Constant (Nm/A)": "0.00798",
+            "Rated Torque (Nm)": "0.09957",
             "Internal Resistance (mΩ)": "41.0",
             "Link": "https://anaheimautomation.com/blws232d-12v-9700.html"
         },
         "159": {
             "Price ($)": "69.00",
+            "Back-EMF Constant (V/krpm)": "6.3",
+            "Torque Constant (Nm/A)": "0.08495",
+            "Rated Torque (Nm)": "0.1095",
             "Internal Resistance (mΩ)": "3850.0",
             "Link": "https://anaheimautomation.com/blws232d-48v-4000.html"
         }

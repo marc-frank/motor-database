@@ -16,10 +16,10 @@
         "75",
         "95"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Strip",
@@ -54,14 +54,20 @@
     "Per-KV Values": {
         "68": {
             "Price ($)": "1934.40",
+            "Torque Constant (Nm/A)": "0.134",
+            "Peak Torque (Nm)": "18.2",
             "Internal Resistance (mΩ)": "21.0"
         },
         "75": {
             "Price ($)": "1788.14",
+            "Torque Constant (Nm/A)": "0.12",
+            "Peak Torque (Nm)": "16.2",
             "Internal Resistance (mΩ)": "24.0"
         },
         "95": {
             "Price ($)": "1768.39",
+            "Torque Constant (Nm/A)": "0.101",
+            "Peak Torque (Nm)": "14.0",
             "Internal Resistance (mΩ)": "21.0"
         }
     }

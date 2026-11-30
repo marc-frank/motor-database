@@ -55,6 +55,10 @@
     "Link": "",
     "Per-KV Values": {
         "877": {
+            "Back-EMF Constant (V/krpm)": "1.14",
+            "Torque Constant (Nm/A)": "0.01398",
+            "Rated Torque (Nm)": "0.03107",
+            "Peak Torque (Nm)": "0.09886",
             "Internal Resistance (mΩ)": "350.0",
             "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
@@ -62,6 +66,10 @@
             "Link": "https://anaheimautomation.com/bly171s-15v-8000.html"
         },
         "408": {
+            "Back-EMF Constant (V/krpm)": "2.45",
+            "Torque Constant (Nm/A)": "0.03503",
+            "Rated Torque (Nm)": "0.06285",
+            "Peak Torque (Nm)": "0.1907",
             "Internal Resistance (mΩ)": "1500.0",
             "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
@@ -69,18 +77,30 @@
             "Link": "https://anaheimautomation.com/bly171s-24v-4000.html"
         },
         "250": {
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.02803",
+            "Rated Torque (Nm)": "0.04025",
+            "Peak Torque (Nm)": "0.1907",
             "Internal Resistance (mΩ)": "1150.0",
             "Mounting Pattern Diameter (mm)": "43.8",
             "Mounting Screw Thread": "M3",
             "Link": "https://anaheimautomation.com/bly171d-24v-6000.html"
         },
         "219": {
+            "Back-EMF Constant (V/krpm)": "4.57",
+            "Torque Constant (Nm/A)": "0.043",
+            "Rated Torque (Nm)": "0.08474",
+            "Peak Torque (Nm)": "0.2189",
             "Internal Resistance (mΩ)": "2780.0",
             "Mounting Pattern Diameter (mm)": "43.8",
             "Mounting Screw Thread": "M3",
             "Link": "https://anaheimautomation.com/bly171d-24v-2800.html"
         },
         "119": {
+            "Back-EMF Constant (V/krpm)": "8.42",
+            "Torque Constant (Nm/A)": "0.07499",
+            "Rated Torque (Nm)": "0.06708",
+            "Peak Torque (Nm)": "0.1907",
             "Internal Resistance (mΩ)": "8000.0",
             "Mounting Pattern Diameter (mm)": "43.8",
             "Mounting Screw Thread": "M3",

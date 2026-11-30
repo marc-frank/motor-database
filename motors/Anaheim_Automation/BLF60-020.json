@@ -22,7 +22,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -56,6 +56,9 @@
     "Per-KV Values": {
         "250": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.05367",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "250.0",
             "Length (mm)": "90.0",
             "Overall Length (mm)": "120.0",
@@ -64,6 +67,9 @@
         },
         "167": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "6.0",
+            "Torque Constant (Nm/A)": "0.08121",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "550.0",
             "Length (mm)": "90.0",
             "Overall Length (mm)": "120.0",
@@ -72,6 +78,9 @@
         },
         "476": {
             "Price ($)": "237.00",
+            "Back-EMF Constant (V/krpm)": "2.1",
+            "Torque Constant (Nm/A)": "0.108",
+            "Rated Torque (Nm)": "0.1398",
             "Internal Resistance (mΩ)": "60.0",
             "Length (mm)": "100.0",
             "Overall Length (mm)": "130.0",
@@ -80,6 +89,9 @@
         },
         "123": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "8.1",
+            "Torque Constant (Nm/A)": "0.108",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "900.0",
             "Length (mm)": "90.0",
             "Overall Length (mm)": "120.0",
@@ -88,6 +100,9 @@
         },
         "35": {
             "Price ($)": "237.00",
+            "Back-EMF Constant (V/krpm)": "28.6",
+            "Torque Constant (Nm/A)": "0.3778",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "10500.0",
             "Length (mm)": "90.0",
             "Overall Length (mm)": "120.0",

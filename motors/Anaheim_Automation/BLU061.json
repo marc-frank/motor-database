@@ -52,10 +52,18 @@
     "Link": "",
     "Per-KV Values": {
         "917": {
+            "Back-EMF Constant (V/krpm)": "1.09",
+            "Torque Constant (Nm/A)": "0.01044",
+            "Rated Torque (Nm)": "0.000777",
+            "Peak Torque (Nm)": "0.009321",
             "Internal Resistance (mΩ)": "25200.0",
             "Link": "https://anaheimautomation.com/blu061s-09v-6200-sl.html"
         },
         "935": {
+            "Back-EMF Constant (V/krpm)": "1.07",
+            "Torque Constant (Nm/A)": "0.0102",
+            "Rated Torque (Nm)": "0.000989",
+            "Peak Torque (Nm)": "0.002775",
             "Internal Resistance (mΩ)": "25500.0",
             "Link": "https://anaheimautomation.com/blu061s-12v-8500-sl.html"
         }

@@ -53,16 +53,28 @@
     "Link": "",
     "Per-KV Values": {
         "2273": {
+            "Back-EMF Constant (V/krpm)": "0.44",
+            "Torque Constant (Nm/A)": "0.005672",
+            "Rated Torque (Nm)": "0.02118",
+            "Peak Torque (Nm)": "0.03488",
             "Internal Resistance (mΩ)": "900.0",
             "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-24v-34400.html"
         },
         "1695": {
+            "Back-EMF Constant (V/krpm)": "0.59",
+            "Torque Constant (Nm/A)": "0.007549",
+            "Rated Torque (Nm)": "0.02825",
+            "Peak Torque (Nm)": "0.03997",
             "Internal Resistance (mΩ)": "1100.0",
             "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-32v-34400.html"
         },
         "625": {
+            "Back-EMF Constant (V/krpm)": "1.6",
+            "Torque Constant (Nm/A)": "0.005672",
+            "Rated Torque (Nm)": "0.01497",
+            "Peak Torque (Nm)": "0.04491",
             "Internal Resistance (mΩ)": "4800.0",
             "Overall Length (mm)": "69.3",
             "Link": "https://anaheimautomation.com/blu093d-24v-8000.html"

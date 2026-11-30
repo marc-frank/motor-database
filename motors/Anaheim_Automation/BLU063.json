@@ -19,7 +19,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "0.01059",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class F",
@@ -52,10 +52,16 @@
     "Link": "",
     "Per-KV Values": {
         "1667": {
+            "Back-EMF Constant (V/krpm)": "0.6",
+            "Torque Constant (Nm/A)": "0.007062",
+            "Rated Torque (Nm)": "0.007062",
             "Internal Resistance (mΩ)": "1300.0",
             "Link": "https://anaheimautomation.com/blu063s-24v-32000-sl.html"
         },
         "1266": {
+            "Back-EMF Constant (V/krpm)": "0.79",
+            "Torque Constant (Nm/A)": "0.007556",
+            "Rated Torque (Nm)": "0.012",
             "Internal Resistance (mΩ)": "2300.0",
             "Link": "https://anaheimautomation.com/blu063s-32v-32000-sl.html"
         }
