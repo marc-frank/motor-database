@@ -22,6 +22,7 @@
             "Stator Diameter (mm)",
             "Stator Height (mm)",
             "Stator Configuration",
+            optional("Pole Count"),
             "Stator Material",
             "Stator Lamination Thickness (mm)",
             "Flux Direction",

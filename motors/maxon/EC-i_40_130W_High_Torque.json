@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "16",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -18,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
-    "Continuous Power (W)": "130.0",
-    "Peak Power (W)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -52,29 +53,21 @@
         "262": {
             "Price ($)": "479.12",
             "Internal Resistance (mΩ)": "195.0",
-            "Rated Voltage (V)": "18.0",
-            "Continuous Current (A)": "7.38",
             "Link": "https://www.maxongroup.com/maxon/view/product/666601"
         },
         "199": {
             "Price ($)": "479.12",
             "Internal Resistance (mΩ)": "277.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "6.05",
             "Link": "https://www.maxongroup.com/maxon/view/product/676600"
         },
         "131": {
             "Price ($)": "479.12",
             "Internal Resistance (mΩ)": "521.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "4.27",
             "Link": "https://www.maxongroup.com/maxon/view/product/666602"
         },
         "97.7": {
             "Price ($)": "479.12",
             "Internal Resistance (mΩ)": "862.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "3.31",
             "Link": "https://www.maxongroup.com/maxon/view/product/666603"
         }
     }
