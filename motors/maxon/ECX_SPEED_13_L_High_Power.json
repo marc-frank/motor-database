@@ -1,9 +1,9 @@
 {
-    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845821116446/ECX-13-M-Mit-Hallsensor-NEW.jpg",
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845822623774/ECX-13-L-Mit-Hallsensor-NEW.jpg",
     "Manufacturer": "maxon",
-    "Name": "ECX SPEED 13 M",
+    "Name": "ECX SPEED 13 L High Power",
     "Application": "Industrial",
-    "Price ($)": "not published",
+    "Price ($)": "414.35",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -11,10 +11,10 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "3720",
-        "2790",
-        "1860",
-        "1340"
+        "3750",
+        "2750",
+        "1870",
+        "1290"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -23,12 +23,12 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Weight (incl. Cable) (g)": "31.0",
-    "Weight (excl. Cable) (g)": "31.0",
+    "Weight (incl. Cable) (g)": "42.0",
+    "Weight (excl. Cable) (g)": "42.0",
     "Cable length (mm)": "200.0",
     "Cable Gauge (AWG)": "28",
     "Connector": "none",
-    "Shaft Diameter (external) (mm)": "2.0",
+    "Shaft Diameter (external) (mm)": "3.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
@@ -43,21 +43,21 @@
     "Mounting Screw Thread": "M1.4",
     "Link": "",
     "Per-KV Values": {
-        "3720": {
-            "Internal Resistance (mΩ)": "576.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D468A"
+        "3750": {
+            "Internal Resistance (mΩ)": "321.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D419A"
         },
-        "2790": {
-            "Internal Resistance (mΩ)": "973.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D497A"
+        "2750": {
+            "Internal Resistance (mΩ)": "532.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D450A"
         },
-        "1860": {
-            "Internal Resistance (mΩ)": "2330.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D538A"
+        "1870": {
+            "Internal Resistance (mΩ)": "1150.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D488A"
         },
-        "1340": {
-            "Internal Resistance (mΩ)": "4240.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13M2KN48N1IL1D566A"
+        "1290": {
+            "Internal Resistance (mΩ)": "2360.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX13-SPEED/ECXZ13L1KN50N1IL1D526A"
         }
     }
 }

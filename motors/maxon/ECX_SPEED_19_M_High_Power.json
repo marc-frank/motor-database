@@ -1,9 +1,9 @@
 {
-    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845830979614/ECX-19-L-Mit-Hallsensor-NEW.jpg",
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845829472286/ECX-19-M-Mit-Hallsensor-NEW.jpg",
     "Manufacturer": "maxon",
-    "Name": "ECX SPEED 19 L",
+    "Name": "ECX SPEED 19 M High Power",
     "Application": "Industrial",
-    "Price ($)": "not published",
+    "Price ($)": "361.23",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -11,10 +11,10 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "3210",
-        "2410",
-        "1520",
-        "1260"
+        "3190",
+        "2330",
+        "1550",
+        "1140"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -23,8 +23,8 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Weight (incl. Cable) (g)": "100.0",
-    "Weight (excl. Cable) (g)": "100.0",
+    "Weight (incl. Cable) (g)": "71.0",
+    "Weight (excl. Cable) (g)": "71.0",
     "Cable length (mm)": "200.0",
     "Cable Gauge (AWG)": "20",
     "Connector": "none",
@@ -43,21 +43,21 @@
     "Mounting Screw Thread": "M2",
     "Link": "",
     "Per-KV Values": {
-        "3210": {
-            "Internal Resistance (mΩ)": "90.8",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D399A"
+        "3190": {
+            "Internal Resistance (mΩ)": "266.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19M1KN46N1IL1D474A"
         },
-        "2410": {
-            "Internal Resistance (mΩ)": "151.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D428A"
+        "2330": {
+            "Internal Resistance (mΩ)": "566.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19M1KN46N1IL1D505A"
         },
-        "1520": {
-            "Internal Resistance (mΩ)": "340.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D474A"
+        "1550": {
+            "Internal Resistance (mΩ)": "1160.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19M1KN46N1IL1D546A"
         },
-        "1260": {
-            "Internal Resistance (mΩ)": "518.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D493A"
+        "1140": {
+            "Internal Resistance (mΩ)": "2040.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19M1KN46N1IL1D576A"
         }
     }
 }
