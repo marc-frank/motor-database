@@ -15,11 +15,11 @@
         "900",
         "1150"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,12 +52,12 @@
     "Link": "https://www.mepsking.shop/neon-2812-fpv-drone-motor.html",
     "Per-KV Values": {
         "900": {
-            "Weight (incl. Cable) (g)": "75.0",
-            "Internal Resistance (mΩ)": "82"
+            "Internal Resistance (mΩ)": "82",
+            "Weight (incl. Cable) (g)": "75.0"
         },
         "1150": {
-            "Weight (incl. Cable) (g)": "78",
-            "Internal Resistance (mΩ)": "57"
+            "Internal Resistance (mΩ)": "57",
+            "Weight (incl. Cable) (g)": "78"
         }
     }
 }
