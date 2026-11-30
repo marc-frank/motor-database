@@ -68,14 +68,14 @@
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "1.62",
             "Weight (incl. Cable) (g)": "430.0",
-            "Weight (excl. Cable) (g)": "430.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "163": {
             "Internal Resistance (mΩ)": "3250.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "0.86",
             "Weight (incl. Cable) (g)": "380.0",
-            "Weight (excl. Cable) (g)": "380.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
