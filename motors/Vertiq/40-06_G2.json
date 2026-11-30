@@ -16,12 +16,12 @@
         "770"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -53,10 +53,14 @@
     "Link": "https://www.vertiq.co/40-06-g2",
     "Per-KV Values": {
         "370": {
-            "Internal Resistance (mΩ)": "173.0"
+            "Internal Resistance (mΩ)": "173.0",
+            "Continuous Current (A)": "13.0",
+            "Peak Current (A)": "50.0"
         },
         "770": {
-            "Internal Resistance (mΩ)": "46.0"
+            "Internal Resistance (mΩ)": "46.0",
+            "Continuous Current (A)": "27.0",
+            "Peak Current (A)": "70.0"
         }
     }
 }

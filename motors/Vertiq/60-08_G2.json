@@ -17,12 +17,12 @@
         "660"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-12",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -54,13 +54,19 @@
     "Link": "https://www.vertiq.co/60-08-g2",
     "Per-KV Values": {
         "150": {
-            "Internal Resistance (mΩ)": "167.0"
+            "Internal Resistance (mΩ)": "167.0",
+            "Continuous Current (A)": "16.5",
+            "Peak Current (A)": "45.0"
         },
         "300": {
-            "Internal Resistance (mΩ)": "43.0"
+            "Internal Resistance (mΩ)": "43.0",
+            "Continuous Current (A)": "33.0",
+            "Peak Current (A)": "90.0"
         },
         "660": {
-            "Internal Resistance (mΩ)": "10.0"
+            "Internal Resistance (mΩ)": "10.0",
+            "Continuous Current (A)": "62.0",
+            "Peak Current (A)": "90.0"
         }
     }
 }

@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "150.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
     "Base Type": "Closed Bottom",
@@ -53,10 +53,16 @@
     "Link": "https://www.siemens.com/en-us/products/sinamics/drive-system-simotics-e/",
     "Per-KV Values": {
         "231": {
-            "Internal Resistance (mΩ)": "140.0"
+            "Internal Resistance (mΩ)": "140.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "8.5",
+            "Peak Current (A)": "55.0"
         },
         "130": {
-            "Internal Resistance (mΩ)": "420.0"
+            "Internal Resistance (mΩ)": "420.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "4.5",
+            "Peak Current (A)": "30.0"
         }
     }
 }

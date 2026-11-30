@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "20000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -53,10 +53,12 @@
     "Link": "https://plettenbergmotors.com/product/nova-15-lw/",
     "Per-KV Values": {
         "83": {
-            "Internal Resistance (mΩ)": "14.0"
+            "Internal Resistance (mΩ)": "14.0",
+            "Rated Voltage (V)": "30.0-100.0"
         },
         "48": {
-            "Internal Resistance (mΩ)": "33.0"
+            "Internal Resistance (mΩ)": "33.0",
+            "Rated Voltage (V)": "40.0-160.0"
         }
     }
 }
