@@ -46,6 +46,23 @@ APPLICATIONS = (
     "FPV Drone", "Multirotor", "RC Airplane", "RC Helicopter", "RC Car", "RC Boat", "Gimbal",
     "Robotics", "Industrial", "E-bike", "Personal EV", "Electric Vehicle", "Electric Aircraft", "Marine",
 )
+NOT_PUBLISHED = "not published"
+# Value formats (see .github/CONTRIBUTING.md, "Data rules").
+NUMBER = r"\d+\.\d+"  # a number with a unit: digits and ".", at least one decimal place
+COUNT = r"\d+"  # a whole number
+
+
+def one_of(values, several=False, detail=False):
+    """Regex for one of `values` (several=True: a comma-separated list of them), each optionally
+    followed by a detail in parentheses (detail=True), e.g. "Encoder (4096 cpr)"."""
+    item = "(?:" + "|".join(re.escape(v) for v in values) + ")" + (r"(?: \([^()]+\))?" if detail else "")
+    return item + (f"(?:, {item})*" if several else "")
+
+
+# Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
+# "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
+FORMATS = {
+}
 
 
 def load_schema():
@@ -79,7 +96,7 @@ def nonempty_errors(row, where):
 
 def application_errors(motor, where):
     value = motor.get(APPLICATION)
-    if not isinstance(value, str) or value in ("", "not published"):
+    if not isinstance(value, str) or value in ("", NOT_PUBLISHED):
         return []
     parts = [p.strip() for p in value.split(",")]
     bad = [p for p in parts if p not in APPLICATIONS]
@@ -88,6 +105,20 @@ def application_errors(motor, where):
     if len(set(parts)) != len(parts):
         return [f"{where}: {APPLICATION!r} lists the same value more than once"]
     return []
+
+
+def format_errors(motor, where):
+    errors = []
+    places = [(where, motor)]
+    per_kv = motor.get(PER_KV)
+    if isinstance(per_kv, dict):
+        places += [(f"{where}: {PER_KV}[{kv!r}]", v) for kv, v in per_kv.items() if isinstance(v, dict)]
+    for w, values in places:
+        for field, (pattern, hint) in FORMATS.items():
+            value = values.get(field)
+            if isinstance(value, str) and value not in ("", NOT_PUBLISHED) and not re.fullmatch(pattern, value):
+                errors.append(f"{w}: {field!r} must be {hint}, not {value!r}")
+    return errors
 
 
 def validate_motor(motor, schema, columns, where):
@@ -130,6 +161,7 @@ def validate_motor(motor, schema, columns, where):
             elif motor.get(field):
                 errors.append(f"{w}: {field!r} is also set for all KVs; leave the shared value empty (\"\")")
     errors += application_errors(motor, where)
+    errors += format_errors(motor, where)
     if not errors:
         for row in expand(motor, columns):
             errors += nonempty_errors(row, f"{where} (KV {row[KV]})" if row[KV] else where)
