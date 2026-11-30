@@ -1,0 +1,101 @@
+{
+    "Image": "https://cdn.shopify.com/s/files/1/0076/7098/8859/products/6362_1_84ace6aa-cfbd-4929-939c-97ea66e77dc4.jpg",
+    "Manufacturer": "Leopard Hobby",
+    "Name": "LC6362",
+    "Application": "RC Airplane",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "105",
+        "210",
+        "270",
+        "310",
+        "350",
+        "540"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "Air",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "62.6",
+    "Length (mm)": "62.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "563.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "bullet",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "30.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "https://www.leopardhobby.com/list_78/184.html",
+    "Per-KV Values": {
+        "540": {
+            "Peak Current (A)": "100.0",
+            "Internal Resistance (mΩ)": "6.5",
+            "Price ($)": "104.99"
+        },
+        "350": {
+            "Peak Current (A)": "90.0",
+            "Internal Resistance (mΩ)": "12.9",
+            "Price ($)": "104.99"
+        },
+        "310": {
+            "Peak Current (A)": "85.0",
+            "Internal Resistance (mΩ)": "17.9",
+            "Price ($)": "69.99"
+        },
+        "270": {
+            "Peak Current (A)": "80.0",
+            "Internal Resistance (mΩ)": "22.9",
+            "Price ($)": "104.99"
+        },
+        "210": {
+            "Peak Current (A)": "70.0",
+            "Internal Resistance (mΩ)": "32.8",
+            "Price ($)": "104.99"
+        },
+        "105": {
+            "Peak Current (A)": "40.0",
+            "Internal Resistance (mΩ)": "131.5",
+            "Price ($)": "69.99"
+        }
+    }
+}
