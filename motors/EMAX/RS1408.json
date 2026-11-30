@@ -30,6 +30,8 @@
     "Cable length (mm)": "90",
     "Cable Gauge (AWG)": "26",
     "Connector": "none",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

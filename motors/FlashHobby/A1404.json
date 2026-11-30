@@ -32,6 +32,8 @@
     "Cable length (mm)": "115.0",
     "Cable Gauge (AWG)": "26",
     "Connector": "none",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "2.0",
     "Shaft Type": "not published",

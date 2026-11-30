@@ -29,6 +29,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "Absolute Encoder (single-turn, 20-bit)",
+    "Integrated Controller": "Servo Drive (CAN)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "31.0",
     "Shaft Type": "Hollow",

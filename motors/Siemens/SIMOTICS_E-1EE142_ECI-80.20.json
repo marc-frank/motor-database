@@ -30,6 +30,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Intercontec 915 signal plug (12+3 pin) + Intercontec 723 power plug (3+PE)",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "14.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

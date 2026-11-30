@@ -32,6 +32,8 @@
     "Cable length (mm)": "35",
     "Cable Gauge (AWG)": "30",
     "Connector": "JST-1.25",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -51,26 +53,26 @@
         "23000": {
             "Price ($)": "11.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Bushing"
         },
         "25000": {
             "Price ($)": "5.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "1.35"
+            "Weight (excl. Cable) (g)": "1.35",
+            "Bearing Type": "Bushing"
         },
         "27000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "1.45"
+            "Weight (excl. Cable) (g)": "1.45",
+            "Bearing Type": "Ball Bearing"
         },
         "30000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Ball Bearing"
         }
     }
 }

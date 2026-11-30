@@ -29,6 +29,8 @@
     "Cable length (mm)": "60",
     "Cable Gauge (AWG)": "28",
     "Connector": "SH1.25",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "2.0",
     "Shaft Type": "not published",

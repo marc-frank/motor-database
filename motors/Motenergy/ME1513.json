@@ -29,6 +29,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "22.23",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

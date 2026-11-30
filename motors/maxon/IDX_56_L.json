@@ -30,6 +30,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M12 5-pin L-coded (power), M12 17-pin A-coded (sensor)",
+    "Sensors": "Hall, Encoder (ENX 22 EASY INT, 1024 CPT), Thermistor (NTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
