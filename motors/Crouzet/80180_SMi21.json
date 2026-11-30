@@ -1,7 +1,7 @@
 {
     "Image": "https://media.crouzet.com/catalog/_photos_low-resolution/png/packshot/MO_DC_BL_SQ57-SMi21-CAN-LQ.png",
     "Manufacturer": "Crouzet",
-    "Name": "DCmind Brushless 80180 SMi21",
+    "Name": "DCmind Brushless 80180 SMi21 (with brake)",
     "Application": "Industrial",
     "Price ($)": "1281.00",
     "Stator Diameter (mm)": "not published",
@@ -18,14 +18,14 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "not published",
     "Rated Torque (Nm)": "0.225",
-    "Peak Torque (Nm)": "0.75",
+    "Peak Torque (Nm)": "0.44",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "12.0-48.0",
     "Cell Count (S)": "not published",
     "Continuous Current (A)": "5.2",
-    "Peak Current (A)": "13.0",
+    "Peak Current (A)": "10.0",
     "Continuous Power (W)": "92.0",
-    "Peak Power (W)": "184.0",
+    "Peak Power (W)": "125.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "E",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "40.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M5",
-    "Link": "https://www.crouzet.com/products/dc-motors/"
+    "Link": "https://soda.crouzet.com/pn/?i=80180045"
 }

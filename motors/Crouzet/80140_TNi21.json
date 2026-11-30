@@ -25,7 +25,7 @@
     "Continuous Current (A)": "4.4",
     "Peak Current (A)": "10.0",
     "Continuous Power (W)": "77.0",
-    "Peak Power (W)": "150.0",
+    "Peak Power (W)": "114.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "E",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "40.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M5",
-    "Link": "https://www.crouzet.com/products/dc-motors/"
+    "Link": "https://soda.crouzet.com/pn/?i=80140051"
 }
