@@ -12,8 +12,8 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "0.948",
-        "3.03"
+        "0.95",
+        "3.0"
     ],
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
@@ -63,14 +63,14 @@
     "Mounting Screw Thread": "M5",
     "Link": "https://www.alxion.com/en/moteurs-kits-stk",
     "Per-KV Values": {
-        "0.948": {
+        "0.95": {
             "Back-EMF Constant (V/krpm)": "1054.5",
             "Internal Resistance (mΩ)": "1286.0",
             "Continuous Current (A)": "11.2",
             "Peak Current (A)": "66.5",
             "Continuous Power (W)": "3650.0"
         },
-        "3.03": {
+        "3.0": {
             "Back-EMF Constant (V/krpm)": "329.9",
             "Internal Resistance (mΩ)": "126.0",
             "Continuous Current (A)": "36.0",
