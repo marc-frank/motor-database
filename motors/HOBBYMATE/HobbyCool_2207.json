@@ -16,12 +16,12 @@
         "2350"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -50,5 +50,10 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://hobbymatehobby.com/en-de/collections/drone-motor/products/hobbycool-2207-fpv-drone-motor-by-brotherhobby-4-pcs"
+    "Link": "https://hobbymatehobby.com/en-de/collections/drone-motor/products/hobbycool-2207-fpv-drone-motor-by-brotherhobby-4-pcs",
+    "Per-KV Values": {
+        "1700": {
+            "Cell Count (S)": "4-6"
+        }
+    }
 }

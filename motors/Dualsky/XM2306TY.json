@@ -17,11 +17,11 @@
         "1640"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -54,13 +54,22 @@
     "Link": "https://www.dualsky.com/motor/2306TY_2308TY.shtml",
     "Per-KV Values": {
         "2800": {
-            "Internal Resistance (mΩ)": "28.3"
+            "Internal Resistance (mΩ)": "28.3",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "39.0",
+            "Peak Power (W)": "312.0"
         },
         "2320": {
-            "Internal Resistance (mΩ)": "38"
+            "Internal Resistance (mΩ)": "38",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "34.2",
+            "Peak Power (W)": "410.0"
         },
         "1640": {
-            "Internal Resistance (mΩ)": "75"
+            "Internal Resistance (mΩ)": "75",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "25.5",
+            "Peak Power (W)": "306.0"
         }
     }
 }
