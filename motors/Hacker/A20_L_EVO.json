@@ -29,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "27.8",
+    "Length (mm)": "32.6",
+    "Overall Length (mm)": "46.6",
     "Weight (incl. Cable) (g)": "55",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -58,7 +61,6 @@
         "1022": {
             "Price ($)": "77.00",
             "Internal Resistance (mΩ)": "89",
-            "Peak Power (W)": "200.0",
             "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektronmotor-a20-20l-evo-kv1022.htm?ProdNr=97800006&a=article&p=1157"
         },
         "2100": {

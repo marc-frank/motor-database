@@ -29,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "21.0",
+    "Length (mm)": "24.6",
+    "Overall Length (mm)": "36.1",
     "Weight (incl. Cable) (g)": "20",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -56,13 +59,11 @@
         },
         "1700": {
             "Price ($)": "51.40",
-            "Internal Resistance (mΩ)": "180",
-            "Peak Power (W)": "75.0"
+            "Internal Resistance (mΩ)": "180"
         },
         "2200": {
             "Price ($)": "55.00",
-            "Internal Resistance (mΩ)": "110",
-            "Peak Power (W)": "75.0"
+            "Internal Resistance (mΩ)": "110"
         }
     }
 }

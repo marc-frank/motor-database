@@ -16,18 +16,21 @@
         "1100"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "7.0-12.0",
+    "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "90.0",
-    "Peak Power (W)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "48.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -51,8 +54,7 @@
     "Per-KV Values": {
         "1380": {
             "Price ($)": "39.38",
-            "Cell Count (S)": "not published",
-            "Peak Current (A)": "11.0",
+            "Length (mm)": "26.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2824-27-p4775/"
         },
         "1100": {

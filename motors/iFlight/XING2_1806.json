@@ -28,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "20.2",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "160",
@@ -54,8 +57,9 @@
         },
         "2500": {
             "Internal Resistance (mΩ)": "124.5",
-            "Peak Current (A)": "25.06",
-            "Peak Power (W)": "601.0"
+            "Outer Diameter (mm)": "25.2",
+            "Length (mm)": "16.3",
+            "Overall Length (mm)": "20.3"
         }
     }
 }

@@ -16,18 +16,21 @@
         "1330"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "7.0-12.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "22.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "28.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -50,13 +53,11 @@
     "Link": "",
     "Per-KV Values": {
         "1780": {
-            "Peak Current (A)": "12.0",
-            "Continuous Power (W)": "70.0",
+            "Length (mm)": "19.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2220-16-p4789/"
         },
         "1330": {
-            "Peak Current (A)": "10.0",
-            "Continuous Power (W)": "60.0",
+            "Length (mm)": "19.5",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c22-20-20-1330kv-p4790/"
         }
     }

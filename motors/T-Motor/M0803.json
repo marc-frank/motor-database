@@ -28,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "10.6",
+    "Length (mm)": "9.8",
+    "Overall Length (mm)": "15.7",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "",
@@ -52,8 +55,6 @@
         "19000": {
             "Image": "https://www.tmotorhobby.com/images/202305/source_img/1262_P_1683798754882.jpg",
             "Internal Resistance (mΩ)": "not published",
-            "Peak Current (A)": "4.4",
-            "Peak Power (W)": "18.1",
             "Weight (incl. Cable) (g)": "1.91",
             "Weight (excl. Cable) (g)": "not published",
             "Cable length (mm)": "33.5",
@@ -62,9 +63,6 @@
         "22000": {
             "Image": "https://www.tmotorhobby.com/images/202305/source_img/1263_P_1683798825834.jpg",
             "Internal Resistance (mΩ)": "122.0",
-            "Cell Count (S)": "1",
-            "Peak Current (A)": "5.46",
-            "Peak Power (W)": "22.66",
             "Weight (incl. Cable) (g)": "2.47",
             "Weight (excl. Cable) (g)": "2.24",
             "Cable length (mm)": "33.5",

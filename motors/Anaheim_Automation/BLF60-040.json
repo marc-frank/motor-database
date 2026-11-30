@@ -19,17 +19,20 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
-    "Continuous Power (W)": "400.0",
-    "Peak Power (W)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminum",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "60.0",
+    "Length (mm)": "115.0",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "1397.1",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "350.0",
@@ -54,28 +57,27 @@
         "250": {
             "Price ($)": "239.00",
             "Internal Resistance (mΩ)": "100.0",
-            "Rated Voltage (V)": "24.0",
+            "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "14",
             "Link": "https://anaheimautomation.com/blf60s-040-24v-3000.html"
         },
         "123": {
             "Price ($)": "239.00",
             "Internal Resistance (mΩ)": "370.0",
-            "Rated Voltage (V)": "48.0",
+            "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60s-040-48v-3000.html"
         },
         "35": {
             "Price ($)": "254.00",
             "Internal Resistance (mΩ)": "4900.0",
-            "Rated Voltage (V)": "170.0",
+            "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60s-040-170v-3000.html"
         },
         "167": {
             "Price ($)": "239.00",
             "Internal Resistance (mΩ)": "230.0",
-            "Rated Voltage (V)": "36.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60d-040-36v-3000.html"
         }

@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "6-12",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -28,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "80.0",
+    "Length (mm)": "50.0",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "730.0",
     "Cable length (mm)": "1250.0",
@@ -52,15 +55,11 @@
         "90": {
             "Price ($)": "349.90",
             "Internal Resistance (mΩ)": "99.0",
-            "Continuous Current (A)": "36.3",
-            "Continuous Power (W)": "1740.0",
             "Weight (incl. Cable) (g)": "815.0"
         },
         "120": {
             "Price ($)": "349.99",
             "Internal Resistance (mΩ)": "57.0",
-            "Continuous Current (A)": "80.0",
-            "Continuous Power (W)": "4000.0",
             "Weight (incl. Cable) (g)": "792.0"
         }
     }

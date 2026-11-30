@@ -18,18 +18,21 @@
         "850"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "7.0-15.0",
+    "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -53,34 +56,27 @@
     "Per-KV Values": {
         "1120": {
             "Price ($)": "48.57",
-            "Cell Count (S)": "not published",
-            "Peak Current (A)": "26.0",
-            "Continuous Power (W)": "310.0",
+            "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2834-08-p4799/"
         },
         "880": {
             "Price ($)": "48.57",
-            "Cell Count (S)": "not published",
-            "Peak Current (A)": "22.0",
-            "Continuous Power (W)": "260.0",
+            "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2834-10-p4800/"
         },
         "750": {
             "Price ($)": "48.57",
-            "Cell Count (S)": "not published",
-            "Peak Current (A)": "19.0",
-            "Continuous Power (W)": "230.0",
+            "Length (mm)": "32.0",
             "Weight (incl. Cable) (g)": "67.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2834-12-p4801/"
         },
         "850": {
             "Price ($)": "49.23",
-            "Continuous Power (W)": "250.0",
             "Weight (incl. Cable) (g)": "not published",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-motor-easyglider-4-c28-34-850-p6901/"

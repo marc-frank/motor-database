@@ -29,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "43.9",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -57,6 +60,7 @@
             "Continuous Power (W)": "2300.0",
             "Peak Power (W)": "3500.0",
             "Winding Type": "Delta (12D), Multi Strand",
+            "Outer Diameter (mm)": "59.4",
             "Weight (incl. Cable) (g)": "362.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_250/"
         },
@@ -67,6 +71,7 @@
             "Continuous Power (W)": "2300.0",
             "Peak Power (W)": "3350.0",
             "Winding Type": "Delta (8D), Multi Strand",
+            "Outer Diameter (mm)": "59.4",
             "Weight (incl. Cable) (g)": "365.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_380/"
         },
@@ -77,6 +82,7 @@
             "Continuous Power (W)": "2250.0",
             "Peak Power (W)": "3150.0",
             "Winding Type": "Delta (6D), Multi Strand",
+            "Outer Diameter (mm)": "59.6",
             "Weight (incl. Cable) (g)": "366.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_505/"
         }

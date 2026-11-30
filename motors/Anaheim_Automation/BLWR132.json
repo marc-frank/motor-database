@@ -19,17 +19,20 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "33.0",
+    "Length (mm)": "37.45",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "113.4",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "200.0",
@@ -53,30 +56,21 @@
     "Per-KV Values": {
         "351": {
             "Internal Resistance (mΩ)": "4450.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "0.57",
-            "Continuous Power (W)": "4.0",
+            "Overall Length (mm)": "53.45",
             "Link": "https://anaheimautomation.com/blwr132s-12v-3000.html"
         },
         "400": {
             "Internal Resistance (mΩ)": "3640.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "2.17",
-            "Continuous Power (W)": "13.0",
+            "Overall Length (mm)": "53.45",
             "Link": "https://anaheimautomation.com/blwr132s-24v-4000.html"
         },
         "188": {
             "Internal Resistance (mΩ)": "12800.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "0.48",
-            "Continuous Power (W)": "7.0",
+            "Overall Length (mm)": "53.45",
             "Link": "https://anaheimautomation.com/blwr132s-24v-3000.html"
         },
         "758": {
             "Internal Resistance (mΩ)": "1780.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "0.5",
-            "Continuous Power (W)": "6.0",
             "Link": "https://anaheimautomation.com/blwr132d-12v-5000.html"
         }
     }

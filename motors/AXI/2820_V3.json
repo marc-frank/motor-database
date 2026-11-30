@@ -18,11 +18,11 @@
         "860"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "not published",
+    "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "not published",
+    "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -30,6 +30,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "35.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "148.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -53,30 +56,22 @@
     "Per-KV Values": {
         "860": {
             "Internal Resistance (mΩ)": "33.0",
-            "Cell Count (S)": "3-4",
-            "Peak Current (A)": "37.0",
-            "Peak Power (W)": "520.0",
+            "Length (mm)": "44.0",
             "Link": "https://www.modelmotors.cz/product/detail/388/"
         },
         "990": {
             "Internal Resistance (mΩ)": "24.0",
-            "Cell Count (S)": "3-5",
-            "Peak Current (A)": "38.0",
-            "Peak Power (W)": "650.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/386/"
         },
         "1200": {
             "Internal Resistance (mΩ)": "16.0",
-            "Cell Count (S)": "3-4",
-            "Peak Current (A)": "43.0",
-            "Peak Power (W)": "585.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/384/"
         },
         "1500": {
             "Internal Resistance (mΩ)": "10.0",
-            "Cell Count (S)": "2-3",
-            "Peak Current (A)": "56.0",
-            "Peak Power (W)": "565.0",
+            "Length (mm)": "46.0",
             "Link": "https://www.modelmotors.cz/product/detail/380/"
         }
     }

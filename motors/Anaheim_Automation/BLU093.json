@@ -18,17 +18,20 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "22.0",
+    "Length (mm)": "50.0",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "90.7",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "300.0",
@@ -52,23 +55,17 @@
     "Per-KV Values": {
         "2273": {
             "Internal Resistance (mΩ)": "900.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "4.75",
-            "Continuous Power (W)": "84.0",
+            "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-24v-34400.html"
         },
         "1695": {
             "Internal Resistance (mΩ)": "1100.0",
-            "Rated Voltage (V)": "32.0",
-            "Continuous Current (A)": "5.0",
-            "Continuous Power (W)": "102.0",
+            "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-32v-34400.html"
         },
         "625": {
             "Internal Resistance (mΩ)": "4800.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "1.8",
-            "Continuous Power (W)": "12.0",
+            "Overall Length (mm)": "69.3",
             "Link": "https://anaheimautomation.com/blu093d-24v-8000.html"
         }
     }

@@ -29,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.7",
+    "Length (mm)": "18.4",
+    "Overall Length (mm)": "31.4",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "150",
@@ -52,26 +55,14 @@
     "Per-KV Values": {
         "1850": {
             "Internal Resistance (mΩ)": "95.0",
-            "Rated Voltage (V)": "24.0",
-            "Cell Count (S)": "6",
-            "Peak Current (A)": "30.18",
-            "Peak Power (W)": "724.32",
             "Weight (incl. Cable) (g)": "32.35"
         },
         "1950": {
             "Internal Resistance (mΩ)": "65.0",
-            "Rated Voltage (V)": "24.0",
-            "Cell Count (S)": "6",
-            "Peak Current (A)": "39.77",
-            "Peak Power (W)": "954.48",
             "Weight (incl. Cable) (g)": "33.11"
         },
         "2600": {
             "Internal Resistance (mΩ)": "45.0",
-            "Rated Voltage (V)": "16.0",
-            "Cell Count (S)": "4",
-            "Peak Current (A)": "44.09",
-            "Peak Power (W)": "705.44",
             "Weight (incl. Cable) (g)": "32.1"
         }
     }

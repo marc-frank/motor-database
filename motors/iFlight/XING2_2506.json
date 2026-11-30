@@ -28,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "Al 7075",
+    "Outer Diameter (mm)": "31.7",
+    "Length (mm)": "19.6",
+    "Overall Length (mm)": "34.6",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "160",
@@ -51,15 +54,11 @@
     "Per-KV Values": {
         "1500": {
             "Internal Resistance (mΩ)": "74.88",
-            "Peak Current (A)": "33.26",
-            "Peak Power (W)": "817.5",
             "Winding Type": "Single Strand",
             "Weight (incl. Cable) (g)": "38.2"
         },
         "1850": {
             "Internal Resistance (mΩ)": "47.6",
-            "Peak Current (A)": "50.33",
-            "Peak Power (W)": "1258.8",
             "Winding Type": "Single Strand",
             "Weight (incl. Cable) (g)": "43.6"
         }

@@ -18,17 +18,20 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "192.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "16800.0",
     "Weight (excl. Cable) (g)": "16800.0",
     "Cable length (mm)": "not published",
@@ -52,24 +55,15 @@
     "Per-KV Values": {
         "7.9": {
             "Internal Resistance (mΩ)": "845.0",
-            "Rated Voltage (V)": "480.0",
-            "Continuous Current (A)": "12.1",
-            "Peak Current (A)": "30.2",
-            "Continuous Power (W)": "5870.0"
+            "Length (mm)": "169.10"
         },
         "11.3": {
             "Internal Resistance (mΩ)": "407.0",
-            "Rated Voltage (V)": "480.0",
-            "Continuous Current (A)": "17.3",
-            "Peak Current (A)": "43.3",
-            "Continuous Power (W)": "6140.0"
+            "Length (mm)": "169.10"
         },
         "13.6": {
             "Internal Resistance (mΩ)": "274.0",
-            "Rated Voltage (V)": "400.0",
-            "Continuous Current (A)": "21.1",
-            "Peak Current (A)": "52.8",
-            "Continuous Power (W)": "6180.0"
+            "Length (mm)": "168.10"
         }
     }
 }
