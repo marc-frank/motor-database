@@ -10,7 +10,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "234",
+        "238",
         "152"
     ],
     "Internal Resistance (mΩ)": "",
@@ -24,7 +24,7 @@
     "Weight (excl. Cable) (g)": "1270.1",
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
+    "Connector": "none",
     "Shaft Diameter (external) (mm)": "6.35",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -40,7 +40,7 @@
     "Mounting Screw Thread": "Unthreaded",
     "Link": "",
     "Per-KV Values": {
-        "234": {
+        "238": {
             "Internal Resistance (mΩ)": "200.0",
             "Link": "https://anaheimautomation.com/blws65235s-24v-4000.html"
         },
