@@ -45,7 +45,7 @@
     "Weight (excl. Cable) (g)": "339.0",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "solder tabs",
+    "Connector": "none",
     "Sensors": "Hall",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
@@ -65,13 +65,13 @@
     "Link": "https://fantomracing.com/products/icon-v2-pro-1-8-racing-motor",
     "Per-KV Values": {
         "1900": {
-            "Price ($)": "163.36"
+            "Price ($)": "159.99"
         },
         "2100": {
-            "Price ($)": "163.36"
+            "Price ($)": "159.99"
         },
         "2200": {
-            "Price ($)": "173.16"
+            "Price ($)": "169.99"
         }
     }
 }
