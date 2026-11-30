@@ -52,6 +52,7 @@
     "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A60/A60-Glider-FES/A60-16-L-Glider-kv168.htm?a=article&ProdNr=15729607&p=7012",
     "Per-KV Values": {
         "149": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "20"
         },
         "168": {

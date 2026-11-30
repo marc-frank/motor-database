@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "4",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -27,9 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "50.3",
+    "Overall Length (mm)": "65.3",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -54,14 +54,14 @@
         "6350": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0104-00_947e0f07-6b97-49da-8664-89a2931626bb.jpg",
             "Price ($)": "109.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-6350kv-motor-060-0104-00",
-            "Weight (incl. Cable) (g)": "118.8"
+            "Weight (incl. Cable) (g)": "118.8",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-6350kv-motor-060-0104-00"
         },
         "8450": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0105-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-8450kv-motor-060-0105-00",
-            "Weight (incl. Cable) (g)": "114.8"
+            "Weight (incl. Cable) (g)": "114.8",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-8450kv-motor-060-0105-00"
         }
     }
 }

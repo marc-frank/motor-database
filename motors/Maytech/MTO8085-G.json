@@ -28,9 +28,9 @@
     "Base Material": "Al 6063",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Steel",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "80.4",
+    "Length (mm)": "74.0",
+    "Overall Length (mm)": "120.0",
     "Weight (incl. Cable) (g)": "1800.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -41,7 +41,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Stainless Steel",
     "Shaft Retention": "Clip",
-    "Gear Ratio": "",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -53,16 +53,16 @@
     "Link": "https://maytech.cn/products/brushless-sensorless-motor-mto8085-160-g",
     "Per-KV Values": {
         "90": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "152.70"
+            "Price ($)": "152.70",
+            "Internal Resistance (mΩ)": "not published"
         },
         "160": {
-            "Internal Resistance (mΩ)": "28.0",
-            "Price ($)": "139.60"
+            "Price ($)": "139.60",
+            "Internal Resistance (mΩ)": "28.0"
         },
         "250": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "139.60"
+            "Price ($)": "139.60",
+            "Internal Resistance (mΩ)": "not published"
         }
     }
 }
