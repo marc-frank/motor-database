@@ -3,7 +3,7 @@
     "Manufacturer": "Karearea",
     "Name": "New TOA Lite 2306",
     "Application": "FPV Drone",
-    "Price ($)": "",
+    "Price ($)": "not published",
     "Stator Diameter (mm)": "23.0",
     "Stator Height (mm)": "6.0",
     "Stator Configuration": "12N14P",
@@ -71,8 +71,7 @@
             "Peak Current (A)": "64.0",
             "Peak Power (W)": "1894.4",
             "Weight (incl. Cable) (g)": "37.68",
-            "Weight (excl. Cable) (g)": "31.48",
-            "Price ($)": "12.80"
+            "Weight (excl. Cable) (g)": "31.48"
         },
         "2250": {
             "Internal Resistance (mΩ)": "50.5",
@@ -80,8 +79,7 @@
             "Peak Current (A)": "53.2",
             "Peak Power (W)": "1181.04",
             "Weight (incl. Cable) (g)": "37.32",
-            "Weight (excl. Cable) (g)": "31.12",
-            "Price ($)": "not published"
+            "Weight (excl. Cable) (g)": "31.12"
         },
         "2450": {
             "Internal Resistance (mΩ)": "38.0",
@@ -89,8 +87,7 @@
             "Peak Current (A)": "63.4",
             "Peak Power (W)": "1407.48",
             "Weight (incl. Cable) (g)": "37.6",
-            "Weight (excl. Cable) (g)": "31.4",
-            "Price ($)": "not published"
+            "Weight (excl. Cable) (g)": "31.4"
         },
         "2650": {
             "Internal Resistance (mΩ)": "36.0",
@@ -98,8 +95,7 @@
             "Peak Current (A)": "59.0",
             "Peak Power (W)": "1091.5",
             "Weight (incl. Cable) (g)": "37.4",
-            "Weight (excl. Cable) (g)": "31.2",
-            "Price ($)": "not published"
+            "Weight (excl. Cable) (g)": "31.2"
         }
     }
 }
