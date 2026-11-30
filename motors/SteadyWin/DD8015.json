@@ -35,8 +35,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "70.0",
-    "Number of Mounting Screws": "4",
-    "Mounting Screw Thread": "M4",
+    "Mounting Pattern Diameter (mm)": "70.0, 48.0",
+    "Number of Mounting Screws": "4, 4",
+    "Mounting Screw Thread": "M4, M4",
     "Link": "https://www.steadywin.cn/en/h-pd-150.html"
 }
