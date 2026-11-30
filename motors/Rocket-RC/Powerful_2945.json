@@ -1,0 +1,90 @@
+{
+    "Image": "not published",
+    "Manufacturer": "Rocket-RC",
+    "Name": "Powerful 2945 / F2945",
+    "Application": "RC Boat, RC Car",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "2",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "2700",
+        "3000",
+        "3200",
+        "3730",
+        "4500"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "420.0",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "29.3",
+    "Length (mm)": "45.0",
+    "Overall Length (mm)": "",
+    "Weight (incl. Cable) (g)": "125.0",
+    "Weight (excl. Cable) (g)": "125.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "solder posts",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "4.0, 3.175",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "19.0, 16.0",
+    "Number of Mounting Screws": "6, 6",
+    "Mounting Screw Thread": "M3, M3",
+    "Link": "https://www.surpass-hobby.com/powerful-f29-vs-29/",
+    "Per-KV Values": {
+        "4500": {
+            "Internal Resistance (mΩ)": "0.0136",
+            "Peak Current (A)": "32.0"
+        },
+        "3730": {
+            "Internal Resistance (mΩ)": "0.0189",
+            "Peak Current (A)": "27.0"
+        },
+        "3200": {
+            "Internal Resistance (mΩ)": "0.0265",
+            "Peak Current (A)": "23.0"
+        },
+        "3000": {
+            "Internal Resistance (mΩ)": "0.0302",
+            "Peak Current (A)": "21.0"
+        },
+        "2700": {
+            "Internal Resistance (mΩ)": "0.0386",
+            "Peak Current (A)": "19.0"
+        }
+    }
+}
