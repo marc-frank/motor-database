@@ -15,11 +15,11 @@
         "110",
         "135"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 240 °C",
@@ -53,11 +53,13 @@
     "Per-KV Values": {
         "110": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE7208XF-110_Rendering_b35f37e5-2fec-4593-8e8b-d8cc3f369d49.JPG",
+            "Torque Constant (Nm/A)": "0.0868",
             "Internal Resistance (mΩ)": "171.0",
             "Link": "https://www.kdedirect.com/products/kde7208xf-110"
         },
         "135": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE7208XF-135_Rendering_ff0e80a5-329f-4d21-971d-072c0ce116bd.JPG",
+            "Torque Constant (Nm/A)": "0.0707",
             "Internal Resistance (mΩ)": "113.0",
             "Link": "https://www.kdedirect.com/products/kde7208xf-135"
         }

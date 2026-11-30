@@ -14,11 +14,11 @@
     "KV (RPM/V)": [
         "not published"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.438",
+    "Peak Torque (Nm)": "2.19",
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "Wye or Delta (by part number: H = series-wye, F = parallel-wye, J = parallel-delta)",
     "Enamel Type": "not published",

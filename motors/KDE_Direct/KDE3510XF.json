@@ -15,11 +15,11 @@
         "475",
         "715"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 200 °C",
@@ -53,11 +53,13 @@
     "Per-KV Values": {
         "475": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE3510XF-475_Rendering_8e0ea157-5dc2-40b4-8bc8-99298f9b1e39.JPG",
+            "Torque Constant (Nm/A)": "0.0201",
             "Internal Resistance (mΩ)": "105.0",
             "Link": "https://www.kdedirect.com/products/kde3510xf-475"
         },
         "715": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE3510XF-715_Rendering_15ca5c32-f0d8-40c7-8b94-1c292375eee9.JPG",
+            "Torque Constant (Nm/A)": "0.0134",
             "Internal Resistance (mΩ)": "54.0",
             "Link": "https://www.kdedirect.com/products/kde3510xf-715"
         }
