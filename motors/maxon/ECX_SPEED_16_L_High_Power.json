@@ -1,0 +1,63 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845826424862/ECX-16-L-Mit-Hallsensor-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "ECX SPEED 16 L High Power",
+    "Application": "Industrial",
+    "Price ($)": "358.89",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "3410",
+        "2550",
+        "1700",
+        "1280"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "72.0",
+    "Weight (excl. Cable) (g)": "72.0",
+    "Cable length (mm)": "200.0",
+    "Cable Gauge (AWG)": "22",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "13.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "3410": {
+            "Internal Resistance (mΩ)": "138.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D399A"
+        },
+        "2550": {
+            "Internal Resistance (mΩ)": "208.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D428A"
+        },
+        "1700": {
+            "Internal Resistance (mΩ)": "461.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D468A"
+        },
+        "1280": {
+            "Internal Resistance (mΩ)": "858.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D497A"
+        }
+    }
+}
