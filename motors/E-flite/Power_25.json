@@ -29,8 +29,8 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Outer Diameter (mm)": "35.0",
+    "Length (mm)": "54.0",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -56,6 +56,7 @@
         "870": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5a3809e9/Images/EFL/EFLM4025A_A0_SNW7AIHF.jpg",
             "Price ($)": "86.41",
+            "Pole Count": "12",
             "Internal Resistance (mΩ)": "30.0",
             "Continuous Current (A)": "32.0",
             "Peak Current (A)": "44.0",
@@ -72,6 +73,7 @@
         "1000": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwec22415f/Images/EFL/EFLM4025C_A0_X5EH2HYV.jpg",
             "Price ($)": "94.17",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "25.0",
             "Continuous Current (A)": "43.0",
             "Peak Current (A)": "54.0",
@@ -88,6 +90,7 @@
         "1250": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw24a41520/Images/EFL/EFLM4025B_A0_D6LT47F7.jpg",
             "Price ($)": "86.41",
+            "Pole Count": "12",
             "Internal Resistance (mΩ)": "20.0",
             "Continuous Current (A)": "50.0",
             "Peak Current (A)": "58.0",

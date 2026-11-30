@@ -30,9 +30,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "42.5",
+    "Length (mm)": "40.0",
+    "Overall Length (mm)": "60.0",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -60,15 +60,10 @@
         },
         "500": {
             "Internal Resistance (mΩ)": "42.3",
-            "Cell Count (S)": "3-6",
-            "Continuous Current (A)": "36.0",
-            "Peak Current (A)": "42.0",
             "Weight (incl. Cable) (g)": "195.0"
         },
         "650": {
             "Internal Resistance (mΩ)": "not published",
-            "Cell Count (S)": "3-6",
-            "Peak Current (A)": "48.0",
             "Weight (incl. Cable) (g)": "265.0"
         },
         "800": {

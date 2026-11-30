@@ -54,14 +54,17 @@
     "Link": "",
     "Per-KV Values": {
         "930": {
+            "Pole Count": "14",
             "Weight (incl. Cable) (g)": "235.0",
             "Link": "https://kontronik.com/en/produkt/pyro-600-09"
         },
         "1100": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "230.0",
             "Link": "https://kontronik.com/en/produkt/pyro-600-11"
         },
         "1200": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "230.0",
             "Link": "https://kontronik.com/en/produkt/pyro-600-12"
         }

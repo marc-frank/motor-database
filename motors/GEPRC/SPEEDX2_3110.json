@@ -28,9 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "Al 7075",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "37.8",
+    "Length (mm)": "24.6",
+    "Overall Length (mm)": "39.5",
     "Weight (incl. Cable) (g)": "79.3",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -54,16 +54,10 @@
     "Per-KV Values": {
         "900": {
             "Internal Resistance (mΩ)": "80.0",
-            "Cell Count (S)": "6-8",
-            "Peak Current (A)": "58.52",
-            "Peak Power (W)": "1863.68",
             "Cable length (mm)": "265.0"
         },
         "1250": {
             "Internal Resistance (mΩ)": "44.0",
-            "Cell Count (S)": "6",
-            "Peak Current (A)": "75.26",
-            "Peak Power (W)": "1697.87",
             "Cable length (mm)": "270.0"
         }
     }

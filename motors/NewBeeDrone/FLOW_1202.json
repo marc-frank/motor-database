@@ -18,9 +18,9 @@
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "not published",
+    "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -54,14 +54,11 @@
     "Per-KV Values": {
         "8420": {
             "Internal Resistance (mΩ)": "220",
-            "Rated Voltage (V)": "8.0",
-            "Cell Count (S)": "2",
-            "Peak Current (A)": "10.2",
-            "Peak Power (W)": "82.3"
+            "Outer Diameter (mm)": "15.7",
+            "Overall Length (mm)": "14.3"
         },
         "11420": {
-            "Internal Resistance (mΩ)": "not published",
-            "Cell Count (S)": "1"
+            "Internal Resistance (mΩ)": "not published"
         }
     }
 }

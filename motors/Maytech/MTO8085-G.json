@@ -29,9 +29,9 @@
     "Base Material": "Al 6063",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Steel",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "80.4",
+    "Length (mm)": "74.0",
+    "Overall Length (mm)": "120.0",
     "Weight (incl. Cable) (g)": "1800.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -42,7 +42,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Stainless Steel",
     "Shaft Retention": "Clip",
-    "Gear Ratio": "",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -59,11 +59,7 @@
         },
         "160": {
             "Price ($)": "139.60",
-            "Internal Resistance (mΩ)": "28.0",
-            "Cell Count (S)": "6-14",
-            "Continuous Current (A)": "64.0",
-            "Peak Current (A)": "90.0",
-            "Peak Power (W)": "5330.0"
+            "Internal Resistance (mΩ)": "28.0"
         },
         "250": {
             "Price ($)": "139.60",

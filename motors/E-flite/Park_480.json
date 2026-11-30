@@ -28,8 +28,8 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Outer Diameter (mm)": "35.0",
+    "Length (mm)": "33.0",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "87.0",
     "Weight (excl. Cable) (g)": "not published",
@@ -54,6 +54,7 @@
     "Per-KV Values": {
         "910": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwf890e145/Images/EFL/EFLM1500_A0_JJ134EGD.jpg",
+            "Pole Count": "12",
             "Internal Resistance (mΩ)": "80.0",
             "Continuous Current (A)": "20.0",
             "Peak Current (A)": "25.0",
@@ -61,6 +62,7 @@
         },
         "1020": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw17d0c596/Images/EFL/EFLM1505_A0_MWM8F7MA.jpg",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "60.0",
             "Continuous Current (A)": "22.0",
             "Peak Current (A)": "28.0",

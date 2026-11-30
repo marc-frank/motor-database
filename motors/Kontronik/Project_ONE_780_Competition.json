@@ -54,6 +54,7 @@
     "Link": "",
     "Per-KV Values": {
         "535": {
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "14.1",
             "Continuous Power (W)": "2800.0",
             "Peak Power (W)": "8100.0",

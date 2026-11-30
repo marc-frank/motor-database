@@ -58,11 +58,13 @@
             "Weight (incl. Cable) (g)": "2300"
         },
         "114": {
+            "Pole Count": "28",
             "Internal Resistance (mΩ)": "7.2",
             "Peak Power (W)": "10000.0",
             "Weight (incl. Cable) (g)": "2330"
         },
         "137": {
+            "Pole Count": "28",
             "Internal Resistance (mΩ)": "5.3",
             "Peak Power (W)": "10200.0",
             "Weight (incl. Cable) (g)": "2300"

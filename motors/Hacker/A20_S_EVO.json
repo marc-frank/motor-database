@@ -56,6 +56,7 @@
             "Internal Resistance (mΩ)": "232"
         },
         "1500": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "147"
         }
     }
