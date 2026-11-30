@@ -1,0 +1,51 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/KBM_Series_Frameless_LARGE.jpg",
+    "Manufacturer": "Kollmorgen",
+    "Name": "KBM-45X03",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "189.96",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "4.0",
+        "5.8"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Encapsulated stator windings",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "22100.0",
+    "Weight (excl. Cable) (g)": "22100.0",
+    "Cable length (mm)": "400.0",
+    "Cable Gauge (AWG)": "14",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "85.02",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "Cold-rolled Steel (rotor hub)",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium (NdFeB)",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
+    "Per-KV Values": {
+        "4.0": {
+            "Internal Resistance (mΩ)": "956.0"
+        },
+        "5.8": {
+            "Internal Resistance (mΩ)": "472.0"
+        }
+    }
+}

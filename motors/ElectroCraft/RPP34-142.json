@@ -1,0 +1,51 @@
+{
+    "Image": "https://cdn.shopify.com/s/files/1/0278/7311/6231/products/pic_rpp34.jpg",
+    "Manufacturer": "ElectroCraft",
+    "Name": "RPP34-142",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "31",
+        "16"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "2350.2",
+    "Weight (excl. Cable) (g)": "2350.2",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "M23 straight or right-angle connectors (on body), or flying cable",
+    "Shaft Diameter (external) (mm)": "12.7",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "98.425",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://electrocraft.com/products/bldc/rpp34/",
+    "Per-KV Values": {
+        "31": {
+            "Internal Resistance (mΩ)": "3300.0"
+        },
+        "16": {
+            "Internal Resistance (mΩ)": "11100.0"
+        }
+    }
+}

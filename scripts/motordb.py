@@ -37,9 +37,15 @@ SCHEMA = ROOT / "motor.schema.json"
 KV = "KV (RPM/V)"
 PER_KV = "Per-KV Values"
 # Fields that identify the motor model and therefore can't vary per KV.
-FIXED = {"Manufacturer", "Name", KV}
+FIXED = {"Manufacturer", "Name", "Application", KV}
 # Fields every database.json row needs (Link may come from "Per-KV Values").
 NONEMPTY = ("Manufacturer", "Link")
+APPLICATION = "Application"
+# Allowed "Application" values (comma-separated, primary first). Keep in sync with .github/CONTRIBUTING.md.
+APPLICATIONS = (
+    "FPV Drone", "Multirotor", "RC Airplane", "RC Helicopter", "RC Car", "RC Boat", "Gimbal",
+    "Robotics", "Industrial", "E-bike", "Personal EV", "Electric Vehicle", "Electric Aircraft", "Marine",
+)
 
 
 def load_schema():
@@ -69,6 +75,19 @@ def manufacturer_dir(motor):
 
 def nonempty_errors(row, where):
     return [f"{where}: field {k!r} must not be empty" for k in NONEMPTY if isinstance(row.get(k), str) and not row[k]]
+
+
+def application_errors(motor, where):
+    value = motor.get(APPLICATION)
+    if not isinstance(value, str) or value in ("", "not published"):
+        return []
+    parts = [p.strip() for p in value.split(",")]
+    bad = [p for p in parts if p not in APPLICATIONS]
+    if bad:
+        return [f"{where}: {APPLICATION!r} has unknown value(s) {bad}; use one or more of {list(APPLICATIONS)}"]
+    if len(set(parts)) != len(parts):
+        return [f"{where}: {APPLICATION!r} lists the same value more than once"]
+    return []
 
 
 def validate_motor(motor, schema, columns, where):
@@ -110,6 +129,7 @@ def validate_motor(motor, schema, columns, where):
                 errors.append(f"{w}: {field!r} must be a string")
             elif motor.get(field):
                 errors.append(f"{w}: {field!r} is also set for all KVs; leave the shared value empty (\"\")")
+    errors += application_errors(motor, where)
     if not errors:
         for row in expand(motor, columns):
             errors += nonempty_errors(row, f"{where} (KV {row[KV]})" if row[KV] else where)

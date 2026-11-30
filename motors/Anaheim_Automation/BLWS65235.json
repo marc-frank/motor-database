@@ -1,0 +1,53 @@
+{
+    "Image": "https://anaheimautomation.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/B/L/BLWS65235S-36V-4000__300x200__1.png",
+    "Manufacturer": "Anaheim Automation",
+    "Name": "BLWS65235",
+    "Application": "Industrial",
+    "Price ($)": "156.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "238",
+        "152"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class B",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1270.1",
+    "Weight (excl. Cable) (g)": "1270.1",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "6.35",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "47.2",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "238": {
+            "Internal Resistance (mΩ)": "200.0",
+            "Link": "https://anaheimautomation.com/blws65235s-24v-4000.html"
+        },
+        "152": {
+            "Internal Resistance (mΩ)": "350.0",
+            "Link": "https://anaheimautomation.com/blws65235s-36v-4000.html"
+        }
+    }
+}
