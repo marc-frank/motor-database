@@ -6,8 +6,8 @@
     "Price ($)": "",
     "Stator Diameter (mm)": "23.0",
     "Stator Height (mm)": "6.0",
-    "Stator Configuration": "",
-    "Pole Count": "",
+    "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -65,8 +65,6 @@
     "Per-KV Values": {
         "2400": {
             "Price ($)": "20.86",
-            "Stator Configuration": "not published",
-            "Pole Count": "not published",
             "Internal Resistance (mΩ)": "not published",
             "Cell Count (S)": "not published",
             "Peak Current (A)": "not published",
@@ -75,8 +73,6 @@
         },
         "2700": {
             "Price ($)": "11.73",
-            "Stator Configuration": "12N14P",
-            "Pole Count": "14",
             "Internal Resistance (mΩ)": "26.0",
             "Cell Count (S)": "3-5",
             "Peak Current (A)": "45.0",
