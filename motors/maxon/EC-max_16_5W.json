@@ -36,6 +36,8 @@
     "Cable length (mm)": "150.0",
     "Cable Gauge (AWG)": "24",
     "Connector": "8-pin 2.5 mm (e.g. WCON WF2512-HXX)",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "2.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

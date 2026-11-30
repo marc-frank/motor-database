@@ -33,6 +33,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST WPJ",
+    "Sensors": "Hall, Encoder (incremental, 3200 cpr), Thermistor (NTC 20k 3950)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Hollow",

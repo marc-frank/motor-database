@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "MIL-C-38999 (nickel-plated, sealed)",
+    "Sensors": "Resolver, Thermistor (PTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "24.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

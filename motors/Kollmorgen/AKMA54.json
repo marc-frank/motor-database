@@ -37,6 +37,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 hybrid stainless steel connector",
+    "Sensors": "Resolver (SFD3), Absolute Encoder (SFD-M, HIPERFACE DSL, EnDat 2.2), Thermistor (PT1000)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "24.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

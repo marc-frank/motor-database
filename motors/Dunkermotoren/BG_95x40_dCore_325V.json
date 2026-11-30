@@ -33,6 +33,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Rotatable plug (on body, high-voltage version)",
+    "Sensors": "Hall, Encoder (MR 1, 4096 cpr)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

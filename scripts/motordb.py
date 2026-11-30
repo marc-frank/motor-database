@@ -62,6 +62,8 @@ def one_of(values, several=False, detail=False):
 # Allowed values. Keep in sync with .github/CONTRIBUTING.md.
 INSULATION_CLASSES = ("A", "E", "B", "F", "H", "N", "R", "200", "220", "250")
 COOLING = ("Air", "Liquid", "Oil", "Conduction")
+SENSORS = ("Hall", "Encoder", "Absolute Encoder", "Resolver", "Thermistor")
+CONTROLLERS = ("none", "ESC", "Servo Drive", "Inverter", "Motor Controller")
 
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
@@ -70,6 +72,14 @@ FORMATS = {
     "Max Winding Temperature (°C)": (NUMBER, 'a number in °C with a decimal place, e.g. "155.0"'),
     "IP Rating": (r"IP[0-9X]K?[0-9X]K?(?:, IP[0-9X]K?[0-9X]K?)*", 'an IP code such as "IP65", "IPX7", "IP69K" or "IP6K9K" (several comma-separated)'),
     "Cooling": (one_of(COOLING, several=True), f"one or more of {list(COOLING)}, comma-separated"),
+    "Sensors": (
+        "none|" + one_of(SENSORS, several=True, detail=True),
+        f'"none" or one or more of {list(SENSORS)}, comma-separated, each optionally with a detail in parentheses',
+    ),
+    "Integrated Controller": (
+        one_of(CONTROLLERS, detail=True),
+        f"one of {list(CONTROLLERS)}, optionally with a detail in parentheses",
+    ),
     "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
     "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
     "Overall Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "52.0"'),

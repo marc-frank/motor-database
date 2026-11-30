@@ -34,6 +34,8 @@
     "Cable length (mm)": "100.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
+    "Sensors": "Hall, Thermistor (NTC 47 kΩ)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "12.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

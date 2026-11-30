@@ -33,6 +33,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT30(2+2) + GH1.25",
+    "Sensors": "Absolute Encoder (dual: ABS-17-bit input / ABS-17-bit output)",
+    "Integrated Controller": "Servo Drive (CAN BUS & EtherCAT)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "10.0",
     "Shaft Type": "Hollow",

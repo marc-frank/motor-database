@@ -35,6 +35,8 @@
     "Cable length (mm)": "500.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "IP65 connector on 0.5 m cable (option C, standard) or M23 Intercontec motor-mounted (option G)",
+    "Sensors": "Resolver, Encoder, Absolute Encoder, Thermistor (PTC or PT1000)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "9.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

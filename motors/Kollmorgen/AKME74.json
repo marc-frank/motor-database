@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 IP67 (single hybrid or dual, 90°, motor-mounted; or M40 power + M23 feedback)",
+    "Sensors": "Resolver, Encoder (Comcoder), Absolute Encoder (SFD-M, HIPERFACE DSL, BiSS B, EnDat 2.2, HIPERFACE), Thermistor (PT1000)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "38.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

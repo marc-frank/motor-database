@@ -33,6 +33,8 @@
     "Cable length (mm)": "1300.0",
     "Cable Gauge (AWG)": "8",
     "Connector": "8mm bullet",
+    "Sensors": "Thermistor",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "11.8",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
