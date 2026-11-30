@@ -17,6 +17,11 @@
         "554",
         "369"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -51,18 +56,26 @@
     "Link": "",
     "Per-KV Values": {
         "1110": {
+            "Torque Constant (Nm/A)": "0.00862",
+            "Rated Torque (Nm)": "0.0652",
             "Internal Resistance (mΩ)": "103.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y340A"
         },
         "791": {
+            "Torque Constant (Nm/A)": "0.0121",
+            "Rated Torque (Nm)": "0.0648",
             "Internal Resistance (mΩ)": "183.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y374A"
         },
         "554": {
+            "Torque Constant (Nm/A)": "0.0172",
+            "Rated Torque (Nm)": "0.065",
             "Internal Resistance (mΩ)": "374.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y409A"
         },
         "369": {
+            "Torque Constant (Nm/A)": "0.0259",
+            "Rated Torque (Nm)": "0.065",
             "Internal Resistance (mΩ)": "824.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y450A"
         }

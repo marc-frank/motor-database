@@ -16,6 +16,11 @@
         "0.16",
         "0.24"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "3445.0",
+    "Peak Torque (Nm)": "12812.0",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
@@ -50,12 +55,18 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "0.14": {
+            "Back-EMF Constant (V/krpm)": "7179.0",
+            "Torque Constant (Nm/A)": "119.0",
             "Internal Resistance (mΩ)": "1900.0"
         },
         "0.16": {
+            "Back-EMF Constant (V/krpm)": "6148.0",
+            "Torque Constant (Nm/A)": "102.0",
             "Internal Resistance (mΩ)": "1380.0"
         },
         "0.24": {
+            "Back-EMF Constant (V/krpm)": "4102.0",
+            "Torque Constant (Nm/A)": "67.80",
             "Internal Resistance (mΩ)": "622.0"
         }
     }

@@ -17,6 +17,11 @@
         "497",
         "352"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -51,18 +56,26 @@
     "Link": "",
     "Per-KV Values": {
         "940": {
+            "Torque Constant (Nm/A)": "0.0102",
+            "Rated Torque (Nm)": "0.054",
             "Internal Resistance (mΩ)": "209.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/311535"
         },
         "705": {
+            "Torque Constant (Nm/A)": "0.0135",
+            "Rated Torque (Nm)": "0.0546",
             "Internal Resistance (mΩ)": "341.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/311536"
         },
         "497": {
+            "Torque Constant (Nm/A)": "0.0192",
+            "Rated Torque (Nm)": "0.054",
             "Internal Resistance (mΩ)": "634.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/311537"
         },
         "352": {
+            "Torque Constant (Nm/A)": "0.0271",
+            "Rated Torque (Nm)": "0.0545",
             "Internal Resistance (mΩ)": "1270.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/311538"
         }

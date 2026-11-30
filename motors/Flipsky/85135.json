@@ -15,6 +15,11 @@
         "100",
         "140"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -46,5 +51,11 @@
     "Mounting Pattern Diameter (mm)": "50.0",
     "Number of Mounting Screws": "6",
     "Mounting Screw Thread": "M6",
-    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85135-140kv-8000w-for-efoil-ejet-boards-electric-surfboard"
+    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85135-140kv-8000w-for-efoil-ejet-boards-electric-surfboard",
+    "Per-KV Values": {
+        "140": {
+            "Rated Torque (Nm)": "12.6",
+            "Peak Torque (Nm)": "21.8"
+        }
+    }
 }

@@ -22,6 +22,11 @@
         "1632",
         "2040"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
@@ -56,38 +61,47 @@
     "Link": "https://neumotors.com/neumotors-1900-series-bldc-motors-300-6000-watts/",
     "Per-KV Values": {
         "680": {
+            "Torque Constant (Nm/A)": "0.014071",
             "Internal Resistance (mΩ)": "40.0",
             "Winding Type": "Wye (3Y)"
         },
         "741": {
+            "Torque Constant (Nm/A)": "0.012913",
             "Internal Resistance (mΩ)": "33.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "816": {
+            "Torque Constant (Nm/A)": "0.011726",
             "Internal Resistance (mΩ)": "28.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "906": {
+            "Torque Constant (Nm/A)": "0.010561",
             "Internal Resistance (mΩ)": "22.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "1020": {
+            "Torque Constant (Nm/A)": "0.009381",
             "Internal Resistance (mΩ)": "18.0",
             "Winding Type": "Wye (2Y)"
         },
         "1165": {
+            "Torque Constant (Nm/A)": "0.008213",
             "Internal Resistance (mΩ)": "13.0",
             "Winding Type": "Wye (1.75Y)"
         },
         "1360": {
+            "Torque Constant (Nm/A)": "0.007036",
             "Internal Resistance (mΩ)": "10.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "1632": {
+            "Torque Constant (Nm/A)": "0.005863",
             "Internal Resistance (mΩ)": "7.0",
             "Winding Type": "Wye (1.25Y)"
         },
         "2040": {
+            "Torque Constant (Nm/A)": "0.00469",
             "Internal Resistance (mΩ)": "4.0",
             "Winding Type": "Wye (1Y)"
         }

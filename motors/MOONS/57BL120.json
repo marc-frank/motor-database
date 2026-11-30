@@ -15,6 +15,11 @@
         "317",
         "156"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.29",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
@@ -49,10 +54,12 @@
     "Link": "https://www.moonsindustries.com/series/s57-series-brushless-dc-motors-a050102",
     "Per-KV Values": {
         "317": {
+            "Back-EMF Constant (V/krpm)": "3.15",
             "Internal Resistance (mΩ)": "180.0",
             "Cable Gauge (AWG)": "18"
         },
         "156": {
+            "Back-EMF Constant (V/krpm)": "6.4",
             "Internal Resistance (mΩ)": "760.0",
             "Cable Gauge (AWG)": "20"
         }

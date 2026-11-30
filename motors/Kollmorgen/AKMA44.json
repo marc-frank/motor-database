@@ -18,6 +18,11 @@
         "22.6",
         "26.5"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,18 +57,38 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akma",
     "Per-KV Values": {
         "7.6": {
+            "Back-EMF Constant (V/krpm)": "131.6",
+            "Torque Constant (Nm/A)": "2.04",
+            "Rated Torque (Nm)": "5.39",
+            "Peak Torque (Nm)": "20.20",
             "Internal Resistance (mΩ)": "8640.0"
         },
         "13.1": {
+            "Back-EMF Constant (V/krpm)": "76.6",
+            "Torque Constant (Nm/A)": "1.19",
+            "Rated Torque (Nm)": "5.51",
+            "Peak Torque (Nm)": "20.30",
             "Internal Resistance (mΩ)": "2800.0"
         },
         "14.7": {
+            "Back-EMF Constant (V/krpm)": "68.0",
+            "Torque Constant (Nm/A)": "1.06",
+            "Rated Torque (Nm)": "5.52",
+            "Peak Torque (Nm)": "20.20",
             "Internal Resistance (mΩ)": "2230.0"
         },
         "22.6": {
+            "Back-EMF Constant (V/krpm)": "44.2",
+            "Torque Constant (Nm/A)": "0.69",
+            "Rated Torque (Nm)": "5.63",
+            "Peak Torque (Nm)": "20.50",
             "Internal Resistance (mΩ)": "940.0"
         },
         "26.5": {
+            "Back-EMF Constant (V/krpm)": "37.8",
+            "Torque Constant (Nm/A)": "0.59",
+            "Rated Torque (Nm)": "5.51",
+            "Peak Torque (Nm)": "20.20",
             "Internal Resistance (mΩ)": "700.0"
         }
     }

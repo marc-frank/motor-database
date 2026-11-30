@@ -15,6 +15,11 @@
         "144",
         "114"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,10 +54,14 @@
     "Link": "",
     "Per-KV Values": {
         "144": {
+            "Torque Constant (Nm/A)": "0.0662",
+            "Rated Torque (Nm)": "1.04",
             "Internal Resistance (mΩ)": "93.8",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y543B"
         },
         "114": {
+            "Torque Constant (Nm/A)": "0.0836",
+            "Rated Torque (Nm)": "0.897",
             "Internal Resistance (mΩ)": "146.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y566B"
         }

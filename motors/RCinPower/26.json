@@ -15,6 +15,11 @@
         "2450",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "48.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",

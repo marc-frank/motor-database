@@ -15,6 +15,11 @@
         "370",
         "770"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.34",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,9 +54,11 @@
     "Link": "https://www.vertiq.co/40-06-g2",
     "Per-KV Values": {
         "370": {
+            "Torque Constant (Nm/A)": "0.0261",
             "Internal Resistance (mΩ)": "173.0"
         },
         "770": {
+            "Torque Constant (Nm/A)": "0.0125",
             "Internal Resistance (mΩ)": "46.0"
         }
     }

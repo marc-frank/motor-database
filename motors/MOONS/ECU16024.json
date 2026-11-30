@@ -19,6 +19,11 @@
         "854",
         "624"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
@@ -53,21 +58,33 @@
     "Link": "https://www.moonsindustries.com/series/ecu16024-slotless-bldc-motors-a060108",
     "Per-KV Values": {
         "3482": {
+            "Torque Constant (Nm/A)": "0.00274",
+            "Rated Torque (Nm)": "0.0035",
             "Internal Resistance (mΩ)": "1294.0"
         },
         "2608": {
+            "Torque Constant (Nm/A)": "0.00366",
+            "Rated Torque (Nm)": "0.0037",
             "Internal Resistance (mΩ)": "2200.0"
         },
         "1655": {
+            "Torque Constant (Nm/A)": "0.00577",
+            "Rated Torque (Nm)": "0.0035",
             "Internal Resistance (mΩ)": "6210.0"
         },
         "1250": {
+            "Torque Constant (Nm/A)": "0.00764",
+            "Rated Torque (Nm)": "0.0035",
             "Internal Resistance (mΩ)": "10350.0"
         },
         "854": {
+            "Torque Constant (Nm/A)": "0.01118",
+            "Rated Torque (Nm)": "0.0032",
             "Internal Resistance (mΩ)": "26530.0"
         },
         "624": {
+            "Torque Constant (Nm/A)": "0.0153",
+            "Rated Torque (Nm)": "0.0032",
             "Internal Resistance (mΩ)": "48100.0"
         }
     }

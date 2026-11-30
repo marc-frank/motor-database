@@ -17,6 +17,11 @@
         "35",
         "167"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "1.271",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -52,6 +57,8 @@
     "Per-KV Values": {
         "250": {
             "Price ($)": "239.00",
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.05367",
             "Internal Resistance (mΩ)": "100.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "14",
@@ -59,6 +66,8 @@
         },
         "123": {
             "Price ($)": "239.00",
+            "Back-EMF Constant (V/krpm)": "8.1",
+            "Torque Constant (Nm/A)": "0.1102",
             "Internal Resistance (mΩ)": "370.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
@@ -66,6 +75,8 @@
         },
         "35": {
             "Price ($)": "254.00",
+            "Back-EMF Constant (V/krpm)": "28.6",
+            "Torque Constant (Nm/A)": "0.37",
             "Internal Resistance (mΩ)": "4900.0",
             "Overall Length (mm)": "145.0",
             "Cable Gauge (AWG)": "16",
@@ -73,6 +84,8 @@
         },
         "167": {
             "Price ($)": "239.00",
+            "Back-EMF Constant (V/krpm)": "6.0",
+            "Torque Constant (Nm/A)": "0.01907",
             "Internal Resistance (mΩ)": "230.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf60d-040-36v-3000.html"

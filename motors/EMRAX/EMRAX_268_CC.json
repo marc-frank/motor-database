@@ -20,6 +20,11 @@
         "16.49",
         "23.56"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "226.0",
+    "Peak Torque (Nm)": "500.0",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
@@ -54,24 +59,38 @@
     "Link": "https://emrax.com/e-motors/emrax-268/",
     "Per-KV Values": {
         "4.08": {
+            "Back-EMF Constant (V/krpm)": "173.5",
+            "Torque Constant (Nm/A)": "2.59",
             "Internal Resistance (mΩ)": "48.85"
         },
         "5.83": {
+            "Back-EMF Constant (V/krpm)": "121.2",
+            "Torque Constant (Nm/A)": "1.83",
             "Internal Resistance (mΩ)": "22.62"
         },
         "6.11": {
+            "Back-EMF Constant (V/krpm)": "115.75",
+            "Torque Constant (Nm/A)": "1.71",
             "Internal Resistance (mΩ)": "19.05"
         },
         "8.68": {
+            "Back-EMF Constant (V/krpm)": "81.5",
+            "Torque Constant (Nm/A)": "1.2",
             "Internal Resistance (mΩ)": "9.67"
         },
         "11.78": {
+            "Back-EMF Constant (V/krpm)": "60.02",
+            "Torque Constant (Nm/A)": "0.88",
             "Internal Resistance (mΩ)": "5.61"
         },
         "16.49": {
+            "Back-EMF Constant (V/krpm)": "42.9",
+            "Torque Constant (Nm/A)": "0.63",
             "Internal Resistance (mΩ)": "3.51"
         },
         "23.56": {
+            "Back-EMF Constant (V/krpm)": "30.01",
+            "Torque Constant (Nm/A)": "0.44",
             "Internal Resistance (mΩ)": "1.90"
         }
     }

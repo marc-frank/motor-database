@@ -15,6 +15,11 @@
         "927",
         "450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,9 +54,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/2444b/",
     "Per-KV Values": {
         "927": {
+            "Back-EMF Constant (V/krpm)": "1.08",
+            "Torque Constant (Nm/A)": "0.0103",
+            "Rated Torque (Nm)": "0.0142",
             "Internal Resistance (mΩ)": "2000.0"
         },
         "450": {
+            "Back-EMF Constant (V/krpm)": "2.22",
+            "Torque Constant (Nm/A)": "0.0212",
+            "Rated Torque (Nm)": "0.0143",
             "Internal Resistance (mΩ)": "8540.0"
         }
     }

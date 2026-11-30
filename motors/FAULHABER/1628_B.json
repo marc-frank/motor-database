@@ -15,6 +15,11 @@
         "2645",
         "1349"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,9 +54,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/1628b/",
     "Per-KV Values": {
         "2645": {
+            "Back-EMF Constant (V/krpm)": "0.378",
+            "Torque Constant (Nm/A)": "0.00361",
+            "Rated Torque (Nm)": "0.00262",
             "Internal Resistance (mΩ)": "4360.0"
         },
         "1349": {
+            "Back-EMF Constant (V/krpm)": "0.741",
+            "Torque Constant (Nm/A)": "0.00708",
+            "Rated Torque (Nm)": "0.00274",
             "Internal Resistance (mΩ)": "15200.0"
         }
     }

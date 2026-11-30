@@ -18,6 +18,11 @@
         "345",
         "274"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,30 +57,40 @@
     "Link": "",
     "Per-KV Values": {
         "1050": {
+            "Torque Constant (Nm/A)": "0.0091",
+            "Rated Torque (Nm)": "0.023",
             "Internal Resistance (mΩ)": "955.0",
             "Weight (incl. Cable) (g)": "110.0",
             "Weight (excl. Cable) (g)": "110.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283856"
         },
         "732": {
+            "Torque Constant (Nm/A)": "0.013",
+            "Rated Torque (Nm)": "0.0218",
             "Internal Resistance (mΩ)": "2100.0",
             "Weight (incl. Cable) (g)": "110.0",
             "Weight (excl. Cable) (g)": "110.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283857"
         },
         "549": {
+            "Torque Constant (Nm/A)": "0.0174",
+            "Rated Torque (Nm)": "0.0227",
             "Internal Resistance (mΩ)": "3440.0",
             "Weight (incl. Cable) (g)": "124.0",
             "Weight (excl. Cable) (g)": "124.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858"
         },
         "345": {
+            "Torque Constant (Nm/A)": "0.0277",
+            "Rated Torque (Nm)": "0.0225",
             "Internal Resistance (mΩ)": "9010.0",
             "Weight (incl. Cable) (g)": "110.0",
             "Weight (excl. Cable) (g)": "110.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283859"
         },
         "274": {
+            "Torque Constant (Nm/A)": "0.0348",
+            "Rated Torque (Nm)": "0.0232",
             "Internal Resistance (mΩ)": "13100.0",
             "Weight (incl. Cable) (g)": "110.0",
             "Weight (excl. Cable) (g)": "110.0",

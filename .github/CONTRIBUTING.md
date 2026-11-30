@@ -114,6 +114,21 @@ Consistent values keep sorting and filtering on the website working.
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
 
+### Back-EMF and torque
+
+`KV (RPM/V)` stays the field for comparing motors. Many industrial, robotics and EV makers publish a back-EMF constant (Ke) or torque constant (Kt) instead of, or as well as, KV. Store those as published, in their own fields:
+
+- **`Back-EMF Constant (V/krpm)`**: Ke, line to line, in volts per 1000 rpm. mV/rpm is the same number; V/(rad/s) is multiplied by 104.72. Only change the unit like this: never convert between RMS and peak, and never fill it by inverting KV, or KV by inverting it.
+- **`Back-EMF Basis`**: `RMS` or `Peak` (amplitude), whichever the maker states for the line-to-line value. Set it whenever the constant is set; if the maker doesn't say, leave the constant's basis `""` and mention it in the pull request.
+- **`Torque Constant (Nm/A)`**: Kt in Nm/A (mNm/A ÷ 1000), as published.
+- **`Rated Torque (Nm)`**: the rated or continuous torque. **`Peak Torque (Nm)`**: the peak or maximum torque. For a geared motor, the torque at the output shaft if that's what the maker gives; say which in the pull request.
+- These usually differ per winding, so set them in `Per-KV Values` when they do.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"6.8 Vrms/krpm"` | `Back-EMF Constant (V/krpm)`: `"6.8"`, `Back-EMF Basis`: `"RMS"` |
+| `Torque Constant (Nm/A)`: `"65 mNm/A"` | `"0.065"` |
+| Ke computed from KV | `""` |
 ### Winding Type
 
 - The termination first, then the wire, comma-separated; either part alone is fine.

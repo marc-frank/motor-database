@@ -15,6 +15,11 @@
         "286",
         "152"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.2189",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
@@ -49,6 +54,9 @@
     "Link": "",
     "Per-KV Values": {
         "286": {
+            "Back-EMF Constant (V/krpm)": "3.5",
+            "Torque Constant (Nm/A)": "0.04308",
+            "Peak Torque (Nm)": "0.6567",
             "Internal Resistance (mΩ)": "350.0",
             "Length (mm)": "78.4",
             "Overall Length (mm)": "99.0",
@@ -57,6 +65,9 @@
             "Link": "https://anaheimautomation.com/blws65233s-24v-4000.html"
         },
         "152": {
+            "Back-EMF Constant (V/krpm)": "4.8",
+            "Torque Constant (Nm/A)": "0.06299",
+            "Peak Torque (Nm)": "0.7062",
             "Internal Resistance (mΩ)": "700.0",
             "Length (mm)": "78.0",
             "Overall Length (mm)": "98.6",

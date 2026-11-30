@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "not published"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "0.065",
+    "Rated Torque (Nm)": "1.73",
+    "Peak Torque (Nm)": "6.1",
     "Internal Resistance (mΩ)": "33.0",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",

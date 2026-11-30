@@ -16,6 +16,11 @@
         "270",
         "320"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
@@ -50,10 +55,12 @@
     "Link": "https://maytech.cn/products/maytech",
     "Per-KV Values": {
         "230": {
+            "Torque Constant (Nm/A)": "0.0409",
             "Winding Type": "Wye (3Y)",
             "Weight (incl. Cable) (g)": "865.0"
         },
         "270": {
+            "Torque Constant (Nm/A)": "0.0366",
             "Winding Type": "Wye (2.5Y)",
             "Weight (incl. Cable) (g)": "852.0"
         },

@@ -16,6 +16,11 @@
         "1370",
         "1050"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,14 +55,20 @@
     "Link": "",
     "Per-KV Values": {
         "1980": {
+            "Torque Constant (Nm/A)": "0.00481",
+            "Rated Torque (Nm)": "0.0343",
             "Internal Resistance (mΩ)": "103.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D399A"
         },
         "1370": {
+            "Torque Constant (Nm/A)": "0.00695",
+            "Rated Torque (Nm)": "0.0344",
             "Internal Resistance (mΩ)": "187.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D436A"
         },
         "1050": {
+            "Torque Constant (Nm/A)": "0.00909",
+            "Rated Torque (Nm)": "0.0322",
             "Internal Resistance (mΩ)": "341.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D462A"
         }

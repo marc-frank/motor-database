@@ -24,6 +24,11 @@
         "1813",
         "2720"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
@@ -58,46 +63,57 @@
     "Link": "https://neumotors.com/neumotors-1900-series-bldc-motors-300-6000-watts/",
     "Per-KV Values": {
         "453": {
+            "Torque Constant (Nm/A)": "0.021122",
             "Internal Resistance (mΩ)": "59.0",
             "Winding Type": "Wye (3Y)"
         },
         "494": {
+            "Torque Constant (Nm/A)": "0.019369",
             "Internal Resistance (mΩ)": "50.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "544": {
+            "Torque Constant (Nm/A)": "0.017589",
             "Internal Resistance (mΩ)": "41.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "604": {
+            "Torque Constant (Nm/A)": "0.015842",
             "Internal Resistance (mΩ)": "33.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "680": {
+            "Torque Constant (Nm/A)": "0.014071",
             "Internal Resistance (mΩ)": "26.0",
             "Winding Type": "Wye (2Y)"
         },
         "777": {
+            "Torque Constant (Nm/A)": "0.012315",
             "Internal Resistance (mΩ)": "20.0",
             "Winding Type": "Wye (1.75Y)"
         },
         "906": {
+            "Torque Constant (Nm/A)": "0.010561",
             "Internal Resistance (mΩ)": "15.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "1088": {
+            "Torque Constant (Nm/A)": "0.008794",
             "Internal Resistance (mΩ)": "10.0",
             "Winding Type": "Wye (1.25Y)"
         },
         "1360": {
+            "Torque Constant (Nm/A)": "0.007036",
             "Internal Resistance (mΩ)": "7.0",
             "Winding Type": "Wye (1Y)"
         },
         "1813": {
+            "Torque Constant (Nm/A)": "0.005278",
             "Internal Resistance (mΩ)": "4.0",
             "Winding Type": "Wye (0.75Y)"
         },
         "2720": {
+            "Torque Constant (Nm/A)": "0.003518",
             "Internal Resistance (mΩ)": "2.0",
             "Winding Type": "Wye (0.5Y)"
         }

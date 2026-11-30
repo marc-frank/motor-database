@@ -15,6 +15,11 @@
         "271",
         "113"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.11",
+    "Peak Torque (Nm)": "0.48",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
@@ -49,9 +54,11 @@
     "Link": "https://www.siemens.com/en-us/products/sinamics/drive-system-simotics-e/",
     "Per-KV Values": {
         "271": {
+            "Back-EMF Constant (V/krpm)": "3.69",
             "Internal Resistance (mΩ)": "850.0"
         },
         "113": {
+            "Back-EMF Constant (V/krpm)": "8.82",
             "Internal Resistance (mΩ)": "3200.0"
         }
     }

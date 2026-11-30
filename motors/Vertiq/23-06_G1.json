@@ -15,6 +15,11 @@
         "220",
         "2200"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.065",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,10 +55,12 @@
     "Per-KV Values": {
         "220": {
             "Price ($)": "130.48",
+            "Torque Constant (Nm/A)": "0.053",
             "Internal Resistance (mΩ)": "4700.0"
         },
         "2200": {
             "Price ($)": "130.33",
+            "Torque Constant (Nm/A)": "0.0043",
             "Internal Resistance (mΩ)": "38.0"
         }
     }

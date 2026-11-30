@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "82.6"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "100.0",
     "Internal Resistance (mΩ)": "9.0",
     "Winding Type": "not published",
     "Enamel Type": "Class H",

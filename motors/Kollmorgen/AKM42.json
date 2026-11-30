@@ -18,6 +18,11 @@
         "26.1",
         "36.4"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -52,18 +57,38 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-series-ac-synchronous-motors/ac-synchronous-servo-motors",
     "Per-KV Values": {
         "6.5": {
+            "Back-EMF Constant (V/krpm)": "154.0",
+            "Torque Constant (Nm/A)": "2.39",
+            "Rated Torque (Nm)": "3.35",
+            "Peak Torque (Nm)": "11.1",
             "Internal Resistance (mΩ)": "27500.0"
         },
         "12.4": {
+            "Back-EMF Constant (V/krpm)": "80.9",
+            "Torque Constant (Nm/A)": "1.26",
+            "Rated Torque (Nm)": "3.42",
+            "Peak Torque (Nm)": "11.3",
             "Internal Resistance (mΩ)": "7500.0"
         },
         "21.1": {
+            "Back-EMF Constant (V/krpm)": "47.5",
+            "Torque Constant (Nm/A)": "0.74",
+            "Rated Torque (Nm)": "3.53",
+            "Peak Torque (Nm)": "11.5",
             "Internal Resistance (mΩ)": "2510.0"
         },
         "26.1": {
+            "Back-EMF Constant (V/krpm)": "38.3",
+            "Torque Constant (Nm/A)": "0.59",
+            "Rated Torque (Nm)": "3.54",
+            "Peak Torque (Nm)": "11.6",
             "Internal Resistance (mΩ)": "1650.0"
         },
         "36.4": {
+            "Back-EMF Constant (V/krpm)": "27.5",
+            "Torque Constant (Nm/A)": "0.43",
+            "Rated Torque (Nm)": "3.56",
+            "Peak Torque (Nm)": "11.6",
             "Internal Resistance (mΩ)": "800.0"
         }
     }

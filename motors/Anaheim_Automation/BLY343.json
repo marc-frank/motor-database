@@ -22,6 +22,11 @@
         "81",
         "45"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
@@ -56,6 +61,9 @@
     "Link": "",
     "Per-KV Values": {
         "89": {
+            "Back-EMF Constant (V/krpm)": "11.28",
+            "Torque Constant (Nm/A)": "0.15",
+            "Rated Torque (Nm)": "1.497",
             "Internal Resistance (mΩ)": "330.0",
             "Length (mm)": "98.04",
             "Overall Length (mm)": "129.79",
@@ -63,6 +71,9 @@
             "Link": "https://anaheimautomation.com/bly343s-24v-1000.html"
         },
         "198": {
+            "Back-EMF Constant (V/krpm)": "5.05",
+            "Torque Constant (Nm/A)": "0.0692",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "580.0",
             "Length (mm)": "96.77",
             "Overall Length (mm)": "128.52",
@@ -70,6 +81,9 @@
             "Link": "https://anaheimautomation.com/bly343s-30v-3000.html"
         },
         "128": {
+            "Back-EMF Constant (V/krpm)": "7.8",
+            "Torque Constant (Nm/A)": "0.105",
+            "Rated Torque (Nm)": "1.003",
             "Internal Resistance (mΩ)": "90.0",
             "Length (mm)": "95.76",
             "Overall Length (mm)": "127.51",
@@ -77,6 +91,9 @@
             "Link": "https://anaheimautomation.com/bly343s-48v-4200.html"
         },
         "94": {
+            "Back-EMF Constant (V/krpm)": "13.5",
+            "Torque Constant (Nm/A)": "0.144",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "110.0",
             "Length (mm)": "96.77",
             "Overall Length (mm)": "128.52",
@@ -84,6 +101,9 @@
             "Link": "https://anaheimautomation.com/bly343s-48v-3200.html"
         },
         "33": {
+            "Back-EMF Constant (V/krpm)": "30.57",
+            "Torque Constant (Nm/A)": "0.4096",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "1240.0",
             "Length (mm)": "96.77",
             "Overall Length (mm)": "128.52",
@@ -91,6 +111,9 @@
             "Link": "https://anaheimautomation.com/bly343s-160v-3000.html"
         },
         "26": {
+            "Back-EMF Constant (V/krpm)": "38.39",
+            "Torque Constant (Nm/A)": "0.5899",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "3100.0",
             "Length (mm)": "96.77",
             "Overall Length (mm)": "128.52",
@@ -98,18 +121,27 @@
             "Link": "https://anaheimautomation.com/bly343s-240v-3000.html"
         },
         "160": {
+            "Back-EMF Constant (V/krpm)": "6.25",
+            "Torque Constant (Nm/A)": "0.08474",
+            "Rated Torque (Nm)": "1.801",
             "Internal Resistance (mΩ)": "85.0",
             "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343d-24v-2000.html"
         },
         "81": {
+            "Back-EMF Constant (V/krpm)": "12.3",
+            "Torque Constant (Nm/A)": "0.16",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "130.0",
             "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343d-36v-1700.html"
         },
         "45": {
+            "Back-EMF Constant (V/krpm)": "22.0",
+            "Torque Constant (Nm/A)": "0.32",
+            "Rated Torque (Nm)": "2.401",
             "Internal Resistance (mΩ)": "420.0",
             "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",

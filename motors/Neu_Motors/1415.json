@@ -17,6 +17,11 @@
         "2200",
         "4100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
@@ -51,18 +56,22 @@
     "Link": "https://neumotors.com/neumotors-1400-series-bldc-motor-450-2000-watts/",
     "Per-KV Values": {
         "1100": {
+            "Torque Constant (Nm/A)": "0.008699",
             "Internal Resistance (mΩ)": "24.0",
             "Winding Type": "Wye (2Y)"
         },
         "1500": {
+            "Torque Constant (Nm/A)": "0.006379",
             "Internal Resistance (mΩ)": "13.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "2200": {
+            "Torque Constant (Nm/A)": "0.004349",
             "Internal Resistance (mΩ)": "8.0",
             "Winding Type": "Wye (1Y)"
         },
         "4100": {
+            "Torque Constant (Nm/A)": "0.002334",
             "Internal Resistance (mΩ)": "4.0",
             "Winding Type": "Delta (1D)"
         }

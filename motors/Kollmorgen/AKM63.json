@@ -20,6 +20,11 @@
         "15.8",
         "20.7"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -54,24 +59,52 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-series-ac-synchronous-motors/ac-synchronous-servo-motors",
     "Per-KV Values": {
         "4.2": {
+            "Back-EMF Constant (V/krpm)": "238.0",
+            "Torque Constant (Nm/A)": "3.7",
+            "Rated Torque (Nm)": "16.5",
+            "Peak Torque (Nm)": "41.8",
             "Internal Resistance (mΩ)": "5500.0"
         },
         "5.2": {
+            "Back-EMF Constant (V/krpm)": "192.0",
+            "Torque Constant (Nm/A)": "2.98",
+            "Rated Torque (Nm)": "16.6",
+            "Peak Torque (Nm)": "42.1",
             "Internal Resistance (mΩ)": "3430.0"
         },
         "9.1": {
+            "Back-EMF Constant (V/krpm)": "110.0",
+            "Torque Constant (Nm/A)": "1.71",
+            "Rated Torque (Nm)": "16.8",
+            "Peak Torque (Nm)": "42.6",
             "Internal Resistance (mΩ)": "1140.0"
         },
         "10.2": {
+            "Back-EMF Constant (V/krpm)": "98.2",
+            "Torque Constant (Nm/A)": "1.52",
+            "Rated Torque (Nm)": "16.8",
+            "Peak Torque (Nm)": "42.6",
             "Internal Resistance (mΩ)": "940.0"
         },
         "12.5": {
+            "Back-EMF Constant (V/krpm)": "79.9",
+            "Torque Constant (Nm/A)": "1.24",
+            "Rated Torque (Nm)": "17.0",
+            "Peak Torque (Nm)": "43.0",
             "Internal Resistance (mΩ)": "610.0"
         },
         "15.8": {
+            "Back-EMF Constant (V/krpm)": "63.3",
+            "Torque Constant (Nm/A)": "0.98",
+            "Rated Torque (Nm)": "17.0",
+            "Peak Torque (Nm)": "43.0",
             "Internal Resistance (mΩ)": "390.0"
         },
         "20.7": {
+            "Back-EMF Constant (V/krpm)": "48.3",
+            "Torque Constant (Nm/A)": "0.75",
+            "Rated Torque (Nm)": "16.7",
+            "Peak Torque (Nm)": "42.4",
             "Internal Resistance (mΩ)": "230.0"
         }
     }

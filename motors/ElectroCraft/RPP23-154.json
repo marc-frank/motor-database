@@ -16,6 +16,11 @@
         "38",
         "17"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.918",
+    "Peak Torque (Nm)": "2.82",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,12 +55,18 @@
     "Link": "https://electrocraft.com/products/bldc/rpp23/",
     "Per-KV Values": {
         "76": {
+            "Back-EMF Constant (V/krpm)": "13.2",
+            "Torque Constant (Nm/A)": "0.132",
             "Internal Resistance (mΩ)": "700.0"
         },
         "38": {
+            "Back-EMF Constant (V/krpm)": "26.0",
+            "Torque Constant (Nm/A)": "0.25",
             "Internal Resistance (mΩ)": "4000.0"
         },
         "17": {
+            "Back-EMF Constant (V/krpm)": "59.0",
+            "Torque Constant (Nm/A)": "0.56",
             "Internal Resistance (mΩ)": "16000.0"
         }
     }

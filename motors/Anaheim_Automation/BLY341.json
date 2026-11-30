@@ -16,6 +16,11 @@
         "243",
         "130"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
@@ -50,16 +55,25 @@
     "Link": "",
     "Per-KV Values": {
         "461": {
+            "Back-EMF Constant (V/krpm)": "2.17",
+            "Torque Constant (Nm/A)": "0.0293",
+            "Rated Torque (Nm)": "0.3001",
             "Internal Resistance (mΩ)": "80.0",
             "Weight (incl. Cable) (g)": "1592.1",
             "Link": "https://anaheimautomation.com/bly341s-12v-3000.html"
         },
         "243": {
+            "Back-EMF Constant (V/krpm)": "4.11",
+            "Torque Constant (Nm/A)": "0.05296",
+            "Rated Torque (Nm)": "0.3531",
             "Internal Resistance (mΩ)": "150.0",
             "Weight (incl. Cable) (g)": "1501.4",
             "Link": "https://anaheimautomation.com/bly341s-24v-3000.html"
         },
         "130": {
+            "Back-EMF Constant (V/krpm)": "7.67",
+            "Torque Constant (Nm/A)": "0.09392",
+            "Rated Torque (Nm)": "0.3531",
             "Internal Resistance (mΩ)": "450.0",
             "Weight (incl. Cable) (g)": "1501.4",
             "Link": "https://anaheimautomation.com/bly341s-48v-3200.html"

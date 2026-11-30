@@ -16,6 +16,11 @@
         "9.6",
         "15.2"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "21.1",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -50,12 +55,21 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "5.0": {
+            "Back-EMF Constant (V/krpm)": "202.0",
+            "Torque Constant (Nm/A)": "3.01",
+            "Rated Torque (Nm)": "6.97",
             "Internal Resistance (mΩ)": "13200.0"
         },
         "9.6": {
+            "Back-EMF Constant (V/krpm)": "104.0",
+            "Torque Constant (Nm/A)": "1.55",
+            "Rated Torque (Nm)": "6.97",
             "Internal Resistance (mΩ)": "3460.0"
         },
         "15.2": {
+            "Back-EMF Constant (V/krpm)": "65.9",
+            "Torque Constant (Nm/A)": "0.983",
+            "Rated Torque (Nm)": "6.98",
             "Internal Resistance (mΩ)": "1360.0"
         }
     }

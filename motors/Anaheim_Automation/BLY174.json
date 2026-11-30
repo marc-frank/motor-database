@@ -15,6 +15,11 @@
         "645",
         "323"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class B",
@@ -49,10 +54,18 @@
     "Link": "",
     "Per-KV Values": {
         "645": {
+            "Back-EMF Constant (V/krpm)": "1.02",
+            "Torque Constant (Nm/A)": "0.01391",
+            "Rated Torque (Nm)": "0.0918",
+            "Peak Torque (Nm)": "0.2683",
             "Internal Resistance (mΩ)": "73.0",
             "Link": "https://anaheimautomation.com/bly174s-24v-12000.html"
         },
         "323": {
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.03757",
+            "Rated Torque (Nm)": "0.2472",
+            "Peak Torque (Nm)": "0.7485",
             "Internal Resistance (mΩ)": "300.0",
             "Link": "https://anaheimautomation.com/bly174s-24v-4000.html"
         }

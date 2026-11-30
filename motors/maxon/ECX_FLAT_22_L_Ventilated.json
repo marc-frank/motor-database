@@ -15,6 +15,11 @@
         "658",
         "311"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,10 +54,14 @@
     "Link": "",
     "Per-KV Values": {
         "658": {
+            "Torque Constant (Nm/A)": "0.0145",
+            "Rated Torque (Nm)": "0.0331",
             "Internal Resistance (mΩ)": "1430.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-22/ECXA22LZF50E6ILACV1Y546A"
         },
         "311": {
+            "Torque Constant (Nm/A)": "0.0307",
+            "Rated Torque (Nm)": "0.0323",
             "Internal Resistance (mΩ)": "6450.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-22/ECXA22LZF50E6ILACV1Y620A"
         }

@@ -15,6 +15,11 @@
         "113",
         "65"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,10 +54,14 @@
     "Link": "",
     "Per-KV Values": {
         "113": {
+            "Torque Constant (Nm/A)": "0.0849",
+            "Rated Torque (Nm)": "0.768",
             "Internal Resistance (mΩ)": "345.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/167132"
         },
         "65": {
+            "Torque Constant (Nm/A)": "0.147",
+            "Rated Torque (Nm)": "0.843",
             "Internal Resistance (mΩ)": "1030.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/167131"
         }

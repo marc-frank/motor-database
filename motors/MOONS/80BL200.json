@@ -15,6 +15,11 @@
         "296",
         "148"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.48",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
@@ -49,9 +54,11 @@
     "Link": "https://www.moonsindustries.com/series/s80-series-brushless-dc-motors-a050103",
     "Per-KV Values": {
         "296": {
+            "Back-EMF Constant (V/krpm)": "3.38",
             "Internal Resistance (mΩ)": "80.0"
         },
         "148": {
+            "Back-EMF Constant (V/krpm)": "6.76",
             "Internal Resistance (mΩ)": "270.0"
         }
     }

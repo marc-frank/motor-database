@@ -17,6 +17,11 @@
         "575",
         "396"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -51,15 +56,27 @@
     "Link": "https://www.faulhaber.com/en/products/series/2036b/",
     "Per-KV Values": {
         "1602": {
+            "Back-EMF Constant (V/krpm)": "0.624",
+            "Torque Constant (Nm/A)": "0.00596",
+            "Rated Torque (Nm)": "0.00608",
             "Internal Resistance (mΩ)": "3240.0"
         },
         "783": {
+            "Back-EMF Constant (V/krpm)": "1.28",
+            "Torque Constant (Nm/A)": "0.0122",
+            "Rated Torque (Nm)": "0.00614",
             "Internal Resistance (mΩ)": "13400.0"
         },
         "575": {
+            "Back-EMF Constant (V/krpm)": "1.74",
+            "Torque Constant (Nm/A)": "0.0166",
+            "Rated Torque (Nm)": "0.00587",
             "Internal Resistance (mΩ)": "26400.0"
         },
         "396": {
+            "Back-EMF Constant (V/krpm)": "2.52",
+            "Torque Constant (Nm/A)": "0.0241",
+            "Rated Torque (Nm)": "0.00562",
             "Internal Resistance (mΩ)": "62300.0"
         }
     }

@@ -15,6 +15,11 @@
         "38.5",
         "15.5"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.8",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,9 +54,13 @@
     "Link": "https://www.steadywin.cn/en/h-pd-143.html",
     "Per-KV Values": {
         "38.5": {
+            "Torque Constant (Nm/A)": "0.22",
+            "Peak Torque (Nm)": "1.93",
             "Internal Resistance (mΩ)": "830.0"
         },
         "15.5": {
+            "Torque Constant (Nm/A)": "0.61",
+            "Peak Torque (Nm)": "1.59",
             "Internal Resistance (mΩ)": "5290.0"
         }
     }

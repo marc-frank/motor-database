@@ -17,6 +17,11 @@
         "299",
         "200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class B",
@@ -51,18 +56,34 @@
     "Link": "",
     "Per-KV Values": {
         "1111": {
+            "Back-EMF Constant (V/krpm)": "0.9",
+            "Torque Constant (Nm/A)": "0.01102",
+            "Rated Torque (Nm)": "0.06991",
+            "Peak Torque (Nm)": "0.2118",
             "Internal Resistance (mΩ)": "90.0",
             "Link": "https://anaheimautomation.com/bly172s-17v-9500.html"
         },
         "524": {
+            "Back-EMF Constant (V/krpm)": "1.91",
+            "Torque Constant (Nm/A)": "0.02599",
+            "Rated Torque (Nm)": "0.1095",
+            "Peak Torque (Nm)": "0.03531",
             "Internal Resistance (mΩ)": "330.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-6000.html"
         },
         "299": {
+            "Back-EMF Constant (V/krpm)": "3.35",
+            "Torque Constant (Nm/A)": "0.04103",
+            "Rated Torque (Nm)": "0.1271",
+            "Peak Torque (Nm)": "0.3813",
             "Internal Resistance (mΩ)": "800.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-4000.html"
         },
         "200": {
+            "Back-EMF Constant (V/krpm)": "5.0",
+            "Torque Constant (Nm/A)": "0.062",
+            "Rated Torque (Nm)": "0.2",
+            "Peak Torque (Nm)": "0.4519",
             "Internal Resistance (mΩ)": "1600.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-2000.html"
         }

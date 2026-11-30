@@ -15,6 +15,11 @@
         "31",
         "15"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "8.02",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -49,9 +54,15 @@
     "Link": "https://electrocraft.com/products/bldc/rpp34/",
     "Per-KV Values": {
         "31": {
+            "Back-EMF Constant (V/krpm)": "32.6",
+            "Torque Constant (Nm/A)": "0.311",
+            "Rated Torque (Nm)": "1.179",
             "Internal Resistance (mΩ)": "1400.0"
         },
         "15": {
+            "Back-EMF Constant (V/krpm)": "65.1",
+            "Torque Constant (Nm/A)": "0.622",
+            "Rated Torque (Nm)": "1.151",
             "Internal Resistance (mΩ)": "4900.0"
         }
     }

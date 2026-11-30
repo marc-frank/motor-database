@@ -15,6 +15,11 @@
         "30",
         "60"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "1.0",
+    "Peak Torque (Nm)": "2.9",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class H (180 °C)",
@@ -49,9 +54,13 @@
     "Link": "https://www.cubemars.com/product/g80-kv30-kv60-gimbal-motor.html",
     "Per-KV Values": {
         "30": {
+            "Back-EMF Constant (V/krpm)": "35.27",
+            "Torque Constant (Nm/A)": "0.356",
             "Internal Resistance (mΩ)": "1800.0"
         },
         "60": {
+            "Back-EMF Constant (V/krpm)": "17.47",
+            "Torque Constant (Nm/A)": "0.178",
             "Internal Resistance (mΩ)": "450.0"
         }
     }

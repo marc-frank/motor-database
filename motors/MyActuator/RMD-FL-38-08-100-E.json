@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "394"
     ],
+    "Back-EMF Constant (V/krpm)": "2.54",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "0.04",
+    "Rated Torque (Nm)": "0.1",
+    "Peak Torque (Nm)": "0.32",
     "Internal Resistance (mΩ)": "1070.0",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class F",

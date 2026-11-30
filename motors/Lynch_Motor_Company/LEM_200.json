@@ -21,6 +21,11 @@
         "81",
         "104"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Strip",
     "Enamel Type": "not published",
@@ -56,34 +61,50 @@
     "Per-KV Values": {
         "40": {
             "Price ($)": "2475.39",
+            "Torque Constant (Nm/A)": "0.21",
+            "Rated Torque (Nm)": "42.0",
             "Internal Resistance (mΩ)": "16.95"
         },
         "42": {
             "Price ($)": "2366.45",
+            "Torque Constant (Nm/A)": "0.207",
+            "Rated Torque (Nm)": "39.9",
             "Internal Resistance (mΩ)": "16.95"
         },
         "45": {
             "Price ($)": "2257.52",
+            "Torque Constant (Nm/A)": "0.185",
+            "Rated Torque (Nm)": "36.4",
             "Internal Resistance (mΩ)": "16.75"
         },
         "52": {
             "Price ($)": "2203.04",
+            "Torque Constant (Nm/A)": "0.17",
+            "Rated Torque (Nm)": "33.3",
             "Internal Resistance (mΩ)": "17.5"
         },
         "60": {
             "Price ($)": "2061.37",
+            "Torque Constant (Nm/A)": "0.15",
+            "Rated Torque (Nm)": "31.5",
             "Internal Resistance (mΩ)": "22.5"
         },
         "76": {
             "Price ($)": "1699.99",
+            "Torque Constant (Nm/A)": "0.14",
+            "Rated Torque (Nm)": "30.0",
             "Internal Resistance (mΩ)": "20.5"
         },
         "81": {
             "Price ($)": "not published",
+            "Torque Constant (Nm/A)": "0.113",
+            "Rated Torque (Nm)": "28.0",
             "Internal Resistance (mΩ)": "21.5"
         },
         "104": {
             "Price ($)": "2342.90",
+            "Torque Constant (Nm/A)": "0.0748",
+            "Rated Torque (Nm)": "18.3",
             "Internal Resistance (mΩ)": "13.8"
         }
     }

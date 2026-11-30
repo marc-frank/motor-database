@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "310"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "109.0",
     "Winding Type": "Wye (8T+9T), Single Strand",
     "Enamel Type": "not published",

@@ -16,6 +16,11 @@
         "227",
         "115"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.2",
+    "Peak Torque (Nm)": "0.7",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
@@ -51,14 +56,20 @@
     "Per-KV Values": {
         "417": {
             "Price ($)": "not published",
+            "Back-EMF Constant (V/krpm)": "2.4",
+            "Torque Constant (Nm/A)": "0.019",
             "Internal Resistance (mΩ)": "150.0"
         },
         "227": {
             "Price ($)": "447.30",
+            "Back-EMF Constant (V/krpm)": "4.4",
+            "Torque Constant (Nm/A)": "0.0402",
             "Internal Resistance (mΩ)": "460.0"
         },
         "115": {
             "Price ($)": "not published",
+            "Back-EMF Constant (V/krpm)": "8.7",
+            "Torque Constant (Nm/A)": "0.0817",
             "Internal Resistance (mΩ)": "1740.0"
         }
     }

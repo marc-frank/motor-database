@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "213"
     ],
+    "Back-EMF Constant (V/krpm)": "4.7",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "0.06002",
+    "Rated Torque (Nm)": "0.3199",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "450.0",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",

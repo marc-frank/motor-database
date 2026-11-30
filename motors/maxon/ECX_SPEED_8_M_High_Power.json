@@ -16,6 +16,11 @@
         "3360",
         "2640"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,14 +55,20 @@
     "Link": "",
     "Per-KV Values": {
         "6160": {
+            "Torque Constant (Nm/A)": "0.00155",
+            "Rated Torque (Nm)": "0.00123",
             "Internal Resistance (mΩ)": "1800.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1KF50N1IL1D509A"
         },
         "3360": {
+            "Torque Constant (Nm/A)": "0.00284",
+            "Rated Torque (Nm)": "0.00126",
             "Internal Resistance (mΩ)": "5300.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1KF50N1IL1D569A"
         },
         "2640": {
+            "Torque Constant (Nm/A)": "0.00362",
+            "Rated Torque (Nm)": "0.00126",
             "Internal Resistance (mΩ)": "8380.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1KF50N1IL1D593A"
         }

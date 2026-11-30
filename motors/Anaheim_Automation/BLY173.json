@@ -15,6 +15,11 @@
         "323",
         "53"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "0.5579",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class B",
@@ -49,6 +54,9 @@
     "Link": "",
     "Per-KV Values": {
         "323": {
+            "Back-EMF Constant (V/krpm)": "4.14",
+            "Torque Constant (Nm/A)": "0.03799",
+            "Rated Torque (Nm)": "0.1836",
             "Internal Resistance (mΩ)": "460.0",
             "Overall Length (mm)": "102.87",
             "Mounting Pattern Diameter (mm)": "36.0",
@@ -56,6 +64,9 @@
             "Link": "https://anaheimautomation.com/bly173s-24v-4000.html"
         },
         "53": {
+            "Back-EMF Constant (V/krpm)": "18.83",
+            "Torque Constant (Nm/A)": "0.261",
+            "Rated Torque (Nm)": "0.185",
             "Internal Resistance (mΩ)": "26670.0",
             "Mounting Pattern Diameter (mm)": "43.8",
             "Mounting Screw Thread": "M3",

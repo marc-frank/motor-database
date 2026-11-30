@@ -15,6 +15,11 @@
         "2050",
         "2550"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Polyimide, rated 240 °C",
@@ -50,6 +55,7 @@
     "Per-KV Values": {
         "2050": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2306XF-2050_Rendering_fd3acd21-bf9d-4103-b8a2-6989a19d500f.JPG",
+            "Torque Constant (Nm/A)": "0.0047",
             "Internal Resistance (mΩ)": "68.0",
             "Overall Length (mm)": "24.5",
             "Shaft Diameter (internal) (mm)": "3.0",
@@ -64,6 +70,7 @@
         },
         "2550": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2306XF-2550_Rendering.JPG",
+            "Torque Constant (Nm/A)": "0.0037",
             "Internal Resistance (mΩ)": "44.0",
             "Overall Length (mm)": "21.5",
             "Shaft Diameter (internal) (mm)": "4.0",

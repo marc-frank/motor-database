@@ -16,6 +16,11 @@
         "437",
         "361"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.0692",
+    "Peak Torque (Nm)": "0.17",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,12 +55,18 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/rbe",
     "Per-KV Values": {
         "552": {
+            "Back-EMF Constant (V/krpm)": "1.81",
+            "Torque Constant (Nm/A)": "0.0172",
             "Internal Resistance (mΩ)": "931.0"
         },
         "437": {
+            "Back-EMF Constant (V/krpm)": "2.29",
+            "Torque Constant (Nm/A)": "0.0218",
             "Internal Resistance (mΩ)": "1466.0"
         },
         "361": {
+            "Back-EMF Constant (V/krpm)": "2.77",
+            "Torque Constant (Nm/A)": "0.0264",
             "Internal Resistance (mΩ)": "2270.0"
         }
     }

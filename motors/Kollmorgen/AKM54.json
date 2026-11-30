@@ -19,6 +19,11 @@
         "19.5",
         "21.1"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -53,21 +58,45 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-series-ac-synchronous-motors/ac-synchronous-servo-motors",
     "Per-KV Values": {
         "5.4": {
+            "Back-EMF Constant (V/krpm)": "185.0",
+            "Torque Constant (Nm/A)": "2.87",
+            "Rated Torque (Nm)": "14.3",
+            "Peak Torque (Nm)": "38.0",
             "Internal Resistance (mΩ)": "4080.0"
         },
         "6.0": {
+            "Back-EMF Constant (V/krpm)": "166.0",
+            "Torque Constant (Nm/A)": "2.58",
+            "Rated Torque (Nm)": "14.2",
+            "Peak Torque (Nm)": "37.5",
             "Internal Resistance (mΩ)": "3200.0"
         },
         "10.4": {
+            "Back-EMF Constant (V/krpm)": "96.6",
+            "Torque Constant (Nm/A)": "1.51",
+            "Rated Torque (Nm)": "14.4",
+            "Peak Torque (Nm)": "38.4",
             "Internal Resistance (mΩ)": "1080.0"
         },
         "13.7": {
+            "Back-EMF Constant (V/krpm)": "72.9",
+            "Torque Constant (Nm/A)": "1.13",
+            "Rated Torque (Nm)": "14.1",
+            "Peak Torque (Nm)": "37.5",
             "Internal Resistance (mΩ)": "650.0"
         },
         "19.5": {
+            "Back-EMF Constant (V/krpm)": "51.3",
+            "Torque Constant (Nm/A)": "0.79",
+            "Rated Torque (Nm)": "14.1",
+            "Peak Torque (Nm)": "37.6",
             "Internal Resistance (mΩ)": "330.0"
         },
         "21.1": {
+            "Back-EMF Constant (V/krpm)": "47.3",
+            "Torque Constant (Nm/A)": "0.73",
+            "Rated Torque (Nm)": "14.4",
+            "Peak Torque (Nm)": "38.0",
             "Internal Resistance (mΩ)": "270.0"
         }
     }

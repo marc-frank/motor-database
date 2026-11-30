@@ -16,6 +16,11 @@
         "330",
         "435"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 200 °C",
@@ -54,6 +59,7 @@
             "Price ($)": "270.00",
             "Stator Configuration": "24N28P",
             "Pole Count": "28",
+            "Torque Constant (Nm/A)": "0.0434",
             "Internal Resistance (mΩ)": "78.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-220"
         },
@@ -62,6 +68,7 @@
             "Price ($)": "260.00",
             "Stator Configuration": "24N22P",
             "Pole Count": "22",
+            "Torque Constant (Nm/A)": "0.0289",
             "Internal Resistance (mΩ)": "44.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-330"
         },
@@ -70,6 +77,7 @@
             "Price ($)": "260.00",
             "Stator Configuration": "24N22P",
             "Pole Count": "22",
+            "Torque Constant (Nm/A)": "0.0220",
             "Internal Resistance (mΩ)": "31.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-435"
         }

@@ -16,6 +16,11 @@
         "300",
         "660"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -50,12 +55,18 @@
     "Link": "https://www.vertiq.co/60-08-g2",
     "Per-KV Values": {
         "150": {
+            "Torque Constant (Nm/A)": "0.0637",
+            "Rated Torque (Nm)": "1.05",
             "Internal Resistance (mΩ)": "167.0"
         },
         "300": {
+            "Torque Constant (Nm/A)": "0.0318",
+            "Rated Torque (Nm)": "1.05",
             "Internal Resistance (mΩ)": "43.0"
         },
         "660": {
+            "Torque Constant (Nm/A)": "0.0145",
+            "Rated Torque (Nm)": "0.9",
             "Internal Resistance (mΩ)": "10.0"
         }
     }

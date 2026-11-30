@@ -16,6 +16,11 @@
         "20.0",
         "12.3"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
@@ -50,16 +55,28 @@
     "Link": "https://www.alliedmotion.com/brushless-motors/brushless-direct-drive-torque-motors/megaflux-frameless-direct-drive-torque-motors/",
     "Per-KV Values": {
         "45.5": {
+            "Back-EMF Constant (V/krpm)": "22.0",
+            "Torque Constant (Nm/A)": "0.21",
+            "Rated Torque (Nm)": "1.74",
+            "Peak Torque (Nm)": "21.0",
             "Internal Resistance (mΩ)": "500.0",
             "Weight (incl. Cable) (g)": "860.0",
             "Weight (excl. Cable) (g)": "860.0"
         },
         "20.0": {
+            "Back-EMF Constant (V/krpm)": "50.0",
+            "Torque Constant (Nm/A)": "0.48",
+            "Rated Torque (Nm)": "1.86",
+            "Peak Torque (Nm)": "24.0",
             "Internal Resistance (mΩ)": "2190.0",
             "Weight (incl. Cable) (g)": "870.0",
             "Weight (excl. Cable) (g)": "870.0"
         },
         "12.3": {
+            "Back-EMF Constant (V/krpm)": "81.0",
+            "Torque Constant (Nm/A)": "0.77",
+            "Rated Torque (Nm)": "1.90",
+            "Peak Torque (Nm)": "24.0",
             "Internal Resistance (mΩ)": "5440.0",
             "Weight (incl. Cable) (g)": "870.0",
             "Weight (excl. Cable) (g)": "870.0"
