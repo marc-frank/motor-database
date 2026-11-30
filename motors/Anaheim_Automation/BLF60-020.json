@@ -18,6 +18,12 @@
         "35"
     ],
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",

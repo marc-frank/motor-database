@@ -29,6 +29,12 @@
         ["Electrical", [
             "KV (RPM/V)",
             "Internal Resistance (mΩ)",
+            optional("Rated Voltage (V)"),
+            optional("Cell Count (S)"),
+            optional("Continuous Current (A)"),
+            optional("Peak Current (A)"),
+            optional("Continuous Power (W)"),
+            optional("Peak Power (W)"),
             "Winding Type",
             "Enamel Type",
             "Magnet Type",

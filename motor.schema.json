@@ -51,6 +51,30 @@
         "Internal Resistance (mΩ)": {
             "type": "string"
         },
+        "Rated Voltage (V)": {
+            "type": "string",
+            "description": "Rated (nominal) operating voltage in V, or the published range, e.g. \"48.0\" or \"24.0-48.0\"."
+        },
+        "Cell Count (S)": {
+            "type": "string",
+            "description": "LiPo cell count the maker rates the motor for: a whole number or a range, e.g. \"6\" or \"4-6\"."
+        },
+        "Continuous Current (A)": {
+            "type": "string",
+            "description": "Rated or maximum continuous current in A."
+        },
+        "Peak Current (A)": {
+            "type": "string",
+            "description": "Peak (burst) current in A, as published."
+        },
+        "Continuous Power (W)": {
+            "type": "string",
+            "description": "Rated or maximum continuous power in W."
+        },
+        "Peak Power (W)": {
+            "type": "string",
+            "description": "Peak (burst) power in W, as published."
+        },
         "Winding Type": {
             "type": "string"
         },
@@ -160,6 +184,24 @@
                     "Internal Resistance (mΩ)": {
                         "type": "string"
                     },
+                    "Rated Voltage (V)": {
+                        "type": "string"
+                    },
+                    "Cell Count (S)": {
+                        "type": "string"
+                    },
+                    "Continuous Current (A)": {
+                        "type": "string"
+                    },
+                    "Peak Current (A)": {
+                        "type": "string"
+                    },
+                    "Continuous Power (W)": {
+                        "type": "string"
+                    },
+                    "Peak Power (W)": {
+                        "type": "string"
+                    },
                     "Winding Type": {
                         "type": "string"
                     },
@@ -253,6 +295,12 @@
         "Flux Direction",
         "KV (RPM/V)",
         "Internal Resistance (mΩ)",
+        "Rated Voltage (V)",
+        "Cell Count (S)",
+        "Continuous Current (A)",
+        "Peak Current (A)",
+        "Continuous Power (W)",
+        "Peak Power (W)",
         "Winding Type",
         "Enamel Type",
         "Base Type",

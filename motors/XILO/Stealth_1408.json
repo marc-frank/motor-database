@@ -15,6 +15,12 @@
         "3600"
     ],
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "High-temperature copper winding",
     "Base Type": "Naked Bottom",
