@@ -1,0 +1,68 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845895860254/EC-4pole-22-323217-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC-4pole 22 90 W High Power",
+    "Application": "Industrial",
+    "Price ($)": "848.74",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "907",
+        "680",
+        "453",
+        "340",
+        "145"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "125.0",
+    "Weight (excl. Cable) (g)": "125.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "17.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "907": {
+            "Internal Resistance (mΩ)": "323.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/323217"
+        },
+        "680": {
+            "Internal Resistance (mΩ)": "527.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323218"
+        },
+        "453": {
+            "Internal Resistance (mΩ)": "1240.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323219"
+        },
+        "340": {
+            "Internal Resistance (mΩ)": "2370.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323220"
+        },
+        "145": {
+            "Internal Resistance (mΩ)": "13500.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/327739"
+        }
+    }
+}

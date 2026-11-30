@@ -1,0 +1,78 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845892091934/EC-max-22-283856-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC-max 22 25 W",
+    "Application": "Industrial",
+    "Price ($)": "335.29",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "1050",
+        "732",
+        "549",
+        "345",
+        "274"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "",
+    "Cable length (mm)": "150.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "8-pin 2.5 mm (e.g. WCON WF2512-HXX)",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "17.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "1050": {
+            "Internal Resistance (mΩ)": "955.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283856",
+            "Weight (incl. Cable) (g)": "110.0",
+            "Weight (excl. Cable) (g)": "110.0"
+        },
+        "732": {
+            "Internal Resistance (mΩ)": "2100.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283857",
+            "Weight (incl. Cable) (g)": "110.0",
+            "Weight (excl. Cable) (g)": "110.0"
+        },
+        "549": {
+            "Internal Resistance (mΩ)": "3440.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858",
+            "Weight (incl. Cable) (g)": "124.0",
+            "Weight (excl. Cable) (g)": "124.0"
+        },
+        "345": {
+            "Internal Resistance (mΩ)": "9010.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283859",
+            "Weight (incl. Cable) (g)": "110.0",
+            "Weight (excl. Cable) (g)": "110.0"
+        },
+        "274": {
+            "Internal Resistance (mΩ)": "13100.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283860",
+            "Weight (incl. Cable) (g)": "110.0",
+            "Weight (excl. Cable) (g)": "110.0"
+        }
+    }
+}

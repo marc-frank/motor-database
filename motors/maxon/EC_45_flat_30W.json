@@ -1,0 +1,58 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845969588254/EC-flat-45-200142-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 45 flat 30 W",
+    "Application": "Industrial",
+    "Price ($)": "129.70",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "375",
+        "188",
+        "136"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "75.0",
+    "Weight (excl. Cable) (g)": "75.0",
+    "Cable length (mm)": "102.5",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Flexible printed cable (mates Molex 52207-1133)",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "375": {
+            "Internal Resistance (mΩ)": "1160.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/200142"
+        },
+        "188": {
+            "Internal Resistance (mΩ)": "4550.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/339281"
+        },
+        "136": {
+            "Internal Resistance (mΩ)": "6280.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/339282"
+        }
+    }
+}
