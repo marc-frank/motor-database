@@ -168,7 +168,7 @@ Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an is
 - **`Enamel Type`** is the wire's enamel or coating material only (e.g. `Polyimide`). An insulation class or temperature rating goes in the fields below, not here.
 - **`Insulation Class`**: the thermal class of the winding insulation (IEC 60085), one of `A`, `E`, `B`, `F`, `H`, `N`, `R`, `200`, `220`, `250`. A maker's "class C (220 °C)" is `220`.
 - **`Max Winding Temperature (°C)`**: the highest rated winding or winding-wire temperature, a number such as `"180.0"`. Fill it only with a temperature the maker states; don't derive it from the insulation class.
-- **`IP Rating`**: the ingress protection code as published, `IP` and two characters (a digit or `X`): `IP65`, `IPX7`. Several codes are comma-separated: `"IP65, IP67"`. "Waterproof" without a code isn't a rating.
+- **`IP Rating`**: the ingress protection code as published, `IP` and two characters (a digit or `X`), plus `K` for the ISO 20653 high-pressure ratings: `IP65`, `IPX7`, `IP69K`. Several codes are comma-separated: `"IP65, IP67"`. "Waterproof" without a code isn't a rating.
 - **`Cooling`**: one or more of `Air` (including fan-cooled and open motors cooled by the propeller's airflow), `Liquid` (water or coolant jacket), `Oil`, `Conduction` (heat leaves through the mount), comma-separated, primary first. A motor sold in air- and liquid-cooled versions gets the value of the version in its file.
 
 | ❌ | ✅ |
