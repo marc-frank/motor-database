@@ -32,7 +32,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -65,7 +65,7 @@
     "Per-KV Values": {
         "1100": {
             "Weight (incl. Cable) (g)": "48.0",
-            "Weight (excl. Cable) (g)": "48.0",
+            "Weight (excl. Cable) (g)": "not published",
             "Peak Current (A)": "23.0",
             "Peak Power (W)": "270.0"
         },
