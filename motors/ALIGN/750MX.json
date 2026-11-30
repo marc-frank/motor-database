@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "42.0",
     "Stator Height (mm)": "36.0",
     "Stator Configuration": "",
+    "Pole Count": "",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -47,16 +48,19 @@
     "Per-KV Values": {
         "480": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Connector": "5.5mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=8999&language=en"
         },
         "530": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Connector": "not published",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=5508&language=en"
         },
         "930": {
             "Stator Configuration": "12N8P",
+            "Pole Count": "8",
             "Connector": "5.5mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=9056&language=en"
         }
