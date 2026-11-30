@@ -65,6 +65,7 @@ FORMATS = {
     "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
     "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
     "Overall Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "52.0"'),
+    "Gear Ratio": (r"\d+(?:\.\d+)?:1", 'a ratio "N:1", e.g. "9:1", "6.33:1", or "1:1" for direct drive'),
     "Pole Count": (COUNT, 'a whole number of magnet poles, e.g. "14"'),
 }
 STATOR_CONFIGURATION = re.compile(r"\d+N(\d+)P", re.I)  # slots N, poles P, e.g. 12N14P

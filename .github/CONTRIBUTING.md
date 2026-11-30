@@ -176,6 +176,19 @@ The motor's outside size, for fitting it into a design. Numbers in mm like any o
 | --- | --- |
 | `Outer Diameter (mm)`: `"Ø28"` | `"28.0"` |
 | `Length (mm)` from the name `2836` | the drawing's value, or `""` |
+### Gear Ratio
+
+- The reduction of a gearbox built into the motor or actuator, as `"N:1"`: how many turns the motor makes per turn of the output shaft. `N` is a whole or decimal number, as published: `"9:1"`, `"6.33:1"`.
+- `"1:1"` means direct drive (no gearbox), as with nearly all drone, gimbal and airplane outrunners.
+- A maker's "1:9", "i=9" or "reduction 9" is `"9:1"`.
+- When the gearbox is optional or sold in several ratios, give each ratio its own motor file (or set it per KV if the KV differs), as the maker lists them.
+- Specs measured at the gearbox output (output speed, "KV after reduction", output torque) aren't the motor's own values: `KV (RPM/V)` is the motor's KV.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"1:9"` | `"9:1"` |
+| `"9"` | `"9:1"` |
+| `"direct drive"` | `"1:1"` |
 
 ### Link
 
