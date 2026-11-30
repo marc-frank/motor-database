@@ -31,7 +31,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 straight or right-angle connectors (on body), or flying cable",
-    "Sensors": "Hall, Thermistor (thermal switch)",
+    "Sensors": "Hall",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "9.525",
     "Shaft Diameter (internal) (mm)": "not published",
