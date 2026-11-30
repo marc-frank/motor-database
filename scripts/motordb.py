@@ -62,6 +62,9 @@ def one_of(values, several=False, detail=False):
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
+    "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
+    "Overall Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "52.0"'),
 }
 
 

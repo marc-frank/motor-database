@@ -139,6 +139,20 @@ What the motor is made for, as the maker markets it (product category, series pa
 
 Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an issue to propose a new one.
 
+### Outer dimensions
+
+The motor's outside size, for fitting it into a design. Numbers in mm like any other unit field.
+
+- **`Outer Diameter (mm)`**: the largest diameter of the housing, can or bell (not the stator). For a motor with a square flange (NEMA 17/23/34 and other square-housing servo motors), the flange width across the flats.
+- **`Length (mm)`**: the motor body along the shaft axis, from the mounting face or base to the end of the can or housing, without the shaft.
+- **`Overall Length (mm)`**: the full length including the protruding shaft (and a rear shaft, if any).
+- Take them from the maker's drawing or spec table. Don't read them off a model number: FPV codes such as `2207` are stator sizes, and RC can codes such as `2836` are only a naming convention.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Outer Diameter (mm)`: `"Ø28"` | `"28.0"` |
+| `Length (mm)` from the name `2836` | the drawing's value, or `""` |
+
 ### Link
 
 - The manufacturer's product page for this motor (not a reseller), if there is one.
