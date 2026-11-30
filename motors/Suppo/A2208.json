@@ -3,7 +3,7 @@
     "Manufacturer": "Suppo",
     "Name": "A2208",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -69,25 +69,29 @@
             "Link": "https://www.altitudehobbies.com/products/suppo-2208-12-1800kv-brushless-motor-park-370-equiv",
             "Peak Current (A)": "16.0",
             "Internal Resistance (mΩ)": "90.0",
-            "Peak Power (W)": "177.0"
+            "Peak Power (W)": "177.0",
+            "Price ($)": "12.99"
         },
         "1450": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2208-14-1450kv-brushless-motor-park-370-equiv",
             "Peak Current (A)": "12.0",
             "Internal Resistance (mΩ)": "140.0",
-            "Peak Power (W)": "133.0"
+            "Peak Power (W)": "133.0",
+            "Price ($)": "17.59"
         },
         "1100": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2208-17-1100kv-brushless-motor-park-370-equiv",
             "Peak Current (A)": "8.0",
             "Internal Resistance (mΩ)": "225.0",
-            "Peak Power (W)": "100.0"
+            "Peak Power (W)": "100.0",
+            "Price ($)": "17.59"
         },
         "2600": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2208-8-2600kv-brushless-motor-park-370-equiv",
             "Peak Current (A)": "20.0",
             "Internal Resistance (mΩ)": "62.0",
-            "Peak Power (W)": "220.0"
+            "Peak Power (W)": "220.0",
+            "Price ($)": "12.99"
         }
     }
 }

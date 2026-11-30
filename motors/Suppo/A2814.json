@@ -3,7 +3,7 @@
     "Manufacturer": "Suppo",
     "Name": "A2814",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -68,14 +68,16 @@
             "Cell Count (S)": "2-3",
             "Peak Current (A)": "40.0",
             "Internal Resistance (mΩ)": "50.0",
-            "Peak Power (W)": "445.0"
+            "Peak Power (W)": "445.0",
+            "Price ($)": "23.99"
         },
         "1000": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2814-8-1000kv-brushless-motor-park-480-equiv",
             "Cell Count (S)": "3-4",
             "Peak Current (A)": "35.0",
             "Internal Resistance (mΩ)": "72.0",
-            "Peak Power (W)": "518.0"
+            "Peak Power (W)": "518.0",
+            "Price ($)": "30.79"
         }
     }
 }

@@ -3,7 +3,7 @@
     "Manufacturer": "Suppo",
     "Name": "A2810",
     "Application": "RC Airplane",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -68,19 +68,22 @@
             "Link": "https://www.altitudehobbies.com/products/suppo-2810-11-1100kv-brushless-motor-park-450-equiv",
             "Peak Current (A)": "35.0",
             "Internal Resistance (mΩ)": "108.0",
-            "Peak Power (W)": "389.0"
+            "Peak Power (W)": "389.0",
+            "Price ($)": "22.99"
         },
         "1000": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2810-12-1000kv-brushless-motor-park-450-equiv",
             "Peak Current (A)": "31.0",
             "Internal Resistance (mΩ)": "130.0",
-            "Peak Power (W)": "350.0"
+            "Peak Power (W)": "350.0",
+            "Price ($)": "21.99"
         },
         "1350": {
             "Link": "https://www.altitudehobbies.com/products/suppo-2810-9-1350kv-brushless-motor-park-450-equiv",
             "Peak Current (A)": "45.0",
             "Internal Resistance (mΩ)": "85.0",
-            "Peak Power (W)": "500.0"
+            "Peak Power (W)": "500.0",
+            "Price ($)": "21.99"
         }
     }
 }
