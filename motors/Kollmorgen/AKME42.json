@@ -19,7 +19,7 @@
         "36.4"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -55,18 +55,38 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
     "Per-KV Values": {
         "6.5": {
+            "Back-EMF Constant (V/krpm)": "154.0",
+            "Torque Constant (Nm/A)": "2.39",
+            "Rated Torque (Nm)": "3.20",
+            "Peak Torque (Nm)": "11.0",
             "Internal Resistance (mΩ)": "27500.0"
         },
         "12.4": {
+            "Back-EMF Constant (V/krpm)": "80.9",
+            "Torque Constant (Nm/A)": "1.26",
+            "Rated Torque (Nm)": "3.28",
+            "Peak Torque (Nm)": "11.2",
             "Internal Resistance (mΩ)": "7500.0"
         },
         "21.1": {
+            "Back-EMF Constant (V/krpm)": "47.5",
+            "Torque Constant (Nm/A)": "0.74",
+            "Rated Torque (Nm)": "3.38",
+            "Peak Torque (Nm)": "11.40",
             "Internal Resistance (mΩ)": "2510.0"
         },
         "26.1": {
+            "Back-EMF Constant (V/krpm)": "38.3",
+            "Torque Constant (Nm/A)": "0.59",
+            "Rated Torque (Nm)": "3.41",
+            "Peak Torque (Nm)": "11.5",
             "Internal Resistance (mΩ)": "1650.0"
         },
         "36.4": {
+            "Back-EMF Constant (V/krpm)": "27.5",
+            "Torque Constant (Nm/A)": "0.43",
+            "Rated Torque (Nm)": "3.44",
+            "Peak Torque (Nm)": "11.6",
             "Internal Resistance (mΩ)": "800.0"
         }
     }

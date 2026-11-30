@@ -16,7 +16,7 @@
         "78.7"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -52,9 +52,17 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-low-voltage-servo-motor/akm-dc-servo-motor-low-voltage",
     "Per-KV Values": {
         "58.1": {
+            "Back-EMF Constant (V/krpm)": "17.2",
+            "Torque Constant (Nm/A)": "0.265",
+            "Rated Torque (Nm)": "3.82",
+            "Peak Torque (Nm)": "14.5",
             "Internal Resistance (mΩ)": "262.0"
         },
         "78.7": {
+            "Back-EMF Constant (V/krpm)": "12.7",
+            "Torque Constant (Nm/A)": "0.196",
+            "Rated Torque (Nm)": "3.83",
+            "Peak Torque (Nm)": "14.6",
             "Internal Resistance (mΩ)": "139.0"
         }
     }

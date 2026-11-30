@@ -17,7 +17,7 @@
         "8.4"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -53,12 +53,24 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "6.1": {
+            "Back-EMF Constant (V/krpm)": "163.7",
+            "Torque Constant (Nm/A)": "2.32",
+            "Rated Torque (Nm)": "21.4",
+            "Peak Torque (Nm)": "58.2",
             "Internal Resistance (mΩ)": "1400.0"
         },
         "7.5": {
+            "Back-EMF Constant (V/krpm)": "133.2",
+            "Torque Constant (Nm/A)": "1.90",
+            "Rated Torque (Nm)": "21.5",
+            "Peak Torque (Nm)": "58.7",
             "Internal Resistance (mΩ)": "910.0"
         },
         "8.4": {
+            "Back-EMF Constant (V/krpm)": "119.3",
+            "Torque Constant (Nm/A)": "1.70",
+            "Rated Torque (Nm)": "21.1",
+            "Peak Torque (Nm)": "58.7",
             "Internal Resistance (mΩ)": "750.0"
         }
     }

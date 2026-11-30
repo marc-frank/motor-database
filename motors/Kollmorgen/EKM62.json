@@ -18,7 +18,7 @@
         "23.7"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -54,15 +54,31 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/ekm-series",
     "Per-KV Values": {
         "6.3": {
+            "Back-EMF Constant (V/krpm)": "159.0",
+            "Torque Constant (Nm/A)": "2.47",
+            "Rated Torque (Nm)": "11.7",
+            "Peak Torque (Nm)": "29.6",
             "Internal Resistance (mΩ)": "4130.0"
         },
         "12.2": {
+            "Back-EMF Constant (V/krpm)": "82.1",
+            "Torque Constant (Nm/A)": "1.28",
+            "Rated Torque (Nm)": "12.0",
+            "Peak Torque (Nm)": "29.9",
             "Internal Resistance (mΩ)": "1080.0"
         },
         "17.0": {
+            "Back-EMF Constant (V/krpm)": "58.8",
+            "Torque Constant (Nm/A)": "0.91",
+            "Rated Torque (Nm)": "12.0",
+            "Peak Torque (Nm)": "30.0",
             "Internal Resistance (mΩ)": "570.0"
         },
         "23.7": {
+            "Back-EMF Constant (V/krpm)": "42.2",
+            "Torque Constant (Nm/A)": "0.66",
+            "Rated Torque (Nm)": "12.1",
+            "Peak Torque (Nm)": "30.2",
             "Internal Resistance (mΩ)": "300.0"
         }
     }
