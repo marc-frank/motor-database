@@ -31,7 +31,7 @@
     "Cable Gauge (AWG)": "16",
     "Connector": "4mm bullet",
     "Sensors": "",
-    "Integrated Controller": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "3.175",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -51,14 +51,14 @@
         "6350": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0104-00_947e0f07-6b97-49da-8664-89a2931626bb.jpg",
             "Price ($)": "109.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-6350kv-motor-060-0104-00",
-            "Weight (incl. Cable) (g)": "118.8"
+            "Weight (incl. Cable) (g)": "118.8",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-6350kv-motor-060-0104-00"
         },
         "8450": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0105-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-8450kv-motor-060-0105-00",
-            "Weight (incl. Cable) (g)": "114.8"
+            "Weight (incl. Cable) (g)": "114.8",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1007-8450kv-motor-060-0105-00"
         }
     }
 }

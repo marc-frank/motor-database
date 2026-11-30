@@ -30,8 +30,8 @@
     "Cable length (mm)": "250",
     "Cable Gauge (AWG)": "18",
     "Connector": "none",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Hollow",
@@ -49,12 +49,12 @@
     "Link": "https://www.mepsking.shop/neon-2812-fpv-drone-motor.html",
     "Per-KV Values": {
         "900": {
-            "Weight (incl. Cable) (g)": "75.0",
-            "Internal Resistance (mΩ)": "82"
+            "Internal Resistance (mΩ)": "82",
+            "Weight (incl. Cable) (g)": "75.0"
         },
         "1150": {
-            "Weight (incl. Cable) (g)": "78",
-            "Internal Resistance (mΩ)": "57"
+            "Internal Resistance (mΩ)": "57",
+            "Weight (incl. Cable) (g)": "78"
         }
     }
 }
