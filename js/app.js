@@ -348,22 +348,23 @@
         return null;
     }
 
-    // Per-column filter: numeric columns accept "1950" (equals), ">1900", "<=30", "1700-2000", or several
-    // of these at once (">1900 <2500");
-    // anything else (and every text column) is a case-insensitive match on all space-separated words.
-    function makeMatcher(c, query) {
-        var q = query.trim().toLowerCase();
-        if (!q) return null;
+    function escapeRe(t) {
+        return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    // One alternative of a column filter (see makeMatcher). Number columns: "1950" (equals), ">1900",
+    // "<=30", "1700-2000", or several that must all hold (">1900 <2500"). Otherwise every word must occur
+    // in the cell; a word in quotes ("rc") must be a whole word, so it doesn't match inside "aircraft".
+    function matchOne(c, q) {
         if (c.num) {
             // Size compares as its 4-digit code, e.g. "2207-2306".
             var val = c.id === "size"
                 ? function (r) { return /^\d{4}$/.test(r._size) ? +r._size : null; }
                 : function (r) { return num(r[c.id]); };
-            // Several conditions can be combined and must all hold: ">1900 <2500", ">=20, <=30", ">1500 and <2000".
             var norm = q
                 .replace(/(<=|>=|<|>|=)\s+/g, "$1")
                 .replace(/(\d)\s*(?:–|\.\.|-)\s*(?=-?\d)/g, "$1-");
-            var parts = norm.split(/\s*(?:[\s,;&]|\band\b)\s*/).filter(function (t) { return t && !/^(<=|>=|<|>|=)$/.test(t); });
+            var parts = norm.split(/\s*(?:[\s&]|\band\b)\s*/).filter(function (t) { return t && !/^(<=|>=|<|>|=)$/.test(t); });
             var conds = parts.map(function (t) { return numCondition(c, t, val); });
             if (conds.length && conds.every(Boolean)) {
                 return function (r) {
@@ -372,11 +373,31 @@
                 };
             }
         }
-        var words = q.split(/\s+/);
+        var tests = (q.match(/"[^"]*"?|[^\s"]+/g) || [])
+            .map(function (w) {
+                if (w.charAt(0) !== '"') return function (t) { return t.indexOf(w) !== -1; };
+                var inner = w.replace(/"/g, "").trim();
+                if (!inner) return null;
+                var re = new RegExp("(^|[^a-z0-9])" + escapeRe(inner) + "($|[^a-z0-9])");
+                return function (t) { return re.test(t); };
+            })
+            .filter(Boolean);
         return function (r) {
             var t = c.text(r).toLowerCase();
-            for (var i = 0; i < words.length; i++) if (t.indexOf(words[i]) === -1) return false;
+            for (var i = 0; i < tests.length; i++) if (!tests[i](t)) return false;
             return true;
+        };
+    }
+
+    // Per-column filter. Alternatives separated by "," "|" or "or" are OR-ed: "fpv, rc" keeps rows that
+    // match either; "1950, 2400" either KV. Within one alternative everything must hold (see matchOne).
+    function makeMatcher(c, query) {
+        var alts = query.trim().toLowerCase().split(/\s*(?:[,|]|\bor\b)\s*/).filter(Boolean);
+        var matchers = alts.map(function (a) { return matchOne(c, a); });
+        if (!matchers.length) return null;
+        return function (r) {
+            for (var i = 0; i < matchers.length; i++) if (matchers[i](r)) return true;
+            return false;
         };
     }
 
@@ -435,10 +456,10 @@
             .map(function (c) {
                 var cls = c.cls ? ' class="' + c.cls + '"' : "";
                 if (c.noFilter) return "<th" + cls + "></th>";
-                var tip = c.num ? "A value (1950), a range (1700-2000) or conditions: >1900, <=30, >1900 <2500" : "Matches every word typed";
+                var tip = c.num ? "A value (1950), a range (1700-2000) or conditions (>1900 <2500). Either of several: 1950, 2400" : "Every word must appear. Either of several: fpv, rc. Whole word only: \"rc\"";
                 return (
                     "<th" + cls + '><input type="search"' + (state.f[c.id] ? ' class="active"' : "") + ' data-filter="' + esc(c.id) + '" value="' + esc(state.f[c.id] || "") +
-                    '" placeholder="filter" title="' + tip + '" aria-label="Filter ' + esc(c.label) + '" autocomplete="off" /></th>'
+                    '" placeholder="filter" title="' + esc(tip) + '" aria-label="Filter ' + esc(c.label) + '" autocomplete="off" /></th>'
                 );
             })
             .join("");
