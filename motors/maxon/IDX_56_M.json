@@ -1,0 +1,53 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8838508544030/Produktbild-IDX-56-M-24V-Motor-Detail.jpg",
+    "Manufacturer": "maxon",
+    "Name": "IDX 56 M",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "242",
+        "153"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "815.0",
+    "Weight (excl. Cable) (g)": "815.0",
+    "Cable length (mm)": "0.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "M12 5-pin L-coded (power), M12 17-pin A-coded (sensor)",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "69.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "242": {
+            "Internal Resistance (mΩ)": "59.2",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-M-MOTOR/IDX56MA0STD4Y543B"
+        },
+        "153": {
+            "Internal Resistance (mΩ)": "144.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-M-MOTOR/IDX56MA0STD4Y589B"
+        }
+    }
+}

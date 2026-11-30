@@ -1,0 +1,58 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845819609118/ECX-8-M-Mit-Hallsensor-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "ECX SPEED 8 M",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "6230",
+        "3780",
+        "1840"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "6.0",
+    "Weight (excl. Cable) (g)": "6.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "28",
+    "Connector": "Lumberg MICA08 (8-pin 1.27 mm)",
+    "Shaft Diameter (external) (mm)": "1.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "",
+    "Per-KV Values": {
+        "6230": {
+            "Internal Resistance (mΩ)": "3020.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1VF44N1IL1D527A"
+        },
+        "3780": {
+            "Internal Resistance (mΩ)": "7800.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1VF44N1IL1D577A"
+        },
+        "1840": {
+            "Internal Resistance (mΩ)": "31800.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX08-SPEED/ECXZ08M1VF44N1IL1D649A"
+        }
+    }
+}

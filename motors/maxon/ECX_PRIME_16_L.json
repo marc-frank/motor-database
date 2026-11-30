@@ -1,0 +1,53 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/9175349919774/Produktbild-ECX-PRIME-16-Detail.jpg",
+    "Manufacturer": "maxon",
+    "Name": "ECX PRIME 16 L",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "740",
+        "555"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "66.0",
+    "Weight (excl. Cable) (g)": "66.0",
+    "Cable length (mm)": "200.0",
+    "Cable Gauge (AWG)": "22",
+    "Connector": "Molex 39-01-2040 (motor), Molex 43025-0600 (Hall)",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "12.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M1.6",
+    "Link": "",
+    "Per-KV Values": {
+        "740": {
+            "Internal Resistance (mΩ)": "1010.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16L1KF50K2IL1Y468A"
+        },
+        "555": {
+            "Internal Resistance (mΩ)": "1830.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16L1KF50K2IL1Y497A"
+        }
+    }
+}
