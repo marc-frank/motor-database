@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -49,13 +49,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-low-voltage-servo-motor/akm-dc-servo-motor-low-voltage",
     "Per-KV Values": {
         "101": {
-            "Internal Resistance (mΩ)": "444.0"
+            "Internal Resistance (mΩ)": "444.0",
+            "Rated Voltage (V)": "96.0",
+            "Continuous Current (A)": "9.82",
+            "Peak Current (A)": "39.3",
+            "Continuous Power (W)": "751.0"
         },
         "138": {
-            "Internal Resistance (mΩ)": "234.0"
+            "Internal Resistance (mΩ)": "234.0",
+            "Rated Voltage (V)": "96.0",
+            "Continuous Current (A)": "13.5",
+            "Peak Current (A)": "54.0",
+            "Continuous Power (W)": "951.0"
         },
         "195": {
-            "Internal Resistance (mΩ)": "115.0"
+            "Internal Resistance (mΩ)": "115.0",
+            "Rated Voltage (V)": "72.0",
+            "Continuous Current (A)": "19.2",
+            "Peak Current (A)": "76.9",
+            "Continuous Power (W)": "989.0"
         }
     }
 }

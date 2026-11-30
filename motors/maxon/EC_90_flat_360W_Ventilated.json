@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "360.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,36 +50,44 @@
     "Link": "",
     "Per-KV Values": {
         "272": {
-            "Internal Resistance (mΩ)": "56.9",
             "Price ($)": "331.32",
-            "Link": "https://www.maxongroup.com/maxon/view/product/607953",
+            "Internal Resistance (mΩ)": "56.9",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "24.1",
             "Cable length (mm)": "300.0",
             "Cable Gauge (AWG)": "14",
-            "Connector": "Molex 171692-0104 (motor), Molex 43025-0600 (Hall)"
+            "Connector": "Molex 171692-0104 (motor), Molex 43025-0600 (Hall)",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607953"
         },
         "136": {
-            "Internal Resistance (mΩ)": "213.0",
             "Price ($)": "321.84",
-            "Link": "https://www.maxongroup.com/maxon/view/product/607950",
+            "Internal Resistance (mΩ)": "213.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "12.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607950"
         },
         "88.1": {
-            "Internal Resistance (mΩ)": "514.0",
             "Price ($)": "321.84",
-            "Link": "https://www.maxongroup.com/maxon/view/product/607951",
+            "Internal Resistance (mΩ)": "514.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "7.66",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607951"
         },
         "44.7": {
-            "Internal Resistance (mΩ)": "2000.0",
             "Price ($)": "321.84",
-            "Link": "https://www.maxongroup.com/maxon/view/product/607952",
+            "Internal Resistance (mΩ)": "2000.0",
+            "Rated Voltage (V)": "60.0",
+            "Continuous Current (A)": "3.75",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607952"
         }
     }
 }

@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -48,10 +48,18 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm-series",
     "Per-KV Values": {
         "155": {
-            "Internal Resistance (mΩ)": "804.0"
+            "Internal Resistance (mΩ)": "804.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "4.50",
+            "Peak Current (A)": "15.5",
+            "Continuous Power (W)": "114.0"
         },
         "248": {
-            "Internal Resistance (mΩ)": "355.0"
+            "Internal Resistance (mΩ)": "355.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.78",
+            "Peak Current (A)": "22.0",
+            "Continuous Power (W)": "103.0"
         }
     }
 }

@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -49,13 +49,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "7.6": {
-            "Internal Resistance (mΩ)": "8700.0"
+            "Internal Resistance (mΩ)": "8700.0",
+            "Rated Voltage (V)": "640.0",
+            "Continuous Current (A)": "2.70",
+            "Peak Current (A)": "11.6",
+            "Continuous Power (W)": "1190.0"
         },
         "14.7": {
-            "Internal Resistance (mΩ)": "2250.0"
+            "Internal Resistance (mΩ)": "2250.0",
+            "Rated Voltage (V)": "640.0",
+            "Continuous Current (A)": "5.23",
+            "Peak Current (A)": "22.4",
+            "Continuous Power (W)": "660.0"
         },
         "26.5": {
-            "Internal Resistance (mΩ)": "700.0"
+            "Internal Resistance (mΩ)": "700.0",
+            "Rated Voltage (V)": "320.0",
+            "Continuous Current (A)": "9.41",
+            "Peak Current (A)": "40.4",
+            "Continuous Power (W)": "960.0"
         }
     }
 }

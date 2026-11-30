@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -50,14 +50,20 @@
     "Per-KV Values": {
         "323": {
             "Internal Resistance (mΩ)": "200.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "134.0",
             "Link": "https://anaheimautomation.com/blws234s-24v-4000.html"
         },
         "208": {
             "Internal Resistance (mΩ)": "450.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "134.0",
             "Link": "https://anaheimautomation.com/blws234s-36v-4000.html"
         },
         "62": {
             "Internal Resistance (mΩ)": "4200.0",
+            "Rated Voltage (V)": "45.0",
+            "Continuous Power (W)": "44.0",
             "Link": "https://anaheimautomation.com/blws234s-45v-1400.html"
         }
     }

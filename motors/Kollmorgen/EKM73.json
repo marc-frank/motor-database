@@ -15,12 +15,12 @@
         "7.3"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -48,10 +48,16 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/ekm-series",
     "Per-KV Values": {
         "5.0": {
-            "Internal Resistance (mΩ)": "760.0"
+            "Internal Resistance (mΩ)": "760.0",
+            "Continuous Current (A)": "13.6",
+            "Peak Current (A)": "40.8",
+            "Continuous Power (W)": "6000.0"
         },
         "7.3": {
-            "Internal Resistance (mΩ)": "380.0"
+            "Internal Resistance (mΩ)": "380.0",
+            "Continuous Current (A)": "19.5",
+            "Peak Current (A)": "58.6",
+            "Continuous Power (W)": "7640.0"
         }
     }
 }

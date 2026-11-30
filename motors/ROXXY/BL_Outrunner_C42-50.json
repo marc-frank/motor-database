@@ -17,12 +17,12 @@
         "620"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "10.0-20.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -51,21 +51,28 @@
     "Per-KV Values": {
         "1000": {
             "Price ($)": "95.72",
+            "Peak Current (A)": "80.0",
+            "Continuous Power (W)": "950.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-05-p4811/"
         },
         "800": {
             "Price ($)": "92.43",
+            "Peak Current (A)": "70.0",
+            "Continuous Power (W)": "850.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-06-p4812/"
         },
         "720": {
             "Price ($)": "91.34",
+            "Peak Current (A)": "60.0",
+            "Continuous Power (W)": "810.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-08-p4778/"
         },
         "620": {
             "Price ($)": "51.30",
+            "Continuous Power (W)": "800.0",
             "Weight (incl. Cable) (g)": "not published",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c42-50-620kv-antaris-p6532/"
         }

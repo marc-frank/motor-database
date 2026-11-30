@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "14.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -51,21 +51,29 @@
     "Per-KV Values": {
         "1240": {
             "Internal Resistance (mΩ)": "1650.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.49",
             "Weight (incl. Cable) (g)": "45.0",
             "Weight (excl. Cable) (g)": "45.0"
         },
         "935": {
             "Internal Resistance (mΩ)": "2990.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "1.11",
             "Weight (incl. Cable) (g)": "45.0",
             "Weight (excl. Cable) (g)": "45.0"
         },
         "620": {
             "Internal Resistance (mΩ)": "6300.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.76",
             "Weight (incl. Cable) (g)": "45.0",
             "Weight (excl. Cable) (g)": "45.0"
         },
         "490": {
             "Internal Resistance (mΩ)": "11200.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.57",
             "Weight (incl. Cable) (g)": "49.0",
             "Weight (excl. Cable) (g)": "49.0"
         }

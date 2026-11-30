@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -48,10 +48,18 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-series-ac-synchronous-motors/ac-synchronous-servo-motors",
     "Per-KV Values": {
         "55.9": {
-            "Internal Resistance (mΩ)": "13500.0"
+            "Internal Resistance (mΩ)": "13500.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "1.48",
+            "Peak Current (A)": "5.93",
+            "Continuous Power (W)": "300.0"
         },
         "91.7": {
-            "Internal Resistance (mΩ)": "5410.0"
+            "Internal Resistance (mΩ)": "5410.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "2.40",
+            "Peak Current (A)": "9.6",
+            "Continuous Power (W)": "270.0"
         }
     }
 }

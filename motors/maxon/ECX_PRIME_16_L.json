@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "50.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,14 @@
     "Per-KV Values": {
         "740": {
             "Internal Resistance (mΩ)": "1010.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.99",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16L1KF50K2IL1Y468A"
         },
         "555": {
             "Internal Resistance (mΩ)": "1830.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.45",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16L1KF50K2IL1Y497A"
         }
     }

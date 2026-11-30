@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,16 @@
     "Per-KV Values": {
         "1667": {
             "Internal Resistance (mΩ)": "1300.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.7",
+            "Continuous Power (W)": "35.0",
             "Link": "https://anaheimautomation.com/blu063s-24v-32000-sl.html"
         },
         "1266": {
             "Internal Resistance (mΩ)": "2300.0",
+            "Rated Voltage (V)": "32.0",
+            "Continuous Current (A)": "2.5",
+            "Continuous Power (W)": "40.0",
             "Link": "https://anaheimautomation.com/blu063s-32v-32000-sl.html"
         }
     }

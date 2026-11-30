@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -50,16 +50,22 @@
     "Per-KV Values": {
         "30.3": {
             "Internal Resistance (mΩ)": "230.0",
+            "Rated Voltage (V)": "48.0",
+            "Peak Current (A)": "130.0",
             "Weight (incl. Cable) (g)": "1720.0",
             "Weight (excl. Cable) (g)": "1720.0"
         },
         "15.2": {
             "Internal Resistance (mΩ)": "890.0",
+            "Rated Voltage (V)": "150.0",
+            "Peak Current (A)": "65.0",
             "Weight (incl. Cable) (g)": "1710.0",
             "Weight (excl. Cable) (g)": "1710.0"
         },
         "10.2": {
             "Internal Resistance (mΩ)": "1960.0",
+            "Rated Voltage (V)": "300.0",
+            "Peak Current (A)": "43.0",
             "Weight (incl. Cable) (g)": "1690.0",
             "Weight (excl. Cable) (g)": "1690.0"
         }

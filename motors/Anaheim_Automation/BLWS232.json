@@ -21,11 +21,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -55,36 +55,50 @@
         "62": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "22000.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Power (W)": "1.3",
             "Link": "https://anaheimautomation.com/blws232s-12v-500.html"
         },
         "250": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "820.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "46.0",
             "Link": "https://anaheimautomation.com/blws232s-24v-4000.html"
         },
         "105": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "6880.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "16.0",
             "Link": "https://anaheimautomation.com/blws232s-24v-1350.html"
         },
         "222": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "2400.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "42.0",
             "Link": "https://anaheimautomation.com/blws232s-36v-4000.html"
         },
         "333": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "240.0",
+            "Rated Voltage (V)": "47.0",
+            "Continuous Power (W)": "125.0",
             "Link": "https://anaheimautomation.com/blws232s-47v-12000.html"
         },
         "2381": {
             "Price ($)": "96.00",
             "Internal Resistance (mΩ)": "41.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Power (W)": "101.0",
             "Link": "https://anaheimautomation.com/blws232d-12v-9700.html"
         },
         "159": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "3850.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Power (W)": "46.0",
             "Link": "https://anaheimautomation.com/blws232d-48v-4000.html"
         }
     }

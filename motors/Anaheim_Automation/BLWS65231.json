@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "23.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -49,12 +49,16 @@
     "Per-KV Values": {
         "278": {
             "Internal Resistance (mΩ)": "2060.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.7",
             "Weight (incl. Cable) (g)": "226.8",
             "Weight (excl. Cable) (g)": "226.8",
             "Link": "https://anaheimautomation.com/blws65231s-24v-4000.html"
         },
         "182": {
             "Internal Resistance (mΩ)": "4300.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "3.5",
             "Weight (incl. Cable) (g)": "272.2",
             "Weight (excl. Cable) (g)": "272.2",
             "Link": "https://anaheimautomation.com/blws65231s-36v-4000.html"

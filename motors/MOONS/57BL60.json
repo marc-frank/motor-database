@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "60.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
     "Base Type": "Closed Bottom",
@@ -48,10 +48,14 @@
     "Link": "https://www.moonsindustries.com/series/s57-series-brushless-dc-motors-a050102",
     "Per-KV Values": {
         "297": {
-            "Internal Resistance (mΩ)": "480.0"
+            "Internal Resistance (mΩ)": "480.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.2"
         },
         "143": {
-            "Internal Resistance (mΩ)": "1800.0"
+            "Internal Resistance (mΩ)": "1800.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.6"
         }
     }
 }

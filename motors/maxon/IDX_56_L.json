@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "400.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,14 @@
     "Per-KV Values": {
         "144": {
             "Internal Resistance (mΩ)": "93.8",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "14.8",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y543B"
         },
         "114": {
             "Internal Resistance (mΩ)": "146.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "10.3",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y566B"
         }
     }

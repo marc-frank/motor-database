@@ -20,11 +20,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -53,31 +53,49 @@
     "Per-KV Values": {
         "469": {
             "Internal Resistance (mΩ)": "24.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "20.83",
+            "Continuous Power (W)": "189.0",
             "Weight (incl. Cable) (g)": "1601.2",
             "Link": "https://anaheimautomation.com/bly342s-12v-3000.html"
         },
         "218": {
             "Internal Resistance (mΩ)": "66.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "12.61",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-24v-3000.html"
         },
         "196": {
             "Internal Resistance (mΩ)": "120.0",
+            "Rated Voltage (V)": "30.0",
+            "Continuous Current (A)": "10.09",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-30v-3000.html"
         },
         "116": {
             "Internal Resistance (mΩ)": "180.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "5.88",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-48v-3200.html"
         },
         "45": {
             "Internal Resistance (mΩ)": "800.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "4.51",
+            "Continuous Power (W)": "147.0",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-48v-1000.html"
         },
         "35": {
             "Internal Resistance (mΩ)": "3260.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "1.86",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-160v-3000.html"
         }

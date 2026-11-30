@@ -16,12 +16,12 @@
         "1949"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "14.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -49,13 +49,19 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/rbe",
     "Per-KV Values": {
         "1431": {
-            "Internal Resistance (mΩ)": "2110.0"
+            "Internal Resistance (mΩ)": "2110.0",
+            "Continuous Current (A)": "2.27",
+            "Peak Current (A)": "4.33"
         },
         "1130": {
-            "Internal Resistance (mΩ)": "3370.0"
+            "Internal Resistance (mΩ)": "3370.0",
+            "Continuous Current (A)": "1.79",
+            "Peak Current (A)": "3.43"
         },
         "1949": {
-            "Internal Resistance (mΩ)": "1080.0"
+            "Internal Resistance (mΩ)": "1080.0",
+            "Continuous Current (A)": "3.09",
+            "Peak Current (A)": "6.13"
         }
     }
 }

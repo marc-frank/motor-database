@@ -19,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "25.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -52,33 +52,43 @@
     "Per-KV Values": {
         "1050": {
             "Internal Resistance (mΩ)": "955.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283856",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.71",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283856"
         },
         "732": {
             "Internal Resistance (mΩ)": "2100.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283857",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "1.8",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283857"
         },
         "549": {
             "Internal Resistance (mΩ)": "3440.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.4",
             "Weight (incl. Cable) (g)": "124.0",
-            "Weight (excl. Cable) (g)": "124.0"
+            "Weight (excl. Cable) (g)": "124.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858"
         },
         "345": {
             "Internal Resistance (mΩ)": "9010.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283859",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.872",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283859"
         },
         "274": {
             "Internal Resistance (mΩ)": "13100.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283860",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.716",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283860"
         }
     }
 }

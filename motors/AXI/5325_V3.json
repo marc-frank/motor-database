@@ -17,11 +17,11 @@
         "232"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -51,18 +51,30 @@
     "Per-KV Values": {
         "232": {
             "Internal Resistance (mΩ)": "30.0",
+            "Cell Count (S)": "10",
+            "Peak Current (A)": "76.0",
+            "Peak Power (W)": "2850.0",
             "Link": "https://www.modelmotors.cz/product/detail/264/"
         },
         "280": {
             "Internal Resistance (mΩ)": "21.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "79.0",
+            "Peak Power (W)": "2430.0",
             "Link": "https://www.modelmotors.cz/product/detail/263/"
         },
         "308": {
             "Internal Resistance (mΩ)": "16.0",
+            "Cell Count (S)": "6-8",
+            "Peak Current (A)": "81.0",
+            "Peak Power (W)": "2440.0",
             "Link": "https://www.modelmotors.cz/product/detail/262/"
         },
         "350": {
             "Internal Resistance (mΩ)": "26.0",
+            "Cell Count (S)": "6-8",
+            "Peak Current (A)": "86.0",
+            "Peak Power (W)": "2650.0",
             "Link": "https://www.modelmotors.cz/product/detail/459/"
         }
     }

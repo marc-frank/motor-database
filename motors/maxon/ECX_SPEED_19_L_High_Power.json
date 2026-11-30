@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -51,18 +51,26 @@
     "Per-KV Values": {
         "3210": {
             "Internal Resistance (mΩ)": "90.8",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "8.27",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D399A"
         },
         "2410": {
             "Internal Resistance (mΩ)": "151.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.12",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D428A"
         },
         "1520": {
             "Internal Resistance (mΩ)": "340.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "4.02",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D474A"
         },
         "1260": {
             "Internal Resistance (mΩ)": "518.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.09",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX19-SPEED/ECXZ19L1KN46N1IL1D493A"
         }
     }

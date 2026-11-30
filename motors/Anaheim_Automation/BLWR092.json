@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,16 @@
     "Per-KV Values": {
         "917": {
             "Internal Resistance (mΩ)": "3500.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.2",
+            "Continuous Power (W)": "4.1",
             "Link": "https://anaheimautomation.com/blwr092s-12v-8000.html"
         },
         "292": {
             "Internal Resistance (mΩ)": "23000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.1",
+            "Continuous Power (W)": "3.8",
             "Link": "https://anaheimautomation.com/blwr092s-24v-4600.html"
         }
     }

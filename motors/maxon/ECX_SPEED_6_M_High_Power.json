@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "2.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,14 +50,20 @@
     "Per-KV Values": {
         "25800": {
             "Internal Resistance (mΩ)": "766.0",
+            "Rated Voltage (V)": "3.0",
+            "Continuous Current (A)": "1.24",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX06-SPEED/ECXZ06M1KF44N1IL1D436A"
         },
         "10800": {
             "Internal Resistance (mΩ)": "3490.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.517",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX06-SPEED/ECXZ06M1KF44N1IL1D523A"
         },
         "5460": {
             "Internal Resistance (mΩ)": "12400.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.268",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX06-SPEED/ECXZ06M1KF44N1IL1D591A"
         }
     }

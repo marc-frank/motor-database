@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "40.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,14 +50,20 @@
     "Per-KV Values": {
         "789": {
             "Internal Resistance (mΩ)": "275.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "3.7",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22L4ZF46C4IL1Y419A"
         },
         "434": {
             "Internal Resistance (mΩ)": "771.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.13",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22L4ZF46C4IL1Y479A"
         },
         "228": {
             "Internal Resistance (mΩ)": "2620.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.14",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22L4ZF46C4IL1Y543A"
         }
     }

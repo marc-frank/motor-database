@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,14 +50,20 @@
     "Per-KV Values": {
         "1980": {
             "Internal Resistance (mΩ)": "103.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "7.34",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D399A"
         },
         "1370": {
             "Internal Resistance (mΩ)": "187.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "5.11",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D436A"
         },
         "1050": {
             "Internal Resistance (mΩ)": "341.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.66",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22L1KN50N1IL1D462A"
         }
     }

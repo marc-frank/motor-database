@@ -16,12 +16,12 @@
         "25.6"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -49,13 +49,22 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "13.2": {
-            "Internal Resistance (mΩ)": "21400.0"
+            "Internal Resistance (mΩ)": "21400.0",
+            "Continuous Current (A)": "1.48",
+            "Peak Current (A)": "5.90",
+            "Continuous Power (W)": "844.0"
         },
         "18.4": {
-            "Internal Resistance (mΩ)": "10900.0"
+            "Internal Resistance (mΩ)": "10900.0",
+            "Continuous Current (A)": "2.06",
+            "Peak Current (A)": "8.23",
+            "Continuous Power (W)": "1120.0"
         },
         "25.6": {
-            "Internal Resistance (mΩ)": "5490.0"
+            "Internal Resistance (mΩ)": "5490.0",
+            "Continuous Current (A)": "2.90",
+            "Peak Current (A)": "11.6",
+            "Continuous Power (W)": "1160.0"
         }
     }
 }

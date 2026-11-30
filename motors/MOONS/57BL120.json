@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class E",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,14 @@
     "Per-KV Values": {
         "317": {
             "Internal Resistance (mΩ)": "180.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.9",
             "Cable Gauge (AWG)": "18"
         },
         "156": {
             "Internal Resistance (mΩ)": "760.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.0",
             "Cable Gauge (AWG)": "20"
         }
     }

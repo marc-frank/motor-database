@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -51,18 +51,26 @@
     "Per-KV Values": {
         "842": {
             "Internal Resistance (mΩ)": "300.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "4.12",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22M1CF50K2IL1Y409A"
         },
         "561": {
             "Internal Resistance (mΩ)": "657.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.83",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22M1CF50K2IL1Y450A"
         },
         "337": {
             "Internal Resistance (mΩ)": "1800.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.73",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22M1CF50K2IL1Y501A"
         },
         "222": {
             "Internal Resistance (mΩ)": "4130.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.16",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22M1CF50K2IL1Y543A"
         }
     }

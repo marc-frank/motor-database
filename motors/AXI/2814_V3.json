@@ -19,11 +19,11 @@
         "620"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,26 +53,44 @@
     "Per-KV Values": {
         "620": {
             "Internal Resistance (mΩ)": "32.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "30.0",
+            "Peak Power (W)": "590.0",
             "Link": "https://www.modelmotors.cz/product/detail/496/"
         },
         "840": {
             "Internal Resistance (mΩ)": "57.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "26.0",
+            "Peak Power (W)": "355.0",
             "Link": "https://www.modelmotors.cz/product/detail/378/"
         },
         "1035": {
             "Internal Resistance (mΩ)": "33.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "32.0",
+            "Peak Power (W)": "325.0",
             "Link": "https://www.modelmotors.cz/product/detail/376/"
         },
         "1390": {
             "Internal Resistance (mΩ)": "18.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "36.0",
+            "Peak Power (W)": "360.0",
             "Link": "https://www.modelmotors.cz/product/detail/374/"
         },
         "1640": {
             "Internal Resistance (mΩ)": "10.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "46.0",
+            "Peak Power (W)": "460.0",
             "Link": "https://www.modelmotors.cz/product/detail/372/"
         },
         "2850": {
             "Internal Resistance (mΩ)": "6.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "56.0",
+            "Peak Power (W)": "550.0",
             "Link": "https://www.modelmotors.cz/product/detail/370/"
         }
     }

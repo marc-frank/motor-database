@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "128.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -50,16 +50,24 @@
     "Link": "https://www.moonsindustries.com/series/ech19058-high-speed-slotless-brushless-dc-motors-a060119",
     "Per-KV Values": {
         "2650": {
-            "Internal Resistance (mΩ)": "106.0"
+            "Internal Resistance (mΩ)": "106.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "7.47"
         },
         "2190": {
-            "Internal Resistance (mΩ)": "148.0"
+            "Internal Resistance (mΩ)": "148.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.32"
         },
         "1390": {
-            "Internal Resistance (mΩ)": "330.0"
+            "Internal Resistance (mΩ)": "330.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "4.17"
         },
         "1050": {
-            "Internal Resistance (mΩ)": "600.0"
+            "Internal Resistance (mΩ)": "600.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.14"
         }
     }
 }

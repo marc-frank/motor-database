@@ -19,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -51,19 +51,39 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
     "Per-KV Values": {
         "6.5": {
-            "Internal Resistance (mΩ)": "27500.0"
+            "Internal Resistance (mΩ)": "27500.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "1.37",
+            "Peak Current (A)": "5.6",
+            "Continuous Power (W)": "460.0"
         },
         "12.4": {
-            "Internal Resistance (mΩ)": "7500.0"
+            "Internal Resistance (mΩ)": "7500.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "2.67",
+            "Peak Current (A)": "11.0",
+            "Continuous Power (W)": "970.0"
         },
         "21.1": {
-            "Internal Resistance (mΩ)": "2510.0"
+            "Internal Resistance (mΩ)": "2510.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "4.68",
+            "Peak Current (A)": "19.2",
+            "Continuous Power (W)": "1190.0"
         },
         "26.1": {
-            "Internal Resistance (mΩ)": "1650.0"
+            "Internal Resistance (mΩ)": "1650.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "5.9",
+            "Peak Current (A)": "24.0",
+            "Continuous Power (W)": "640.0"
         },
         "36.4": {
-            "Internal Resistance (mΩ)": "800.0"
+            "Internal Resistance (mΩ)": "800.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "8.2",
+            "Peak Current (A)": "33.7",
+            "Continuous Power (W)": "1210.0"
         }
     }
 }

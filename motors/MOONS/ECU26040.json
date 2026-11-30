@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "26.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -50,16 +50,24 @@
     "Link": "https://www.moonsindustries.com/series/ecu26040-slotless-brushless-dc-motors-a060121",
     "Per-KV Values": {
         "848.3": {
-            "Internal Resistance (mΩ)": "700.0"
+            "Internal Resistance (mΩ)": "700.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.95"
         },
         "415": {
-            "Internal Resistance (mΩ)": "2740.0"
+            "Internal Resistance (mΩ)": "2740.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.49"
         },
         "282.3": {
-            "Internal Resistance (mΩ)": "5670.0"
+            "Internal Resistance (mΩ)": "5670.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.04"
         },
         "211": {
-            "Internal Resistance (mΩ)": "10740.0"
+            "Internal Resistance (mΩ)": "10740.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.75"
         }
     }
 }

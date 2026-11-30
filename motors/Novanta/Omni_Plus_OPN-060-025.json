@@ -16,12 +16,12 @@
         "57.5"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -49,13 +49,19 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "149": {
-            "Internal Resistance (mΩ)": "152.0"
+            "Internal Resistance (mΩ)": "152.0",
+            "Continuous Current (A)": "13.6",
+            "Peak Current (A)": "42.0"
         },
         "97.1": {
-            "Internal Resistance (mΩ)": "310.0"
+            "Internal Resistance (mΩ)": "310.0",
+            "Continuous Current (A)": "9.52",
+            "Peak Current (A)": "30.0"
         },
         "57.5": {
-            "Internal Resistance (mΩ)": "1060.0"
+            "Internal Resistance (mΩ)": "1060.0",
+            "Continuous Current (A)": "5.15",
+            "Peak Current (A)": "15.0"
         }
     }
 }

@@ -19,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "200.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -53,30 +53,35 @@
         "250": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "250.0",
+            "Rated Voltage (V)": "24.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-24v-3000.html"
         },
         "167": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "550.0",
+            "Rated Voltage (V)": "36.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-36v-3000.html"
         },
         "476": {
             "Price ($)": "237.00",
             "Internal Resistance (mΩ)": "60.0",
+            "Rated Voltage (V)": "48.0",
             "Weight (incl. Cable) (g)": "1229.2",
             "Link": "https://anaheimautomation.com/blf60s-020-48v-14400.html"
         },
         "123": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "900.0",
+            "Rated Voltage (V)": "48.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-48v-3000.html"
         },
         "35": {
             "Price ($)": "237.00",
             "Internal Resistance (mΩ)": "10500.0",
+            "Rated Voltage (V)": "170.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-170v-3000.html"
         }

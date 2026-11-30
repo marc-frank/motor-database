@@ -15,12 +15,12 @@
         "1330"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "7.0-12.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -48,9 +48,13 @@
     "Link": "",
     "Per-KV Values": {
         "1780": {
+            "Peak Current (A)": "12.0",
+            "Continuous Power (W)": "70.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2220-16-p4789/"
         },
         "1330": {
+            "Peak Current (A)": "10.0",
+            "Continuous Power (W)": "60.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c22-20-20-1330kv-p4790/"
         }
     }

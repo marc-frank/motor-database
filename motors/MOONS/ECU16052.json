@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "21.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -50,16 +50,24 @@
     "Link": "https://www.moonsindustries.com/series/ecu16052-slotless-bldc-motors-a060110",
     "Per-KV Values": {
         "1298": {
-            "Internal Resistance (mΩ)": "770.0"
+            "Internal Resistance (mΩ)": "770.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.42"
         },
         "643": {
-            "Internal Resistance (mΩ)": "3160.0"
+            "Internal Resistance (mΩ)": "3160.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.19"
         },
         "432": {
-            "Internal Resistance (mΩ)": "6740.0"
+            "Internal Resistance (mΩ)": "6740.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.82"
         },
         "334": {
-            "Internal Resistance (mΩ)": "11590.0"
+            "Internal Resistance (mΩ)": "11590.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.62"
         }
     }
 }

@@ -21,11 +21,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -60,36 +60,54 @@
         },
         "1600": {
             "Price ($)": "42.66",
+            "Rated Voltage (V)": "7.0-12.0",
+            "Peak Current (A)": "40.0",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "76.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-30-1600kv-p4819/"
         },
         "1330": {
             "Price ($)": "51.74",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Peak Current (A)": "35.0",
+            "Continuous Power (W)": "300.0",
             "Weight (incl. Cable) (g)": "78.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3530-10-p4802/"
         },
         "950": {
             "Price ($)": "59.84",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Peak Current (A)": "30.0",
+            "Continuous Power (W)": "270.0",
             "Weight (incl. Cable) (g)": "78.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3530-14-p4803/"
         },
         "800": {
             "Price ($)": "62.35",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Peak Current (A)": "19.0",
+            "Continuous Power (W)": "190.0",
             "Weight (incl. Cable) (g)": "76.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-30-800kv-p4824/"
         },
         "500": {
             "Price ($)": "58.96",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Peak Current (A)": "12.0",
+            "Continuous Power (W)": "120.0",
             "Weight (incl. Cable) (g)": "76.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-30-500kv-p4825/"
         },
         "300": {
             "Price ($)": "54.59",
+            "Rated Voltage (V)": "10.0-24.0",
+            "Peak Current (A)": "10.0",
+            "Continuous Power (W)": "130.0",
             "Weight (incl. Cable) (g)": "78.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c35-30-45-300kv-p4826/"

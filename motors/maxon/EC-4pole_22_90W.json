@@ -19,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "90.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -52,22 +52,32 @@
     "Per-KV Values": {
         "907": {
             "Internal Resistance (mΩ)": "323.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "4.32",
             "Link": "https://www.maxongroup.com/maxon/view/product/323217"
         },
         "680": {
             "Internal Resistance (mΩ)": "527.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.34",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323218"
         },
         "453": {
             "Internal Resistance (mΩ)": "1240.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.16",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323219"
         },
         "340": {
             "Internal Resistance (mΩ)": "2370.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.56",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323220"
         },
         "145": {
             "Internal Resistance (mΩ)": "13500.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.679",
             "Link": "https://www.maxongroup.com/maxon/view/product/327739"
         }
     }

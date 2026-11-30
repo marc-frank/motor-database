@@ -21,11 +21,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -53,25 +53,53 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
     "Per-KV Values": {
         "4.2": {
-            "Internal Resistance (mΩ)": "5500.0"
+            "Internal Resistance (mΩ)": "5500.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "4.40",
+            "Peak Current (A)": "13.4",
+            "Continuous Power (W)": "1810.0"
         },
         "5.2": {
-            "Internal Resistance (mΩ)": "3430.0"
+            "Internal Resistance (mΩ)": "3430.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "5.5",
+            "Peak Current (A)": "16.8",
+            "Continuous Power (W)": "2200.0"
         },
         "9.1": {
-            "Internal Resistance (mΩ)": "1140.0"
+            "Internal Resistance (mΩ)": "1140.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "9.7",
+            "Peak Current (A)": "29.7",
+            "Continuous Power (W)": "3350.0"
         },
         "10.2": {
-            "Internal Resistance (mΩ)": "940.0"
+            "Internal Resistance (mΩ)": "940.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "10.8",
+            "Peak Current (A)": "33.3",
+            "Continuous Power (W)": "3380.0"
         },
         "12.5": {
-            "Internal Resistance (mΩ)": "610.0"
+            "Internal Resistance (mΩ)": "610.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "13.5",
+            "Peak Current (A)": "41.4",
+            "Continuous Power (W)": "2870.0"
         },
         "15.8": {
-            "Internal Resistance (mΩ)": "390.0"
+            "Internal Resistance (mΩ)": "390.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "17.0",
+            "Peak Current (A)": "52.0",
+            "Continuous Power (W)": "3400.0"
         },
         "20.7": {
-            "Internal Resistance (mΩ)": "230.0"
+            "Internal Resistance (mΩ)": "230.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "21.8",
+            "Peak Current (A)": "67.0",
+            "Continuous Power (W)": "2810.0"
         }
     }
 }

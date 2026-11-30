@@ -15,12 +15,12 @@
         "323"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "24.0",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class B",
     "Base Type": "Closed Bottom",
@@ -49,10 +49,14 @@
     "Per-KV Values": {
         "645": {
             "Internal Resistance (mΩ)": "73.0",
+            "Continuous Current (A)": "5.4",
+            "Continuous Power (W)": "113.0",
             "Link": "https://anaheimautomation.com/bly174s-24v-12000.html"
         },
         "323": {
             "Internal Resistance (mΩ)": "300.0",
+            "Continuous Current (A)": "7.0",
+            "Continuous Power (W)": "104.0",
             "Link": "https://anaheimautomation.com/bly174s-24v-4000.html"
         }
     }

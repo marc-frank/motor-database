@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -51,18 +51,26 @@
     "Per-KV Values": {
         "598": {
             "Internal Resistance (mΩ)": "323.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "5.82",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32LZF50E6ILACV1Y509A"
         },
         "448": {
             "Internal Resistance (mΩ)": "465.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.7",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32LZF50E6ILACV1Y538A"
         },
         "359": {
             "Internal Resistance (mΩ)": "705.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "3.9",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32LZF50E6ILACV1Y560A"
         },
         "291": {
             "Internal Resistance (mΩ)": "1070.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.19",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32LZF50E6ILACV1Y581A"
         }
     }

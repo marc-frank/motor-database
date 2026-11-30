@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "1000.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -50,12 +50,14 @@
         "122": {
             "Price ($)": "436.00",
             "Internal Resistance (mΩ)": "60.0",
+            "Rated Voltage (V)": "48.0",
             "Cable Gauge (AWG)": "13",
             "Link": "https://anaheimautomation.com/blf80s-100-48v-3000.html"
         },
         "37": {
             "Price ($)": "443.00",
             "Internal Resistance (mΩ)": "625.0",
+            "Rated Voltage (V)": "170.0",
             "Cable Gauge (AWG)": "16",
             "Link": "https://anaheimautomation.com/blf80s-100-170v-3000.html"
         }

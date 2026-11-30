@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "30.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,23 +50,31 @@
     "Link": "",
     "Per-KV Values": {
         "775": {
-            "Internal Resistance (mΩ)": "435.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "435.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.98",
             "Link": "https://www.maxongroup.com/maxon/view/product/539472"
         },
         "387": {
-            "Internal Resistance (mΩ)": "1650.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "1650.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.49",
             "Link": "https://www.maxongroup.com/maxon/view/product/539473"
         },
         "258": {
-            "Internal Resistance (mΩ)": "3950.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "3950.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.961",
             "Link": "https://www.maxongroup.com/maxon/view/product/539474"
         },
         "190": {
-            "Internal Resistance (mΩ)": "6780.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "6780.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.732",
             "Link": "https://www.maxongroup.com/maxon/view/product/539475"
         }
     }

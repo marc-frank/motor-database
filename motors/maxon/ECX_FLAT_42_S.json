@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "40.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,11 +50,15 @@
         "372": {
             "Price ($)": "174.58",
             "Internal Resistance (mΩ)": "1010.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.17",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-42/ECXA42SZF10L8IL1Y601A"
         },
         "192": {
             "Price ($)": "216.03",
             "Internal Resistance (mΩ)": "3260.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.18",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-42/ECXA42SZF10L8IL1Y667A"
         }
     }

@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -48,10 +48,18 @@
     "Link": "https://www.steadywin.cn/en/h-pd-172.html",
     "Per-KV Values": {
         "47.8": {
-            "Internal Resistance (mΩ)": "330.0"
+            "Internal Resistance (mΩ)": "330.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.8",
+            "Peak Current (A)": "33.1",
+            "Continuous Power (W)": "139.2"
         },
         "14.8": {
-            "Internal Resistance (mΩ)": "3890.0"
+            "Internal Resistance (mΩ)": "3890.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.1",
+            "Peak Current (A)": "6.6",
+            "Continuous Power (W)": "75.6"
         }
     }
 }

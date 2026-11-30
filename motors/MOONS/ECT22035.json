@@ -16,11 +16,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "23.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -49,11 +49,15 @@
     "Per-KV Values": {
         "1035": {
             "Price ($)": "353.00",
-            "Internal Resistance (mΩ)": "836.0"
+            "Internal Resistance (mΩ)": "836.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.33"
         },
         "525": {
             "Price ($)": "332.00",
-            "Internal Resistance (mΩ)": "2900.0"
+            "Internal Resistance (mΩ)": "2900.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.25"
         }
     }
 }

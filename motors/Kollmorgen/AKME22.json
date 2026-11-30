@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "370.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -50,16 +50,28 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
     "Per-KV Values": {
         "25.6": {
-            "Internal Resistance (mΩ)": "20000.0"
+            "Internal Resistance (mΩ)": "20000.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "1.36",
+            "Peak Current (A)": "5.6"
         },
         "49.0": {
-            "Internal Resistance (mΩ)": "5200.0"
+            "Internal Resistance (mΩ)": "5200.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "2.68",
+            "Peak Current (A)": "11.0"
         },
         "85.5": {
-            "Internal Resistance (mΩ)": "1770.0"
+            "Internal Resistance (mΩ)": "1770.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "4.73",
+            "Peak Current (A)": "19.4"
         },
         "95.2": {
-            "Internal Resistance (mΩ)": "1400.0"
+            "Internal Resistance (mΩ)": "1400.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "5.28",
+            "Peak Current (A)": "21.7"
         }
     }
 }
