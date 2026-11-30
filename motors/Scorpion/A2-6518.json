@@ -51,7 +51,6 @@
     "Per-KV Values": {
         "180": {
             "Internal Resistance (mΩ)": "28.97",
-            "Cell Count (S)": "14",
             "Continuous Current (A)": "73.0",
             "Peak Current (A)": "100.0",
             "Winding Type": "Delta (10+11T), Multi Strand",
@@ -59,7 +58,6 @@
         },
         "210": {
             "Internal Resistance (mΩ)": "21.5",
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "85.0",
             "Peak Current (A)": "120.0",
             "Winding Type": "Delta (9D), Multi Strand",

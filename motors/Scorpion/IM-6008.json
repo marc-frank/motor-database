@@ -50,14 +50,12 @@
     "Link": "",
     "Per-KV Values": {
         "140": {
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "19.0",
             "Peak Current (A)": "36.0",
             "Peak Power (W)": "1600.0",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/im_series-motors/IM_6008_140/"
         },
         "300": {
-            "Cell Count (S)": "6",
             "Continuous Current (A)": "38.0",
             "Peak Current (A)": "60.0",
             "Peak Power (W)": "1450.0",

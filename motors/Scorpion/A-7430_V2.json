@@ -50,7 +50,6 @@
     "Link": "",
     "Per-KV Values": {
         "155": {
-            "Cell Count (S)": "12-14",
             "Continuous Current (A)": "110.0",
             "Peak Current (A)": "150.0",
             "Winding Type": "Wye (7T 4Y), Single Strand",
@@ -58,7 +57,6 @@
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_74series/A_7430_155/"
         },
         "185": {
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "120.0",
             "Peak Current (A)": "169.0",
             "Winding Type": "Wye (6T 4Y), Single Strand",

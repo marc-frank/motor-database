@@ -51,7 +51,6 @@
     "Per-KV Values": {
         "2300": {
             "Internal Resistance (mΩ)": "70.0",
-            "Cell Count (S)": "3",
             "Continuous Current (A)": "24.0",
             "Continuous Power (W)": "266.0",
             "Winding Type": "Delta (23D), Multi Strand",
@@ -60,7 +59,6 @@
         },
         "2700": {
             "Internal Resistance (mΩ)": "50.0",
-            "Cell Count (S)": "4",
             "Continuous Current (A)": "30.0",
             "Continuous Power (W)": "444.0",
             "Winding Type": "Delta (19D), Multi Strand",

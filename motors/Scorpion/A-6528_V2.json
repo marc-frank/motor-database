@@ -52,7 +52,6 @@
     "Per-KV Values": {
         "160": {
             "Internal Resistance (mΩ)": "11.4",
-            "Cell Count (S)": "12-14",
             "Continuous Current (A)": "80.0",
             "Peak Current (A)": "124.0",
             "Peak Power (W)": "6450.0",
@@ -61,7 +60,6 @@
         },
         "180": {
             "Internal Resistance (mΩ)": "6.85",
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "95.0",
             "Peak Current (A)": "162.0",
             "Peak Power (W)": "7200.0",
@@ -70,7 +68,6 @@
         },
         "200": {
             "Internal Resistance (mΩ)": "8.4",
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "95.0",
             "Peak Current (A)": "162.0",
             "Peak Power (W)": "7200.0",

@@ -50,14 +50,12 @@
     "Link": "",
     "Per-KV Values": {
         "250": {
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "45.0",
             "Peak Current (A)": "70.0",
             "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_42_series/A_4225_250/"
         },
         "500": {
-            "Cell Count (S)": "6",
             "Continuous Current (A)": "100.0",
             "Peak Current (A)": "140.0",
             "Winding Type": "Delta (5D), Multi Strand",

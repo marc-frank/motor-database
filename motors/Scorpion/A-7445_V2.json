@@ -50,7 +50,6 @@
     "Link": "",
     "Per-KV Values": {
         "140": {
-            "Cell Count (S)": "12-14",
             "Continuous Current (A)": "136.0",
             "Peak Current (A)": "192.0",
             "Continuous Power (W)": "7100.0",
@@ -59,7 +58,6 @@
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_74series/A_7445_140_V2/"
         },
         "165": {
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "160.0",
             "Peak Current (A)": "225.0",
             "Continuous Power (W)": "7104.0",
