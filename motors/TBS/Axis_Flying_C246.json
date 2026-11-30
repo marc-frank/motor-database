@@ -16,11 +16,11 @@
         "1850",
         "2650"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,19 +53,19 @@
     "Link": "https://www.team-blacksheep.com/products/product:6953",
     "Per-KV Values": {
         "1650": {
-            "Weight (incl. Cable) (g)": "31.2",
             "Internal Resistance (mΩ)": "69.8",
+            "Weight (incl. Cable) (g)": "31.2",
             "Weight (excl. Cable) (g)": "31.2"
         },
         "1850": {
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "31",
-            "Weight (excl. Cable) (g)": "31.2",
-            "Internal Resistance (mΩ)": "not published"
+            "Weight (excl. Cable) (g)": "31.2"
         },
         "2650": {
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "31",
-            "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
