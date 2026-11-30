@@ -1,0 +1,93 @@
+{
+    "Image": "",
+    "Manufacturer": "QX-Motor",
+    "Name": "QAA2814",
+    "Application": "RC Airplane",
+    "Price ($)": "29.90",
+    "Stator Diameter (mm)": "28.0",
+    "Stator Height (mm)": "14.0",
+    "Stator Configuration": "12N14P",
+    "Pole Count": "14",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "430",
+        "600",
+        "700",
+        "900",
+        "1000",
+        "1100",
+        "1250"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "not published",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "3-6",
+    "Continuous Current (A)": "50.0",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "700.0",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "35.0",
+    "Length (mm)": "36.0",
+    "Overall Length (mm)": "63.7",
+    "Weight (incl. Cable) (g)": "92.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.qx-motor.com/products/qx-motor-qaa2814-2814-3536-600kv-700kv-900kv-1000kv-1100kv-1250kv-brushless-motor-cw-ccw-for-rc-3d-fixed-wing-aircraft-airplane",
+    "Per-KV Values": {
+        "430": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/430b.jpg"
+        },
+        "600": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/600b1.jpg"
+        },
+        "700": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/700b1.jpg"
+        },
+        "900": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/900b6.jpg"
+        },
+        "1000": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/1000b7_6bee73f7-ecfc-4ee6-8629-8696f9666875.jpg"
+        },
+        "1100": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/1100b3.jpg"
+        },
+        "1250": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/1250b2.jpg"
+        }
+    }
+}
