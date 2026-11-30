@@ -31,8 +31,8 @@
     "Cable length (mm)": "",
     "Cable Gauge (AWG)": "not published",
     "Connector": "",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -50,8 +50,8 @@
     "Link": "https://geprc.com/product/gr1102-motors/",
     "Per-KV Values": {
         "11000": {
-            "Connector": "JST-1.25",
-            "Cable length (mm)": "40.0"
+            "Cable length (mm)": "40.0",
+            "Connector": "JST-1.25"
         },
         "9000": {
             "Cable length (mm)": "not published",

@@ -31,8 +31,8 @@
     "Cable length (mm)": "100.0",
     "Cable Gauge (AWG)": "24",
     "Connector": "not published",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "2.0",
     "Shaft Type": "not published",
@@ -50,8 +50,8 @@
     "Link": "",
     "Per-KV Values": {
         "2500": {
-            "Link": "https://geprc.com/product/geprc-gr1408-2500kv-motor/",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Link": "https://geprc.com/product/geprc-gr1408-2500kv-motor/"
         },
         "3500": {
             "Internal Resistance (mΩ)": "98.0",
