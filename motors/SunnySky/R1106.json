@@ -51,13 +51,22 @@
     "Link": "https://en.rcsunnysky.com/r-fpvracingmachineseries/1179.html",
     "Per-KV Values": {
         "5500": {
-            "Internal Resistance (mΩ)": "185.0"
+            "Internal Resistance (mΩ)": "185.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "14.5",
+            "Peak Power (W)": "240.0"
         },
         "6500": {
-            "Internal Resistance (mΩ)": "95.0"
+            "Internal Resistance (mΩ)": "95.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "18.0",
+            "Peak Power (W)": "225.0"
         },
         "8000": {
-            "Internal Resistance (mΩ)": "112.0"
+            "Internal Resistance (mΩ)": "112.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "23.0",
+            "Peak Power (W)": "287.0"
         }
     }
 }

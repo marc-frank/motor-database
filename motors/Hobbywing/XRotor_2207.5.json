@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,16 @@
     "Link": "https://www.hobbywing.com/en/products/xrotor-22075",
     "Per-KV Values": {
         "1780": {
-            "Internal Resistance (mΩ)": "76.0"
+            "Internal Resistance (mΩ)": "76.0",
+            "Peak Current (A)": "41.0",
+            "Continuous Power (W)": "130.0",
+            "Peak Power (W)": "988.0"
         },
         "1980": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Peak Current (A)": "49.0",
+            "Continuous Power (W)": "150.0",
+            "Peak Power (W)": "1166.0"
         }
     }
 }

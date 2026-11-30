@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://www.surpass-hobby.com/bat-s28-series-fpv-brushless-motor/",
     "Per-KV Values": {
         "1300": {
-            "Internal Resistance (mΩ)": "92.1"
+            "Internal Resistance (mΩ)": "92.1",
+            "Peak Current (A)": "47.32",
+            "Peak Power (W)": "1160.8"
         },
         "1700": {
-            "Internal Resistance (mΩ)": "41.0"
+            "Internal Resistance (mΩ)": "41.0",
+            "Peak Current (A)": "46.8",
+            "Peak Power (W)": "979.5"
         }
     }
 }

@@ -50,10 +50,16 @@
     "Link": "https://en.rcsunnysky.com/v-multi-rotorefficiencytype/1078.html",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "330.0"
+            "Internal Resistance (mΩ)": "330.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "13.0",
+            "Peak Power (W)": "315.0"
         },
         "650": {
-            "Internal Resistance (mΩ)": "144.0"
+            "Internal Resistance (mΩ)": "144.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "25.0",
+            "Peak Power (W)": "400.0"
         }
     }
 }

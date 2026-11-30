@@ -50,9 +50,15 @@
     "Link": "https://en.rcsunnysky.com/r-fpvracingmachineseries/1178.html",
     "Per-KV Values": {
         "5500": {
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "14.0",
+            "Peak Power (W)": "235.0",
             "Weight (incl. Cable) (g)": "6.0"
         },
         "7500": {
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "16.0",
+            "Peak Power (W)": "200.0",
             "Weight (incl. Cable) (g)": "6.5"
         }
     }

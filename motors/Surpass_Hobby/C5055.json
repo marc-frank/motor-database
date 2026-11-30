@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -51,11 +51,15 @@
     "Per-KV Values": {
         "760": {
             "Price ($)": "42.95",
-            "Internal Resistance (mΩ)": "17.3"
+            "Internal Resistance (mΩ)": "17.3",
+            "Peak Current (A)": "83.0",
+            "Peak Power (W)": "1660.0"
         },
         "570": {
             "Price ($)": "53.13",
-            "Internal Resistance (mΩ)": "25.5"
+            "Internal Resistance (mΩ)": "25.5",
+            "Peak Current (A)": "65.0",
+            "Peak Power (W)": "1550.0"
         }
     }
 }

@@ -20,8 +20,8 @@
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "3800.0",
+    "Peak Power (W)": "5500.0",
     "Winding Type": "",
     "Enamel Type": "Winding wire rated 200 °C",
     "Base Type": "Naked Bottom",
@@ -51,11 +51,17 @@
     "Per-KV Values": {
         "180": {
             "Internal Resistance (mΩ)": "28.97",
+            "Cell Count (S)": "14",
+            "Continuous Current (A)": "73.0",
+            "Peak Current (A)": "100.0",
             "Winding Type": "Delta (10+11T), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_65/A2_6518_180/"
         },
         "210": {
             "Internal Resistance (mΩ)": "21.5",
+            "Cell Count (S)": "12",
+            "Continuous Current (A)": "85.0",
+            "Peak Current (A)": "120.0",
             "Winding Type": "Delta (9D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_65/A2_6518_210/"
         }

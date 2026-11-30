@@ -18,7 +18,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -51,13 +51,19 @@
     "Link": "https://www.surpass-hobby.com/bat-s3214-fpv-brushless-motor/",
     "Per-KV Values": {
         "730": {
-            "Internal Resistance (mΩ)": "45.0"
+            "Internal Resistance (mΩ)": "45.0",
+            "Peak Current (A)": "62.0",
+            "Peak Power (W)": "1500.0"
         },
         "800": {
-            "Internal Resistance (mΩ)": "36.0"
+            "Internal Resistance (mΩ)": "36.0",
+            "Peak Current (A)": "70.0",
+            "Peak Power (W)": "1750.0"
         },
         "1000": {
-            "Internal Resistance (mΩ)": "23.0"
+            "Internal Resistance (mΩ)": "23.0",
+            "Peak Current (A)": "70.0",
+            "Peak Power (W)": "1750.0"
         }
     }
 }

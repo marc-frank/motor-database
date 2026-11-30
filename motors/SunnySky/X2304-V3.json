@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "2-3",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://en.rcsunnysky.com/x-fixedwingseries/64.html",
     "Per-KV Values": {
         "1480": {
-            "Internal Resistance (mΩ)": "190.0"
+            "Internal Resistance (mΩ)": "190.0",
+            "Peak Current (A)": "15.0",
+            "Peak Power (W)": "130.0"
         },
         "1800": {
-            "Internal Resistance (mΩ)": "113.0"
+            "Internal Resistance (mΩ)": "113.0",
+            "Peak Current (A)": "19.0",
+            "Peak Power (W)": "160.0"
         }
     }
 }

@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://en.rcsunnysky.com/v-multi-rotorefficiencytype/1080.html",
     "Per-KV Values": {
         "300": {
-            "Internal Resistance (mΩ)": "448.0"
+            "Internal Resistance (mΩ)": "448.0",
+            "Peak Current (A)": "10.0",
+            "Peak Power (W)": "250.0"
         },
         "400": {
-            "Internal Resistance (mΩ)": "288.0"
+            "Internal Resistance (mΩ)": "288.0",
+            "Peak Current (A)": "13.0",
+            "Peak Power (W)": "310.0"
         }
     }
 }

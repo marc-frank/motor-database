@@ -58,6 +58,9 @@
         },
         "480": {
             "Internal Resistance (mΩ)": "51.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "30.5",
+            "Peak Power (W)": "718.0",
             "Bearing Outer Diameter": "13.0, 14.0",
             "Bearing Inner Diameter": "5.0, 7.0",
             "Bearing Thickness": "4.0, 5.0",

@@ -51,10 +51,16 @@
     "Link": "https://www.mad-motor.com/products/mad-components-m40c30-pro-ipe?VariantsId=10540",
     "Per-KV Values": {
         "10": {
-            "Internal Resistance (mΩ)": "387.0"
+            "Internal Resistance (mΩ)": "387.0",
+            "Cell Count (S)": "100",
+            "Peak Current (A)": "41.6",
+            "Peak Power (W)": "16532.0"
         },
         "43": {
-            "Internal Resistance (mΩ)": "20.3"
+            "Internal Resistance (mΩ)": "20.3",
+            "Cell Count (S)": "24",
+            "Peak Current (A)": "238.0",
+            "Peak Power (W)": "22744.0"
         },
         "35": {
             "Internal Resistance (mΩ)": "not published"

@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://www.surpass-hobby.com/bat-s15-series-fpv-brushless-motor/",
     "Per-KV Values": {
         "2950": {
-            "Internal Resistance (mΩ)": "209.0"
+            "Internal Resistance (mΩ)": "209.0",
+            "Peak Current (A)": "12.0",
+            "Peak Power (W)": "293.0"
         },
         "3950": {
-            "Internal Resistance (mΩ)": "129.0"
+            "Internal Resistance (mΩ)": "129.0",
+            "Peak Current (A)": "13.0",
+            "Peak Power (W)": "211.0"
         }
     }
 }

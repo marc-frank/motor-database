@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -51,10 +51,14 @@
     "Per-KV Values": {
         "200": {
             "Internal Resistance (mΩ)": "48.2",
+            "Peak Current (A)": "60.26",
+            "Peak Power (W)": "3019.7",
             "Weight (incl. Cable) (g)": "521.0"
         },
         "360": {
             "Internal Resistance (mΩ)": "24.15",
+            "Peak Current (A)": "115.49",
+            "Peak Power (W)": "4788.1",
             "Weight (incl. Cable) (g)": "523.5"
         }
     }

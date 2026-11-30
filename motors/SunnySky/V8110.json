@@ -54,22 +54,37 @@
     "Per-KV Values": {
         "90": {
             "Internal Resistance (mΩ)": "114.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "42.0",
+            "Peak Power (W)": "2016.0",
             "Weight (incl. Cable) (g)": "339.0"
         },
         "100": {
             "Internal Resistance (mΩ)": "98.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "2160.0",
             "Weight (incl. Cable) (g)": "337.0"
         },
         "120": {
             "Internal Resistance (mΩ)": "78.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "58.0",
+            "Peak Power (W)": "2780.0",
             "Weight (incl. Cable) (g)": "336.0"
         },
         "170": {
             "Internal Resistance (mΩ)": "39.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "57.0",
+            "Peak Power (W)": "1425.0",
             "Weight (incl. Cable) (g)": "349.0"
         },
         "190": {
             "Internal Resistance (mΩ)": "31.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "79.0",
+            "Peak Power (W)": "1975.0",
             "Weight (incl. Cable) (g)": "345.0"
         }
     }

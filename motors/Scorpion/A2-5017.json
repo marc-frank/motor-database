@@ -52,18 +52,33 @@
     "Per-KV Values": {
         "250": {
             "Internal Resistance (mΩ)": "42.37",
+            "Cell Count (S)": "12",
+            "Continuous Current (A)": "45.0",
+            "Peak Current (A)": "75.0",
+            "Continuous Power (W)": "2300.0",
+            "Peak Power (W)": "3500.0",
             "Winding Type": "Delta (12D), Multi Strand",
             "Weight (incl. Cable) (g)": "362.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_250/"
         },
         "380": {
             "Internal Resistance (mΩ)": "19.97",
+            "Cell Count (S)": "8",
+            "Continuous Current (A)": "70.0",
+            "Peak Current (A)": "105.0",
+            "Continuous Power (W)": "2300.0",
+            "Peak Power (W)": "3350.0",
             "Winding Type": "Delta (8D), Multi Strand",
             "Weight (incl. Cable) (g)": "365.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_380/"
         },
         "505": {
             "Internal Resistance (mΩ)": "12.63",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "90.0",
+            "Peak Current (A)": "140.0",
+            "Continuous Power (W)": "2250.0",
+            "Peak Power (W)": "3150.0",
             "Winding Type": "Delta (6D), Multi Strand",
             "Weight (incl. Cable) (g)": "366.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_505/"

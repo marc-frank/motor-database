@@ -51,11 +51,19 @@
     "Per-KV Values": {
         "360": {
             "Internal Resistance (mΩ)": "57.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "56.8",
+            "Continuous Power (W)": "560.0",
+            "Peak Power (W)": "1813.5",
             "Weight (incl. Cable) (g)": "250.0",
             "Cable Gauge (AWG)": "16"
         },
         "520": {
             "Internal Resistance (mΩ)": "30.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "74.0",
+            "Continuous Power (W)": "620.0",
+            "Peak Power (W)": "1755.0",
             "Weight (incl. Cable) (g)": "267.0",
             "Cable Gauge (AWG)": "14"
         }

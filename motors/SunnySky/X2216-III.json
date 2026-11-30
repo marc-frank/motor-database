@@ -59,48 +59,72 @@
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "173.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "21.0",
+            "Peak Power (W)": "525.0",
             "Weight (incl. Cable) (g)": "72.0"
         },
         "630": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "159.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "24.0",
+            "Peak Power (W)": "600.0",
             "Weight (incl. Cable) (g)": "74.0"
         },
         "880": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "89.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "30.0",
+            "Peak Power (W)": "440.0",
             "Weight (incl. Cable) (g)": "67.5"
         },
         "950": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "73.6",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "32.0",
+            "Peak Power (W)": "450.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1100": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "54.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "34.0",
+            "Peak Power (W)": "480.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1250": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "45.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "600.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1400": {
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "32.2",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "50.0",
+            "Peak Power (W)": "740.0",
             "Weight (incl. Cable) (g)": "71.0"
         },
         "2600": {
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "17.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "54.0",
+            "Peak Power (W)": "675.0",
             "Weight (incl. Cable) (g)": "71.0"
         }
     }

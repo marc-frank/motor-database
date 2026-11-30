@@ -52,14 +52,23 @@
     "Per-KV Values": {
         "270": {
             "Internal Resistance (mΩ)": "50.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "52.8",
+            "Peak Power (W)": "2233.0",
             "Weight (incl. Cable) (g)": "284.0"
         },
         "550": {
             "Internal Resistance (mΩ)": "14.2",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "76.8",
+            "Peak Power (W)": "1498.0",
             "Weight (incl. Cable) (g)": "286.0"
         },
         "600": {
             "Internal Resistance (mΩ)": "12.2",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "78.2",
+            "Peak Power (W)": "1505.0",
             "Weight (incl. Cable) (g)": "285.0"
         }
     }
