@@ -35,6 +35,8 @@
     "Cable length (mm)": "1300.0",
     "Cable Gauge (AWG)": "10",
     "Connector": "XT90",
+    "Sensors": "",
+    "Integrated Controller": "ESC (Mini FSESC6.7 PRO)",
     "Shaft Diameter (external) (mm)": "11.8",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

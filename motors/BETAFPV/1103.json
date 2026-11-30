@@ -20,10 +20,10 @@
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "not published",
-    "Peak Current (A)": "not published",
-    "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -38,6 +38,8 @@
     "Cable length (mm)": "",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST-1.25",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -56,22 +58,16 @@
     "Per-KV Values": {
         "8000": {
             "Price ($)": "10.00",
-            "Rated Voltage (V)": "3.7-11.1",
-            "Cell Count (S)": "3",
             "Weight (incl. Cable) (g)": "3.8",
             "Cable length (mm)": "35"
         },
         "11000": {
             "Price ($)": "10.00",
-            "Rated Voltage (V)": "3.7-7.4",
-            "Cell Count (S)": "2",
             "Weight (incl. Cable) (g)": "3.3",
             "Cable length (mm)": "32"
         },
         "15000": {
             "Price ($)": "10.00",
-            "Rated Voltage (V)": "3.7",
-            "Cell Count (S)": "1",
             "Weight (incl. Cable) (g)": "3.7",
             "Cable length (mm)": "45"
         },

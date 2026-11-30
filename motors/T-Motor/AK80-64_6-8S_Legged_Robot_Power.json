@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT30",
+    "Sensors": "Encoder (magnetic, 14-bit), Thermistor (NTC MF51B 103F3950)",
+    "Integrated Controller": "Servo Drive (driver board, CAN/UART)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

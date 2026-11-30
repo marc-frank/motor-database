@@ -35,6 +35,8 @@
     "Cable length (mm)": "40.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST-1.25",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "1.5",
     "Shaft Type": "Solid",

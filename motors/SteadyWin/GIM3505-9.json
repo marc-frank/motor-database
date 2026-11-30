@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
+    "Sensors": "Encoder (14-bit on driver, plus second output-side encoder)",
+    "Integrated Controller": "Servo Drive (CAN & RS485)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

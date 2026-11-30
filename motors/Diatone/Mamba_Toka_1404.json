@@ -20,7 +20,7 @@
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 240 °C",
@@ -36,6 +36,8 @@
     "Cable length (mm)": "150",
     "Cable Gauge (AWG)": "24",
     "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "2.0",
     "Shaft Type": "not published",
@@ -54,16 +56,10 @@
     "Per-KV Values": {
         "3000": {
             "Internal Resistance (mΩ)": "310",
-            "Cell Count (S)": "3-6",
-            "Peak Current (A)": "11.95",
-            "Peak Power (W)": "286.8",
             "Weight (incl. Cable) (g)": "10.5"
         },
         "4000": {
             "Internal Resistance (mΩ)": "175.0",
-            "Cell Count (S)": "3-4",
-            "Peak Current (A)": "13.48",
-            "Peak Power (W)": "215.64",
             "Weight (incl. Cable) (g)": "11.8"
         }
     }

@@ -35,6 +35,8 @@
     "Cable length (mm)": "762.0",
     "Cable Gauge (AWG)": "15",
     "Connector": "3.5mm bullet",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "5.0",
     "Shaft Type": "Solid",

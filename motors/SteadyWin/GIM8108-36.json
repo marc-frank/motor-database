@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "Encoder (14-bit on driver)",
+    "Integrated Controller": "Servo Drive (GDS810, CAN)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

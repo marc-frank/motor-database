@@ -38,6 +38,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Integrated washdown cable (standard) or stainless connector options",
+    "Sensors": "Resolver, Encoder (2048 line), Absolute Encoder (SFD3, SFD-M, HIPERFACE, HIPERFACE DSL, EnDat 2.1)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

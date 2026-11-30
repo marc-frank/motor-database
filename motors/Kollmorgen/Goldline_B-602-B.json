@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Motor-mounted power receptacle (pins A-D: phases A/B/C, ground) + resolver & thermostat receptacle",
+    "Sensors": "Resolver",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "24.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

@@ -35,6 +35,8 @@
     "Cable length (mm)": "310.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT30 + GH1.25",
+    "Sensors": "Encoder (dual magnetic, 14-bit)",
+    "Integrated Controller": "Servo Drive (CAN / CAN FD)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

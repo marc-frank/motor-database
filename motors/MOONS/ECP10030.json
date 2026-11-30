@@ -35,6 +35,8 @@
     "Cable length (mm)": "150.0",
     "Cable Gauge (AWG)": "28",
     "Connector": "HC-0.8-3Y",
+    "Sensors": "Hall, Encoder (FS10, 1024 lines)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

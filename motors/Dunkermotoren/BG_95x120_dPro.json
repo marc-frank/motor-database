@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Rotatable plug (on body); I/O and CANopen or Industrial Ethernet connectors (on body)",
+    "Sensors": "Encoder (MR 1 magnetic, 4096 cpr)",
+    "Integrated Controller": "Servo Drive (4Q servo controller, CANopen/IO or PROFINET/EtherCAT/EtherNet/IP)",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

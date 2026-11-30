@@ -35,6 +35,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT60",
+    "Sensors": "Absolute Encoder (dual, ABS-17-bit / ABS-19-bit)",
+    "Integrated Controller": "Servo Drive (EtherCAT / CAN BUS)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "12.0",
     "Shaft Type": "Hollow",

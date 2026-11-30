@@ -59,6 +59,10 @@ def one_of(values, several=False, detail=False):
     return item + (f"(?:, {item})*" if several else "")
 
 
+# Allowed values. Keep in sync with .github/CONTRIBUTING.md.
+SENSORS = ("Hall", "Encoder", "Absolute Encoder", "Resolver", "Thermistor")
+CONTROLLERS = ("none", "ESC", "Servo Drive", "Inverter", "Motor Controller")
+
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
@@ -68,6 +72,14 @@ FORMATS = {
     "Peak Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "45.0"'),
     "Continuous Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "500.0"'),
     "Peak Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "1000.0"'),
+    "Sensors": (
+        "none|" + one_of(SENSORS, several=True, detail=True),
+        f'"none" or one or more of {list(SENSORS)}, comma-separated, each optionally with a detail in parentheses',
+    ),
+    "Integrated Controller": (
+        one_of(CONTROLLERS, detail=True),
+        f"one of {list(CONTROLLERS)}, optionally with a detail in parentheses",
+    ),
     "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
     "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
     "Overall Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "52.0"'),

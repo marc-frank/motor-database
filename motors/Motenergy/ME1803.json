@@ -35,6 +35,8 @@
     "Cable length (mm)": "500.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
+    "Sensors": "Encoder (sine/cosine), Thermistor",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "22.23",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

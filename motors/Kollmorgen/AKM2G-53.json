@@ -37,6 +37,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 SpeedTec / htec (rotatable)",
+    "Sensors": "Resolver, Encoder (Comcoder), Absolute Encoder (SFD3, SFD-M, HIPERFACE DSL, EnDat, BiSS B), Thermistor (PT1000, PTC or KTY84-130)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "24.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

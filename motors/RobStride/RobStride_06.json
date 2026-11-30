@@ -35,6 +35,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT30PB (2+2)",
+    "Sensors": "Absolute Encoder (2x magnetic, 14-bit single-turn)",
+    "Integrated Controller": "Servo Drive (CAN / CAN FD)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

@@ -35,6 +35,8 @@
     "Cable length (mm)": "1500.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
+    "Sensors": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Hollow",

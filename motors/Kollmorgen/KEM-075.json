@@ -36,6 +36,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "SpeedTec M23 (single rotatable IP65, power + brake + feedback)",
+    "Sensors": "Absolute Encoder (SFD-M multi-turn), Thermistor (PTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

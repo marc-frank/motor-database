@@ -35,6 +35,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Molex Mini-Fit Jr. 4-pin (on body)",
+    "Sensors": "Encoder",
+    "Integrated Controller": "Servo Drive",
     "Shaft Diameter (external) (mm)": "12.7",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
