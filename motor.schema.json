@@ -99,6 +99,10 @@
         "Shaft Retention": {
             "type": "string"
         },
+        "Gear Ratio": {
+            "type": "string",
+            "description": "Reduction ratio of a built-in gearbox as \"N:1\" (motor turns per output turn), e.g. \"9:1\" or \"6.33:1\"; \"1:1\" for direct drive."
+        },
         "Bearing Type": {
             "type": "string"
         },
@@ -208,6 +212,9 @@
                     "Shaft Retention": {
                         "type": "string"
                     },
+                    "Gear Ratio": {
+                        "type": "string"
+                    },
                     "Bearing Type": {
                         "type": "string"
                     },
@@ -269,6 +276,7 @@
         "Shaft Type",
         "Shaft Material",
         "Shaft Retention",
+        "Gear Ratio",
         "Bearing Type",
         "Bearing Outer Diameter",
         "Bearing Inner Diameter",

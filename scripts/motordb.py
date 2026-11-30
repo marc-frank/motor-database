@@ -62,6 +62,7 @@ def one_of(values, several=False, detail=False):
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Gear Ratio": (r"\d+(?:\.\d+)?:1", 'a ratio "N:1", e.g. "9:1", "6.33:1", or "1:1" for direct drive'),
 }
 
 

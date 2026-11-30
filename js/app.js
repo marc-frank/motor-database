@@ -52,6 +52,7 @@
             "Shaft Type",
             "Shaft Material",
             "Shaft Retention",
+            optional("Gear Ratio"),
         ]],
         ["Bearings", [
             "Bearing Type",
