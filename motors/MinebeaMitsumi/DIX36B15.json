@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "316.7"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -37,8 +37,8 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "36.0",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "not published",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",

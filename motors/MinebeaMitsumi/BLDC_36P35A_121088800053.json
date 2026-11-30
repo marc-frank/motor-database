@@ -1,7 +1,7 @@
 {
     "Image": "https://cdn.nmbtc.com/uploads/2020/12/bldc-high-performance.png",
     "Manufacturer": "MinebeaMitsumi",
-    "Name": "BLDC 36P35A",
+    "Name": "BLDC 36P35A (121088800053)",
     "Application": "Industrial",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
@@ -12,20 +12,19 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "154.2",
-        "281.0"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "0.0593",
+    "Rated Torque (Nm)": "0.111",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "12.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "1.71",
     "Peak Current (A)": "not published",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "14.0",
     "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
@@ -61,21 +60,5 @@
     "Mounting Pattern Diameter (mm)": "22.0",
     "Number of Mounting Screws": "2",
     "Mounting Screw Thread": "M3",
-    "Link": "https://nmbtc.com/product-category/high-performance-bldc/",
-    "Per-KV Values": {
-        "154.2": {
-            "Rated Voltage (V)": "12.0",
-            "Continuous Power (W)": "14.0",
-            "Rated Torque (Nm)": "0.111",
-            "Continuous Current (A)": "1.71",
-            "Torque Constant (Nm/A)": "0.0593"
-        },
-        "281.0": {
-            "Rated Voltage (V)": "12.0-24.0",
-            "Continuous Power (W)": "63.0",
-            "Rated Torque (Nm)": "0.097",
-            "Continuous Current (A)": "2.8",
-            "Torque Constant (Nm/A)": "0.0327"
-        }
-    }
+    "Link": "https://nmbtc.com/product-category/high-performance-bldc/"
 }
