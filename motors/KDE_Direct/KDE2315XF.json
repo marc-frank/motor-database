@@ -58,7 +58,7 @@
             "Price ($)": "85.00",
             "Internal Resistance (mΩ)": "127.0",
             "Enamel Type": "Polyimide",
-            "Insulation Class": "200",
+            "Insulation Class": "N",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-885"
         },
@@ -67,7 +67,7 @@
             "Price ($)": "85.00",
             "Internal Resistance (mΩ)": "102.0",
             "Enamel Type": "Polyimide",
-            "Insulation Class": "200",
+            "Insulation Class": "N",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-965"
         },

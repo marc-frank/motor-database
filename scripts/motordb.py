@@ -60,7 +60,7 @@ def one_of(values, several=False, detail=False):
 
 
 # Allowed values. Keep in sync with .github/CONTRIBUTING.md.
-INSULATION_CLASSES = ("A", "E", "B", "F", "H", "N", "R", "200", "220", "250")
+INSULATION_CLASSES = ("A", "E", "B", "F", "H", "N", "R", "250")
 COOLING = ("Air", "Liquid", "Oil", "Conduction")
 SENSORS = ("Hall", "Encoder", "Absolute Encoder", "Resolver", "Thermistor")
 CONTROLLERS = ("none", "ESC", "Servo Drive", "Inverter", "Motor Controller")
