@@ -1,0 +1,173 @@
+{
+    "Image": "https://www.tppower.com/upload/1092492114652037120.jpg",
+    "Manufacturer": "TP Power",
+    "Name": "TP4070",
+    "Application": "RC Airplane, RC Boat",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "2250",
+        "1520",
+        "1090",
+        "910",
+        "780",
+        "630",
+        "550",
+        "490",
+        "440",
+        "4150",
+        "2700",
+        "2080",
+        "1700",
+        "1400",
+        "1220",
+        "1060",
+        "940",
+        "860"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "3850.0",
+    "Peak Power (W)": "7600.0",
+    "Winding Type": "",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "40.0",
+    "Length (mm)": "107.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "635.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "https://www.tppower.com/product/motors/CM%20Serids/TP40xx-TP42xx/zh-cn/content/post_1092492182956277760.html",
+    "Per-KV Values": {
+        "2250": {
+            "Internal Resistance (mΩ)": "2.5",
+            "Peak Current (A)": "300.0",
+            "Winding Type": "Wye (2Y)"
+        },
+        "1520": {
+            "Internal Resistance (mΩ)": "5.8",
+            "Peak Current (A)": "230.0",
+            "Winding Type": "Wye (3Y)"
+        },
+        "1090": {
+            "Internal Resistance (mΩ)": "6.8",
+            "Peak Current (A)": "182.0",
+            "Winding Type": "Wye (4Y)"
+        },
+        "910": {
+            "Internal Resistance (mΩ)": "12.0",
+            "Peak Current (A)": "150.0",
+            "Winding Type": "Wye (5Y)"
+        },
+        "780": {
+            "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "125.0",
+            "Winding Type": "Wye (6Y)"
+        },
+        "630": {
+            "Internal Resistance (mΩ)": "22.0",
+            "Peak Current (A)": "104.0",
+            "Winding Type": "Wye (7Y)"
+        },
+        "550": {
+            "Internal Resistance (mΩ)": "25.0",
+            "Peak Current (A)": "91.0",
+            "Winding Type": "Wye (8Y)"
+        },
+        "490": {
+            "Internal Resistance (mΩ)": "37.0",
+            "Peak Current (A)": "83.0",
+            "Winding Type": "Wye (9Y)"
+        },
+        "440": {
+            "Internal Resistance (mΩ)": "40.0",
+            "Peak Current (A)": "75.0",
+            "Winding Type": "Wye (10Y)"
+        },
+        "4150": {
+            "Internal Resistance (mΩ)": "0.84",
+            "Peak Current (A)": "625.0",
+            "Winding Type": "Delta (2D)"
+        },
+        "2700": {
+            "Internal Resistance (mΩ)": "1.9",
+            "Peak Current (A)": "375.0",
+            "Winding Type": "Delta (3D)"
+        },
+        "2080": {
+            "Internal Resistance (mΩ)": "2.4",
+            "Peak Current (A)": "300.0",
+            "Winding Type": "Delta (4D)"
+        },
+        "1700": {
+            "Internal Resistance (mΩ)": "4.3",
+            "Peak Current (A)": "277.0",
+            "Winding Type": "Delta (5D)"
+        },
+        "1400": {
+            "Internal Resistance (mΩ)": "5.0",
+            "Peak Current (A)": "227.0",
+            "Winding Type": "Delta (6D)"
+        },
+        "1220": {
+            "Internal Resistance (mΩ)": "7.7",
+            "Peak Current (A)": "197.0",
+            "Winding Type": "Delta (7D)"
+        },
+        "1060": {
+            "Internal Resistance (mΩ)": "8.6",
+            "Peak Current (A)": "170.0",
+            "Winding Type": "Delta (8D)"
+        },
+        "940": {
+            "Internal Resistance (mΩ)": "13.0",
+            "Peak Current (A)": "153.0",
+            "Winding Type": "Delta (9D)"
+        },
+        "860": {
+            "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "139.0",
+            "Winding Type": "Delta (10D)"
+        }
+    }
+}

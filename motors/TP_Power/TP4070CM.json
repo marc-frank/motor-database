@@ -1,0 +1,121 @@
+{
+    "Image": "https://www.tppower.com/upload/1092492624457105408.jpg",
+    "Manufacturer": "TP Power",
+    "Name": "TP4070-CM",
+    "Application": "RC Airplane, RC Boat, RC Car",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "3200",
+        "2700",
+        "2200",
+        "2300",
+        "2900",
+        "2950",
+        "1800",
+        "1400"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "5000.0",
+    "Peak Power (W)": "9000.0",
+    "Winding Type": "",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "40.0",
+    "Length (mm)": "107.0",
+    "Overall Length (mm)": "125.0",
+    "Weight (incl. Cable) (g)": "640.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "https://www.tppower.com/product/motors/CM%20Serids/TP40xx-TP42xx/zh-cn/content/post_1092492912186359808.html",
+    "Per-KV Values": {
+        "3200": {
+            "Price ($)": "199.95",
+            "Internal Resistance (mΩ)": "1.9",
+            "Peak Current (A)": "382.0",
+            "Winding Type": "Delta (3D)"
+        },
+        "2700": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "2.1",
+            "Peak Current (A)": "321.0",
+            "Winding Type": "not published"
+        },
+        "2200": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "2.4",
+            "Peak Current (A)": "264.0",
+            "Winding Type": "Delta (4D)"
+        },
+        "2300": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "not published",
+            "Winding Type": "not published"
+        },
+        "2900": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "not published",
+            "Winding Type": "not published"
+        },
+        "2950": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "not published",
+            "Winding Type": "not published"
+        },
+        "1800": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "4.1",
+            "Peak Current (A)": "214.0",
+            "Winding Type": "not published"
+        },
+        "1400": {
+            "Price ($)": "194.95",
+            "Internal Resistance (mΩ)": "4.8",
+            "Peak Current (A)": "160.0",
+            "Winding Type": "not published"
+        }
+    }
+}
