@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "900.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -51,11 +51,15 @@
         "58.2": {
             "Price ($)": "1799.85",
             "Internal Resistance (mΩ)": "71.8",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "21.1",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y558B"
         },
         "51.4": {
             "Price ($)": "1220.94",
             "Internal Resistance (mΩ)": "101.0",
+            "Rated Voltage (V)": "60.0",
+            "Continuous Current (A)": "17.1",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y574B"
         }
     }
