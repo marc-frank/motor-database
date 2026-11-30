@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "22.0",
     "Stator Height (mm)": "16.0",
     "Stator Configuration": "",
+    "Pole Count": "",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
@@ -27,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "27.7",
+    "Length (mm)": "34.0",
+    "Overall Length (mm)": "36.5",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "100.0",
@@ -39,6 +43,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "Clip",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -51,41 +56,49 @@
     "Per-KV Values": {
         "570": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "173.0",
             "Weight (incl. Cable) (g)": "72.0"
         },
         "630": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "159.0",
             "Weight (incl. Cable) (g)": "74.0"
         },
         "880": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "89.0",
             "Weight (incl. Cable) (g)": "67.5"
         },
         "950": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "73.6",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1100": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "54.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1250": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "45.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1400": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "32.2",
             "Weight (incl. Cable) (g)": "71.0"
         },
         "2600": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "17.0",
             "Weight (incl. Cable) (g)": "71.0"
         }

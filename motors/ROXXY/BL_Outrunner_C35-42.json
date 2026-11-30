@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -23,6 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "35.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -35,6 +39,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -53,18 +58,21 @@
         },
         "1100": {
             "Price ($)": "59.62",
+            "Length (mm)": "38.5",
             "Weight (incl. Cable) (g)": "132.0",
             "Shaft Diameter (external) (mm)": "5.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3542-05-p4805/"
         },
         "930": {
             "Price ($)": "66.62",
+            "Length (mm)": "38.5",
             "Weight (incl. Cable) (g)": "132.0",
             "Shaft Diameter (external) (mm)": "5.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3542-06-p4806/"
         },
         "810": {
             "Price ($)": "66.62",
+            "Length (mm)": "38.5",
             "Weight (incl. Cable) (g)": "132.0",
             "Shaft Diameter (external) (mm)": "5.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3542-07-p4807/"

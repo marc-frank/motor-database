@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "8",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -25,6 +26,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "85.85",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "300.0",
@@ -37,6 +41,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "not published",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -49,31 +54,43 @@
     "Per-KV Values": {
         "469": {
             "Internal Resistance (mΩ)": "24.0",
+            "Length (mm)": "71.12",
+            "Overall Length (mm)": "102.87",
             "Weight (incl. Cable) (g)": "1601.2",
             "Link": "https://anaheimautomation.com/bly342s-12v-3000.html"
         },
         "218": {
             "Internal Resistance (mΩ)": "66.0",
+            "Length (mm)": "70.87",
+            "Overall Length (mm)": "102.62",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-24v-3000.html"
         },
         "196": {
             "Internal Resistance (mΩ)": "120.0",
+            "Length (mm)": "70.87",
+            "Overall Length (mm)": "102.62",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-30v-3000.html"
         },
         "116": {
             "Internal Resistance (mΩ)": "180.0",
+            "Length (mm)": "70.87",
+            "Overall Length (mm)": "102.62",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-48v-3200.html"
         },
         "45": {
             "Internal Resistance (mΩ)": "800.0",
+            "Length (mm)": "71.12",
+            "Overall Length (mm)": "102.87",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-48v-1000.html"
         },
         "35": {
             "Internal Resistance (mΩ)": "3260.0",
+            "Length (mm)": "70.87",
+            "Overall Length (mm)": "102.62",
             "Weight (incl. Cable) (g)": "1850.7",
             "Link": "https://anaheimautomation.com/bly342s-160v-3000.html"
         }

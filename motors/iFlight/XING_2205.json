@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "22.0",
     "Stator Height (mm)": "5.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -22,6 +23,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.6",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "160",
@@ -34,6 +38,7 @@
     "Shaft Type": "Hollow",
     "Shaft Material": "Steel",
     "Shaft Retention": "Clip",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "8.0",
     "Bearing Inner Diameter": "3.0",
@@ -45,18 +50,22 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing-2205-fpv-nextgen-motor-black-pro1521",
     "Per-KV Values": {
         "2300": {
-            "Weight (incl. Cable) (g)": "23.7",
             "Internal Resistance (mΩ)": "72.41",
+            "Overall Length (mm)": "29.5",
+            "Weight (incl. Cable) (g)": "23.7",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "2450": {
-            "Weight (incl. Cable) (g)": "25.3",
             "Internal Resistance (mΩ)": "77.4",
+            "Length (mm)": "16.0",
+            "Overall Length (mm)": "29.55",
+            "Weight (incl. Cable) (g)": "25.3",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "3200": {
-            "Weight (incl. Cable) (g)": "24.6",
             "Internal Resistance (mΩ)": "50.63",
+            "Overall Length (mm)": "29.55",
+            "Weight (incl. Cable) (g)": "24.6",
             "Shaft Diameter (external) (mm)": "4.0"
         }
     }

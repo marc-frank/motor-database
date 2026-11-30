@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "8",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -24,6 +25,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "42.01",
+    "Length (mm)": "40.39",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "299.4",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "400.1",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "not published",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -48,12 +53,14 @@
     "Per-KV Values": {
         "877": {
             "Internal Resistance (mΩ)": "350.0",
+            "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
             "Link": "https://anaheimautomation.com/bly171s-15v-8000.html"
         },
         "408": {
             "Internal Resistance (mΩ)": "1500.0",
+            "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
             "Link": "https://anaheimautomation.com/bly171s-24v-4000.html"

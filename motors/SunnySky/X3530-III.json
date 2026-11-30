@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "35.0",
     "Stator Height (mm)": "30.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
@@ -24,6 +25,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "52.5",
+    "Overall Length (mm)": "74.0",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "110.0",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "Clip",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -48,22 +53,27 @@
     "Per-KV Values": {
         "220": {
             "Internal Resistance (mΩ)": "92.0",
+            "Outer Diameter (mm)": "43.34",
             "Weight (incl. Cable) (g)": "307.0"
         },
         "255": {
             "Internal Resistance (mΩ)": "70.0",
+            "Outer Diameter (mm)": "43.34",
             "Weight (incl. Cable) (g)": "307.0"
         },
         "520": {
             "Internal Resistance (mΩ)": "19.7",
+            "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "305.0"
         },
         "650": {
             "Internal Resistance (mΩ)": "11.3",
+            "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "305.0"
         },
         "860": {
             "Internal Resistance (mΩ)": "7.3",
+            "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "303.0"
         }
     }

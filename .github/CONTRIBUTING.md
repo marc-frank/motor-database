@@ -105,16 +105,40 @@ Consistent values keep sorting and filtering on the website working.
 
 ### KV
 
-- Whole numbers only, one list item per KV version.
+- One list item per KV version, digits only. Keep decimals the maker publishes (`"10.14"`); don't round them.
+- If the maker publishes a back-EMF constant instead, KV = 1000 / Ke (Ke in V/krpm, as published).
+- If the maker publishes only the no-load speed at a voltage, KV = speed ÷ voltage, to one decimal (7000 rpm at 72 V → `"97.2"`). Not for geared motors whose speed is measured after the gearbox.
 
 | ❌ | ✅ |
 | --- | --- |
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
 
+### Winding Type
+
+- The termination first, then the wire, comma-separated; either part alone is fine.
+- Termination: `Delta` or `Wye`, optionally with turns, e.g. `Delta (10D)`, `Wye (7T 4Y)`.
+- Wire: `Single Strand`, `Multi Strand`, `Flat Wire` or `Strip`.
+- Examples: `"Delta (10D), Multi Strand"`, `"Wye"`, `"Single Strand"`.
+
+### Weight
+
+- If the maker publishes one weight and the motor has no cable to subtract (terminal studs, plug on the housing, sealed drive units), put it in both weight fields.
+
 ### Counts
 
 - Whole numbers, e.g. `Number of Mounting Screws`: `"4"`, not `"4.0"`.
+
+### Pole Count
+
+- The number of magnet poles, not pole pairs: a maker's "7 pole pairs" is `"14"`.
+- Fill it whenever the maker gives the poles, even if the slot count (and so `Stator Configuration`) isn't published.
+- When `Stator Configuration` is set, the pole count is its `P` number (`12N14P` → `"14"`). The check rejects a `Pole Count` that doesn't match it.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"7"` (pole pairs) | `"14"` |
+| `"14P"` | `"14"` |
 
 ### Application
 
@@ -163,6 +187,32 @@ A detail may follow in parentheses: `"Hall, Encoder (incremental, 4096 cpr)"`, `
 | `Sensors`: `"Hall sensors"` | `"Hall"` |
 | `Sensors`: `"4096 cpr encoder"` | `"Encoder (4096 cpr)"` |
 | `Integrated Controller`: `"CANopen drive"` | `"Servo Drive (CANopen)"` |
+### Outer dimensions
+
+The motor's outside size, for fitting it into a design. Numbers in mm like any other unit field.
+
+- **`Outer Diameter (mm)`**: the largest diameter of the housing, can or bell (not the stator). For a motor with a square flange (NEMA 17/23/34 and other square-housing servo motors), the flange width across the flats.
+- **`Length (mm)`**: the motor body along the shaft axis, from the mounting face or base to the end of the can or housing, without the shaft.
+- **`Overall Length (mm)`**: the full length including the protruding shaft (and a rear shaft, if any).
+- Take them from the maker's drawing or spec table. Don't read them off a model number: FPV codes such as `2207` are stator sizes, and RC can codes such as `2836` are only a naming convention.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Outer Diameter (mm)`: `"Ø28"` | `"28.0"` |
+| `Length (mm)` from the name `2836` | the drawing's value, or `""` |
+### Gear Ratio
+
+- The reduction of a gearbox built into the motor or actuator, as `"N:1"`: how many turns the motor makes per turn of the output shaft. `N` is a whole or decimal number, as published: `"9:1"`, `"6.33:1"`.
+- `"1:1"` means direct drive (no gearbox), as with nearly all drone, gimbal and airplane outrunners.
+- A maker's "1:9", "i=9" or "reduction 9" is `"9:1"`.
+- When the gearbox is optional or sold in several ratios, give each ratio its own motor file (or set it per KV if the KV differs), as the maker lists them.
+- Specs measured at the gearbox output (output speed, "KV after reduction", output torque) aren't the motor's own values: `KV (RPM/V)` is the motor's KV.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"1:9"` | `"9:1"` |
+| `"9"` | `"9:1"` |
+| `"direct drive"` | `"1:1"` |
 
 ### Link
 
