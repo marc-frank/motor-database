@@ -13,6 +13,11 @@
     "KV (RPM/V)": [
         "2500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "180.0",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",

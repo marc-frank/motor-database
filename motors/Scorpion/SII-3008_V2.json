@@ -13,6 +13,11 @@
     "KV (RPM/V)": [
         "1090"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "58.0",
     "Winding Type": "Multi Strand, Delta (23D)",
     "Enamel Type": "Winding wire rated 180 °C",

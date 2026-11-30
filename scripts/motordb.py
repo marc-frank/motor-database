@@ -62,6 +62,11 @@ def one_of(values, several=False, detail=False):
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Back-EMF Constant (V/krpm)": (NUMBER, 'a number in V/krpm with a decimal place, e.g. "6.8"'),
+    "Back-EMF Basis": (one_of(("RMS", "Peak")), '"RMS" or "Peak"'),
+    "Torque Constant (Nm/A)": (NUMBER, 'a number in Nm/A with a decimal place, e.g. "0.065"'),
+    "Rated Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "1.2"'),
+    "Peak Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "3.6"'),
 }
 
 

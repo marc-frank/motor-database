@@ -13,6 +13,11 @@
     "KV (RPM/V)": [
         "360"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "81.0",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 200 °C",
