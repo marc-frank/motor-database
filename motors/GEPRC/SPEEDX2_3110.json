@@ -53,12 +53,18 @@
     "Link": "https://geprc.com/product/geprc-speedx2-3110-900kv-1250kv-motor/",
     "Per-KV Values": {
         "900": {
-            "Cable length (mm)": "265.0",
-            "Internal Resistance (mΩ)": "80.0"
+            "Internal Resistance (mΩ)": "80.0",
+            "Cell Count (S)": "6-8",
+            "Peak Current (A)": "58.52",
+            "Peak Power (W)": "1863.68",
+            "Cable length (mm)": "265.0"
         },
         "1250": {
-            "Cable length (mm)": "270.0",
-            "Internal Resistance (mΩ)": "44.0"
+            "Internal Resistance (mΩ)": "44.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "75.26",
+            "Peak Power (W)": "1697.87",
+            "Cable length (mm)": "270.0"
         }
     }
 }

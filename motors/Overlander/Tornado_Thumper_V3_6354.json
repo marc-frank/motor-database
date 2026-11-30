@@ -15,10 +15,10 @@
         "200"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-10",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "50.0",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",

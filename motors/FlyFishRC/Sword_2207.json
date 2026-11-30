@@ -17,11 +17,11 @@
         "2050"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 220 °C",
@@ -51,5 +51,19 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flyfish-rc.com/collections/motors/products/sword-2207-6s-fpv-motor"
+    "Link": "https://www.flyfish-rc.com/collections/motors/products/sword-2207-6s-fpv-motor",
+    "Per-KV Values": {
+        "1850": {
+            "Peak Current (A)": "41.68",
+            "Peak Power (W)": "974.1"
+        },
+        "1950": {
+            "Peak Current (A)": "44.04",
+            "Peak Power (W)": "1029.24"
+        },
+        "2050": {
+            "Peak Current (A)": "43.55",
+            "Peak Power (W)": "1015.61"
+        }
+    }
 }

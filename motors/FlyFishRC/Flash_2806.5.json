@@ -16,11 +16,11 @@
         "1850"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 220 °C",
@@ -50,5 +50,15 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flyfish-rc.com/collections/motors/products/flash-2806-5-fpv-long-range-motor"
+    "Link": "https://www.flyfish-rc.com/collections/motors/products/flash-2806-5-fpv-long-range-motor",
+    "Per-KV Values": {
+        "1350": {
+            "Peak Current (A)": "44.75",
+            "Peak Power (W)": "1050.7"
+        },
+        "1850": {
+            "Peak Current (A)": "60.02",
+            "Peak Power (W)": "1373.3"
+        }
+    }
 }

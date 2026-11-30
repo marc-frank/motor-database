@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "535.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide, rated 200 °C",
     "Base Type": "Naked Bottom",
@@ -55,11 +55,17 @@
         "515": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2814XF-515_Rendering_5768115b-f1e4-44a0-914d-0f430311854c.JPG",
             "Internal Resistance (mΩ)": "130.0",
+            "Rated Voltage (V)": "14.8-26.1",
+            "Cell Count (S)": "4-6",
+            "Continuous Current (A)": "24.0",
             "Link": "https://www.kdedirect.com/products/kde2814xf-515"
         },
         "775": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2814XF-775_Rendering_a6d91dd3-13b6-45e2-9640-c2cf0fed0187.JPG",
             "Internal Resistance (mΩ)": "69.0",
+            "Rated Voltage (V)": "11.1-21.8",
+            "Cell Count (S)": "3-5",
+            "Continuous Current (A)": "36.0",
             "Link": "https://www.kdedirect.com/products/kde2814xf-775"
         }
     }

@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -53,10 +53,14 @@
     "Link": "https://geprc.com/product/geprc-speedx2-2207-1960kv-2050kv-motor/",
     "Per-KV Values": {
         "1960": {
-            "Internal Resistance (mΩ)": "58.0"
+            "Internal Resistance (mΩ)": "58.0",
+            "Peak Current (A)": "52.2",
+            "Peak Power (W)": "1315.4"
         },
         "2050": {
-            "Internal Resistance (mΩ)": "55.0"
+            "Internal Resistance (mΩ)": "55.0",
+            "Peak Current (A)": "56.0",
+            "Peak Power (W)": "1411.2"
         }
     }
 }

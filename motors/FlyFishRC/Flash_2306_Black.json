@@ -16,11 +16,11 @@
         "2550"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 220 °C",
@@ -53,9 +53,13 @@
     "Link": "https://www.flyfish-rc.com/collections/motors/products/flash-2306-5-1750kv-motor-black",
     "Per-KV Values": {
         "1750": {
+            "Peak Current (A)": "38.23",
+            "Peak Power (W)": "895.7",
             "Weight (incl. Cable) (g)": "41"
         },
         "2550": {
+            "Peak Current (A)": "47.50",
+            "Peak Power (W)": "726.8",
             "Weight (incl. Cable) (g)": "42"
         }
     }

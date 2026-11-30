@@ -18,9 +18,9 @@
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
@@ -53,10 +53,18 @@
     "Link": "https://darwinfpv.com/products/darwinfpv-1504-motor",
     "Per-KV Values": {
         "2300": {
-            "Internal Resistance (mΩ)": "1230.0"
+            "Internal Resistance (mΩ)": "1230.0",
+            "Rated Voltage (V)": "24.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "9.3",
+            "Peak Power (W)": "223.2"
         },
         "3600": {
-            "Internal Resistance (mΩ)": "700.0"
+            "Internal Resistance (mΩ)": "700.0",
+            "Rated Voltage (V)": "16.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "12.1",
+            "Peak Power (W)": "193.6"
         }
     }
 }

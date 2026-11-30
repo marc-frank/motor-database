@@ -18,9 +18,9 @@
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
@@ -53,7 +53,10 @@
     "Link": "https://darwinfpv.com/products/darwinfpv-cineape35-2006-2030kv-motor",
     "Per-KV Values": {
         "2030": {
-            "Internal Resistance (mΩ)": "209.0"
+            "Internal Resistance (mΩ)": "209.0",
+            "Rated Voltage (V)": "24.0",
+            "Peak Current (A)": "16.7",
+            "Peak Power (W)": "400.8"
         },
         "3400": {
             "Internal Resistance (mΩ)": "not published"

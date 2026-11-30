@@ -55,6 +55,10 @@
         "400": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwea3f3d46/Images/EFL/EFLM4060A_A0_40BF2WSL.jpg",
             "Internal Resistance (mΩ)": "60.0",
+            "Cell Count (S)": "5-7",
+            "Continuous Current (A)": "55.0",
+            "Peak Current (A)": "65.0",
+            "Peak Power (W)": "1700.0",
             "Connector": "3.5mm bullet",
             "Bearing Type": "Ball Bearing",
             "Number of Mounting Screws": "4",
@@ -63,6 +67,10 @@
         "470": {
             "Image": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwc641c61f/Images/EFL/EFLM4060B_A0_ZBM6EE2O.jpg",
             "Internal Resistance (mΩ)": "20.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "65.0",
+            "Peak Current (A)": "80.0",
+            "Peak Power (W)": "1800.0",
             "Connector": "4mm bullet",
             "Bearing Type": "not published",
             "Number of Mounting Screws": "not published",

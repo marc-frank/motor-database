@@ -54,13 +54,22 @@
     "Link": "https://geprc.com/product/geprc-speedx2-2105-5-2650kv-3450kv-motor/",
     "Per-KV Values": {
         "2450": {
-            "Internal Resistance (mΩ)": "76.0"
+            "Internal Resistance (mΩ)": "76.0",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "31.7",
+            "Continuous Power (W)": "507.0"
         },
         "2650": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "34.9",
+            "Continuous Power (W)": "559.0"
         },
         "3450": {
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "34.9",
+            "Continuous Power (W)": "558.0"
         }
     }
 }
