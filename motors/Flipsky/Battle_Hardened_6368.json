@@ -1,0 +1,55 @@
+{
+    "Image": "https://cdn.shopify.com/s/files/1/0011/4039/1996/products/1-1_5d15f924-4b29-467c-9a7c-2481233e50ba.jpg",
+    "Manufacturer": "Flipsky",
+    "Name": "Battle Hardened 6368",
+    "Application": "Personal EV",
+    "Price ($)": "79.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "140",
+        "170",
+        "190"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Multi Strand",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "Unibell",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "833.0",
+    "Weight (excl. Cable) (g)": "833.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "12",
+    "Connector": "4mm bullet",
+    "Shaft Diameter (external) (mm)": "10.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "420 Stainless Steel",
+    "Shaft Retention": "Clip",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "N42SH",
+    "Mounting Pattern Diameter (mm)": "44.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M4",
+    "Link": "https://flipsky.net/products/flipsky-sensored-brushless-dc-motor-battle-hardened-6368-140kv-170kv-190kv-2700w-for-electric-skateboard",
+    "Per-KV Values": {
+        "140": {
+            "Internal Resistance (mΩ)": "52.0"
+        },
+        "170": {
+            "Internal Resistance (mΩ)": "38.0"
+        },
+        "190": {
+            "Internal Resistance (mΩ)": "31.0"
+        }
+    }
+}
