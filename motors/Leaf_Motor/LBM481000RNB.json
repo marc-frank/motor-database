@@ -29,6 +29,8 @@
     "Cable length (mm)": "1000.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
+    "Sensors": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Hollow",

@@ -29,6 +29,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "20",
     "Connector": "Molex 39-01-2040",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

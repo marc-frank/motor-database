@@ -29,6 +29,8 @@
     "Cable length (mm)": "609.6",
     "Cable Gauge (AWG)": "12",
     "Connector": "none",
+    "Sensors": "Encoder (integrated position sensor)",
+    "Integrated Controller": "ESC (45A continuous, 6S)",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

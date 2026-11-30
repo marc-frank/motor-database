@@ -29,6 +29,8 @@
     "Cable length (mm)": "290.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "MT30",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

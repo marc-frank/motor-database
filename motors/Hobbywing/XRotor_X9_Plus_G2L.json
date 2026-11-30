@@ -29,6 +29,8 @@
     "Cable length (mm)": "1050.0",
     "Cable Gauge (AWG)": "12",
     "Connector": "not published",
+    "Sensors": "",
+    "Integrated Controller": "ESC",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

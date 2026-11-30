@@ -31,6 +31,8 @@
     "Cable length (mm)": "400.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "not published",
+    "Sensors": "Thermistor (PTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "76.28",
     "Shaft Type": "Hollow",

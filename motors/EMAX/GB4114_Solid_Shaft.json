@@ -29,6 +29,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JR",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

@@ -30,6 +30,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "6",
     "Connector": "10mm bullet",
+    "Sensors": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "15.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

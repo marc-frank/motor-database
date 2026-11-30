@@ -31,6 +31,8 @@
     "Cable length (mm)": "152.0",
     "Cable Gauge (AWG)": "20",
     "Connector": "not published",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "12.73",
     "Shaft Type": "Hollow",

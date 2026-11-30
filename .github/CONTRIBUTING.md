@@ -163,6 +163,30 @@ What the motor is made for, as the maker markets it (product category, series pa
 
 Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an issue to propose a new one.
 
+### Sensors and integrated controller
+
+They tell apart versions of a motor that differ in what's built in, which changes its weight, price and connectors. A motor sold with and without a sensor or drive gets one file per version, as the maker lists them.
+
+**`Sensors`**: `none` for a sensorless motor, otherwise one or more of these, comma-separated:
+
+| Value | For |
+| --- | --- |
+| `Hall` | Hall-effect sensors for commutation ("sensored" RC motors usually have these; fill it when the maker says Hall) |
+| `Encoder` | Incremental encoder (optical, magnetic, …) |
+| `Absolute Encoder` | Single- or multi-turn absolute encoder |
+| `Resolver` | Resolver |
+| `Thermistor` | Winding temperature sensor (NTC, PTC, KTY, PT1000) |
+
+A detail may follow in parentheses: `"Hall, Encoder (incremental, 4096 cpr)"`, `"Absolute Encoder (17-bit), Thermistor (KTY84)"`. The check looks at the words before the parentheses only.
+
+**`Integrated Controller`**: electronics built into the motor housing, one of `none`, `ESC` (hobby speed controller), `Servo Drive` (closed-loop position/speed drive), `Inverter` (traction and high-power drives), `Motor Controller` (other built-in speed or motion controllers), optionally with a detail in parentheses: `"Servo Drive (CANopen)"`. A separate controller sold alongside the motor is `none`.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Sensors`: `"sensorless"` | `"none"` |
+| `Sensors`: `"Hall sensors"` | `"Hall"` |
+| `Sensors`: `"4096 cpr encoder"` | `"Encoder (4096 cpr)"` |
+| `Integrated Controller`: `"CANopen drive"` | `"Servo Drive (CANopen)"` |
 ### Outer dimensions
 
 The motor's outside size, for fitting it into a design. Numbers in mm like any other unit field.

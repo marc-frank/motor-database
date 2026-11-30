@@ -100,6 +100,14 @@
         "Connector": {
             "type": "string"
         },
+        "Sensors": {
+            "type": "string",
+            "description": "Built-in feedback and sensors: \"none\" (sensorless) or a comma-separated list of Hall, Encoder, Absolute Encoder, Resolver, Thermistor, each optionally followed by a detail in parentheses, e.g. \"Hall, Encoder (incremental, 4096 cpr)\"."
+        },
+        "Integrated Controller": {
+            "type": "string",
+            "description": "Electronics built into the motor: none, ESC, Servo Drive, Inverter or Motor Controller, optionally followed by a detail in parentheses, e.g. \"Servo Drive (CANopen)\"."
+        },
         "Shaft Diameter (external) (mm)": {
             "type": "string"
         },
@@ -225,6 +233,12 @@
                     "Connector": {
                         "type": "string"
                     },
+                    "Sensors": {
+                        "type": "string"
+                    },
+                    "Integrated Controller": {
+                        "type": "string"
+                    },
                     "Shaft Diameter (external) (mm)": {
                         "type": "string"
                     },
@@ -303,6 +317,8 @@
         "Cable length (mm)",
         "Cable Gauge (AWG)",
         "Connector",
+        "Sensors",
+        "Integrated Controller",
         "Shaft Diameter (external) (mm)",
         "Shaft Diameter (internal) (mm)",
         "Shaft Type",

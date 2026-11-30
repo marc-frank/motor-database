@@ -29,6 +29,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "Absolute Encoder (dual: rotor 15-bit + output end), Thermistor (temperature sensor)",
+    "Integrated Controller": "Servo Drive (TTL serial bus)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",
