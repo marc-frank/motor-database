@@ -47,17 +47,17 @@
     "Per-KV Values": {
         "710": {
             "Internal Resistance (mΩ)": "22.0",
-            "Winding Type": "Multi Strand, Delta (10D)",
+            "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-710KV/"
         },
         "890": {
             "Internal Resistance (mΩ)": "14.0",
-            "Winding Type": "Multi Strand, Delta (7D)",
+            "Winding Type": "Delta (7D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-890KV/"
         },
         "1190": {
             "Internal Resistance (mΩ)": "8.0",
-            "Winding Type": "Multi Strand, Delta (5D)",
+            "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-1190KV/"
         }
     }

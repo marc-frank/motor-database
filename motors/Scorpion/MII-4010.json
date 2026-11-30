@@ -46,12 +46,12 @@
     "Per-KV Values": {
         "360": {
             "Internal Resistance (mΩ)": "152.0",
-            "Winding Type": "Multi Strand, Wye (11Y)",
+            "Winding Type": "Wye (11Y), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/mii-40/MII_4010_360/"
         },
         "400": {
             "Internal Resistance (mΩ)": "135.0",
-            "Winding Type": "Multi Strand, Wye (10Y)",
+            "Winding Type": "Wye (10Y), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/mii-40/mii_4010_400/"
         }
     }

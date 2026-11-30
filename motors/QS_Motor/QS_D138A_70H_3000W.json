@@ -5,13 +5,13 @@
     "Application": "Electric Vehicle",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "138.0",
-    "Stator Height (mm)": "not published",
+    "Stator Height (mm)": "70.0",
     "Stator Configuration": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "55.6"
     ],
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",

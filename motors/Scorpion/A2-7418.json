@@ -47,14 +47,14 @@
         "175": {
             "Price ($)": "429.99",
             "Internal Resistance (mΩ)": "28.6",
-            "Winding Type": "Multi Strand, Wye (10T+11T 4Y)",
+            "Winding Type": "Wye (10T+11T 4Y), Multi Strand",
             "Weight (incl. Cable) (g)": "822.6",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7418_175/"
         },
         "210": {
             "Price ($)": "430.00",
             "Internal Resistance (mΩ)": "18.1",
-            "Winding Type": "Multi Strand, Wye (8T+9T 4Y)",
+            "Winding Type": "Wye (8T+9T 4Y), Multi Strand",
             "Weight (incl. Cable) (g)": "833.8",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7418_210/"
         }
