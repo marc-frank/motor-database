@@ -24,7 +24,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Length (mm)": "64.7",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -49,16 +49,22 @@
     "Per-KV Values": {
         "535": {
             "Internal Resistance (mΩ)": "14.1",
+            "Outer Diameter (mm)": "62.0",
+            "Overall Length (mm)": "117.2",
             "Weight (incl. Cable) (g)": "485.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-53-competition"
         },
         "590": {
             "Internal Resistance (mΩ)": "12.5",
+            "Outer Diameter (mm)": "62.0",
+            "Overall Length (mm)": "118.2",
             "Weight (incl. Cable) (g)": "480.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-59-competition"
         },
         "655": {
             "Internal Resistance (mΩ)": "9.4",
+            "Outer Diameter (mm)": "61.0",
+            "Overall Length (mm)": "119.2",
             "Weight (incl. Cable) (g)": "495.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-65-competition"
         }
