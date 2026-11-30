@@ -128,8 +128,8 @@ select {
     min-width: 0;
 }
 
-/* Icon, title and counts share one centre line: the title's capitals and the counts' digits are
-   centred on the icon. Their fonts sit differently in their line boxes, hence the small nudges
+/* The title's capitals are centred on the icon, and the counts' lowercase letters sit in the middle of
+   the title's lowercase letters. The fonts sit differently in their line boxes, hence the nudges
    (measured from rendered pixels). */
 .brand-text {
     display: flex;
@@ -145,7 +145,7 @@ select {
 
 .brand-text .stats {
     position: relative;
-    top: 1px;
+    top: 4px;
 }
 
 .wordmark {
