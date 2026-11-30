@@ -54,16 +54,20 @@
     "Link": "https://maytech.cn/products/brushless-sensorless-motor-mto8085-160-g",
     "Per-KV Values": {
         "90": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "152.70"
+            "Price ($)": "152.70",
+            "Internal Resistance (mΩ)": "not published"
         },
         "160": {
+            "Price ($)": "139.60",
             "Internal Resistance (mΩ)": "28.0",
-            "Price ($)": "139.60"
+            "Cell Count (S)": "6-14",
+            "Continuous Current (A)": "64.0",
+            "Peak Current (A)": "90.0",
+            "Peak Power (W)": "5330.0"
         },
         "250": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "139.60"
+            "Price ($)": "139.60",
+            "Internal Resistance (mΩ)": "not published"
         }
     }
 }

@@ -20,7 +20,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -56,18 +56,28 @@
     "Link": "https://maytech.cn/products/brushless-3536-750-1250-1400-kv-sensorless-outrunner-motor-for-rc-airplane-helicopter",
     "Per-KV Values": {
         "750": {
+            "Peak Current (A)": "24.5",
+            "Peak Power (W)": "350.0",
             "Weight (incl. Cable) (g)": "100.0"
         },
         "910": {
+            "Peak Current (A)": "25.5",
+            "Peak Power (W)": "370.0",
             "Weight (incl. Cable) (g)": "100.0"
         },
         "1100": {
+            "Peak Current (A)": "29.8",
+            "Peak Power (W)": "432.0",
             "Weight (incl. Cable) (g)": "120.0"
         },
         "1250": {
+            "Peak Current (A)": "34.2",
+            "Peak Power (W)": "492.0",
             "Weight (incl. Cable) (g)": "99.0"
         },
         "1400": {
+            "Peak Current (A)": "45.2",
+            "Peak Power (W)": "655.0",
             "Weight (incl. Cable) (g)": "102.0"
         }
     }

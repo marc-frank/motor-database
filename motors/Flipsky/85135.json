@@ -50,5 +50,14 @@
     "Mounting Pattern Diameter (mm)": "50.0",
     "Number of Mounting Screws": "6",
     "Mounting Screw Thread": "M6",
-    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85135-140kv-8000w-for-efoil-ejet-boards-electric-surfboard"
+    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85135-140kv-8000w-for-efoil-ejet-boards-electric-surfboard",
+    "Per-KV Values": {
+        "140": {
+            "Cell Count (S)": "6-24",
+            "Continuous Current (A)": "125.0",
+            "Peak Current (A)": "190.0",
+            "Continuous Power (W)": "4000.0",
+            "Peak Power (W)": "8000.0"
+        }
+    }
 }

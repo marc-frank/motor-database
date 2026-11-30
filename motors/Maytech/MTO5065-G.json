@@ -53,10 +53,15 @@
     "Link": "https://maytech.cn/products/brushless-sensorless-motor-mto5065-220-g",
     "Per-KV Values": {
         "200": {
-            "Internal Resistance (mΩ)": "36.1"
+            "Internal Resistance (mΩ)": "36.1",
+            "Continuous Current (A)": "42.5",
+            "Peak Current (A)": "50.0"
         },
         "380": {
-            "Internal Resistance (mΩ)": "28.5"
+            "Internal Resistance (mΩ)": "28.5",
+            "Cell Count (S)": "2-10",
+            "Continuous Current (A)": "51.0",
+            "Peak Current (A)": "60.0"
         }
     }
 }

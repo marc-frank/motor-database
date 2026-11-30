@@ -56,7 +56,12 @@
             "Internal Resistance (mΩ)": "not published"
         },
         "200": {
-            "Internal Resistance (mΩ)": "103.0"
+            "Internal Resistance (mΩ)": "103.0",
+            "Cell Count (S)": "6-12",
+            "Continuous Current (A)": "19.0",
+            "Peak Current (A)": "31.0",
+            "Continuous Power (W)": "700.0",
+            "Peak Power (W)": "1500.0"
         }
     }
 }

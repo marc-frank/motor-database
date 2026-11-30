@@ -53,7 +53,11 @@
     "Link": "https://maytech.cn/products/brushless-hall-sensor-motor-mto6355-170-ha",
     "Per-KV Values": {
         "170": {
-            "Internal Resistance (mΩ)": "44.1"
+            "Internal Resistance (mΩ)": "44.1",
+            "Cell Count (S)": "2-12",
+            "Continuous Current (A)": "55.0",
+            "Peak Current (A)": "65.0",
+            "Peak Power (W)": "3510.0"
         },
         "190": {
             "Internal Resistance (mΩ)": "not published"

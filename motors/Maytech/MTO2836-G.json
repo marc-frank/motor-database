@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -55,15 +55,23 @@
     "Link": "https://maytech.cn/products/maytech-brushless-outrunner-motor-880kv-for-rc-airplane-and-helicopter",
     "Per-KV Values": {
         "750": {
+            "Peak Current (A)": "14.2",
+            "Peak Power (W)": "206.0",
             "Weight (incl. Cable) (g)": "71.0"
         },
         "880": {
+            "Peak Current (A)": "16.8",
+            "Peak Power (W)": "240.0",
             "Weight (incl. Cable) (g)": "73.0"
         },
         "1120": {
+            "Peak Current (A)": "23.2",
+            "Peak Power (W)": "336.0",
             "Weight (incl. Cable) (g)": "71.0"
         },
         "1500": {
+            "Peak Current (A)": "25.4",
+            "Peak Power (W)": "368.0",
             "Weight (incl. Cable) (g)": "71.0"
         }
     }

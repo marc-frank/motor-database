@@ -61,10 +61,16 @@
             "Price ($)": "52.80"
         },
         "400": {
-            "Price ($)": "52.80"
+            "Price ($)": "52.80",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "1764.0"
         },
         "580": {
-            "Price ($)": "52.80"
+            "Price ($)": "52.80",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "72.0",
+            "Peak Power (W)": "1776.0"
         }
     }
 }

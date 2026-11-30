@@ -54,16 +54,27 @@
     "Link": "https://maytech.cn/products/maytech",
     "Per-KV Values": {
         "230": {
-            "Weight (incl. Cable) (g)": "865.0",
-            "Winding Type": "Wye (3Y)"
+            "Cell Count (S)": "10-18",
+            "Peak Current (A)": "190.0",
+            "Continuous Power (W)": "6450.0",
+            "Peak Power (W)": "8100.0",
+            "Winding Type": "Wye (3Y)",
+            "Weight (incl. Cable) (g)": "865.0"
         },
         "270": {
-            "Weight (incl. Cable) (g)": "852.0",
-            "Winding Type": "Wye (2.5Y)"
+            "Cell Count (S)": "8-16",
+            "Peak Current (A)": "230.0",
+            "Continuous Power (W)": "6400.0",
+            "Peak Power (W)": "8200.0",
+            "Winding Type": "Wye (2.5Y)",
+            "Weight (incl. Cable) (g)": "852.0"
         },
         "320": {
-            "Weight (incl. Cable) (g)": "900.0",
-            "Winding Type": "not published"
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "270.0",
+            "Peak Power (W)": "8300.0",
+            "Winding Type": "not published",
+            "Weight (incl. Cable) (g)": "900.0"
         }
     }
 }
