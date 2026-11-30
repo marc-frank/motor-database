@@ -1,0 +1,55 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/images/akm2g.png",
+    "Manufacturer": "Kollmorgen",
+    "Name": "AKM2G-24",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "18.0",
+        "24.7",
+        "34.4"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class F (155 °C)",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "2000.0",
+    "Weight (excl. Cable) (g)": "2000.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "M23 SpeedTec / htec (rotatable)",
+    "Shaft Diameter (external) (mm)": "11.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "63.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
+    "Per-KV Values": {
+        "18.0": {
+            "Internal Resistance (mΩ)": "9840.0"
+        },
+        "24.7": {
+            "Internal Resistance (mΩ)": "5150.0"
+        },
+        "34.4": {
+            "Internal Resistance (mΩ)": "2580.0"
+        }
+    }
+}
