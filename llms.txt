@@ -19,6 +19,8 @@ The interactive table reads filters from the URL:
 - `?<column>=<value>`: filter one column; the parameter is the column label in snake_case, e.g. `manufacturer`, `name`, `size`, `kv`, `price`, `stator_diameter`, `stator_height`, `stator_configuration`, `internal_resistance`, `weight_incl_cable`, `magnet_type`
 - Number columns take an exact value, a range or conditions, which can be combined (all must hold): `1950`, `1700-2000`, `>1900`, `<=30`, `>1900 <2500`. `size` is the 4-digit stator code: `?size=2207` is exact, `?size=22` matches every size containing "22", `?size=2207-2306` is a range.
 - Alternatives separated by `,`, `|` or `or` match if any one matches: `?application=fpv, rc`, `?kv=1950, 2400`. Put a word in quotes to match it as a whole word only: `?application="rc"` (doesn't match "aircraft").
+- Exclude with `-` or `!`: `?application=-industrial`, `?application=fpv, rc, -aircraft` (an alternative made only of exclusions applies to the whole filter). In number columns use `!`, since `-` is a range or minus sign: `?kv=>1000 !1950`, `?kv=!>3000`. Rows with an empty cell are kept by exclusions.
+- `?search=2207 -emax` excludes words from the all-columns search too.
 - `?sort=kv` or `?sort=-price` (descending)
 - `?columns=<column>,<column>`: show optional columns, which the table hides until they're picked in its Columns menu (newer, sparsely filled fields). Filtering or sorting by an optional column shows it too. database.json and database.csv always contain every field.
 
