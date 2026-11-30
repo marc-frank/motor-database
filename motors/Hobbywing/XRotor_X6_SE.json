@@ -22,7 +22,7 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "68.7",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
@@ -47,14 +47,14 @@
     "Link": "https://www.hobbywing.com/en/products/cmx6se",
     "Per-KV Values": {
         "280": {
+            "Price ($)": "119.99",
             "Weight (incl. Cable) (g)": "173.0",
-            "Cable length (mm)": "450.0",
-            "Price ($)": "119.99"
+            "Cable length (mm)": "450.0"
         },
         "380": {
+            "Price ($)": "139.99",
             "Weight (incl. Cable) (g)": "172.0",
-            "Cable length (mm)": "550.0",
-            "Price ($)": "139.99"
+            "Cable length (mm)": "550.0"
         }
     }
 }

@@ -22,7 +22,7 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "147.9",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "not published",
@@ -48,13 +48,13 @@
     "Per-KV Values": {
         "45": {
             "Price ($)": "464.99",
-            "Cable Gauge (AWG)": "12",
-            "Cable length (mm)": "1440.0"
+            "Cable length (mm)": "1440.0",
+            "Cable Gauge (AWG)": "12"
         },
         "60": {
             "Price ($)": "449.99",
-            "Cable Gauge (AWG)": "not published",
-            "Cable length (mm)": "not published"
+            "Cable length (mm)": "not published",
+            "Cable Gauge (AWG)": "not published"
         }
     }
 }

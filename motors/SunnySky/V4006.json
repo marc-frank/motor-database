@@ -23,7 +23,7 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "43.6",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
@@ -49,10 +49,14 @@
     "Per-KV Values": {
         "320": {
             "Internal Resistance (mΩ)": "230.0",
+            "Length (mm)": "18.0",
+            "Overall Length (mm)": "23.4",
             "Weight (incl. Cable) (g)": "66.0"
         },
         "380": {
             "Internal Resistance (mΩ)": "170.0",
+            "Length (mm)": "18.0",
+            "Overall Length (mm)": "23.4",
             "Weight (incl. Cable) (g)": "66.0"
         },
         "740": {
