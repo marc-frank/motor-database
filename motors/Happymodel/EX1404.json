@@ -17,12 +17,12 @@
         "4800"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -51,5 +51,16 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.happymodel.cn/index.php/2021/01/07/happymodel-ex1404-kv2750-kv3500-kv4800-brushless-motor/"
+    "Link": "https://www.happymodel.cn/index.php/2021/01/07/happymodel-ex1404-kv2750-kv3500-kv4800-brushless-motor/",
+    "Per-KV Values": {
+        "2750": {
+            "Cell Count (S)": "4"
+        },
+        "3500": {
+            "Cell Count (S)": "3-4"
+        },
+        "4800": {
+            "Cell Count (S)": "3"
+        }
+    }
 }

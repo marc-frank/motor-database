@@ -54,11 +54,13 @@
     "Per-KV Values": {
         "4400": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0098-00.jpg",
+            "Cell Count (S)": "2-4",
             "Weight (incl. Cable) (g)": "146.5",
             "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-4400kv-motor-060-0098-00"
         },
         "5600": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0099-00.jpg",
+            "Cell Count (S)": "2-3",
             "Weight (incl. Cable) (g)": "144.6",
             "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-5600kv-motor-060-0099-00"
         }

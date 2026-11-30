@@ -60,10 +60,15 @@
         },
         "500": {
             "Internal Resistance (mΩ)": "42.3",
+            "Cell Count (S)": "3-6",
+            "Continuous Current (A)": "36.0",
+            "Peak Current (A)": "42.0",
             "Weight (incl. Cable) (g)": "195.0"
         },
         "650": {
             "Internal Resistance (mΩ)": "not published",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "48.0",
             "Weight (incl. Cable) (g)": "265.0"
         },
         "800": {

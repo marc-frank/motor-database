@@ -59,7 +59,11 @@
         },
         "160": {
             "Price ($)": "139.60",
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Cell Count (S)": "6-14",
+            "Continuous Current (A)": "64.0",
+            "Peak Current (A)": "90.0",
+            "Peak Power (W)": "5330.0"
         },
         "250": {
             "Price ($)": "139.60",

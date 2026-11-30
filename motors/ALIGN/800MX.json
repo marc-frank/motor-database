@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "12",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -56,6 +56,10 @@
     "Per-KV Values": {
         "440": {
             "Price ($)": "230.99",
+            "Continuous Current (A)": "100.0",
+            "Peak Current (A)": "200.0",
+            "Continuous Power (W)": "4440.0",
+            "Peak Power (W)": "8800.0",
             "Overall Length (mm)": "94.5",
             "Weight (incl. Cable) (g)": "508.0",
             "Connector": "4mm bullet",
@@ -63,12 +67,20 @@
         },
         "520": {
             "Price ($)": "230.99",
+            "Continuous Current (A)": "115.0",
+            "Peak Current (A)": "250.0",
+            "Continuous Power (W)": "5100.0",
+            "Peak Power (W)": "11000.0",
             "Weight (incl. Cable) (g)": "508.0",
             "Connector": "4mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=5296&language=en"
         },
         "570": {
             "Price ($)": "216.99",
+            "Continuous Current (A)": "115.0",
+            "Peak Current (A)": "230.0",
+            "Continuous Power (W)": "5100.0",
+            "Peak Power (W)": "10200.0",
             "Overall Length (mm)": "92.5",
             "Weight (incl. Cable) (g)": "525.0",
             "Connector": "5.5mm bullet",
@@ -76,6 +88,10 @@
         },
         "720": {
             "Price ($)": "230.99",
+            "Continuous Current (A)": "120.0",
+            "Peak Current (A)": "200.0",
+            "Continuous Power (W)": "2660.0",
+            "Peak Power (W)": "4400.0",
             "Overall Length (mm)": "94.5",
             "Weight (incl. Cable) (g)": "515.0",
             "Connector": "5.5mm bullet",

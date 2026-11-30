@@ -18,12 +18,12 @@
         "30000"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "1",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -57,26 +57,26 @@
         "23000": {
             "Price ($)": "11.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Bushing"
         },
         "25000": {
             "Price ($)": "5.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "1.35"
+            "Weight (excl. Cable) (g)": "1.35",
+            "Bearing Type": "Bushing"
         },
         "27000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "1.45"
+            "Weight (excl. Cable) (g)": "1.45",
+            "Bearing Type": "Ball Bearing"
         },
         "30000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Ball Bearing"
         }
     }
 }

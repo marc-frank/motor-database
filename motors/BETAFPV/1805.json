@@ -16,12 +16,12 @@
         "2550"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -53,10 +53,12 @@
     "Link": "https://betafpv.com/products/1805-brushless-motors",
     "Per-KV Values": {
         "1550": {
-            "Price ($)": "5.49"
+            "Price ($)": "5.49",
+            "Cell Count (S)": "6"
         },
         "2550": {
-            "Price ($)": "15.99"
+            "Price ($)": "15.99",
+            "Cell Count (S)": "4"
         }
     }
 }

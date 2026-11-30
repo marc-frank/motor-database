@@ -56,14 +56,16 @@
     "Per-KV Values": {
         "1039": {
             "Pole Count": "14",
-            "Internal Resistance (mΩ)": "75"
+            "Internal Resistance (mΩ)": "75",
+            "Peak Power (W)": "300.0"
         },
         "1500": {
             "Internal Resistance (mΩ)": "26"
         },
         "2500": {
             "Pole Count": "10",
-            "Internal Resistance (mΩ)": "20"
+            "Internal Resistance (mΩ)": "20",
+            "Peak Power (W)": "300.0"
         },
         "3500": {
             "Pole Count": "8",
