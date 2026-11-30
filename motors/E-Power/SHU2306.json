@@ -78,7 +78,7 @@
             "Continuous Current (A)": "44.1",
             "Continuous Power (W)": "705.6",
             "Weight (incl. Cable) (g)": "33.59",
-            "Weight (excl. Cable) (g)": "33.59"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "2800": {
             "Internal Resistance (mΩ)": "50.0",
@@ -86,7 +86,7 @@
             "Continuous Current (A)": "42.0",
             "Continuous Power (W)": "672.0",
             "Weight (incl. Cable) (g)": "33.59",
-            "Weight (excl. Cable) (g)": "33.59"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }

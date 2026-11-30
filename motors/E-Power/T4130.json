@@ -69,21 +69,21 @@
             "Peak Current (A)": "79.0",
             "Peak Power (W)": "1875.0",
             "Weight (incl. Cable) (g)": "387.0",
-            "Weight (excl. Cable) (g)": "387.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "450": {
             "Internal Resistance (mΩ)": "15.0",
             "Peak Current (A)": "96.0",
             "Peak Power (W)": "2234.0",
             "Weight (incl. Cable) (g)": "385.0",
-            "Weight (excl. Cable) (g)": "385.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "520": {
             "Internal Resistance (mΩ)": "14.6",
             "Peak Current (A)": "112.0",
             "Peak Power (W)": "2501.0",
             "Weight (incl. Cable) (g)": "378.0",
-            "Weight (excl. Cable) (g)": "378.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
