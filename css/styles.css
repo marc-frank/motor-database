@@ -283,13 +283,55 @@ main {
     padding: 0 24px;
 }
 
-.table-wrap {
+/* The card (background + rounded border) is drawn around the scroll area's content box only, and the
+   scrollbars sit outside it. --sb-right / --sb-bottom are the scrollbar sizes plus a small gap, set
+   by sizeFrame() in app.js (0 where scrollbars overlay the content, e.g. macOS). */
+.table-frame {
+    --sb-right: 0px;
+    --sb-bottom: 0px;
+    --sb-gap: 0px;
+    position: relative;
     flex: 1;
     min-height: 0;
-    background: var(--surface);
-    border: 1px solid var(--border);
+    display: flex;
+}
+
+.table-frame::before,
+.table-frame::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: var(--sb-right);
+    bottom: var(--sb-bottom);
     border-radius: var(--radius);
+    pointer-events: none;
+}
+
+.table-frame::before {
+    background: var(--surface);
+}
+
+/* Border on top of the content; the page-coloured ring outside it hides content scrolled into the
+   corners and into the gap before the scrollbars. */
+.table-frame::after {
+    z-index: 4;
+    border: 1px solid var(--border);
+    box-shadow: 0 0 0 var(--sb-gap) var(--bg);
+}
+
+.table-wrap {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-height: 0;
     overflow: auto;
+    scrollbar-color: var(--border-strong) transparent;
+}
+
+.table-wrap .grid {
+    margin-right: var(--sb-gap);
+    margin-bottom: var(--sb-gap);
 }
 
 .grid {

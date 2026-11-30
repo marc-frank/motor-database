@@ -427,8 +427,24 @@
         $("tableWrap").scrollTop = 0;
         renderWindow(true);
         $("empty").hidden = filtered.length > 0;
+        sizeFrame();
         if (!filtered.length) $("emptyText").textContent = "No motors match these filters.";
         renderStats();
+    }
+
+    // Keep the scrollbars outside the card: measure them (they come and go with the number of rows and
+    // the window size) and let the CSS draw the card's border and background inside them.
+    var SB_GAP = 6;
+
+    function sizeFrame() {
+        var w = $("tableWrap");
+        var right = w.offsetWidth - w.clientWidth;
+        var bottom = w.offsetHeight - w.clientHeight;
+        var f = $("tableFrame").style;
+        var gap = right || bottom ? SB_GAP : 0;
+        f.setProperty("--sb-gap", gap + "px");
+        f.setProperty("--sb-right", (right ? right + gap : 0) + "px");
+        f.setProperty("--sb-bottom", (bottom ? bottom + gap : 0) + "px");
     }
 
     // Column widths from the widest value in each column (header and filter box included).
@@ -445,7 +461,7 @@
             .map(function (c) {
                 var px;
                 if (c.id === "image") px = 56;
-                else if (c.id === "link") px = 52;
+                else if (c.id === "link") px = 84; // room for its filter box
                 else {
                     var font = c.id === "name" ? "600 14px " + family : c.id === "size" ? "600 13px " + mono : "14px " + family;
                     var texts = rows.map(function (r) { return c.text(r); });
@@ -704,7 +720,10 @@
                 renderWindow(false);
             });
         });
-        window.addEventListener("resize", function () { renderWindow(false); });
+        window.addEventListener("resize", function () {
+            renderWindow(false);
+            sizeFrame();
+        });
         $("q").addEventListener("input", function (e) {
             state.q = e.target.value.trim();
             rerender();
@@ -837,7 +856,7 @@
         }
 
         $("q").value = state.q;
-        $("tableWrap").hidden = false;
+        $("tableFrame").hidden = false;
         sizeColumns();
         renderFilterRow();
         bind();
