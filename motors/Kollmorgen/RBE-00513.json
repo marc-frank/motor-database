@@ -1,0 +1,54 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/RBE_Large%281%29.jpg",
+    "Manufacturer": "Kollmorgen",
+    "Name": "RBE-00513",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "26.66",
+    "Stator Height (mm)": "25.4",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "424",
+        "334",
+        "276"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "93.6",
+    "Weight (excl. Cable) (g)": "93.6",
+    "Cable length (mm)": "152.0",
+    "Cable Gauge (AWG)": "26",
+    "Connector": "not published",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "4.79",
+    "Shaft Type": "Hollow",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "none",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/rbe",
+    "Per-KV Values": {
+        "424": {
+            "Internal Resistance (mΩ)": "1110.0"
+        },
+        "334": {
+            "Internal Resistance (mΩ)": "1750.0"
+        },
+        "276": {
+            "Internal Resistance (mΩ)": "2710.0"
+        }
+    }
+}
