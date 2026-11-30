@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "7.0",
     "Stator Height (mm)": "2.0",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "not published",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -24,9 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "9.0",
+    "Length (mm)": "8.55",
+    "Overall Length (mm)": "12.75",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "35",
@@ -51,26 +51,26 @@
         "23000": {
             "Price ($)": "11.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Bushing"
         },
         "25000": {
             "Price ($)": "5.00",
             "Weight (incl. Cable) (g)": "1.42",
-            "Bearing Type": "Bushing",
-            "Weight (excl. Cable) (g)": "1.35"
+            "Weight (excl. Cable) (g)": "1.35",
+            "Bearing Type": "Bushing"
         },
         "27000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "1.45"
+            "Weight (excl. Cable) (g)": "1.45",
+            "Bearing Type": "Ball Bearing"
         },
         "30000": {
             "Price ($)": "12.25",
             "Weight (incl. Cable) (g)": "1.52",
-            "Bearing Type": "Ball Bearing",
-            "Weight (excl. Cable) (g)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Bearing Type": "Ball Bearing"
         }
     }
 }

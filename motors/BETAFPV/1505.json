@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "15.0",
     "Stator Height (mm)": "5.0",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "not published",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -47,6 +47,9 @@
     "Link": "https://betafpv.com/products/1505-3400kv-brushless-motors",
     "Per-KV Values": {
         "3400": {
+            "Outer Diameter (mm)": "21.0",
+            "Length (mm)": "14.0",
+            "Overall Length (mm)": "18.0",
             "Weight (incl. Cable) (g)": "12.52",
             "Cable length (mm)": "40"
         },

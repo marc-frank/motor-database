@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "14.0",
     "Stator Height (mm)": "4.0",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "not published",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -22,9 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "not published",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -48,17 +48,17 @@
     "Per-KV Values": {
         "3800": {
             "Weight (incl. Cable) (g)": "9.66",
-            "Shaft Diameter (external) (mm)": "1.5",
             "Cable length (mm)": "80",
             "Cable Gauge (AWG)": "24",
-            "Connector": "none"
+            "Connector": "none",
+            "Shaft Diameter (external) (mm)": "1.5"
         },
         "4500": {
             "Weight (incl. Cable) (g)": "8.49",
-            "Shaft Diameter (external) (mm)": "2.0",
             "Cable length (mm)": "40",
             "Cable Gauge (AWG)": "28",
-            "Connector": "JST-1.25"
+            "Connector": "JST-1.25",
+            "Shaft Diameter (external) (mm)": "2.0"
         }
     }
 }

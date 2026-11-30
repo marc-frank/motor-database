@@ -23,7 +23,7 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "10.5",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
@@ -48,16 +48,20 @@
     "Link": "https://betafpv.com/products/0802se-22000kv-brushless-motors",
     "Per-KV Values": {
         "19500": {
-            "Weight (incl. Cable) (g)": "1.83",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Length (mm)": "8.8",
+            "Overall Length (mm)": "13.8",
+            "Weight (incl. Cable) (g)": "1.83"
         },
         "23000": {
-            "Weight (incl. Cable) (g)": "1.8",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Length (mm)": "8.8",
+            "Overall Length (mm)": "13.8",
+            "Weight (incl. Cable) (g)": "1.8"
         },
         "22000": {
-            "Weight (incl. Cable) (g)": "not published",
-            "Price ($)": "7.00"
+            "Price ($)": "7.00",
+            "Weight (incl. Cable) (g)": "not published"
         }
     }
 }

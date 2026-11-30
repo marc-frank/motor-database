@@ -24,9 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "29.3",
     "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Overall Length (mm)": "31.8",
     "Weight (incl. Cable) (g)": "31",
     "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "150",
@@ -53,16 +53,16 @@
             "Weight (excl. Cable) (g)": "31.2"
         },
         "1850": {
-            "Weight (excl. Cable) (g)": "31.2",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "31.2"
         },
         "2050": {
-            "Weight (excl. Cable) (g)": "31",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "31"
         },
         "2650": {
-            "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }

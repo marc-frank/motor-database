@@ -22,9 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "not published",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -47,24 +47,24 @@
     "Link": "https://ummagawd.com/collections/motors/products/ummagawd-aerolite-1605-3800kv-motor-gunmetal-purple-3mm-shaft",
     "Per-KV Values": {
         "3600": {
+            "Internal Resistance (mΩ)": "68",
             "Weight (incl. Cable) (g)": "13.8",
-            "Shaft Diameter (external) (mm)": "1.5",
-            "Cable Gauge (AWG)": "20",
             "Cable length (mm)": "150",
+            "Cable Gauge (AWG)": "20",
+            "Shaft Diameter (external) (mm)": "1.5",
             "Mounting Pattern Diameter (mm)": "12.0",
             "Number of Mounting Screws": "4",
-            "Mounting Screw Thread": "M2",
-            "Internal Resistance (mΩ)": "68"
+            "Mounting Screw Thread": "M2"
         },
         "3800": {
-            "Shaft Diameter (external) (mm)": "3.0",
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "13.8",
-            "Cable Gauge (AWG)": "20",
             "Cable length (mm)": "150",
+            "Cable Gauge (AWG)": "20",
+            "Shaft Diameter (external) (mm)": "3.0",
             "Mounting Pattern Diameter (mm)": "12.0",
             "Number of Mounting Screws": "4",
-            "Mounting Screw Thread": "M2",
-            "Internal Resistance (mΩ)": "not published"
+            "Mounting Screw Thread": "M2"
         }
     }
 }

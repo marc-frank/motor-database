@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -24,7 +24,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "",
     "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -53,6 +53,8 @@
             "Link": "https://www.ldarc.com/pd.jsp?id=595"
         },
         "15600": {
+            "Outer Diameter (mm)": "8.47",
+            "Length (mm)": "19.9",
             "Weight (incl. Cable) (g)": "5.1",
             "Cable length (mm)": "85.0",
             "Shaft Diameter (external) (mm)": "1.0",
