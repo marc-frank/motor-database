@@ -10,7 +10,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "312",
+        "312.5",
         "159",
         "79"
     ],
@@ -41,7 +41,7 @@
     "Mounting Screw Thread": "M4",
     "Link": "https://electrocraft.com/products/bldc/rpx52/",
     "Per-KV Values": {
-        "312": {
+        "312.5": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "140.0"
         },

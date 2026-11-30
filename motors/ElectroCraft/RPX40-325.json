@@ -43,15 +43,15 @@
     "Per-KV Values": {
         "303": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "220.0"
+            "Internal Resistance (mΩ)": "200.0"
         },
         "149": {
             "Price ($)": "447.30",
-            "Internal Resistance (mΩ)": "590.0"
+            "Internal Resistance (mΩ)": "700.0"
         },
         "75": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "2090.0"
+            "Internal Resistance (mΩ)": "2700.0"
         }
     }
 }
