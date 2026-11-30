@@ -32,8 +32,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -51,20 +51,20 @@
     "Link": "https://maytech.cn/products/brushless-4250-500-650kv-sensorless-outrunner-motor-with-accessories-for-rc-hobbby-airplane-helicopter",
     "Per-KV Values": {
         "100": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         },
         "500": {
-            "Weight (incl. Cable) (g)": "195.0",
-            "Internal Resistance (mΩ)": "42.3"
+            "Internal Resistance (mΩ)": "42.3",
+            "Weight (incl. Cable) (g)": "195.0"
         },
         "650": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         },
         "800": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         }
     }
 }

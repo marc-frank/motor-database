@@ -30,8 +30,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "12",
     "Connector": "4mm bullet",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -49,12 +49,12 @@
     "Link": "https://maytech.cn/products/brushless-hall-sensor-motor-mto6355-170-ha-c",
     "Per-KV Values": {
         "50": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "81.30"
+            "Price ($)": "81.30",
+            "Internal Resistance (mΩ)": "not published"
         },
         "170": {
-            "Internal Resistance (mΩ)": "44.1",
-            "Price ($)": "69.30"
+            "Price ($)": "69.30",
+            "Internal Resistance (mΩ)": "44.1"
         }
     }
 }

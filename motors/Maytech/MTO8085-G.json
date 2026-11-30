@@ -31,8 +31,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "8mm bullet",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "12.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -50,16 +50,16 @@
     "Link": "https://maytech.cn/products/brushless-sensorless-motor-mto8085-160-g",
     "Per-KV Values": {
         "90": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "152.70"
+            "Price ($)": "152.70",
+            "Internal Resistance (mΩ)": "not published"
         },
         "160": {
-            "Internal Resistance (mΩ)": "28.0",
-            "Price ($)": "139.60"
+            "Price ($)": "139.60",
+            "Internal Resistance (mΩ)": "28.0"
         },
         "250": {
-            "Internal Resistance (mΩ)": "not published",
-            "Price ($)": "139.60"
+            "Price ($)": "139.60",
+            "Internal Resistance (mΩ)": "not published"
         }
     }
 }

@@ -31,8 +31,8 @@
     "Cable length (mm)": "200.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "8mm bullet",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -50,16 +50,16 @@
     "Link": "https://maytech.cn/products/maytech",
     "Per-KV Values": {
         "230": {
-            "Weight (incl. Cable) (g)": "865.0",
-            "Winding Type": "Wye (3Y)"
+            "Winding Type": "Wye (3Y)",
+            "Weight (incl. Cable) (g)": "865.0"
         },
         "270": {
-            "Weight (incl. Cable) (g)": "852.0",
-            "Winding Type": "Wye (2.5Y)"
+            "Winding Type": "Wye (2.5Y)",
+            "Weight (incl. Cable) (g)": "852.0"
         },
         "320": {
-            "Weight (incl. Cable) (g)": "900.0",
-            "Winding Type": "not published"
+            "Winding Type": "not published",
+            "Weight (incl. Cable) (g)": "900.0"
         }
     }
 }
