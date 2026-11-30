@@ -50,9 +50,13 @@
     "Link": "https://www.t-hobby.com/products/fpv-drone-motor-v2812-for-cinelifter",
     "Per-KV Values": {
         "925": {
+            "Peak Current (A)": "41.4",
+            "Peak Power (W)": "1013.3",
             "Weight (incl. Cable) (g)": "78.6"
         },
         "1155": {
+            "Peak Current (A)": "63.1",
+            "Peak Power (W)": "1520.6",
             "Weight (incl. Cable) (g)": "78.0"
         }
     }

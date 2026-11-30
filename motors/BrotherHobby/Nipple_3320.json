@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://www.brotherhobby.com/nipple-3320-610kv-850kv-motor-p00200p1.html",
     "Per-KV Values": {
         "610": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Peak Current (A)": "45.1",
+            "Peak Power (W)": "749.0"
         },
         "850": {
-            "Internal Resistance (mΩ)": "33.0"
+            "Internal Resistance (mΩ)": "33.0",
+            "Peak Current (A)": "73.2",
+            "Peak Power (W)": "1183.71"
         }
     }
 }

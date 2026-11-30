@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "3",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://www.brotherhobby.com/nipple-2015-1070kv-1260kv-motor-p00199p1.html",
     "Per-KV Values": {
         "1070": {
-            "Internal Resistance (mΩ)": "174.0"
+            "Internal Resistance (mΩ)": "174.0",
+            "Peak Current (A)": "27.3",
+            "Peak Power (W)": "338.52"
         },
         "1260": {
-            "Internal Resistance (mΩ)": "96.0"
+            "Internal Resistance (mΩ)": "96.0",
+            "Peak Current (A)": "30.9",
+            "Peak Power (W)": "386.32"
         }
     }
 }

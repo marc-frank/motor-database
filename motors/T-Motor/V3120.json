@@ -51,10 +51,14 @@
     "Per-KV Values": {
         "500": {
             "Internal Resistance (mΩ)": "76.35",
+            "Peak Current (A)": "68.9",
+            "Continuous Power (W)": "539.0",
             "Weight (incl. Cable) (g)": "146.7"
         },
         "700": {
             "Internal Resistance (mΩ)": "40.59",
+            "Peak Current (A)": "79.4",
+            "Continuous Power (W)": "711.0",
             "Weight (incl. Cable) (g)": "148.1"
         }
     }

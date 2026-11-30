@@ -52,15 +52,27 @@
     "Link": "https://www.t-hobby.com/products/fpv-brushless-motor-2207-v3",
     "Per-KV Values": {
         "1750": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "38.4",
+            "Peak Power (W)": "952.0",
             "Weight (incl. Cable) (g)": "34.2"
         },
         "1950": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "44.0",
+            "Peak Power (W)": "1085.0",
             "Weight (incl. Cable) (g)": "34.3"
         },
         "2080": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "44.0",
+            "Peak Power (W)": "1037.0",
             "Weight (incl. Cable) (g)": "34.1"
         },
         "2550": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "43.6",
+            "Peak Power (W)": "713.0",
             "Weight (incl. Cable) (g)": "34.2"
         }
     }

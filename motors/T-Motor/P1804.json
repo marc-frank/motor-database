@@ -50,9 +50,15 @@
     "Link": "https://www.t-hobby.com/products/p1804",
     "Per-KV Values": {
         "2400": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "16.0",
+            "Peak Power (W)": "379.8",
             "Weight (incl. Cable) (g)": "14.3"
         },
         "3400": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "20.2",
+            "Peak Power (W)": "318.3",
             "Weight (incl. Cable) (g)": "14.9"
         }
     }

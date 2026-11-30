@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "2-3",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,9 +50,13 @@
     "Link": "https://www.t-hobby.com/products/m1103",
     "Per-KV Values": {
         "8000": {
+            "Peak Current (A)": "18.4",
+            "Peak Power (W)": "284.0",
             "Weight (incl. Cable) (g)": "4.64"
         },
         "11000": {
+            "Peak Current (A)": "15.2",
+            "Peak Power (W)": "188.0",
             "Weight (incl. Cable) (g)": "4.61"
         }
     }

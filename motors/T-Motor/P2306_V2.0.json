@@ -50,10 +50,16 @@
     "Link": "https://www.t-hobby.com/products/fpv-brushless-motor-p2306-v2",
     "Per-KV Values": {
         "1950": {
-            "Internal Resistance (mΩ)": "63.0"
+            "Internal Resistance (mΩ)": "63.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "39.7",
+            "Peak Power (W)": "949.0"
         },
         "2550": {
-            "Internal Resistance (mΩ)": "43.0"
+            "Internal Resistance (mΩ)": "43.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "628.0"
         }
     }
 }

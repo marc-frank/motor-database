@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,13 +52,19 @@
     "Link": "https://www.brotherhobby.com/reunion-2318-motor-p00151p1.html",
     "Per-KV Values": {
         "1250": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Peak Current (A)": "36.6",
+            "Peak Power (W)": "453.84"
         },
         "1450": {
-            "Internal Resistance (mΩ)": "53.0"
+            "Internal Resistance (mΩ)": "53.0",
+            "Peak Current (A)": "43.7",
+            "Peak Power (W)": "537.51"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "25.0"
+            "Internal Resistance (mΩ)": "25.0",
+            "Peak Current (A)": "60.7",
+            "Peak Power (W)": "995.48"
         },
         "890": {
             "Internal Resistance (mΩ)": "not published"

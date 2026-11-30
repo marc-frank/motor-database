@@ -50,19 +50,24 @@
     "Link": "",
     "Per-KV Values": {
         "19000": {
-            "Weight (incl. Cable) (g)": "1.91",
-            "Cable length (mm)": "33.5",
             "Image": "https://www.tmotorhobby.com/images/202305/source_img/1262_P_1683798754882.jpg",
-            "Link": "https://www.tmotorhobby.com/goods-1262-M0803+KV19000.html",
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "4.4",
+            "Peak Power (W)": "18.1",
+            "Weight (incl. Cable) (g)": "1.91",
             "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Cable length (mm)": "33.5",
+            "Link": "https://www.tmotorhobby.com/goods-1262-M0803+KV19000.html"
         },
         "22000": {
+            "Image": "https://www.tmotorhobby.com/images/202305/source_img/1263_P_1683798825834.jpg",
             "Internal Resistance (mΩ)": "122.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "5.46",
+            "Peak Power (W)": "22.66",
             "Weight (incl. Cable) (g)": "2.47",
             "Weight (excl. Cable) (g)": "2.24",
             "Cable length (mm)": "33.5",
-            "Image": "https://www.tmotorhobby.com/images/202305/source_img/1263_P_1683798825834.jpg",
             "Link": "https://www.tmotorhobby.com/goods-1263-M0803+KV22000.html"
         }
     }
