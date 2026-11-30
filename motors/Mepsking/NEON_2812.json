@@ -20,8 +20,8 @@
     "Enamel Type": "not published",
     "Insulation Class": "",
     "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "IP Rating": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -51,12 +51,12 @@
     "Link": "https://www.mepsking.shop/neon-2812-fpv-drone-motor.html",
     "Per-KV Values": {
         "900": {
-            "Weight (incl. Cable) (g)": "75.0",
-            "Internal Resistance (mΩ)": "82"
+            "Internal Resistance (mΩ)": "82",
+            "Weight (incl. Cable) (g)": "75.0"
         },
         "1150": {
-            "Weight (incl. Cable) (g)": "78",
-            "Internal Resistance (mΩ)": "57"
+            "Internal Resistance (mΩ)": "57",
+            "Weight (incl. Cable) (g)": "78"
         }
     }
 }
