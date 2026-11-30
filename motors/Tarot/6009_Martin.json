@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "6009 Martin 130KV (TL60M09)",
     "Application": "Multirotor",
-    "Price ($)": "56.99",
+    "Price ($)": "68.39",
     "Stator Diameter (mm)": "60.0",
     "Stator Height (mm)": "9.0",
     "Stator Configuration": "18N20P",
@@ -31,7 +31,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "26.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "185.0",
-    "Weight (excl. Cable) (g)": "185.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-6009-130kv-12s-martin-brushless-motor-for-long-endurance-multirotor-tl60m09"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=9f85792b-2790-4366-b902-d3fddbd39962"
 }

@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "3115 900KV (TL1616)",
     "Application": "FPV Drone",
-    "Price ($)": "24.99",
+    "Price ($)": "29.99",
     "Stator Diameter (mm)": "31.0",
     "Stator Height (mm)": "15.0",
     "Stator Configuration": "12N14P",
@@ -31,7 +31,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "32.0",
     "Overall Length (mm)": "48.8",
     "Weight (incl. Cable) (g)": "113.0",
-    "Weight (excl. Cable) (g)": "113.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-3115-900kv-brushless-motor-for-lr-long-flight-time-10-inch-racing-drones-tl1616"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=c5d5a3f0-2f97-407f-81ed-e23bb05c0d98"
 }

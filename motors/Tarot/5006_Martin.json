@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "5006 Martin 290KV (TL50M06)",
     "Application": "Multirotor",
-    "Price ($)": "52.99",
+    "Price ($)": "63.59",
     "Stator Diameter (mm)": "50.0",
     "Stator Height (mm)": "6.0",
     "Stator Configuration": "24N28P",
@@ -31,7 +31,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "23.0",
     "Overall Length (mm)": "28.0",
     "Weight (incl. Cable) (g)": "102.0",
-    "Weight (excl. Cable) (g)": "102.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-5006-290kv-6s-martin-brushless-motor-for-long-endurance-multirotor-tl50m06"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=ed23831d-b081-4ba6-a636-6cb99c7087a6"
 }

@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "5010 Martin 130KV (TL50M10)",
     "Application": "Multirotor",
-    "Price ($)": "54.99",
+    "Price ($)": "65.99",
     "Stator Diameter (mm)": "50.0",
     "Stator Height (mm)": "10.0",
     "Stator Configuration": "24N28P",
@@ -31,7 +31,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "27.0",
     "Overall Length (mm)": "32.0",
     "Weight (incl. Cable) (g)": "142.0",
-    "Weight (excl. Cable) (g)": "142.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-5010-130kv-12s-martin-brushless-motor-for-long-endurance-multirotor-tl50m10"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=b05a14e8-a16f-4559-a9c2-963043557a5a"
 }

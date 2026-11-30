@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "5015 285KV (TL50P15)",
     "Application": "Multirotor",
-    "Price ($)": "89.00",
+    "Price ($)": "106.80",
     "Stator Diameter (mm)": "50.0",
     "Stator Height (mm)": "15.0",
     "Stator Configuration": "12N14P",
@@ -21,7 +21,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "46.0",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "6-12",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "50.93",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "1034.0",
@@ -32,7 +32,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "Air",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "36.5",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "267.0",
-    "Weight (excl. Cable) (g)": "267.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-5015-285kv-brushless-motor-tl50p15"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=dfb85071-05ca-46fc-8ad8-51da8438eff0"
 }

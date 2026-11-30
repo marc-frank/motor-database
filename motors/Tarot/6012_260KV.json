@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "6012 260KV (TL60P12)",
     "Application": "Multirotor",
-    "Price ($)": "99.00",
+    "Price ($)": "118.80",
     "Stator Diameter (mm)": "60.0",
     "Stator Height (mm)": "12.0",
     "Stator Configuration": "18N24P",
@@ -21,7 +21,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "56.0",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "6-12",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "40.62",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "863.5",
@@ -32,7 +32,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "Air",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "33.8",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "240.0",
-    "Weight (excl. Cable) (g)": "240.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-6012-260kv-brushless-motor"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=2c0e40da-9d58-4479-b93d-3014860253a2"
 }

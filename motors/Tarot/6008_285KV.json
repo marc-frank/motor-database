@@ -3,7 +3,7 @@
     "Manufacturer": "Tarot",
     "Name": "6008 285KV (TL60P08)",
     "Application": "Multirotor",
-    "Price ($)": "95.00",
+    "Price ($)": "114.00",
     "Stator Diameter (mm)": "60.0",
     "Stator Height (mm)": "8.0",
     "Stator Configuration": "18N24P",
@@ -21,7 +21,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "86.0",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "6-12",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "29.37",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "636.7",
@@ -32,7 +32,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "Air",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "29.8",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "177.0",
-    "Weight (excl. Cable) (g)": "177.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://druav.com/en-int/products/tarot-6008-285kv-brushless-motor-tl60p08"
+    "Link": "http://www.tarotrc.com/Product/Detail.aspx?Lang=en&Id=6817ae5f-893a-4c56-a9fe-10fe7c9eecbb"
 }
