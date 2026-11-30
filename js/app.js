@@ -41,7 +41,6 @@
             "Bell Material",
             optional("Outer Diameter (mm)"),
             optional("Length (mm)"),
-            optional("Overall Length (mm)"),
         ]],
         ["Weight & wiring", [
             "Weight (incl. Cable) (g)",

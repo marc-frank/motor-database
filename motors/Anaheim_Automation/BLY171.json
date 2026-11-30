@@ -27,7 +27,6 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "42.01",
     "Length (mm)": "40.39",
-    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "299.4",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "400.1",
@@ -51,14 +50,12 @@
     "Per-KV Values": {
         "877": {
             "Internal Resistance (mΩ)": "350.0",
-            "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
             "Link": "https://anaheimautomation.com/bly171s-15v-8000.html"
         },
         "408": {
             "Internal Resistance (mΩ)": "1500.0",
-            "Overall Length (mm)": "62.23",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
             "Link": "https://anaheimautomation.com/bly171s-24v-4000.html"

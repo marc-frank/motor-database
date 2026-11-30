@@ -81,10 +81,6 @@
             "type": "string",
             "description": "Length of the motor body in mm, without the shaft."
         },
-        "Overall Length (mm)": {
-            "type": "string",
-            "description": "Length in mm including the shaft."
-        },
         "Weight (incl. Cable) (g)": {
             "type": "string"
         },
@@ -207,9 +203,6 @@
                     "Length (mm)": {
                         "type": "string"
                     },
-                    "Overall Length (mm)": {
-                        "type": "string"
-                    },
                     "Weight (incl. Cable) (g)": {
                         "type": "string"
                     },
@@ -297,7 +290,6 @@
         "Bell Material",
         "Outer Diameter (mm)",
         "Length (mm)",
-        "Overall Length (mm)",
         "Weight (incl. Cable) (g)",
         "Weight (excl. Cable) (g)",
         "Cable length (mm)",
