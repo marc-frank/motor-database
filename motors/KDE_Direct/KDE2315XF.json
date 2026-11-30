@@ -30,6 +30,10 @@
     "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "not published",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -69,7 +73,9 @@
             "Cell Count (S)": "3-6",
             "Continuous Current (A)": "24.0",
             "Continuous Power (W)": "355.0",
-            "Enamel Type": "Polyimide, rated 200 °C",
+            "Enamel Type": "Polyimide",
+            "Insulation Class": "N",
+            "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-885"
         },
         "965": {
@@ -81,7 +87,9 @@
             "Cell Count (S)": "3-4",
             "Continuous Current (A)": "26.0",
             "Continuous Power (W)": "385.0",
-            "Enamel Type": "Polyimide, rated 200 °C",
+            "Enamel Type": "Polyimide",
+            "Insulation Class": "N",
+            "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-965"
         },
         "2050": {
@@ -93,7 +101,9 @@
             "Cell Count (S)": "2-4",
             "Continuous Current (A)": "44.0",
             "Continuous Power (W)": "766.0",
-            "Enamel Type": "Polyimide, rated 240 °C",
+            "Enamel Type": "Polyimide",
+            "Insulation Class": "not published",
+            "Max Winding Temperature (°C)": "240.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-2050"
         }
     }

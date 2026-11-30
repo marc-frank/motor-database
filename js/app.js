@@ -43,6 +43,8 @@
             optional("Peak Power (W)"),
             "Winding Type",
             "Enamel Type",
+            optional("Insulation Class"),
+            optional("Max Winding Temperature (°C)"),
             "Magnet Type",
         ]],
         ["Construction", [
@@ -53,6 +55,10 @@
             optional("Outer Diameter (mm)"),
             optional("Length (mm)"),
             optional("Overall Length (mm)"),
+        ]],
+        ["Protection & cooling", [
+            optional("IP Rating"),
+            optional("Cooling"),
         ]],
         ["Weight & wiring", [
             "Weight (incl. Cable) (g)",

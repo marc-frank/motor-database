@@ -193,6 +193,20 @@ What the motor is made for, as the maker markets it (product category, series pa
 
 Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an issue to propose a new one.
 
+### Insulation, temperature, IP rating and cooling
+
+- **`Enamel Type`** is the wire's enamel or coating material only (e.g. `Polyimide`). An insulation class or temperature rating goes in the fields below, not here.
+- **`Insulation Class`**: the thermal class of the winding insulation (IEC 60085), one of `A`, `E`, `B`, `F`, `H`, `N` (200 °C), `R` (220 °C) or `250`. Use the letter for the 200 and 220 °C classes; a maker's "class C (220 °C)" is `R`.
+- **`Max Winding Temperature (°C)`**: the highest rated winding or winding-wire temperature, a number such as `"180.0"`. Fill it only with a temperature the maker states; don't derive it from the insulation class.
+- **`IP Rating`**: the ingress protection code as published, `IP` and two characters (a digit or `X`), plus `K` for the ISO 20653 road-vehicle ratings: `IP65`, `IPX7`, `IP69K`, `IP6K9K`. Several codes are comma-separated: `"IP65, IP67"`. "Waterproof" without a code isn't a rating.
+- **`Cooling`**: one or more of `Air` (including fan-cooled and open motors cooled by the propeller's airflow), `Liquid` (water or coolant jacket), `Oil`, `Conduction` (heat leaves through the mount), comma-separated, primary first. A motor sold in air- and liquid-cooled versions gets the value of the version in its file.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Enamel Type`: `"Polyimide, class H"` | `Enamel Type`: `"Polyimide"`, `Insulation Class`: `"H"` |
+| `Max Winding Temperature (°C)`: `"180 °C"` | `"180.0"` |
+| `IP Rating`: `"IP 67"` | `"IP67"` |
+| `Cooling`: `"water cooled"` | `"Liquid"` |
 ### Sensors and integrated controller
 
 They tell apart versions of a motor that differ in what's built in, which changes its weight, price and connectors. A motor sold with and without a sensor or drive gets one file per version, as the maker lists them.
