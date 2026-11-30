@@ -3,7 +3,7 @@
     "Manufacturer": "Rocket-RC",
     "Name": "Taurus 4274-V2 Off-Road",
     "Application": "RC Car",
-    "Price ($)": "",
+    "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "2100"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",

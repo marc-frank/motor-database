@@ -3,7 +3,7 @@
     "Manufacturer": "Rocket-RC",
     "Name": "Mini 2030",
     "Application": "RC Car",
-    "Price ($)": "",
+    "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -47,7 +47,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "solder tabs",
-    "Sensors": "not published",
+    "Sensors": "Hall",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "2.0",
     "Shaft Diameter (internal) (mm)": "not published",
@@ -66,19 +66,19 @@
     "Link": "https://www.surpass-hobby.com/mini-2030-motor/",
     "Per-KV Values": {
         "3500": {
-            "Internal Resistance (mΩ)": "0.175",
+            "Internal Resistance (mΩ)": "175.0",
             "Peak Current (A)": "10.0"
         },
         "4500": {
-            "Internal Resistance (mΩ)": "0.100",
+            "Internal Resistance (mΩ)": "100.0",
             "Peak Current (A)": "12.0"
         },
         "5500": {
-            "Internal Resistance (mΩ)": "0.072",
+            "Internal Resistance (mΩ)": "72.0",
             "Peak Current (A)": "14.0"
         },
         "6800": {
-            "Internal Resistance (mΩ)": "0.051",
+            "Internal Resistance (mΩ)": "51.0",
             "Peak Current (A)": "16.0"
         }
     }

@@ -3,7 +3,7 @@
     "Manufacturer": "Rocket-RC",
     "Name": "Powerful 2955 / F2955",
     "Application": "RC Boat, RC Car",
-    "Price ($)": "",
+    "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,11 +12,22 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
+        "1400",
+        "1460",
+        "1520",
+        "1600",
+        "1690",
+        "1800",
+        "1950",
+        "2100",
+        "2250",
         "2430",
         "2650",
         "2950",
         "3300",
-        "4250"
+        "3680",
+        "4250",
+        "4860"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -51,40 +62,84 @@
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "4.0, 3.175",
-    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "4.0",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
     "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
-    "Bearing Outer Diameter": "not published",
-    "Bearing Inner Diameter": "not published",
-    "Bearing Thickness": "not published",
+    "Bearing Outer Diameter": "9.0",
+    "Bearing Inner Diameter": "4.0",
+    "Bearing Thickness": "4.0",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "19.0, 16.0",
     "Number of Mounting Screws": "6, 6",
     "Mounting Screw Thread": "M3, M3",
     "Link": "https://www.surpass-hobby.com/powerful-f29-vs-29/",
     "Per-KV Values": {
+        "4860": {
+            "Internal Resistance (mΩ)": "5.5",
+            "Peak Current (A)": "51.0"
+        },
         "4250": {
-            "Internal Resistance (mΩ)": "0.0078",
+            "Internal Resistance (mΩ)": "7.8",
             "Peak Current (A)": "45.0"
         },
+        "3680": {
+            "Internal Resistance (mΩ)": "10.1",
+            "Peak Current (A)": "39.0"
+        },
         "3300": {
-            "Internal Resistance (mΩ)": "0.0126",
+            "Internal Resistance (mΩ)": "12.6",
             "Peak Current (A)": "35.0"
         },
         "2950": {
-            "Internal Resistance (mΩ)": "0.0159",
+            "Internal Resistance (mΩ)": "15.9",
             "Peak Current (A)": "31.0"
         },
         "2650": {
-            "Internal Resistance (mΩ)": "0.0192",
+            "Internal Resistance (mΩ)": "19.2",
             "Peak Current (A)": "28.0"
         },
         "2430": {
-            "Internal Resistance (mΩ)": "0.0225",
+            "Internal Resistance (mΩ)": "22.5",
             "Peak Current (A)": "26.0"
+        },
+        "2250": {
+            "Internal Resistance (mΩ)": "29.1",
+            "Peak Current (A)": "24.0"
+        },
+        "2100": {
+            "Internal Resistance (mΩ)": "25.8",
+            "Peak Current (A)": "22.0"
+        },
+        "1950": {
+            "Internal Resistance (mΩ)": "34.5",
+            "Peak Current (A)": "21.0"
+        },
+        "1800": {
+            "Internal Resistance (mΩ)": "39.7",
+            "Peak Current (A)": "19.0"
+        },
+        "1690": {
+            "Internal Resistance (mΩ)": "45.0",
+            "Peak Current (A)": "18.0"
+        },
+        "1600": {
+            "Internal Resistance (mΩ)": "50.5",
+            "Peak Current (A)": "17.0"
+        },
+        "1520": {
+            "Internal Resistance (mΩ)": "57.0",
+            "Peak Current (A)": "16.0"
+        },
+        "1460": {
+            "Internal Resistance (mΩ)": "63.5",
+            "Peak Current (A)": "15.0"
+        },
+        "1400": {
+            "Internal Resistance (mΩ)": "69.9",
+            "Peak Current (A)": "14.0"
         }
     }
 }
