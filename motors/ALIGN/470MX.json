@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "28.0",
     "Stator Height (mm)": "18.0",
     "Stator Configuration": "12N8P",
+    "Pole Count": "8",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",

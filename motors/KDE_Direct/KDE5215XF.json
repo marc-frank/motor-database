@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "52.0",
     "Stator Height (mm)": "15.0",
     "Stator Configuration": "",
+    "Pole Count": "",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
@@ -47,6 +48,7 @@
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE5215XF-220_Rendering_4dee4182-f1c0-4463-abc3-079a974e6b43.JPG",
             "Price ($)": "270.00",
             "Stator Configuration": "24N28P",
+            "Pole Count": "28",
             "Internal Resistance (mΩ)": "78.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-220"
         },
@@ -54,6 +56,7 @@
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE5215XF-330_Rendering_f69ef15a-445d-48f4-97f2-3478a9078f7b.JPG",
             "Price ($)": "260.00",
             "Stator Configuration": "24N22P",
+            "Pole Count": "22",
             "Internal Resistance (mΩ)": "44.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-330"
         },
@@ -61,6 +64,7 @@
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE5215XF-435_Rendering_54a08f20-19a5-41e8-8b9e-9ff521f0a5dc.JPG",
             "Price ($)": "260.00",
             "Stator Configuration": "24N22P",
+            "Pole Count": "22",
             "Internal Resistance (mΩ)": "31.0",
             "Link": "https://www.kdedirect.com/products/kde5215xf-435"
         }

@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "22.0",
     "Stator Height (mm)": "16.0",
     "Stator Configuration": "",
+    "Pole Count": "",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
@@ -50,41 +51,49 @@
     "Per-KV Values": {
         "570": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "173.0",
             "Weight (incl. Cable) (g)": "72.0"
         },
         "630": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "159.0",
             "Weight (incl. Cable) (g)": "74.0"
         },
         "880": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "89.0",
             "Weight (incl. Cable) (g)": "67.5"
         },
         "950": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "73.6",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1100": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "54.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1250": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "45.0",
             "Weight (incl. Cable) (g)": "69.0"
         },
         "1400": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "32.2",
             "Weight (incl. Cable) (g)": "71.0"
         },
         "2600": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "17.0",
             "Weight (incl. Cable) (g)": "71.0"
         }

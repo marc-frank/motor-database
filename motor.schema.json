@@ -30,6 +30,10 @@
         "Stator Configuration": {
             "type": "string"
         },
+        "Pole Count": {
+            "type": "string",
+            "description": "Number of magnet poles (not pole pairs), a whole number, e.g. \"14\". Must agree with \"Stator Configuration\" (12N14P: 14) when both are set."
+        },
         "Stator Material": {
             "type": "string"
         },
@@ -152,6 +156,9 @@
                     "Stator Configuration": {
                         "type": "string"
                     },
+                    "Pole Count": {
+                        "type": "string"
+                    },
                     "Stator Material": {
                         "type": "string"
                     },
@@ -255,6 +262,7 @@
         "Stator Diameter (mm)",
         "Stator Height (mm)",
         "Stator Configuration",
+        "Pole Count",
         "Stator Material",
         "Stator Lamination Thickness (mm)",
         "Flux Direction",
