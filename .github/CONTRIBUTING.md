@@ -116,6 +116,17 @@ Consistent values keep sorting and filtering on the website working.
 
 - Whole numbers, e.g. `Number of Mounting Screws`: `"4"`, not `"4.0"`.
 
+### Pole Count
+
+- The number of magnet poles, not pole pairs: a maker's "7 pole pairs" is `"14"`.
+- Fill it whenever the maker gives the poles, even if the slot count (and so `Stator Configuration`) isn't published.
+- When `Stator Configuration` is set, the pole count is its `P` number (`12N14P` → `"14"`). The check rejects a `Pole Count` that doesn't match it.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"7"` (pole pairs) | `"14"` |
+| `"14P"` | `"14"` |
+
 ### Application
 
 What the motor is made for, as the maker markets it (product category, series page, URL path). One or more of these values, comma-separated, primary first:
