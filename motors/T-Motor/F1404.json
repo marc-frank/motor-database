@@ -51,13 +51,22 @@
     "Link": "https://www.t-hobby.com/products/micro-fpv-drones-brushless-motor",
     "Per-KV Values": {
         "2900": {
-            "Internal Resistance (mΩ)": "310.0"
+            "Internal Resistance (mΩ)": "310.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "10.45",
+            "Peak Power (W)": "262.0"
         },
         "3800": {
-            "Internal Resistance (mΩ)": "195.0"
+            "Internal Resistance (mΩ)": "195.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "19.0",
+            "Peak Power (W)": "304.0"
         },
         "4600": {
-            "Internal Resistance (mΩ)": "138.0"
+            "Internal Resistance (mΩ)": "138.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "20.0",
+            "Peak Power (W)": "316.0"
         }
     }
 }

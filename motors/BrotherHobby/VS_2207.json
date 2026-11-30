@@ -51,13 +51,22 @@
     "Link": "https://www.brotherhobby.com/vs-2207-motor-p00195p1.html",
     "Per-KV Values": {
         "1720": {
-            "Internal Resistance (mΩ)": "72.34"
+            "Internal Resistance (mΩ)": "72.34",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "38.8",
+            "Peak Power (W)": "923.44"
         },
         "2400": {
-            "Internal Resistance (mΩ)": "42.46"
+            "Internal Resistance (mΩ)": "42.46",
+            "Cell Count (S)": "5",
+            "Peak Current (A)": "51.6",
+            "Peak Power (W)": "1026.84"
         },
         "2700": {
-            "Internal Resistance (mΩ)": "39.66"
+            "Internal Resistance (mΩ)": "39.66",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "47.9",
+            "Peak Power (W)": "752.03"
         }
     }
 }

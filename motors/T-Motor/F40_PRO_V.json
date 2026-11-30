@@ -50,9 +50,13 @@
     "Link": "https://www.t-hobby.com/products/t-motor-f40-pro-v-1950kv-fpv-brushless-drone-motor",
     "Per-KV Values": {
         "1950": {
+            "Peak Current (A)": "55.5",
+            "Peak Power (W)": "1354.0",
             "Weight (incl. Cable) (g)": "34.5"
         },
         "2150": {
+            "Peak Current (A)": "65.6",
+            "Peak Power (W)": "1591.0",
             "Weight (incl. Cable) (g)": "33.7"
         }
     }

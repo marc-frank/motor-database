@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -47,5 +47,15 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.brotherhobby.com/dxa-22075-motor-p00186p1.html"
+    "Link": "https://www.brotherhobby.com/dxa-22075-motor-p00186p1.html",
+    "Per-KV Values": {
+        "1750": {
+            "Peak Current (A)": "38.8",
+            "Peak Power (W)": "923.44"
+        },
+        "1920": {
+            "Peak Current (A)": "48.9",
+            "Peak Power (W)": "1163.82"
+        }
+    }
 }

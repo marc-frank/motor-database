@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -47,5 +47,15 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.brotherhobby.com/lpd-28065-motor-p00187p1.html"
+    "Link": "https://www.brotherhobby.com/lpd-28065-motor-p00187p1.html",
+    "Per-KV Values": {
+        "1300": {
+            "Peak Current (A)": "44.4",
+            "Peak Power (W)": "1056.72"
+        },
+        "1700": {
+            "Peak Current (A)": "49.2",
+            "Peak Power (W)": "1170.96"
+        }
+    }
 }

@@ -50,9 +50,13 @@
     "Link": "https://www.t-hobby.com/products/brushless-motor-for-fpv-drones-f60-pro-v-lv",
     "Per-KV Values": {
         "1950": {
+            "Peak Current (A)": "48.3",
+            "Peak Power (W)": "1191.0",
             "Weight (incl. Cable) (g)": "32.4"
         },
         "2020": {
+            "Peak Current (A)": "53.1",
+            "Peak Power (W)": "1306.0",
             "Weight (incl. Cable) (g)": "32.1"
         }
     }

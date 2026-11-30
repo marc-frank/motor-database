@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -52,15 +52,24 @@
     "Per-KV Values": {
         "1667": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "2300.0"
+            "Internal Resistance (mΩ)": "2300.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.6",
+            "Peak Current (A)": "3.7"
         },
         "833": {
             "Price ($)": "339.77",
-            "Internal Resistance (mΩ)": "9100.0"
+            "Internal Resistance (mΩ)": "9100.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.8",
+            "Peak Current (A)": "1.9"
         },
         "400": {
             "Price ($)": "339.77",
-            "Internal Resistance (mΩ)": "45600.0"
+            "Internal Resistance (mΩ)": "45600.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.4",
+            "Peak Current (A)": "0.9"
         }
     }
 }

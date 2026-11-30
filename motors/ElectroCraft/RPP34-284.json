@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,10 +50,16 @@
     "Link": "https://electrocraft.com/products/bldc/rpp34/",
     "Per-KV Values": {
         "31": {
-            "Internal Resistance (mΩ)": "1400.0"
+            "Internal Resistance (mΩ)": "1400.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "5.4",
+            "Peak Current (A)": "25.8"
         },
         "15": {
-            "Internal Resistance (mΩ)": "4900.0"
+            "Internal Resistance (mΩ)": "4900.0",
+            "Rated Voltage (V)": "325.0",
+            "Continuous Current (A)": "2.6",
+            "Peak Current (A)": "12.9"
         }
     }
 }

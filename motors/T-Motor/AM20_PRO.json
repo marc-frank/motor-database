@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "2",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "6.0",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "67.2",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated 240 °C",
     "Base Type": "Naked Bottom",
@@ -50,8 +50,8 @@
     "Link": "https://www.t-hobby.com/products/fixed-wing-brushless-motor-aircraft-am20pro-f3p-a",
     "Per-KV Values": {
         "1500": {
-            "Number of Mounting Screws": "4",
-            "Internal Resistance (mΩ)": "630.0"
+            "Internal Resistance (mΩ)": "630.0",
+            "Number of Mounting Screws": "4"
         },
         "1900": {
             "Internal Resistance (mΩ)": "455.0",

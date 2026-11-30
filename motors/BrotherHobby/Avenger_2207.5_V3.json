@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "5-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,19 +52,25 @@
     "Link": "https://www.brotherhobby.com/avenger-22075-v3-motor-p00177p1.html",
     "Per-KV Values": {
         "1700": {
-            "Weight (incl. Cable) (g)": "33.6",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "33.6"
         },
         "1750": {
             "Internal Resistance (mΩ)": "62.49",
+            "Peak Current (A)": "41.2",
+            "Peak Power (W)": "980.56",
             "Weight (incl. Cable) (g)": "34.60"
         },
         "1900": {
             "Internal Resistance (mΩ)": "56.64",
+            "Peak Current (A)": "48.9",
+            "Peak Power (W)": "1163.82",
             "Weight (incl. Cable) (g)": "34.37"
         },
         "2350": {
             "Internal Resistance (mΩ)": "42.46",
+            "Peak Current (A)": "51.6",
+            "Peak Power (W)": "1026.84",
             "Weight (incl. Cable) (g)": "34.11"
         }
     }

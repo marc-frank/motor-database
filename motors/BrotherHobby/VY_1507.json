@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "4-6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -53,18 +53,26 @@
     "Per-KV Values": {
         "1550": {
             "Internal Resistance (mΩ)": "497.4",
+            "Peak Current (A)": "13.5",
+            "Peak Power (W)": "324.0",
             "Weight (incl. Cable) (g)": "16.61"
         },
         "1900": {
             "Internal Resistance (mΩ)": "297.2",
+            "Peak Current (A)": "14.9",
+            "Peak Power (W)": "236.91",
             "Weight (incl. Cable) (g)": "16.84"
         },
         "3100": {
             "Internal Resistance (mΩ)": "136.8",
+            "Peak Current (A)": "27.4",
+            "Peak Power (W)": "654.86",
             "Weight (incl. Cable) (g)": "16.3"
         },
         "4150": {
             "Internal Resistance (mΩ)": "84.98",
+            "Peak Current (A)": "29.6",
+            "Peak Power (W)": "470.64",
             "Weight (incl. Cable) (g)": "16.3"
         }
     }
