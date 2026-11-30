@@ -19,10 +19,10 @@
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Insulation Class": "",
-    "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP53",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -52,19 +52,19 @@
     "Link": "https://www.team-blacksheep.com/products/product:6953",
     "Per-KV Values": {
         "1650": {
-            "Weight (incl. Cable) (g)": "31.2",
             "Internal Resistance (mΩ)": "69.8",
+            "Weight (incl. Cable) (g)": "31.2",
             "Weight (excl. Cable) (g)": "31.2"
         },
         "1850": {
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "31",
-            "Weight (excl. Cable) (g)": "31.2",
-            "Internal Resistance (mΩ)": "not published"
+            "Weight (excl. Cable) (g)": "31.2"
         },
         "2650": {
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "31",
-            "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }

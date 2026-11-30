@@ -20,10 +20,10 @@
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Insulation Class": "",
-    "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP53",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -57,16 +57,16 @@
             "Weight (excl. Cable) (g)": "31.2"
         },
         "1850": {
-            "Weight (excl. Cable) (g)": "31.2",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "31.2"
         },
         "2050": {
-            "Weight (excl. Cable) (g)": "31",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "31"
         },
         "2650": {
-            "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
