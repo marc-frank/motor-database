@@ -34,6 +34,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "26",
     "Connector": "none",
+    "Sensors": "not published",
+    "Integrated Controller": "Motor Controller (integrated electronics)",
     "Shaft Diameter (external) (mm)": "2.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

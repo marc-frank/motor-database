@@ -39,6 +39,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "ring lug",
+    "Sensors": "Resolver, Thermistor (KTY 81/210)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "50.0, 40.0",
     "Shaft Type": "Hollow",

@@ -37,6 +37,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "8-pin 2.5 mm PCB header (mates e.g. WCON WF2512-HXX)",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

@@ -34,6 +34,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "Absolute Encoder (ABS-17-bit)",
+    "Integrated Controller": "Servo Drive (CAN BUS)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "16.0",
     "Shaft Type": "Hollow",

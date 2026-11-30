@@ -37,6 +37,8 @@
     "Cable length (mm)": "250",
     "Cable Gauge (AWG)": "18",
     "Connector": "none",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "4.0",
     "Shaft Type": "Hollow",

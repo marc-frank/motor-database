@@ -34,6 +34,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
+    "Sensors": "Hall, Encoder (MR 1, 4096 cpr)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "14.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

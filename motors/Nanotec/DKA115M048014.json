@@ -34,6 +34,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "12",
     "Connector": "none",
+    "Sensors": "Thermistor (NTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "74.0",
     "Shaft Type": "Hollow",

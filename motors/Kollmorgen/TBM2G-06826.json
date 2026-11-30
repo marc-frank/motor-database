@@ -36,6 +36,8 @@
     "Cable length (mm)": "500.0",
     "Cable Gauge (AWG)": "20",
     "Connector": "not published",
+    "Sensors": "Hall (optional), Thermistor (optional PT1000 or 3x PTC)",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "34.0",
     "Shaft Type": "Hollow",

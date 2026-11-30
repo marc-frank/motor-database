@@ -34,6 +34,8 @@
     "Cable length (mm)": "600.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "none",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "6.0",
     "Shaft Diameter (internal) (mm)": "5.0",
     "Shaft Type": "Hollow",

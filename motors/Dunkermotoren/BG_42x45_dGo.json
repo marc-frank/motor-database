@@ -34,6 +34,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
+    "Sensors": "Hall",
+    "Integrated Controller": "Motor Controller (integrated 4Q speed controller)",
     "Shaft Diameter (external) (mm)": "6.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

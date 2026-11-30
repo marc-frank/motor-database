@@ -36,6 +36,8 @@
     "Cable length (mm)": "320.0",
     "Cable Gauge (AWG)": "12",
     "Connector": "4mm bullet",
+    "Sensors": "",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0, 10.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

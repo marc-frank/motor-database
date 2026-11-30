@@ -34,6 +34,8 @@
     "Cable length (mm)": "870.0",
     "Cable Gauge (AWG)": "14",
     "Connector": "not published",
+    "Sensors": "",
+    "Integrated Controller": "ESC",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",

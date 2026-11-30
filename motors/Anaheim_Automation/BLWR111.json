@@ -34,6 +34,8 @@
     "Cable length (mm)": "200.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "3.175",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

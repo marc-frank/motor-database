@@ -34,6 +34,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Molex Micro-Fit 3.0 4-pin (on body)",
+    "Sensors": "Encoder",
+    "Integrated Controller": "Servo Drive",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
