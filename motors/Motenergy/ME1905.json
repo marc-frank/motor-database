@@ -25,6 +25,8 @@
     "Cable length (mm)": "355.0",
     "Cable Gauge (AWG)": "2",
     "Connector": "crimp lug",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "28.575",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

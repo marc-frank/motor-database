@@ -27,6 +27,8 @@
     "Cable length (mm)": "80.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Flexprint (FPC)",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "1.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

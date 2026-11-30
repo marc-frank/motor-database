@@ -25,6 +25,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Rotatable plug (on body); CAN connector on CO version",
+    "Sensors": "",
+    "Integrated Controller": "Motor Controller (dMove CO/IO)",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

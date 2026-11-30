@@ -28,6 +28,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 IP67 (single hybrid or dual, 90°, motor-mounted; or M40 power + M23 feedback)",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "38.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

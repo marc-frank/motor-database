@@ -25,6 +25,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 (size 1.0) or M40 (size 1.5) power connector",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "70.0",
     "Shaft Type": "Hollow",

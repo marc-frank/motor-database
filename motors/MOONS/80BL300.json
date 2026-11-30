@@ -25,6 +25,8 @@
     "Cable length (mm)": "320.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "Molex 39-01-4031",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "12.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

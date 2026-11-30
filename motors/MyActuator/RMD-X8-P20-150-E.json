@@ -25,6 +25,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "XT30(2+2)",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "12.6",
     "Shaft Type": "Hollow",

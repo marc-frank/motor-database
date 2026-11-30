@@ -27,6 +27,8 @@
     "Cable length (mm)": "83.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Flexprint (FPC, mates Molex 52207-1185)",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "2.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

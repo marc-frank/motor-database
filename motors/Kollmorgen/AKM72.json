@@ -29,6 +29,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M23 or M40 Intercontec (90°, motor-mounted)",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "38.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

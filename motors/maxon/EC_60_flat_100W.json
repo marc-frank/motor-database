@@ -27,6 +27,8 @@
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Molex 46015-0806",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

@@ -25,6 +25,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST WPJ",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Hollow",

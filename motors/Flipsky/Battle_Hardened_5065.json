@@ -25,6 +25,8 @@
     "Cable length (mm)": "290.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "MT30",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

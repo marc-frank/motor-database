@@ -26,6 +26,8 @@
     "Cable length (mm)": "1000.0",
     "Cable Gauge (AWG)": "6",
     "Connector": "SC25-8 lug",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "13.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

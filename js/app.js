@@ -45,6 +45,8 @@
             "Cable length (mm)",
             "Cable Gauge (AWG)",
             "Connector",
+            optional("Sensors"),
+            optional("Integrated Controller"),
         ]],
         ["Shaft", [
             "Shaft Diameter (external) (mm)",

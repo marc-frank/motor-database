@@ -28,6 +28,8 @@
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "Molex 39-01-2040 (motor), Molex 43025-0600 (Hall)",
+    "Sensors": "Hall",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

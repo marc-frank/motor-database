@@ -27,6 +27,8 @@
     "Cable length (mm)": "304.8",
     "Cable Gauge (AWG)": "20",
     "Connector": "none",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "9.52",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

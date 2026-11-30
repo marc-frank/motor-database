@@ -27,6 +27,8 @@
     "Cable length (mm)": "500.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "IP65 connector on 0.5 m cable",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

@@ -25,6 +25,8 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "Plug (on body); I/O and CANopen or Industrial Ethernet connectors (on body)",
+    "Sensors": "",
+    "Integrated Controller": "Motor Controller (dPro)",
     "Shaft Diameter (external) (mm)": "6.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",

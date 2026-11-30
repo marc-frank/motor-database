@@ -26,6 +26,8 @@
     "Cable length (mm)": "762.0",
     "Cable Gauge (AWG)": "14",
     "Connector": "4mm bullet",
+    "Sensors": "",
+    "Integrated Controller": "",
     "Shaft Diameter (external) (mm)": "4.0",
     "Shaft Diameter (internal) (mm)": "8.0",
     "Shaft Type": "Solid",
