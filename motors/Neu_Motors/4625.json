@@ -66,12 +66,12 @@
         "2860"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "1250.0",
+    "Peak Power (W)": "2500.0",
     "Winding Type": "not published",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "Naked Bottom",
@@ -100,160 +100,212 @@
     "Link": "https://neumotors.com/neumotors-4600-series-bldc-motors-500-to-2000-watt-bldc-multicopter-motors/",
     "Per-KV Values": {
         "14": {
-            "Internal Resistance (mΩ)": "15798.0"
+            "Internal Resistance (mΩ)": "15798.0",
+            "Peak Current (A)": "5.0"
         },
         "15": {
-            "Internal Resistance (mΩ)": "14260.0"
+            "Internal Resistance (mΩ)": "14260.0",
+            "Peak Current (A)": "6.0"
         },
         "16": {
-            "Internal Resistance (mΩ)": "12801.0"
+            "Internal Resistance (mΩ)": "12801.0",
+            "Peak Current (A)": "6.0"
         },
         "17": {
-            "Internal Resistance (mΩ)": "11420.0"
+            "Internal Resistance (mΩ)": "11420.0",
+            "Peak Current (A)": "6.0"
         },
         "18": {
-            "Internal Resistance (mΩ)": "10119.0"
+            "Internal Resistance (mΩ)": "10119.0",
+            "Peak Current (A)": "7.0"
         },
         "19": {
-            "Internal Resistance (mΩ)": "8896.0"
+            "Internal Resistance (mΩ)": "8896.0",
+            "Peak Current (A)": "7.0"
         },
         "20": {
-            "Internal Resistance (mΩ)": "7752.0"
+            "Internal Resistance (mΩ)": "7752.0",
+            "Peak Current (A)": "8.0"
         },
         "22": {
-            "Internal Resistance (mΩ)": "6686.0"
+            "Internal Resistance (mΩ)": "6686.0",
+            "Peak Current (A)": "8.0"
         },
         "24": {
-            "Internal Resistance (mΩ)": "5700.0"
+            "Internal Resistance (mΩ)": "5700.0",
+            "Peak Current (A)": "9.0"
         },
         "26": {
-            "Internal Resistance (mΩ)": "4792.0"
+            "Internal Resistance (mΩ)": "4792.0",
+            "Peak Current (A)": "10.0"
         },
         "29": {
-            "Internal Resistance (mΩ)": "3963.0"
+            "Internal Resistance (mΩ)": "3963.0",
+            "Peak Current (A)": "11.0"
         },
         "32": {
-            "Internal Resistance (mΩ)": "3212.0"
+            "Internal Resistance (mΩ)": "3212.0",
+            "Peak Current (A)": "12.0"
         },
         "36": {
-            "Internal Resistance (mΩ)": "2540.0"
+            "Internal Resistance (mΩ)": "2540.0",
+            "Peak Current (A)": "13.0"
         },
         "38": {
-            "Internal Resistance (mΩ)": "2294.0"
+            "Internal Resistance (mΩ)": "2294.0",
+            "Peak Current (A)": "14.0"
         },
         "40": {
-            "Internal Resistance (mΩ)": "2060.0"
+            "Internal Resistance (mΩ)": "2060.0",
+            "Peak Current (A)": "15.0"
         },
         "42": {
-            "Internal Resistance (mΩ)": "1838.0"
+            "Internal Resistance (mΩ)": "1838.0",
+            "Peak Current (A)": "16.0"
         },
         "45": {
-            "Internal Resistance (mΩ)": "1629.0"
+            "Internal Resistance (mΩ)": "1629.0",
+            "Peak Current (A)": "17.0"
         },
         "48": {
-            "Internal Resistance (mΩ)": "1433.0"
+            "Internal Resistance (mΩ)": "1433.0",
+            "Peak Current (A)": "18.0"
         },
         "51": {
-            "Internal Resistance (mΩ)": "1249.0"
+            "Internal Resistance (mΩ)": "1249.0",
+            "Peak Current (A)": "19.0"
         },
         "55": {
-            "Internal Resistance (mΩ)": "1078.0"
+            "Internal Resistance (mΩ)": "1078.0",
+            "Peak Current (A)": "21.0"
         },
         "60": {
-            "Internal Resistance (mΩ)": "920.0"
+            "Internal Resistance (mΩ)": "920.0",
+            "Peak Current (A)": "22.0"
         },
         "65": {
-            "Internal Resistance (mΩ)": "774.0"
+            "Internal Resistance (mΩ)": "774.0",
+            "Peak Current (A)": "24.0"
         },
         "72": {
-            "Internal Resistance (mΩ)": "640.0"
+            "Internal Resistance (mΩ)": "640.0",
+            "Peak Current (A)": "27.0"
         },
         "75": {
-            "Internal Resistance (mΩ)": "578.0"
+            "Internal Resistance (mΩ)": "578.0",
+            "Peak Current (A)": "28.0"
         },
         "79": {
-            "Internal Resistance (mΩ)": "520.0"
+            "Internal Resistance (mΩ)": "520.0",
+            "Peak Current (A)": "30.0"
         },
         "84": {
-            "Internal Resistance (mΩ)": "464.0"
+            "Internal Resistance (mΩ)": "464.0",
+            "Peak Current (A)": "32.0"
         },
         "89": {
-            "Internal Resistance (mΩ)": "412.0"
+            "Internal Resistance (mΩ)": "412.0",
+            "Peak Current (A)": "34.0"
         },
         "95": {
-            "Internal Resistance (mΩ)": "362.0"
+            "Internal Resistance (mΩ)": "362.0",
+            "Peak Current (A)": "36.0"
         },
         "102": {
-            "Internal Resistance (mΩ)": "316.0"
+            "Internal Resistance (mΩ)": "316.0",
+            "Peak Current (A)": "38.0"
         },
         "110": {
-            "Internal Resistance (mΩ)": "273.0"
+            "Internal Resistance (mΩ)": "273.0",
+            "Peak Current (A)": "41.0"
         },
         "119": {
-            "Internal Resistance (mΩ)": "233.0"
+            "Internal Resistance (mΩ)": "233.0",
+            "Peak Current (A)": "45.0"
         },
         "130": {
-            "Internal Resistance (mΩ)": "196.0"
+            "Internal Resistance (mΩ)": "196.0",
+            "Peak Current (A)": "49.0"
         },
         "143": {
-            "Internal Resistance (mΩ)": "163.0"
+            "Internal Resistance (mΩ)": "163.0",
+            "Peak Current (A)": "54.0"
         },
         "151": {
-            "Internal Resistance (mΩ)": "147.0"
+            "Internal Resistance (mΩ)": "147.0",
+            "Peak Current (A)": "57.0"
         },
         "159": {
-            "Internal Resistance (mΩ)": "132.0"
+            "Internal Resistance (mΩ)": "132.0",
+            "Peak Current (A)": "60.0"
         },
         "168": {
-            "Internal Resistance (mΩ)": "118.0"
+            "Internal Resistance (mΩ)": "118.0",
+            "Peak Current (A)": "63.0"
         },
         "179": {
-            "Internal Resistance (mΩ)": "105.0"
+            "Internal Resistance (mΩ)": "105.0",
+            "Peak Current (A)": "67.0"
         },
         "191": {
-            "Internal Resistance (mΩ)": "93.0"
+            "Internal Resistance (mΩ)": "93.0",
+            "Peak Current (A)": "72.0"
         },
         "204": {
-            "Internal Resistance (mΩ)": "81.0"
+            "Internal Resistance (mΩ)": "81.0",
+            "Peak Current (A)": "77.0"
         },
         "220": {
-            "Internal Resistance (mΩ)": "70.0"
+            "Internal Resistance (mΩ)": "70.0",
+            "Peak Current (A)": "83.0"
         },
         "238": {
-            "Internal Resistance (mΩ)": "60.0"
+            "Internal Resistance (mΩ)": "60.0",
+            "Peak Current (A)": "90.0"
         },
         "260": {
-            "Internal Resistance (mΩ)": "51.0"
+            "Internal Resistance (mΩ)": "51.0",
+            "Peak Current (A)": "98.0"
         },
         "286": {
-            "Internal Resistance (mΩ)": "42.0"
+            "Internal Resistance (mΩ)": "42.0",
+            "Peak Current (A)": "108.0"
         },
         "318": {
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Peak Current (A)": "120.0"
         },
         "358": {
-            "Internal Resistance (mΩ)": "27.0"
+            "Internal Resistance (mΩ)": "27.0",
+            "Peak Current (A)": "135.0"
         },
         "409": {
-            "Internal Resistance (mΩ)": "21.0"
+            "Internal Resistance (mΩ)": "21.0",
+            "Peak Current (A)": "154.0"
         },
         "477": {
-            "Internal Resistance (mΩ)": "16.0"
+            "Internal Resistance (mΩ)": "16.0",
+            "Peak Current (A)": "179.0"
         },
         "572": {
-            "Internal Resistance (mΩ)": "11.0"
+            "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "215.0"
         },
         "715": {
-            "Internal Resistance (mΩ)": "7.0"
+            "Internal Resistance (mΩ)": "7.0",
+            "Peak Current (A)": "269.0"
         },
         "953": {
-            "Internal Resistance (mΩ)": "4.0"
+            "Internal Resistance (mΩ)": "4.0",
+            "Peak Current (A)": "359.0"
         },
         "1430": {
-            "Internal Resistance (mΩ)": "2.0"
+            "Internal Resistance (mΩ)": "2.0",
+            "Peak Current (A)": "538.0"
         },
         "2860": {
-            "Internal Resistance (mΩ)": "1.0"
+            "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "1076.0"
         }
     }
 }

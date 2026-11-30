@@ -20,12 +20,12 @@
         "2331"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "300.0",
+    "Peak Power (W)": "600.0",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "Naked Bottom",
@@ -55,26 +55,32 @@
     "Per-KV Values": {
         "1360": {
             "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "23.0",
             "Winding Type": "Wye (3Y)"
         },
         "1483": {
             "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "25.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "1632": {
             "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "28.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "1813": {
             "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "31.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "2040": {
             "Internal Resistance (mΩ)": "9.0",
+            "Peak Current (A)": "35.0",
             "Winding Type": "Wye (2Y)"
         },
         "2331": {
             "Internal Resistance (mΩ)": "7.0",
+            "Peak Current (A)": "40.0",
             "Winding Type": "Wye (1.75Y)"
         }
     }

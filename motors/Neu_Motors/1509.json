@@ -45,12 +45,12 @@
         "8800"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "750.0",
+    "Peak Power (W)": "1500.0",
     "Winding Type": "",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "not published",
@@ -80,126 +80,157 @@
     "Per-KV Values": {
         "1100": {
             "Internal Resistance (mΩ)": "43.0",
+            "Peak Current (A)": "28.0",
             "Winding Type": "Delta (6D)"
         },
         "1148": {
             "Internal Resistance (mΩ)": "40.0",
+            "Peak Current (A)": "29.0",
             "Winding Type": "Delta (5.75D)"
         },
         "1200": {
             "Internal Resistance (mΩ)": "36.0",
+            "Peak Current (A)": "30.0",
             "Winding Type": "Delta (5.5D)"
         },
         "1222": {
             "Internal Resistance (mΩ)": "32.0",
+            "Peak Current (A)": "31.0",
             "Winding Type": "Wye (3Y)"
         },
         "1257": {
             "Internal Resistance (mΩ)": "33.0",
+            "Peak Current (A)": "31.0",
             "Winding Type": "Delta (5.25D)"
         },
         "1320": {
             "Internal Resistance (mΩ)": "30.0",
+            "Peak Current (A)": "33.0",
             "Winding Type": "Delta (5D)"
         },
         "1333": {
             "Internal Resistance (mΩ)": "27.0",
+            "Peak Current (A)": "33.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "1389": {
             "Internal Resistance (mΩ)": "27.0",
+            "Peak Current (A)": "35.0",
             "Winding Type": "Delta (4.75D)"
         },
         "1467": {
             "Internal Resistance (mΩ)": "23.0",
+            "Peak Current (A)": "37.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "1553": {
             "Internal Resistance (mΩ)": "22.0",
+            "Peak Current (A)": "39.0",
             "Winding Type": "Delta (4.25D)"
         },
         "1630": {
             "Internal Resistance (mΩ)": "18.0",
+            "Peak Current (A)": "41.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "1650": {
             "Internal Resistance (mΩ)": "19.0",
+            "Peak Current (A)": "41.0",
             "Winding Type": "Delta (4D)"
         },
         "1760": {
             "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "44.0",
             "Winding Type": "Delta (3.75D)"
         },
         "1833": {
             "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "46.0",
             "Winding Type": "Wye (2Y)"
         },
         "1886": {
             "Internal Resistance (mΩ)": "15.0",
+            "Peak Current (A)": "47.0",
             "Winding Type": "Delta (3.5D)"
         },
         "2031": {
             "Internal Resistance (mΩ)": "13.0",
+            "Peak Current (A)": "51.0",
             "Winding Type": "Delta (3.25D)"
         },
         "2095": {
             "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "52.0",
             "Winding Type": "Wye (1.75Y)"
         },
         "2200": {
             "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "55.0",
             "Winding Type": "Delta (3D)"
         },
         "2400": {
             "Internal Resistance (mΩ)": "9.0",
+            "Peak Current (A)": "60.0",
             "Winding Type": "Delta (2.75D)"
         },
         "2444": {
             "Internal Resistance (mΩ)": "8.0",
+            "Peak Current (A)": "61.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "2640": {
             "Internal Resistance (mΩ)": "7.0",
+            "Peak Current (A)": "66.0",
             "Winding Type": "Delta (2.5D)"
         },
         "2933": {
             "Internal Resistance (mΩ)": "6.0",
+            "Peak Current (A)": "73.0",
             "Winding Type": "Wye (1.25Y)"
         },
         "3300": {
             "Internal Resistance (mΩ)": "5.0",
+            "Peak Current (A)": "83.0",
             "Winding Type": "Delta (2D)"
         },
         "3667": {
             "Internal Resistance (mΩ)": "4.0",
+            "Peak Current (A)": "92.0",
             "Winding Type": "Wye (1Y)"
         },
         "3771": {
             "Internal Resistance (mΩ)": "4.0",
+            "Peak Current (A)": "94.0",
             "Winding Type": "Delta (1.75D)"
         },
         "4400": {
             "Internal Resistance (mΩ)": "3.0",
+            "Peak Current (A)": "110.0",
             "Winding Type": "Delta (1.5D)"
         },
         "4889": {
             "Internal Resistance (mΩ)": "2.0",
+            "Peak Current (A)": "122.0",
             "Winding Type": "Wye (0.75Y)"
         },
         "5280": {
             "Internal Resistance (mΩ)": "2.0",
+            "Peak Current (A)": "132.0",
             "Winding Type": "Delta (1.25D)"
         },
         "6600": {
             "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "165.0",
             "Winding Type": "Delta (1D)"
         },
         "7333": {
             "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "183.0",
             "Winding Type": "Wye (0.5Y)"
         },
         "8800": {
             "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "220.0",
             "Winding Type": "Delta (0.75D)"
         }
     }

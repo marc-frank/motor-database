@@ -52,16 +52,22 @@
     "Per-KV Values": {
         "535": {
             "Internal Resistance (mΩ)": "14.1",
+            "Continuous Power (W)": "2800.0",
+            "Peak Power (W)": "8100.0",
             "Weight (incl. Cable) (g)": "485.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-53-competition"
         },
         "590": {
             "Internal Resistance (mΩ)": "12.5",
+            "Continuous Power (W)": "3100.0",
+            "Peak Power (W)": "9000.0",
             "Weight (incl. Cable) (g)": "480.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-59-competition"
         },
         "655": {
             "Internal Resistance (mΩ)": "9.4",
+            "Continuous Power (W)": "3400.0",
+            "Peak Power (W)": "10000.0",
             "Weight (incl. Cable) (g)": "495.0",
             "Link": "https://kontronik.com/en/produkt/project-one-780-65-competition"
         }
