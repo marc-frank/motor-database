@@ -29,7 +29,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "terminal block (in junction box)",
-    "Sensors": "",
+    "Sensors": "Encoder",
     "Integrated Controller": "Servo Drive",
     "Shaft Diameter (external) (mm)": "28.0",
     "Shaft Diameter (internal) (mm)": "not published",

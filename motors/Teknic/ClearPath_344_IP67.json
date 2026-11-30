@@ -29,7 +29,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "M12 (5-pin K-coded, on body)",
-    "Sensors": "",
+    "Sensors": "Encoder",
     "Integrated Controller": "Servo Drive",
     "Shaft Diameter (external) (mm)": "12.7",
     "Shaft Diameter (internal) (mm)": "not published",
