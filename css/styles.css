@@ -412,7 +412,38 @@ main {
     flex: 1;
     min-height: 0;
     overflow: auto;
-    scrollbar-color: var(--border-strong) transparent;
+}
+
+/* With a mouse, give the table its own scrollbars. In Chrome and Edge a page-styled scrollbar takes up
+   space even when the system uses overlay scrollbars (thin bars drawn over the content, e.g. Windows
+   11), so it can sit outside the card like a classic one. Touch screens keep their native indicators.
+   (Chrome ignores these ::-webkit-scrollbar rules if scrollbar-color is set, so that is Firefox-only.) */
+@media (pointer: fine) {
+    .table-wrap::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+    }
+
+    .table-wrap::-webkit-scrollbar-track,
+    .table-wrap::-webkit-scrollbar-corner {
+        background: transparent;
+    }
+
+    .table-wrap::-webkit-scrollbar-thumb {
+        background: var(--border-strong);
+        border: 3px solid var(--bg);
+        border-radius: 6px;
+    }
+
+    .table-wrap::-webkit-scrollbar-thumb:hover {
+        background: var(--text-3);
+    }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    .table-wrap {
+        scrollbar-color: var(--border-strong) transparent;
+    }
 }
 
 .table-wrap .grid {
