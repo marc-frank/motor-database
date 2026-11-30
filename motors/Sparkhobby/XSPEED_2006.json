@@ -68,14 +68,14 @@
             "Peak Current (A)": "21.41",
             "Peak Power (W)": "491.0",
             "Weight (incl. Cable) (g)": "22.5",
-            "Weight (excl. Cable) (g)": "22.5"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "2500": {
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "30.0",
             "Peak Power (W)": "not published",
             "Weight (incl. Cable) (g)": "22.0",
-            "Weight (excl. Cable) (g)": "22.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }
