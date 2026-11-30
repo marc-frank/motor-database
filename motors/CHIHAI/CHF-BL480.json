@@ -47,7 +47,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "terminals",
-    "Sensors": "not published",
+    "Sensors": "Hall",
     "Integrated Controller": "Motor Controller (32-bit CPU)",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",

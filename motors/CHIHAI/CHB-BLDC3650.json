@@ -1,5 +1,5 @@
 {
-    "Image": "http://www.chihaimotor.com/static/upload/image/20250117/1737081217872633.jpg",
+    "Image": "https://www-x-chihaimotor-x-com.img.addlink.cn/static/upload/image/20250117/1737081217872633.jpg",
     "Manufacturer": "CHIHAI",
     "Name": "CHB-BLDC3650",
     "Application": "Robotics, Industrial",
@@ -12,12 +12,12 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "345.8"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "not published",
     "Torque Constant (Nm/A)": "not published",
-    "Rated Torque (Nm)": "not published",
+    "Rated Torque (Nm)": "0.0157",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "12.0-24.0",
@@ -36,8 +36,8 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "not published",
-    "Length (mm)": "not published",
+    "Outer Diameter (mm)": "35.8",
+    "Length (mm)": "50.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "190.0",
     "Weight (excl. Cable) (g)": "not published",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "2",
+    "Mounting Screw Thread": "M3",
     "Link": "http://www.chihaimotor.com/wsdj/718.html"
 }
