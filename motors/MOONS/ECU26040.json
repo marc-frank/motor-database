@@ -17,11 +17,11 @@
         "282.3",
         "211"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
@@ -54,15 +54,23 @@
     "Link": "https://www.moonsindustries.com/series/ecu26040-slotless-brushless-dc-motors-a060121",
     "Per-KV Values": {
         "848.3": {
+            "Torque Constant (Nm/A)": "0.01126",
+            "Rated Torque (Nm)": "0.0307",
             "Internal Resistance (mΩ)": "700.0"
         },
         "415": {
+            "Torque Constant (Nm/A)": "0.02301",
+            "Rated Torque (Nm)": "0.0306",
             "Internal Resistance (mΩ)": "2740.0"
         },
         "282.3": {
+            "Torque Constant (Nm/A)": "0.03383",
+            "Rated Torque (Nm)": "0.0306",
             "Internal Resistance (mΩ)": "5670.0"
         },
         "211": {
+            "Torque Constant (Nm/A)": "0.04526",
+            "Rated Torque (Nm)": "0.0296",
             "Internal Resistance (mΩ)": "10740.0"
         }
     }

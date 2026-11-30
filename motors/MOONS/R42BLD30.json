@@ -16,9 +16,9 @@
         "211"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.08",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -52,10 +52,12 @@
     "Link": "https://www.moonsindustries.com/series/r42-series-brushless-dc-motors-a050107",
     "Per-KV Values": {
         "330": {
+            "Back-EMF Constant (V/krpm)": "3.03",
             "Internal Resistance (mΩ)": "980.0",
             "Cable length (mm)": "330.0"
         },
         "211": {
+            "Back-EMF Constant (V/krpm)": "4.75",
             "Internal Resistance (mΩ)": "2650.0",
             "Cable length (mm)": "320.0"
         }

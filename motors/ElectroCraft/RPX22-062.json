@@ -19,8 +19,8 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.0565",
+    "Peak Torque (Nm)": "0.178",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
@@ -53,12 +53,18 @@
     "Link": "https://electrocraft.com/products/bldc/rpx22/",
     "Per-KV Values": {
         "1000": {
+            "Back-EMF Constant (V/krpm)": "1.0",
+            "Torque Constant (Nm/A)": "0.01",
             "Internal Resistance (mΩ)": "400.0"
         },
         "500": {
+            "Back-EMF Constant (V/krpm)": "2.0",
+            "Torque Constant (Nm/A)": "0.02",
             "Internal Resistance (mΩ)": "1500.0"
         },
         "250": {
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.0383",
             "Internal Resistance (mΩ)": "5600.0"
         }
     }

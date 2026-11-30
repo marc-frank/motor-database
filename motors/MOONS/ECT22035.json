@@ -15,11 +15,11 @@
         "1035",
         "525"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
@@ -53,10 +53,14 @@
     "Per-KV Values": {
         "1035": {
             "Price ($)": "353.00",
+            "Torque Constant (Nm/A)": "0.00923",
+            "Rated Torque (Nm)": "0.0197",
             "Internal Resistance (mΩ)": "836.0"
         },
         "525": {
             "Price ($)": "332.00",
+            "Torque Constant (Nm/A)": "0.01819",
+            "Rated Torque (Nm)": "0.0198",
             "Internal Resistance (mΩ)": "2900.0"
         }
     }

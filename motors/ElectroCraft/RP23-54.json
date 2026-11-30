@@ -55,18 +55,34 @@
     "Per-KV Values": {
         "204": {
             "Price ($)": "not published",
+            "Back-EMF Constant (V/krpm)": "4.9",
+            "Torque Constant (Nm/A)": "0.047",
+            "Rated Torque (Nm)": "0.282",
+            "Peak Torque (Nm)": "0.71",
             "Internal Resistance (mΩ)": "400.0"
         },
         "154": {
             "Price ($)": "126.25",
+            "Back-EMF Constant (V/krpm)": "6.5",
+            "Torque Constant (Nm/A)": "0.062",
+            "Rated Torque (Nm)": "0.268",
+            "Peak Torque (Nm)": "1.06",
             "Internal Resistance (mΩ)": "900.0"
         },
         "102": {
             "Price ($)": "not published",
+            "Back-EMF Constant (V/krpm)": "9.8",
+            "Torque Constant (Nm/A)": "0.094",
+            "Rated Torque (Nm)": "0.268",
+            "Peak Torque (Nm)": "1.06",
             "Internal Resistance (mΩ)": "1500.0"
         },
         "37": {
             "Price ($)": "not published",
+            "Back-EMF Constant (V/krpm)": "26.7",
+            "Torque Constant (Nm/A)": "0.255",
+            "Rated Torque (Nm)": "0.226",
+            "Peak Torque (Nm)": "1.06",
             "Internal Resistance (mΩ)": "12500.0"
         }
     }

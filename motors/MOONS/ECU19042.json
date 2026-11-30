@@ -17,11 +17,11 @@
         "417",
         "315"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
@@ -54,15 +54,23 @@
     "Link": "https://www.moonsindustries.com/series/ecu19042-slotless-bldc-motors-a060125",
     "Per-KV Values": {
         "1265": {
+            "Torque Constant (Nm/A)": "0.00755",
+            "Rated Torque (Nm)": "0.0147",
             "Internal Resistance (mΩ)": "923.0"
         },
         "630": {
+            "Torque Constant (Nm/A)": "0.01516",
+            "Rated Torque (Nm)": "0.015",
             "Internal Resistance (mΩ)": "3300.0"
         },
         "417": {
+            "Torque Constant (Nm/A)": "0.0229",
+            "Rated Torque (Nm)": "0.014",
             "Internal Resistance (mΩ)": "8037.0"
         },
         "315": {
+            "Torque Constant (Nm/A)": "0.03032",
+            "Rated Torque (Nm)": "0.0134",
             "Internal Resistance (mΩ)": "14800.0"
         }
     }

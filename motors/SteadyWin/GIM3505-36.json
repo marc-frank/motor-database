@@ -14,11 +14,11 @@
     "KV (RPM/V)": [
         "not published"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "2.0",
+    "Rated Torque (Nm)": "3.12",
+    "Peak Torque (Nm)": "8.01",
     "Internal Resistance (mΩ)": "4470.0",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
