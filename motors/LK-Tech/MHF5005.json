@@ -1,9 +1,9 @@
 {
-    "Image": "http://www.lkmotor.cn/upload/20260410141529.jpg",
+    "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MHF5005-V3-Motor-16V-15W-1700RPM-04Nm-Servo-Motor.jpg?v=1779958272",
     "Manufacturer": "LK-Tech",
     "Name": "MHF5005",
     "Application": "Robotics",
-    "Price ($)": "not published",
+    "Price ($)": "222.00",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "106.3"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -26,7 +26,7 @@
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
     "Peak Power (W)": "15.0",
-    "Winding Type": "Wye",
+    "Winding Type": "Wye (35T)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",

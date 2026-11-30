@@ -1,9 +1,9 @@
 {
-    "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MF7015-V2-Motor-24V-with-18-bit-Magnetic-Encoder.jpg?v=1779956239",
+    "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MF7025-V2-Motor-24V-10T28T45T-18-bit-Magnetic.jpg?v=1779956000",
     "Manufacturer": "LK-Tech",
-    "Name": "MF7015 V2",
+    "Name": "MF7025 V2 (28T)",
     "Application": "Robotics",
-    "Price ($)": "306.00",
+    "Price ($)": "216.40",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,23 +12,21 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "78.8",
-        "33.5",
-        "17.1"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
-    "Internal Resistance (mΩ)": "",
+    "Torque Constant (Nm/A)": "0.48",
+    "Rated Torque (Nm)": "1.6",
+    "Peak Torque (Nm)": "2.9",
+    "Internal Resistance (mΩ)": "2200.0",
     "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "3.36",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
-    "Peak Power (W)": "",
-    "Winding Type": "Wye",
+    "Peak Power (W)": "44.0",
+    "Winding Type": "Wye (28T)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
@@ -39,10 +37,10 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "69.0",
-    "Length (mm)": "33.9",
-    "Overall Length (mm)": "33.9",
-    "Weight (incl. Cable) (g)": "360.0",
-    "Weight (excl. Cable) (g)": "360.0",
+    "Length (mm)": "46.0",
+    "Overall Length (mm)": "46.0",
+    "Weight (incl. Cable) (g)": "540.0",
+    "Weight (excl. Cable) (g)": "540.0",
     "Cable length (mm)": "0.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
@@ -62,31 +60,5 @@
     "Mounting Pattern Diameter (mm)": "30.0, 30.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "http://www.lkmotor.cn/ProDetail.aspx?ProId=216",
-    "Per-KV Values": {
-        "78.8": {
-            "Torque Constant (Nm/A)": "0.12",
-            "Rated Torque (Nm)": "1.0",
-            "Peak Torque (Nm)": "2.0",
-            "Internal Resistance (mΩ)": "280.0",
-            "Continuous Current (A)": "8.3",
-            "Peak Power (W)": "330.0"
-        },
-        "33.5": {
-            "Torque Constant (Nm/A)": "0.28",
-            "Rated Torque (Nm)": "1.0",
-            "Peak Torque (Nm)": "3.8",
-            "Internal Resistance (mΩ)": "1140.0",
-            "Continuous Current (A)": "3.62",
-            "Peak Power (W)": "75.0"
-        },
-        "17.1": {
-            "Torque Constant (Nm/A)": "0.51",
-            "Rated Torque (Nm)": "0.99",
-            "Peak Torque (Nm)": "2.42",
-            "Internal Resistance (mΩ)": "3900.0",
-            "Continuous Current (A)": "1.93",
-            "Peak Power (W)": "24.5"
-        }
-    }
+    "Link": "http://www.lkmotor.cn/ProDetail.aspx?ProId=217"
 }

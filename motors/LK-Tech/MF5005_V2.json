@@ -1,9 +1,9 @@
 {
-    "Image": "http://www.lkmotor.cn/upload/20230220095533.jpg",
+    "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MF5005-V2-Motor-16V-1700RPM-04Nm-Max-18bit.jpg?v=1779957126",
     "Manufacturer": "LK-Tech",
     "Name": "MF5005 V2",
     "Application": "Robotics",
-    "Price ($)": "not published",
+    "Price ($)": "121.20",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "106.3"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -26,7 +26,7 @@
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
     "Peak Power (W)": "15.0",
-    "Winding Type": "Wye",
+    "Winding Type": "Wye (35T)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",

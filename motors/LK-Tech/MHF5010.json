@@ -1,9 +1,9 @@
 {
-    "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MH5010-V3-Motor-16V-870RPM-RS485CAN-18-bit-Encoder.jpg?v=1779953070",
+    "Image": "not published",
     "Manufacturer": "LK-Tech",
     "Name": "MHF5010",
     "Application": "Robotics",
-    "Price ($)": "236.00",
+    "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "54.4"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -26,7 +26,7 @@
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
     "Peak Power (W)": "12.0",
-    "Winding Type": "Wye",
+    "Winding Type": "Wye (35T)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",

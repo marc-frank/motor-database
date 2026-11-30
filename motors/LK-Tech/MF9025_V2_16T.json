@@ -1,7 +1,7 @@
 {
     "Image": "https://cdn.shopify.com/s/files/1/0643/3210/3904/files/LKMTECH-MF9025-V2-Motor-MF9025v2-24V-Integrated-Servo.jpg?v=1779955129",
     "Manufacturer": "LK-Tech",
-    "Name": "MF9025 V2",
+    "Name": "MF9025 V2 (16T)",
     "Application": "Robotics",
     "Price ($)": "243.00",
     "Stator Diameter (mm)": "not published",
@@ -12,22 +12,21 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "29.6",
-        "11.7"
+        "not published"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
-    "Internal Resistance (mΩ)": "",
+    "Torque Constant (Nm/A)": "0.32",
+    "Rated Torque (Nm)": "2.42",
+    "Peak Torque (Nm)": "4.5",
+    "Internal Resistance (mΩ)": "500.0",
     "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "7.45",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
-    "Peak Power (W)": "",
-    "Winding Type": "Wye",
+    "Peak Power (W)": "170.0",
+    "Winding Type": "Wye (16T)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
@@ -61,23 +60,5 @@
     "Mounting Pattern Diameter (mm)": "30.0, 30.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "http://www.lkmotor.cn/ProDetail.aspx?ProId=220",
-    "Per-KV Values": {
-        "29.6": {
-            "Torque Constant (Nm/A)": "0.32",
-            "Rated Torque (Nm)": "2.42",
-            "Peak Torque (Nm)": "4.5",
-            "Internal Resistance (mΩ)": "500.0",
-            "Continuous Current (A)": "7.45",
-            "Peak Power (W)": "170.0"
-        },
-        "11.7": {
-            "Torque Constant (Nm/A)": "0.81",
-            "Rated Torque (Nm)": "2.79",
-            "Peak Torque (Nm)": "5.8",
-            "Internal Resistance (mΩ)": "1900.0",
-            "Continuous Current (A)": "3.46",
-            "Peak Power (W)": "38.0"
-        }
-    }
+    "Link": "http://www.lkmotor.cn/ProDetail.aspx?ProId=220"
 }
