@@ -1,5 +1,5 @@
 {
-    "Image": "",
+    "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/products/QC2221-8.jpg",
     "Manufacturer": "QX-Motor",
     "Name": "QC2221 Underwater Thruster",
     "Application": "RC Boat",
@@ -31,9 +31,9 @@
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
-    "IP Rating": "not published",
+    "IP Rating": "IP68",
     "Cooling": "not published",
-    "Base Type": "not published",
+    "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -61,13 +61,5 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "not published",
     "Mounting Screw Thread": "not published",
-    "Link": "https://www.qx-motor.com/products/24v-underwater-thruster-waterproof-brushless-motor-3-5kg-thrust-for-nest-boat-diy-models",
-    "Per-KV Values": {
-        "380": {
-            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/380CW_e2003268-5619-405b-805c-a44b2ee38b1a.jpg"
-        },
-        "550": {
-            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/550kvcw.jpg"
-        }
-    }
+    "Link": "https://www.qx-motor.com/products/24v-underwater-thruster-waterproof-brushless-motor-3-5kg-thrust-for-nest-boat-diy-models"
 }

@@ -37,8 +37,8 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "44.0",
-    "Length (mm)": "93.0",
-    "Overall Length (mm)": "not published",
+    "Length (mm)": "51.0",
+    "Overall Length (mm)": "93.0",
     "Weight (incl. Cable) (g)": "128.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "100.0",
@@ -57,9 +57,9 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "16.0, 16.0",
-    "Number of Mounting Screws": "4",
-    "Mounting Screw Thread": "M3",
+    "Mounting Pattern Diameter (mm)": "16.0, 37.0",
+    "Number of Mounting Screws": "4, 4",
+    "Mounting Screw Thread": "M3, not published",
     "Link": "https://www.qx-motor.com/products/qx-motor-qh2208-v2-1300kv-coaxial-dual-propeller-brushless-motor-paired-with-8045-9047-propeller-suitable-for-toy-accessories-1",
     "Per-KV Values": {
         "1300": {
