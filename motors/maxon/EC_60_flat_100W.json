@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "60.0",
+    "Length (mm)": "38.0",
+    "Overall Length (mm)": "61.1",
     "Weight (incl. Cable) (g)": "355.0",
     "Weight (excl. Cable) (g)": "355.0",
     "Cable length (mm)": "0.0",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,18 +52,18 @@
     "Link": "",
     "Per-KV Values": {
         "318": {
-            "Internal Resistance (mΩ)": "106.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "106.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625854"
         },
         "182": {
-            "Internal Resistance (mΩ)": "288.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "288.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625855"
         },
         "84.8": {
-            "Internal Resistance (mΩ)": "1090.0",
             "Price ($)": "182.40",
+            "Internal Resistance (mΩ)": "1090.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/625856"
         }
     }

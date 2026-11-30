@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "8.0",
     "Stator Height (mm)": "2.0",
     "Stator Configuration": "9N12P",
+    "Pole Count": "12",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "Clip",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,28 +52,34 @@
     "Link": "",
     "Per-KV Values": {
         "22000": {
+            "Image": "https://img.staticdj.com/7c6233ddfff3a1444a6a85a11454bc14.jpeg",
+            "Internal Resistance (mΩ)": "not published",
+            "Outer Diameter (mm)": "10.6",
+            "Length (mm)": "7.2",
+            "Overall Length (mm)": "12.2",
             "Weight (incl. Cable) (g)": "1.91",
             "Cable length (mm)": "33.5",
             "Connector": "JST-1.25",
-            "Link": "https://www.t-hobby.com/products/m0802-kv2200",
-            "Image": "https://img.staticdj.com/7c6233ddfff3a1444a6a85a11454bc14.jpeg",
-            "Internal Resistance (mΩ)": "not published"
+            "Link": "https://www.t-hobby.com/products/m0802-kv2200"
         },
         "25000": {
+            "Image": "https://img.staticdj.com/708538c09a5fbc79cdc14a48cb32e3b4.jpeg",
+            "Internal Resistance (mΩ)": "180.0",
             "Weight (incl. Cable) (g)": "1.91",
             "Cable length (mm)": "33.5",
             "Connector": "JST-1.25",
-            "Link": "https://www.t-hobby.com/products/m0802-kv25000",
-            "Image": "https://img.staticdj.com/708538c09a5fbc79cdc14a48cb32e3b4.jpeg",
-            "Internal Resistance (mΩ)": "180.0"
+            "Link": "https://www.t-hobby.com/products/m0802-kv25000"
         },
         "27000": {
+            "Image": "https://www.tmotorhobby.com/images/202312/source_img/1335_P_1701744012573.jpg",
+            "Internal Resistance (mΩ)": "not published",
+            "Outer Diameter (mm)": "10.6",
+            "Length (mm)": "7.2",
+            "Overall Length (mm)": "12.2",
             "Weight (incl. Cable) (g)": "1.78",
             "Cable length (mm)": "30.0",
             "Connector": "XH-3P/1.25",
-            "Link": "https://www.tmotorhobby.com/goods-1335-M0802+KV27000.html",
-            "Image": "https://www.tmotorhobby.com/images/202312/source_img/1335_P_1701744012573.jpg",
-            "Internal Resistance (mΩ)": "not published"
+            "Link": "https://www.tmotorhobby.com/goods-1335-M0802+KV27000.html"
         }
     }
 }

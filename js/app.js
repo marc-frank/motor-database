@@ -22,6 +22,7 @@
             "Stator Diameter (mm)",
             "Stator Height (mm)",
             "Stator Configuration",
+            optional("Pole Count"),
             "Stator Material",
             "Stator Lamination Thickness (mm)",
             "Flux Direction",
@@ -40,6 +41,9 @@
             "Base Material",
             "Bell Type",
             "Bell Material",
+            optional("Outer Diameter (mm)"),
+            optional("Length (mm)"),
+            optional("Overall Length (mm)"),
         ]],
         ["Protection & cooling", [
             optional("IP Rating"),
@@ -58,6 +62,7 @@
             "Shaft Type",
             "Shaft Material",
             "Shaft Retention",
+            optional("Gear Ratio"),
         ]],
         ["Bearings", [
             "Bearing Type",
@@ -121,6 +126,11 @@
         return /^\s*-?\d+(\.\d+)?\s*$/.test(String(v));
     }
 
+    // A reduction ratio such as "9:1" or "6.33:1": sorts and filters as its number (9, 6.33).
+    function isRatio(v) {
+        return /^\s*\d+(\.\d+)?:1\s*$/.test(String(v));
+    }
+
     function fmtNum(v) {
         if (!filled(v)) return "";
         if (!isPureNumber(v)) return String(v);
@@ -140,7 +150,9 @@
     function sizeOf(r) {
         var d = num(r["Stator Diameter (mm)"]);
         var h = num(r["Stator Height (mm)"]);
-        if (d == null || h == null) return "";
+        if (d == null && h == null) return "";
+        if (d == null) return "?×" + fmtNum(h);
+        if (h == null) return fmtNum(d) + "×?";
         if (Number.isInteger(d) && Number.isInteger(h) && d < 100 && h < 100) return pad2(d) + pad2(h);
         return fmtNum(d) + "×" + fmtNum(h);
     }
@@ -198,9 +210,11 @@
     function rawColumn(key) {
         var parts = splitLabel(key);
         var values = rows.map(function (r) { return r[key]; }).filter(known);
-        var numeric = values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8;
+        var ratio = values.length > 0 && values.filter(isRatio).length / values.length >= 0.8;
+        var numeric = ratio || (values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8);
         return {
             id: key,
+            ratio: ratio,
             label: parts.label,
             unit: parts.unit,
             num: numeric,
@@ -357,63 +371,108 @@
         return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     }
 
+    // Exclusions: "!word" anywhere; "-word" in text (in number columns "-" is a range or a
+    // minus sign, so use "!"). Returns the term without its marker, or null if it isn't an exclusion.
+    function excluded(t, numeric) {
+        if (t.length > 1 && t.charAt(0) === "!") return t.slice(1);
+        if (t.length > 1 && t.charAt(0) === "-" && !(numeric && /[\d.]/.test(t.charAt(1)))) return t.slice(1);
+        return null;
+    }
+
+    function textTest(w) {
+        if (w.charAt(0) !== '"') return function (t) { return t.indexOf(w) !== -1; };
+        var inner = w.replace(/"/g, "").trim();
+        if (!inner) return null;
+        var re = new RegExp("(^|[^a-z0-9])" + escapeRe(inner) + "($|[^a-z0-9])");
+        return function (t) { return re.test(t); };
+    }
+
     // One alternative of a column filter (see makeMatcher). Number columns: "1950" (equals), ">1900",
-    // "<=30", "1700-2000", or several that must all hold (">1900 <2500"). Otherwise every word must occur
-    // in the cell; a word in quotes ("rc") must be a whole word, so it doesn't match inside "aircraft".
+    // "<=30", "1700-2000", or several that must all hold (">1900 <2500"), each optionally excluded
+    // ("!1950", "!>2000"). Otherwise every word must occur in the cell, and excluded words ("-industrial")
+    // must not; a word in quotes ("rc") must be a whole word, so it doesn't match inside "aircraft".
+    // Returns { test, onlyExclusions }.
     function matchOne(c, q) {
+        q = q.replace(/!\s+/g, "!");
         if (c.num) {
             // Size compares as its 4-digit code, e.g. "2207-2306".
             var val = c.id === "size"
                 ? function (r) { return /^\d{4}$/.test(r._size) ? +r._size : null; }
                 : function (r) { return num(r[c.id]); };
+            // Ratio columns take "8:1" as 8, so "8:1" doesn't also find 48:1.
+            if (c.ratio) q = q.replace(/(\d)\s*:\s*1\b/g, "$1");
             var norm = q
                 .replace(/(<=|>=|<|>|=)\s+/g, "$1")
                 .replace(/(\d)\s*(?:–|\.\.|-)\s*(?=-?\d)/g, "$1-");
-            var parts = norm.split(/\s*(?:[\s&]|\band\b)\s*/).filter(function (t) { return t && !/^(<=|>=|<|>|=)$/.test(t); });
-            var conds = parts.map(function (t) { return numCondition(c, t, val); });
+            var parts = norm.split(/\s*(?:[\s&]|\band\b)\s*/).filter(function (t) { return t && !/^!?(<=|>=|<|>|=)?$/.test(t); });
+            var negs = 0;
+            var conds = parts.map(function (t) {
+                var x = t.charAt(0) === "!" ? t.slice(1) : null;
+                var cond = numCondition(c, x == null ? t : x, val);
+                if (!cond || x == null) return cond;
+                negs++;
+                return function (r) { return !cond(r); };
+            });
             if (conds.length && conds.every(Boolean)) {
-                return function (r) {
-                    for (var i = 0; i < conds.length; i++) if (!conds[i](r)) return false;
-                    return true;
+                return {
+                    onlyExclusions: negs === conds.length,
+                    test: function (r) {
+                        for (var i = 0; i < conds.length; i++) if (!conds[i](r)) return false;
+                        return true;
+                    },
                 };
             }
         }
-        var tests = (q.match(/"[^"]*"?|[^\s"]+/g) || [])
-            .map(function (w) {
-                if (w.charAt(0) !== '"') return function (t) { return t.indexOf(w) !== -1; };
-                var inner = w.replace(/"/g, "").trim();
-                if (!inner) return null;
-                var re = new RegExp("(^|[^a-z0-9])" + escapeRe(inner) + "($|[^a-z0-9])");
-                return function (t) { return re.test(t); };
-            })
-            .filter(Boolean);
-        return function (r) {
-            var t = c.text(r).toLowerCase();
-            for (var i = 0; i < tests.length; i++) if (!tests[i](t)) return false;
-            return true;
+        var want = [], avoid = [];
+        (q.match(/[!-]?"[^"]*"?|[^\s"]+/g) || []).forEach(function (w) {
+            var x = excluded(w, false);
+            var t = textTest(x == null ? w : x);
+            if (t) (x == null ? want : avoid).push(t);
+        });
+        return {
+            onlyExclusions: !want.length && avoid.length > 0,
+            test: function (r) {
+                var t = c.text(r).toLowerCase();
+                for (var i = 0; i < want.length; i++) if (!want[i](t)) return false;
+                for (var j = 0; j < avoid.length; j++) if (avoid[j](t)) return false;
+                return true;
+            },
         };
     }
 
     // Per-column filter. Alternatives separated by "," "|" or "or" are OR-ed: "fpv, rc" keeps rows that
     // match either; "1950, 2400" either KV. Within one alternative everything must hold (see matchOne).
+    // An alternative made only of exclusions applies to the whole filter: "fpv, rc, -aircraft" means
+    // (fpv or rc) and not aircraft.
     function makeMatcher(c, query) {
-        var alts = query.trim().toLowerCase().split(/\s*(?:[,|]|\bor\b)\s*/).filter(Boolean);
-        var matchers = alts.map(function (a) { return matchOne(c, a); });
-        if (!matchers.length) return null;
+        var alts = query.trim().toLowerCase().split(/\s*(?:[,|]|\bor\b)\s*/).filter(Boolean).map(function (a) { return matchOne(c, a); });
+        var any = alts.filter(function (a) { return !a.onlyExclusions; });
+        var all = alts.filter(function (a) { return a.onlyExclusions; });
+        if (!alts.length) return null;
         return function (r) {
-            for (var i = 0; i < matchers.length; i++) if (matchers[i](r)) return true;
+            for (var j = 0; j < all.length; j++) if (!all[j].test(r)) return false;
+            if (!any.length) return true;
+            for (var i = 0; i < any.length; i++) if (any[i].test(r)) return true;
             return false;
         };
     }
 
     function applyFilters() {
-        var tokens = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+        // Global search: every word must appear somewhere; "-word" or "!word" must not. (No "not"
+        // keyword: the data says "not published", which people search for.)
+        var tokens = [], skip = [];
+        state.q.toLowerCase().split(/\s+/).filter(Boolean).forEach(function (t) {
+            var x = excluded(t, false);
+            if (x != null) skip.push(x);
+            else if (t !== "-" && t !== "!") tokens.push(t);
+        });
         var matchers = columns
             .map(function (c) { return state.f[c.id] ? makeMatcher(c, state.f[c.id]) : null; })
             .filter(Boolean);
 
         filtered = rows.filter(function (r) {
             for (var i = 0; i < tokens.length; i++) if (r._hay.indexOf(tokens[i]) === -1) return false;
+            for (var k = 0; k < skip.length; k++) if (r._hay.indexOf(skip[k]) !== -1) return false;
             for (var j = 0; j < matchers.length; j++) if (!matchers[j](r)) return false;
             return true;
         });
@@ -461,7 +520,7 @@
             .map(function (c) {
                 var cls = c.cls ? ' class="' + c.cls + '"' : "";
                 if (c.noFilter) return "<th" + cls + "></th>";
-                var tip = c.num ? "A value (1950), a range (1700-2000) or conditions (>1900 <2500). Either of several: 1950, 2400" : "Every word must appear. Either of several: fpv, rc. Whole word only: \"rc\"";
+                var tip = c.num ? "A value (1950), a range (1700-2000) or conditions (>1900 <2500). Either of several: 1950, 2400. Exclude with !: !1950, !>3000" : "Every word must appear. Either of several: fpv, rc. Exclude: -industrial. Whole word only: \"rc\"";
                 return (
                     "<th" + cls + '><input type="search"' + (state.f[c.id] ? ' class="active"' : "") + ' data-filter="' + esc(c.id) + '" value="' + esc(state.f[c.id] || "") +
                     '" placeholder="filter" title="' + esc(tip) + '" aria-label="Filter ' + esc(c.label) + '" autocomplete="off" /></th>'
@@ -519,8 +578,24 @@
         $("tableWrap").scrollTop = 0;
         renderWindow(true);
         $("empty").hidden = filtered.length > 0;
+        sizeFrame();
         if (!filtered.length) $("emptyText").textContent = "No motors match these filters.";
         renderStats();
+    }
+
+    // Keep the scrollbars outside the card: measure them (they come and go with the number of rows and
+    // the window size) and let the CSS draw the card's border and background inside them.
+    var SB_GAP = 6;
+
+    function sizeFrame() {
+        var w = $("tableWrap");
+        var right = w.offsetWidth - w.clientWidth;
+        var bottom = w.offsetHeight - w.clientHeight;
+        var f = $("tableFrame").style;
+        var gap = right || bottom ? SB_GAP : 0;
+        f.setProperty("--sb-gap", gap + "px");
+        f.setProperty("--sb-right", (right ? right + gap : 0) + "px");
+        f.setProperty("--sb-bottom", (bottom ? bottom + gap : 0) + "px");
     }
 
     // Column widths from the widest value in each column (header and filter box included).
@@ -537,7 +612,7 @@
             .map(function (c) {
                 var px;
                 if (c.id === "image") px = 56;
-                else if (c.id === "link") px = 52;
+                else if (c.id === "link") px = 84; // room for its filter box
                 else {
                     var font = c.id === "name" ? "600 14px " + family : c.id === "size" ? "600 13px " + mono : "14px " + family;
                     var texts = rows.map(function (r) { return c.text(r); });
@@ -806,7 +881,10 @@
                 renderWindow(false);
             });
         });
-        window.addEventListener("resize", function () { renderWindow(false); });
+        window.addEventListener("resize", function () {
+            renderWindow(false);
+            sizeFrame();
+        });
         $("q").addEventListener("input", function (e) {
             state.q = e.target.value.trim();
             rerender();
@@ -950,7 +1028,7 @@
         }
 
         $("q").value = state.q;
-        $("tableWrap").hidden = false;
+        $("tableFrame").hidden = false;
         sizeColumns();
         renderFilterRow();
         bind();

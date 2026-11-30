@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "36N42P",
+    "Pole Count": "42",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -25,6 +26,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "106.8",
+    "Length (mm)": "47.6",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "90.0",
@@ -35,6 +39,7 @@
     "Shaft Type": "not published",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,15 +52,15 @@
     "Per-KV Values": {
         "60": {
             "Image": "https://store.tmotor.com/images/202609/goods_img/U12II-60_white_01.jpg",
-            "Link": "https://store.tmotor.com/product/u12-v2-kv60-u-efficiency.html",
             "Internal Resistance (mΩ)": "75.0",
-            "Weight (incl. Cable) (g)": "803.0"
+            "Weight (incl. Cable) (g)": "803.0",
+            "Link": "https://store.tmotor.com/product/u12-v2-kv60-u-efficiency.html"
         },
         "120": {
             "Image": "https://store.tmotor.com/images/202609/goods_img/U12II-120_white_01.jpg",
-            "Link": "https://store.tmotor.com/product/u12-v2-kv120-u-efficiency.html",
             "Internal Resistance (mΩ)": "22.0",
-            "Weight (incl. Cable) (g)": "778.0"
+            "Weight (incl. Cable) (g)": "778.0",
+            "Link": "https://store.tmotor.com/product/u12-v2-kv120-u-efficiency.html"
         }
     }
 }

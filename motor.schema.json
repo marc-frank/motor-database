@@ -30,6 +30,10 @@
         "Stator Configuration": {
             "type": "string"
         },
+        "Pole Count": {
+            "type": "string",
+            "description": "Number of magnet poles (not pole pairs), a whole number, e.g. \"14\". Must agree with \"Stator Configuration\" (12N14P: 14) when both are set."
+        },
         "Stator Material": {
             "type": "string"
         },
@@ -85,6 +89,18 @@
         "Bell Material": {
             "type": "string"
         },
+        "Outer Diameter (mm)": {
+            "type": "string",
+            "description": "Outer diameter of the housing, can or bell in mm, e.g. \"28.0\". For a square-flange motor (NEMA), the flange width."
+        },
+        "Length (mm)": {
+            "type": "string",
+            "description": "Length of the motor body in mm, without the shaft."
+        },
+        "Overall Length (mm)": {
+            "type": "string",
+            "description": "Length in mm including the shaft."
+        },
         "Weight (incl. Cable) (g)": {
             "type": "string"
         },
@@ -114,6 +130,10 @@
         },
         "Shaft Retention": {
             "type": "string"
+        },
+        "Gear Ratio": {
+            "type": "string",
+            "description": "Reduction ratio of a built-in gearbox as \"N:1\" (motor turns per output turn), e.g. \"9:1\" or \"6.33:1\"; \"1:1\" for direct drive."
         },
         "Bearing Type": {
             "type": "string"
@@ -164,6 +184,9 @@
                     "Stator Configuration": {
                         "type": "string"
                     },
+                    "Pole Count": {
+                        "type": "string"
+                    },
                     "Stator Material": {
                         "type": "string"
                     },
@@ -206,6 +229,15 @@
                     "Bell Material": {
                         "type": "string"
                     },
+                    "Outer Diameter (mm)": {
+                        "type": "string"
+                    },
+                    "Length (mm)": {
+                        "type": "string"
+                    },
+                    "Overall Length (mm)": {
+                        "type": "string"
+                    },
                     "Weight (incl. Cable) (g)": {
                         "type": "string"
                     },
@@ -234,6 +266,9 @@
                         "type": "string"
                     },
                     "Shaft Retention": {
+                        "type": "string"
+                    },
+                    "Gear Ratio": {
                         "type": "string"
                     },
                     "Bearing Type": {
@@ -276,6 +311,7 @@
         "Stator Diameter (mm)",
         "Stator Height (mm)",
         "Stator Configuration",
+        "Pole Count",
         "Stator Material",
         "Stator Lamination Thickness (mm)",
         "Flux Direction",
@@ -291,6 +327,9 @@
         "Base Material",
         "Bell Type",
         "Bell Material",
+        "Outer Diameter (mm)",
+        "Length (mm)",
+        "Overall Length (mm)",
         "Weight (incl. Cable) (g)",
         "Weight (excl. Cable) (g)",
         "Cable length (mm)",
@@ -301,6 +340,7 @@
         "Shaft Type",
         "Shaft Material",
         "Shaft Retention",
+        "Gear Ratio",
         "Bearing Type",
         "Bearing Outer Diameter",
         "Bearing Inner Diameter",

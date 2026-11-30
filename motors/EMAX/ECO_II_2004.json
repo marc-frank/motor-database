@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "20.0",
     "Stator Height (mm)": "4.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -27,6 +28,9 @@
     "Base Material": "Al 7075",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "24.7",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "19.2",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "120.0",
@@ -37,6 +41,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Steel",
     "Shaft Retention": "Screw",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -49,23 +54,23 @@
     "Per-KV Values": {
         "1600": {
             "Internal Resistance (mΩ)": "200.0",
-            "Weight (excl. Cable) (g)": "16.6",
-            "Weight (incl. Cable) (g)": "not published"
+            "Weight (incl. Cable) (g)": "not published",
+            "Weight (excl. Cable) (g)": "16.6"
         },
         "2000": {
             "Internal Resistance (mΩ)": "158.0",
-            "Weight (excl. Cable) (g)": "16.6",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.6"
         },
         "2400": {
             "Internal Resistance (mΩ)": "110.0",
-            "Weight (excl. Cable) (g)": "16.4",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.4"
         },
         "3000": {
             "Internal Resistance (mΩ)": "80.0",
-            "Weight (excl. Cable) (g)": "16.4",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.4"
         }
     }
 }
