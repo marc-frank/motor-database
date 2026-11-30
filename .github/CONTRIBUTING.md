@@ -116,6 +116,29 @@ Consistent values keep sorting and filtering on the website working.
 
 - Whole numbers, e.g. `Number of Mounting Screws`: `"4"`, not `"4.0"`.
 
+### Application
+
+What the motor is made for, as the maker markets it (product category, series page, URL path). One or more of these values, comma-separated, primary first:
+
+| Value | For |
+| --- | --- |
+| `FPV Drone` | FPV quads, cinewhoops, toothpicks, long-range FPV |
+| `Multirotor` | Larger UAV, industrial, heavy-lift and agricultural multicopters |
+| `RC Airplane` | Fixed-wing, gliders, EDF, 3D planes |
+| `RC Helicopter` | Helicopters |
+| `RC Car` | Cars, trucks, crawlers |
+| `RC Boat` | Model boats |
+| `Gimbal` | Camera gimbals |
+| `Robotics` | Robot joint actuators, frameless kits for robot joints |
+| `Industrial` | Automation and servo motors, frameless torque motors, medical, fans |
+| `E-bike` | E-bike hub and mid-drive motors |
+| `Personal EV` | Electric skateboards, scooters, go-karts |
+| `Electric Vehicle` | Cars, motorcycles, motorsport, in-wheel motors |
+| `Electric Aircraft` | Manned aircraft and eVTOL propulsion |
+| `Marine` | Outboards, inboards, pod drives |
+
+Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an issue to propose a new one.
+
 ### Link
 
 - The manufacturer's product page for this motor (not a reseller), if there is one.
