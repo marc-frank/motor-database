@@ -78,6 +78,10 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
   - Bearing dimensions from bearing codes (684 → 9 × 4 × 4).
   - Inner shaft diameter from the bearing bore.
   - Weight with cable = motor weight + published wire weight.
+  - KV = 1000 / Ke from a published back-EMF constant, or no-load speed ÷ voltage when only that is
+    published (not after a gearbox). Keep published decimals.
+  - Stator height from a magnet height in the model name (QS Motor "205 50H" → 50.0).
+  - One published weight with no cable to subtract goes in both weight fields.
 - Anything else stays empty until a source is found.
 - If no source exists after checking all of the above, use `"not published"`.
 
