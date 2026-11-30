@@ -16,9 +16,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -48,10 +48,14 @@
     "Link": "https://www.faulhaber.com/en/products/series/2444b/",
     "Per-KV Values": {
         "927": {
-            "Internal Resistance (mΩ)": "2000.0"
+            "Internal Resistance (mΩ)": "2000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.58"
         },
         "450": {
-            "Internal Resistance (mΩ)": "8540.0"
+            "Internal Resistance (mΩ)": "8540.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.772"
         }
     }
 }

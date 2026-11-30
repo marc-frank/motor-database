@@ -20,10 +20,10 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "52000.0",
     "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
@@ -52,22 +52,34 @@
     "Link": "https://emrax.com/e-motors/emrax-208/",
     "Per-KV Values": {
         "10.93": {
-            "Internal Resistance (mΩ)": "25.68"
+            "Internal Resistance (mΩ)": "25.68",
+            "Peak Current (A)": "170.0",
+            "Peak Power (W)": "76000.0"
         },
         "15.53": {
-            "Internal Resistance (mΩ)": "12.77"
+            "Internal Resistance (mΩ)": "12.77",
+            "Peak Current (A)": "240.0",
+            "Peak Power (W)": "86000.0"
         },
         "25.02": {
-            "Internal Resistance (mΩ)": "5.54"
+            "Internal Resistance (mΩ)": "5.54",
+            "Peak Current (A)": "400.0",
+            "Peak Power (W)": "86000.0"
         },
         "32.01": {
-            "Internal Resistance (mΩ)": "3.65"
+            "Internal Resistance (mΩ)": "3.65",
+            "Peak Current (A)": "500.0",
+            "Peak Power (W)": "86000.0"
         },
         "44.77": {
-            "Internal Resistance (mΩ)": "2.04"
+            "Internal Resistance (mΩ)": "2.04",
+            "Peak Current (A)": "720.0",
+            "Peak Power (W)": "86000.0"
         },
         "64.01": {
-            "Internal Resistance (mΩ)": "1.11"
+            "Internal Resistance (mΩ)": "1.11",
+            "Peak Current (A)": "1000.0",
+            "Peak Power (W)": "86000.0"
         }
     }
 }

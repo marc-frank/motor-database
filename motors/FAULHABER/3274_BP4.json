@@ -19,9 +19,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -51,19 +51,29 @@
     "Link": "https://www.faulhaber.com/en/products/series/3274bp4/",
     "Per-KV Values": {
         "680": {
-            "Internal Resistance (mΩ)": "63.0"
+            "Internal Resistance (mΩ)": "63.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "13.8"
         },
         "465": {
-            "Internal Resistance (mΩ)": "139.0"
+            "Internal Resistance (mΩ)": "139.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "9.18"
         },
         "340": {
-            "Internal Resistance (mΩ)": "253.0"
+            "Internal Resistance (mΩ)": "253.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.88"
         },
         "233": {
-            "Internal Resistance (mΩ)": "557.0"
+            "Internal Resistance (mΩ)": "557.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "4.58"
         },
         "170": {
-            "Internal Resistance (mΩ)": "1010.0"
+            "Internal Resistance (mΩ)": "1010.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.44"
         }
     }
 }

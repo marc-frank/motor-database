@@ -20,7 +20,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,22 +52,46 @@
     "Link": "https://emrax.com/e-motors/emrax-348/",
     "Per-KV Values": {
         "2.25": {
-            "Internal Resistance (mΩ)": "63.15"
+            "Internal Resistance (mΩ)": "63.15",
+            "Continuous Current (A)": "105.0",
+            "Peak Current (A)": "260.0",
+            "Continuous Power (W)": "53000.0",
+            "Peak Power (W)": "80000.0"
         },
         "3.18": {
-            "Internal Resistance (mΩ)": "30.21"
+            "Internal Resistance (mΩ)": "30.21",
+            "Continuous Current (A)": "150.0",
+            "Peak Current (A)": "375.0",
+            "Continuous Power (W)": "77000.0",
+            "Peak Power (W)": "112000.0"
         },
         "4.92": {
-            "Internal Resistance (mΩ)": "13.06"
+            "Internal Resistance (mΩ)": "13.06",
+            "Continuous Current (A)": "230.0",
+            "Peak Current (A)": "570.0",
+            "Continuous Power (W)": "120000.0",
+            "Peak Power (W)": "174000.0"
         },
         "6.69": {
-            "Internal Resistance (mΩ)": "7.64"
+            "Internal Resistance (mΩ)": "7.64",
+            "Continuous Current (A)": "300.0",
+            "Peak Current (A)": "760.0",
+            "Continuous Power (W)": "160000.0",
+            "Peak Power (W)": "236000.0"
         },
         "9.36": {
-            "Internal Resistance (mΩ)": "4.62"
+            "Internal Resistance (mΩ)": "4.62",
+            "Continuous Current (A)": "450.0",
+            "Peak Current (A)": "1070.0",
+            "Continuous Power (W)": "160000.0",
+            "Peak Power (W)": "340000.0"
         },
         "13.18": {
-            "Internal Resistance (mΩ)": "2.23"
+            "Internal Resistance (mΩ)": "2.23",
+            "Continuous Current (A)": "550.0",
+            "Peak Current (A)": "1500.0",
+            "Continuous Power (W)": "160000.0",
+            "Peak Power (W)": "340000.0"
         }
     }
 }

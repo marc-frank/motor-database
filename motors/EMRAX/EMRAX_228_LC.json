@@ -20,7 +20,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,22 +52,46 @@
     "Link": "https://emrax.com/e-motors/emrax-228/",
     "Per-KV Values": {
         "7.13": {
-            "Internal Resistance (mΩ)": "33.17"
+            "Internal Resistance (mΩ)": "33.17",
+            "Continuous Current (A)": "85.0",
+            "Peak Current (A)": "165.0",
+            "Continuous Power (W)": "54000.0",
+            "Peak Power (W)": "73000.0"
         },
         "10.14": {
-            "Internal Resistance (mΩ)": "16.09"
+            "Internal Resistance (mΩ)": "16.09",
+            "Continuous Current (A)": "120.0",
+            "Peak Current (A)": "235.0",
+            "Continuous Power (W)": "68000.0",
+            "Peak Power (W)": "104000.0"
         },
         "15.53": {
-            "Internal Resistance (mΩ)": "6.95"
+            "Internal Resistance (mΩ)": "6.95",
+            "Continuous Current (A)": "180.0",
+            "Peak Current (A)": "360.0",
+            "Continuous Power (W)": "68000.0",
+            "Peak Power (W)": "124000.0"
         },
         "20.15": {
-            "Internal Resistance (mΩ)": "5.31"
+            "Internal Resistance (mΩ)": "5.31",
+            "Continuous Current (A)": "240.0",
+            "Peak Current (A)": "460.0",
+            "Continuous Power (W)": "68000.0",
+            "Peak Power (W)": "124000.0"
         },
         "28.19": {
-            "Internal Resistance (mΩ)": "2.55"
+            "Internal Resistance (mΩ)": "2.55",
+            "Continuous Current (A)": "330.0",
+            "Peak Current (A)": "650.0",
+            "Continuous Power (W)": "68000.0",
+            "Peak Power (W)": "124000.0"
         },
         "40.30": {
-            "Internal Resistance (mΩ)": "1.36"
+            "Internal Resistance (mΩ)": "1.36",
+            "Continuous Current (A)": "470.0",
+            "Peak Current (A)": "920.0",
+            "Continuous Power (W)": "68000.0",
+            "Peak Power (W)": "124000.0"
         }
     }
 }

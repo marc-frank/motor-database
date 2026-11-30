@@ -16,9 +16,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -48,10 +48,14 @@
     "Link": "https://www.faulhaber.com/en/products/series/1509b/",
     "Per-KV Values": {
         "2682": {
-            "Internal Resistance (mΩ)": "22000.0"
+            "Internal Resistance (mΩ)": "22000.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.147"
         },
         "1339": {
-            "Internal Resistance (mΩ)": "92700.0"
+            "Internal Resistance (mΩ)": "92700.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.071"
         }
     }
 }

@@ -61,7 +61,10 @@
             "Continuous Power (W)": "890.0"
         },
         "42.2": {
-            "Internal Resistance (mΩ)": "1560.0"
+            "Internal Resistance (mΩ)": "1560.0",
+            "Continuous Current (A)": "5.36",
+            "Peak Current (A)": "22.4",
+            "Continuous Power (W)": "910.0"
         }
     }
 }

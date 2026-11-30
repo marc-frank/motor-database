@@ -20,7 +20,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,22 +52,40 @@
     "Link": "https://emrax.com/e-motors/emrax-348/",
     "Per-KV Values": {
         "2.25": {
-            "Internal Resistance (mΩ)": "63.15"
+            "Internal Resistance (mΩ)": "63.15",
+            "Peak Current (A)": "260.0",
+            "Continuous Power (W)": "37000.0",
+            "Peak Power (W)": "80000.0"
         },
         "3.18": {
-            "Internal Resistance (mΩ)": "30.21"
+            "Internal Resistance (mΩ)": "30.21",
+            "Peak Current (A)": "375.0",
+            "Continuous Power (W)": "54000.0",
+            "Peak Power (W)": "112000.0"
         },
         "4.92": {
-            "Internal Resistance (mΩ)": "13.06"
+            "Internal Resistance (mΩ)": "13.06",
+            "Peak Current (A)": "570.0",
+            "Continuous Power (W)": "84000.0",
+            "Peak Power (W)": "174000.0"
         },
         "6.69": {
-            "Internal Resistance (mΩ)": "7.64"
+            "Internal Resistance (mΩ)": "7.64",
+            "Peak Current (A)": "760.0",
+            "Continuous Power (W)": "112000.0",
+            "Peak Power (W)": "236000.0"
         },
         "9.36": {
-            "Internal Resistance (mΩ)": "4.62"
+            "Internal Resistance (mΩ)": "4.62",
+            "Peak Current (A)": "1070.0",
+            "Continuous Power (W)": "112000.0",
+            "Peak Power (W)": "340000.0"
         },
         "13.18": {
-            "Internal Resistance (mΩ)": "2.23"
+            "Internal Resistance (mΩ)": "2.23",
+            "Peak Current (A)": "1500.0",
+            "Continuous Power (W)": "112000.0",
+            "Peak Power (W)": "340000.0"
         }
     }
 }

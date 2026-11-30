@@ -19,9 +19,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -51,19 +51,29 @@
     "Link": "https://www.faulhaber.com/en/products/series/2232bx4/",
     "Per-KV Values": {
         "1198": {
-            "Internal Resistance (mΩ)": "730.0"
+            "Internal Resistance (mΩ)": "730.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "2.22"
         },
         "562": {
-            "Internal Resistance (mΩ)": "3500.0"
+            "Internal Resistance (mΩ)": "3500.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.0"
         },
         "480": {
-            "Internal Resistance (mΩ)": "4580.0"
+            "Internal Resistance (mΩ)": "4580.0",
+            "Rated Voltage (V)": "15.0",
+            "Continuous Current (A)": "0.89"
         },
         "399": {
-            "Internal Resistance (mΩ)": "7040.0"
+            "Internal Resistance (mΩ)": "7040.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "0.72"
         },
         "295": {
-            "Internal Resistance (mΩ)": "12500.0"
+            "Internal Resistance (mΩ)": "12500.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.54"
         }
     }
 }

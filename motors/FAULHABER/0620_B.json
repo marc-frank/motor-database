@@ -16,9 +16,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -48,10 +48,14 @@
     "Link": "https://www.faulhaber.com/en/products/series/0620b/",
     "Per-KV Values": {
         "8761": {
-            "Internal Resistance (mΩ)": "8800.0"
+            "Internal Resistance (mΩ)": "8800.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.311"
         },
         "3386": {
-            "Internal Resistance (mΩ)": "60200.0"
+            "Internal Resistance (mΩ)": "60200.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.122"
         }
     }
 }

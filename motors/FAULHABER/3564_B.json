@@ -18,9 +18,9 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -50,16 +50,24 @@
     "Link": "https://www.faulhaber.com/en/products/series/3564b/",
     "Per-KV Values": {
         "696": {
-            "Internal Resistance (mΩ)": "560.0"
+            "Internal Resistance (mΩ)": "560.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "4.43"
         },
         "481": {
-            "Internal Resistance (mΩ)": "1100.0"
+            "Internal Resistance (mΩ)": "1100.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.04"
         },
         "323": {
-            "Internal Resistance (mΩ)": "2610.0"
+            "Internal Resistance (mΩ)": "2610.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.98"
         },
         "266": {
-            "Internal Resistance (mΩ)": "4100.0"
+            "Internal Resistance (mΩ)": "4100.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.55"
         }
     }
 }
