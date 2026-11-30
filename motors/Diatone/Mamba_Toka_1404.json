@@ -15,11 +15,11 @@
         "3000",
         "4000"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 240 °C",
@@ -56,8 +56,8 @@
             "Weight (incl. Cable) (g)": "10.5"
         },
         "4000": {
-            "Weight (incl. Cable) (g)": "11.8",
-            "Internal Resistance (mΩ)": "175.0"
+            "Internal Resistance (mΩ)": "175.0",
+            "Weight (incl. Cable) (g)": "11.8"
         }
     }
 }
