@@ -10,7 +10,7 @@
     "Pole Count": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
-    "Flux Direction": "not published",
+    "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "not published"
     ],
@@ -24,7 +24,7 @@
     "Cell Count (S)": "not published",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
-    "Continuous Power (W)": "not published",
+    "Continuous Power (W)": "1200.0",
     "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -40,7 +40,7 @@
     "Length (mm)": "not published",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "11793.4",
-    "Weight (excl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "11793.4",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",

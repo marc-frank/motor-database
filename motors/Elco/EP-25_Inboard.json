@@ -10,7 +10,7 @@
     "Pole Count": "not published",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
-    "Flux Direction": "not published",
+    "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "not published"
     ],
@@ -43,9 +43,9 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
-    "Sensors": "not published",
-    "Integrated Controller": "not published",
+    "Connector": "Anderson SB",
+    "Sensors": "Thermistor",
+    "Integrated Controller": "Motor Controller",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",
