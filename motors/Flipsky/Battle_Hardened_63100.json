@@ -14,7 +14,7 @@
         "170",
         "190"
     ],
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -39,5 +39,16 @@
     "Mounting Pattern Diameter (mm)": "44.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://flipsky.net/products/flipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-63100-140kv-170kv-190kv-5500w"
+    "Link": "https://flipsky.net/products/flipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-63100-140kv-170kv-190kv-5500w",
+    "Per-KV Values": {
+        "140": {
+            "Internal Resistance (mΩ)": "33.5"
+        },
+        "170": {
+            "Internal Resistance (mΩ)": "26.0"
+        },
+        "190": {
+            "Internal Resistance (mΩ)": "19.7"
+        }
+    }
 }

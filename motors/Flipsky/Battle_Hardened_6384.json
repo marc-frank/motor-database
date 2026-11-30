@@ -14,7 +14,7 @@
         "170",
         "190"
     ],
-    "Internal Resistance (mΩ)": "50.0",
+    "Internal Resistance (mΩ)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -39,5 +39,16 @@
     "Mounting Pattern Diameter (mm)": "44.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://flipsky.net/products/flipsky-bldc-belt-motor-battle-hardened-6384-140kv-170kv-190kv-4000w-for-electric-skateboard"
+    "Link": "https://flipsky.net/products/flipsky-bldc-belt-motor-battle-hardened-6384-140kv-170kv-190kv-4000w-for-electric-skateboard",
+    "Per-KV Values": {
+        "140": {
+            "Internal Resistance (mΩ)": "35.0"
+        },
+        "170": {
+            "Internal Resistance (mΩ)": "50.0"
+        },
+        "190": {
+            "Internal Resistance (mΩ)": "50.0"
+        }
+    }
 }

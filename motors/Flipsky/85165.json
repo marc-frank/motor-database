@@ -13,7 +13,7 @@
         "130",
         "150"
     ],
-    "Internal Resistance (mΩ)": "14.5",
+    "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -38,5 +38,13 @@
     "Mounting Pattern Diameter (mm)": "50.0",
     "Number of Mounting Screws": "6",
     "Mounting Screw Thread": "M6",
-    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85165-150kv-19500w-for-efoil-ejet-boards-electric-surfboard"
+    "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85165-150kv-19500w-for-efoil-ejet-boards-electric-surfboard",
+    "Per-KV Values": {
+        "130": {
+            "Internal Resistance (mΩ)": "14.5"
+        },
+        "150": {
+            "Internal Resistance (mΩ)": "13.0"
+        }
+    }
 }

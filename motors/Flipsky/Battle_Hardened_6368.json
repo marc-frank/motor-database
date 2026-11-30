@@ -14,7 +14,7 @@
         "170",
         "190"
     ],
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -39,5 +39,16 @@
     "Mounting Pattern Diameter (mm)": "44.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://flipsky.net/products/flipsky-sensored-brushless-dc-motor-battle-hardened-6368-140kv-170kv-190kv-2700w-for-electric-skateboard"
+    "Link": "https://flipsky.net/products/flipsky-sensored-brushless-dc-motor-battle-hardened-6368-140kv-170kv-190kv-2700w-for-electric-skateboard",
+    "Per-KV Values": {
+        "140": {
+            "Internal Resistance (mΩ)": "52.0"
+        },
+        "170": {
+            "Internal Resistance (mΩ)": "38.0"
+        },
+        "190": {
+            "Internal Resistance (mΩ)": "31.0"
+        }
+    }
 }

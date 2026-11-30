@@ -13,7 +13,7 @@
         "120",
         "200"
     ],
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -38,5 +38,13 @@
     "Mounting Pattern Diameter (mm)": "38.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://flipsky.net/products/lipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-5055-200kv-1500w"
+    "Link": "https://flipsky.net/products/lipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-5055-200kv-1500w",
+    "Per-KV Values": {
+        "120": {
+            "Internal Resistance (mΩ)": "not published"
+        },
+        "200": {
+            "Internal Resistance (mΩ)": "103.0"
+        }
+    }
 }
