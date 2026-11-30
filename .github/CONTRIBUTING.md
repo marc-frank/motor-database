@@ -83,14 +83,16 @@ Consistent values keep sorting and filtering on the website working.
 ### Numbers with a unit (mm, g, mΩ, …)
 
 - Only digits and a `.` as decimal separator, with at least one decimal place. No unit, no `~`, `<` or `>`.
-- If you aren't sure of a value, leave it `""` rather than estimating.
+- If you aren't sure of a value, leave it `""` rather than estimating your own.
+- A value the maker publishes as approximate ("~30 g", "around 29 g") is still the published value: enter the number. A bound ("< 30", "max 6S", "55 mm～") is not a value.
 - `"not published"` means the field was looked for in the maker's pages, spec sheets, drawings, photos and retailer listings and isn't published anywhere. Any field (and an unknown KV list, `["not published"]`) can carry it. Replace it with the real value if you find a source.
 
 | ❌ | ✅ |
 | --- | --- |
 | `22` | `22.0` |
 | `7mm` | `7.0` |
-| `~30` | `""` |
+| `~30` (maker's own figure) | `30.0` |
+| `<30` (a bound) | `""` or `"not published"` |
 
 ### Price
 
