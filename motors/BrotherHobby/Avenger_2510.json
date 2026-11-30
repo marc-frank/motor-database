@@ -24,9 +24,9 @@
     "Base Material": "Al 7075",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Al 7075",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "30.3",
     "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Overall Length (mm)": "36.5",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "250",
@@ -57,8 +57,8 @@
             "Weight (incl. Cable) (g)": "55.62"
         },
         "1250": {
-            "Weight (incl. Cable) (g)": "55",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "55"
         },
         "1380": {
             "Internal Resistance (mΩ)": "69.53",
