@@ -1,0 +1,53 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845887012894/EC-60-137132-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 60 400 W",
+    "Application": "Industrial",
+    "Price ($)": "1643.81",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "113",
+        "65"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "2450.0",
+    "Weight (excl. Cable) (g)": "2450.0",
+    "Cable length (mm)": "550.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "12.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "48.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M5",
+    "Link": "",
+    "Per-KV Values": {
+        "113": {
+            "Internal Resistance (mΩ)": "345.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/167132"
+        },
+        "65": {
+            "Internal Resistance (mΩ)": "1030.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/167131"
+        }
+    }
+}

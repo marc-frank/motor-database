@@ -1,0 +1,63 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845884293150/EC-40-369146-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 40 170 W",
+    "Application": "Industrial",
+    "Price ($)": "928.89",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "659",
+        "412",
+        "241",
+        "206"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "580.0",
+    "Weight (excl. Cable) (g)": "580.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "Molex 39-01-2040 (motor), Molex 43025-0600 (Hall)",
+    "Shaft Diameter (external) (mm)": "6.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "659": {
+            "Internal Resistance (mΩ)": "82.9",
+            "Link": "https://www.maxongroup.com/maxon/view/product/369146"
+        },
+        "412": {
+            "Internal Resistance (mΩ)": "209.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/393023"
+        },
+        "241": {
+            "Internal Resistance (mΩ)": "608.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/393024"
+        },
+        "206": {
+            "Internal Resistance (mΩ)": "806.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/393025"
+        }
+    }
+}

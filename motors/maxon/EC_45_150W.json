@@ -1,0 +1,93 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845885046814/EC-45-136202-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 45 150 W",
+    "Application": "Industrial",
+    "Price ($)": "923.81",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "827",
+        "478",
+        "579",
+        "334",
+        "445",
+        "257",
+        "263",
+        "152",
+        "214",
+        "124"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "850.0",
+    "Weight (excl. Cable) (g)": "850.0",
+    "Cable length (mm)": "550.0",
+    "Cable Gauge (AWG)": "16",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "827": {
+            "Internal Resistance (mΩ)": "101.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136202"
+        },
+        "478": {
+            "Internal Resistance (mΩ)": "275.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136196"
+        },
+        "579": {
+            "Internal Resistance (mΩ)": "193.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136203"
+        },
+        "334": {
+            "Internal Resistance (mΩ)": "552.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136197"
+        },
+        "445": {
+            "Internal Resistance (mΩ)": "321.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136204"
+        },
+        "257": {
+            "Internal Resistance (mΩ)": "936.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136198"
+        },
+        "263": {
+            "Internal Resistance (mΩ)": "836.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136205"
+        },
+        "152": {
+            "Internal Resistance (mΩ)": "2480.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136200"
+        },
+        "214": {
+            "Internal Resistance (mΩ)": "1290.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136206"
+        },
+        "124": {
+            "Internal Resistance (mΩ)": "3850.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/136201"
+        }
+    }
+}

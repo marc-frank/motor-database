@@ -1,0 +1,68 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8809295740958/Produktbild-EC16-60W-A-394216-Detail.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 16 60 W",
+    "Application": "Industrial",
+    "Price ($)": "431.36",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "3030",
+        "2360",
+        "1770",
+        "1330",
+        "849"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "58.0",
+    "Weight (excl. Cable) (g)": "58.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "8-pin 2.5 mm (e.g. WCON WF2512-HXX)",
+    "Shaft Diameter (external) (mm)": "3.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "13.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "3030": {
+            "Internal Resistance (mΩ)": "233.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/394216"
+        },
+        "2360": {
+            "Internal Resistance (mΩ)": "346.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/396916"
+        },
+        "1770": {
+            "Internal Resistance (mΩ)": "569.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/395588"
+        },
+        "1330": {
+            "Internal Resistance (mΩ)": "976.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/396928"
+        },
+        "849": {
+            "Internal Resistance (mΩ)": "2360.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/405794"
+        }
+    }
+}
