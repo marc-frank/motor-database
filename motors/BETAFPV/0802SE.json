@@ -19,10 +19,10 @@
     "Internal Resistance (mΩ)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Insulation Class": "",
-    "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -52,16 +52,16 @@
     "Link": "https://betafpv.com/products/0802se-22000kv-brushless-motors",
     "Per-KV Values": {
         "19500": {
-            "Weight (incl. Cable) (g)": "1.83",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Weight (incl. Cable) (g)": "1.83"
         },
         "23000": {
-            "Weight (incl. Cable) (g)": "1.8",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Weight (incl. Cable) (g)": "1.8"
         },
         "22000": {
-            "Weight (incl. Cable) (g)": "not published",
-            "Price ($)": "7.00"
+            "Price ($)": "7.00",
+            "Weight (incl. Cable) (g)": "not published"
         }
     }
 }
