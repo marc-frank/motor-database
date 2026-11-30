@@ -22,7 +22,7 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "28.0",
-    "Length (mm)": "26.0",
+    "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "48.0",
     "Weight (excl. Cable) (g)": "not published",
@@ -46,6 +46,7 @@
     "Per-KV Values": {
         "1380": {
             "Price ($)": "39.38",
+            "Length (mm)": "26.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2824-27-p4775/"
         },
         "1100": {

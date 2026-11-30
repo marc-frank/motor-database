@@ -24,7 +24,7 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "50.0",
-    "Length (mm)": "65.0",
+    "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -54,18 +54,21 @@
         },
         "400": {
             "Price ($)": "166.16",
+            "Length (mm)": "65.0",
             "Weight (incl. Cable) (g)": "415.0",
             "Connector": "bullet",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-d50-65-07-400kv-p4770/"
         },
         "330": {
             "Price ($)": "161.79",
+            "Length (mm)": "65.0",
             "Weight (incl. Cable) (g)": "415.0",
             "Connector": "bullet",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-d50-65-08-330kv-p4771/"
         },
         "290": {
             "Price ($)": "158.51",
+            "Length (mm)": "65.0",
             "Weight (incl. Cable) (g)": "412.0",
             "Connector": "bullet",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-d50-65-10-290kv-p4772/"

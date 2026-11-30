@@ -27,7 +27,7 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "35.0",
-    "Length (mm)": "26.5",
+    "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -57,18 +57,21 @@
         },
         "1600": {
             "Price ($)": "42.66",
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "76.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-30-1600kv-p4819/"
         },
         "1330": {
             "Price ($)": "51.74",
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "78.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3530-10-p4802/"
         },
         "950": {
             "Price ($)": "59.84",
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "78.0",
             "Shaft Diameter (external) (mm)": "4.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3530-14-p4803/"

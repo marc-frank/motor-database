@@ -24,7 +24,7 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "",
-    "Length (mm)": "43.0",
+    "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -49,18 +49,21 @@
         "1000": {
             "Price ($)": "95.72",
             "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-05-p4811/"
         },
         "800": {
             "Price ($)": "92.43",
             "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-06-p4812/"
         },
         "720": {
             "Price ($)": "91.34",
             "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-08-p4778/"
         },
