@@ -51,13 +51,11 @@
     "Per-KV Values": {
         "450": {
             "Internal Resistance (mΩ)": "13.0",
-            "Cell Count (S)": "12-14",
             "Continuous Current (A)": "110.0",
             "Winding Type": "Delta (9D)"
         },
         "500": {
             "Internal Resistance (mΩ)": "10.0",
-            "Cell Count (S)": "12",
             "Continuous Current (A)": "120.0",
             "Winding Type": "Delta (8D)"
         }
