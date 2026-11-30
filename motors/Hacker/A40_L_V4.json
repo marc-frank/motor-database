@@ -54,22 +54,27 @@
     "Link": "https://www.hacker-motor-shop.com/A40-8L-V4-kv1300.htm?a=article&ProdNr=33726617&p=310",
     "Per-KV Values": {
         "355": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "50",
             "Weight (incl. Cable) (g)": "275"
         },
         "410": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "39",
             "Weight (incl. Cable) (g)": "275"
         },
         "500": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "30",
             "Weight (incl. Cable) (g)": "246"
         },
         "630": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "26",
             "Weight (incl. Cable) (g)": "275"
         },
         "1300": {
+            "Pole Count": "8",
             "Internal Resistance (mΩ)": "13",
             "Weight (incl. Cable) (g)": "265"
         }

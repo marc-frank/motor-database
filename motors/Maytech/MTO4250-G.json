@@ -28,9 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "42.5",
+    "Length (mm)": "40.0",
+    "Overall Length (mm)": "60.0",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -53,20 +53,20 @@
     "Link": "https://maytech.cn/products/brushless-4250-500-650kv-sensorless-outrunner-motor-with-accessories-for-rc-hobbby-airplane-helicopter",
     "Per-KV Values": {
         "100": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         },
         "500": {
-            "Weight (incl. Cable) (g)": "195.0",
-            "Internal Resistance (mΩ)": "42.3"
+            "Internal Resistance (mΩ)": "42.3",
+            "Weight (incl. Cable) (g)": "195.0"
         },
         "650": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         },
         "800": {
-            "Weight (incl. Cable) (g)": "265.0",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "265.0"
         }
     }
 }

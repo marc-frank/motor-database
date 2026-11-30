@@ -26,8 +26,8 @@
     "Base Material": "",
     "Bell Type": "Assembled Bell",
     "Bell Material": "",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Outer Diameter (mm)": "70.0",
+    "Length (mm)": "42.0",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "415.0",
     "Weight (excl. Cable) (g)": "360.0",
@@ -55,6 +55,7 @@
             "Internal Resistance (mΩ)": "202.0",
             "Base Material": "Aluminium",
             "Bell Material": "Aluminium",
+            "Overall Length (mm)": "54.3",
             "Link": "https://www.kdedirect.com/products/kde6213xf-108"
         },
         "185": {
@@ -62,6 +63,7 @@
             "Internal Resistance (mΩ)": "72.0",
             "Base Material": "not published",
             "Bell Material": "not published",
+            "Overall Length (mm)": "not published",
             "Link": "https://www.kdedirect.com/products/kde6213xf-185"
         }
     }

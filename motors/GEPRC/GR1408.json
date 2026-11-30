@@ -27,9 +27,9 @@
     "Base Material": "Al 7075",
     "Bell Type": "not published",
     "Bell Material": "Al 7075",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "18.2",
+    "Length (mm)": "18.5",
+    "Overall Length (mm)": "31.5",
     "Weight (incl. Cable) (g)": "not published",
     "Weight (excl. Cable) (g)": "15.2",
     "Cable length (mm)": "100.0",
@@ -52,8 +52,8 @@
     "Link": "",
     "Per-KV Values": {
         "2500": {
-            "Link": "https://geprc.com/product/geprc-gr1408-2500kv-motor/",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Link": "https://geprc.com/product/geprc-gr1408-2500kv-motor/"
         },
         "3500": {
             "Internal Resistance (mΩ)": "98.0",

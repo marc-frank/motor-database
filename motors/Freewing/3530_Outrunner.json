@@ -26,7 +26,7 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
+    "Outer Diameter (mm)": "35.0",
     "Length (mm)": "",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "188.0",
@@ -53,12 +53,16 @@
         "1680": {
             "Image": "https://img.motionrc.com/web/image/product.template/11069/image_1920/1020x680/6aa01d47_freewing-3530-1680kv-brushless-outrunner-motor",
             "Price ($)": "72.96",
+            "Length (mm)": "62.5",
+            "Overall Length (mm)": "90.0",
             "Shaft Type": "not published",
             "Link": "https://motionrc.com/products/freewing-3530-1680kv-brushless-outrunner-motor-mo035305"
         },
         "1900": {
             "Image": "https://img.motionrc.com/web/image/product.template/11809/image_1920/1020x680/6aa01d47_freewing-3530-1900kv-brushless-outrunner-motor",
             "Price ($)": "83.70",
+            "Length (mm)": "62.0",
+            "Overall Length (mm)": "88.0",
             "Shaft Type": "Hollow",
             "Link": "https://motionrc.com/products/freewing-3530-1900kv-brushless-outrunner-motor-mo035303"
         }
