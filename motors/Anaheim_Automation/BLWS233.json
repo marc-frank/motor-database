@@ -16,6 +16,11 @@
         "208",
         "164"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.2189",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -56,6 +61,8 @@
     "Link": "",
     "Per-KV Values": {
         "286": {
+            "Back-EMF Constant (V/krpm)": "3.5",
+            "Torque Constant (Nm/A)": "0.043",
             "Internal Resistance (mΩ)": "350.0",
             "Rated Voltage (V)": "24.0",
             "Length (mm)": "73.66",
@@ -64,6 +71,8 @@
             "Link": "https://anaheimautomation.com/blws233s-24v-4000.html"
         },
         "208": {
+            "Back-EMF Constant (V/krpm)": "4.8",
+            "Torque Constant (Nm/A)": "0.06299",
             "Internal Resistance (mΩ)": "580.0",
             "Rated Voltage (V)": "36.0",
             "Length (mm)": "73.66",
@@ -72,6 +81,8 @@
             "Link": "https://anaheimautomation.com/blws233s-36v-4000.html"
         },
         "164": {
+            "Back-EMF Constant (V/krpm)": "6.1",
+            "Torque Constant (Nm/A)": "0.08198",
             "Internal Resistance (mΩ)": "1200.0",
             "Rated Voltage (V)": "48.0",
             "Length (mm)": "73.41",

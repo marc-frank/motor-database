@@ -16,13 +16,18 @@
         "5.3",
         "7.7"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "480.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
     "Base Type": "not published",
@@ -56,22 +61,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "4.7": {
-            "Internal Resistance (mΩ)": "979.0",
-            "Continuous Current (A)": "13.85",
-            "Peak Current (A)": "64.60",
-            "Continuous Power (W)": "7170.0"
+            "Back-EMF Constant (V/krpm)": "211.5",
+            "Torque Constant (Nm/A)": "3.207",
+            "Rated Torque (Nm)": "43.9",
+            "Peak Torque (Nm)": "180.22",
+            "Internal Resistance (mΩ)": "979.0"
         },
         "5.3": {
-            "Internal Resistance (mΩ)": "774.0",
-            "Continuous Current (A)": "15.59",
-            "Peak Current (A)": "72.70",
-            "Continuous Power (W)": "7747.0"
+            "Back-EMF Constant (V/krpm)": "188.0",
+            "Torque Constant (Nm/A)": "2.851",
+            "Rated Torque (Nm)": "43.9",
+            "Peak Torque (Nm)": "180.27",
+            "Internal Resistance (mΩ)": "774.0"
         },
         "7.7": {
-            "Internal Resistance (mΩ)": "386.0",
-            "Continuous Current (A)": "22.19",
-            "Peak Current (A)": "102.90",
-            "Continuous Power (W)": "7209.0"
+            "Back-EMF Constant (V/krpm)": "129.3",
+            "Torque Constant (Nm/A)": "1.960",
+            "Rated Torque (Nm)": "43.0",
+            "Peak Torque (Nm)": "177.02",
+            "Internal Resistance (mΩ)": "386.0"
         }
     }
 }

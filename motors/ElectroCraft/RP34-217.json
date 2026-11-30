@@ -17,13 +17,18 @@
         "55",
         "31"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -58,31 +63,35 @@
     "Per-KV Values": {
         "145": {
             "Price ($)": "221.48",
-            "Internal Resistance (mΩ)": "100.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "12.5",
-            "Peak Current (A)": "76.0"
+            "Back-EMF Constant (V/krpm)": "6.9",
+            "Torque Constant (Nm/A)": "0.065",
+            "Rated Torque (Nm)": "0.847",
+            "Peak Torque (Nm)": "5.22",
+            "Internal Resistance (mΩ)": "100.0"
         },
         "105": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "200.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "6.9",
-            "Peak Current (A)": "59.1"
+            "Back-EMF Constant (V/krpm)": "9.5",
+            "Torque Constant (Nm/A)": "0.09",
+            "Rated Torque (Nm)": "0.501",
+            "Peak Torque (Nm)": "5.36",
+            "Internal Resistance (mΩ)": "200.0"
         },
         "55": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "600.0",
-            "Rated Voltage (V)": "90.0",
-            "Continuous Current (A)": "3.7",
-            "Peak Current (A)": "31.1"
+            "Back-EMF Constant (V/krpm)": "18.1",
+            "Torque Constant (Nm/A)": "0.172",
+            "Rated Torque (Nm)": "0.508",
+            "Peak Torque (Nm)": "5.36",
+            "Internal Resistance (mΩ)": "600.0"
         },
         "31": {
             "Price ($)": "221.48",
-            "Internal Resistance (mΩ)": "2300.0",
-            "Rated Voltage (V)": "160.0",
-            "Continuous Current (A)": "1.7",
-            "Peak Current (A)": "17.6"
+            "Back-EMF Constant (V/krpm)": "31.8",
+            "Torque Constant (Nm/A)": "0.304",
+            "Rated Torque (Nm)": "0.501",
+            "Peak Torque (Nm)": "5.36",
+            "Internal Resistance (mΩ)": "2300.0"
         }
     }
 }

@@ -15,6 +15,11 @@
         "278",
         "182"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.05649",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -55,6 +60,9 @@
     "Link": "",
     "Per-KV Values": {
         "278": {
+            "Back-EMF Constant (V/krpm)": "3.6",
+            "Torque Constant (Nm/A)": "0.0346",
+            "Peak Torque (Nm)": "0.1624",
             "Internal Resistance (mΩ)": "2060.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "4.7",
@@ -65,6 +73,9 @@
             "Link": "https://anaheimautomation.com/blws65231s-24v-4000.html"
         },
         "182": {
+            "Back-EMF Constant (V/krpm)": "5.5",
+            "Torque Constant (Nm/A)": "0.05296",
+            "Peak Torque (Nm)": "0.1765",
             "Internal Resistance (mΩ)": "4300.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "3.5",

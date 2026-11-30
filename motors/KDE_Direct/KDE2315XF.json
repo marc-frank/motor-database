@@ -16,6 +16,11 @@
         "965",
         "2050"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
@@ -58,6 +63,7 @@
         "885": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2315XF-885_Rendering_0eb860cb-e4a7-47bf-8c09-af1e67564f05.JPG",
             "Price ($)": "85.00",
+            "Torque Constant (Nm/A)": "0.0108",
             "Internal Resistance (mΩ)": "127.0",
             "Rated Voltage (V)": "11.1-26.1",
             "Cell Count (S)": "3-6",
@@ -69,6 +75,7 @@
         "965": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2315XF-965_Rendering_c34d3858-ff96-400c-a9d6-4e49af87638e.JPG",
             "Price ($)": "85.00",
+            "Torque Constant (Nm/A)": "0.0099",
             "Internal Resistance (mΩ)": "102.0",
             "Rated Voltage (V)": "11.1-17.4",
             "Cell Count (S)": "3-4",
@@ -80,6 +87,7 @@
         "2050": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE2315XF-2050_Rendering_ba359de3-e860-4a7b-9bf8-62a4367d3245.JPG",
             "Price ($)": "63.95",
+            "Torque Constant (Nm/A)": "0.0047",
             "Internal Resistance (mΩ)": "34.0",
             "Rated Voltage (V)": "7.4-17.4",
             "Cell Count (S)": "2-4",

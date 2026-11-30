@@ -16,13 +16,18 @@
         "18.4",
         "25.6"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "480.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -56,22 +61,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "13.2": {
-            "Internal Resistance (mΩ)": "21400.0",
-            "Continuous Current (A)": "1.48",
-            "Peak Current (A)": "5.90",
-            "Continuous Power (W)": "844.0"
+            "Back-EMF Constant (V/krpm)": "75.6",
+            "Torque Constant (Nm/A)": "1.16",
+            "Rated Torque (Nm)": "1.68",
+            "Peak Torque (Nm)": "5.99",
+            "Internal Resistance (mΩ)": "21400.0"
         },
         "18.4": {
-            "Internal Resistance (mΩ)": "10900.0",
-            "Continuous Current (A)": "2.06",
-            "Peak Current (A)": "8.23",
-            "Continuous Power (W)": "1120.0"
+            "Back-EMF Constant (V/krpm)": "54.4",
+            "Torque Constant (Nm/A)": "0.836",
+            "Rated Torque (Nm)": "1.68",
+            "Peak Torque (Nm)": "6.00",
+            "Internal Resistance (mΩ)": "10900.0"
         },
         "25.6": {
-            "Internal Resistance (mΩ)": "5490.0",
-            "Continuous Current (A)": "2.90",
-            "Peak Current (A)": "11.6",
-            "Continuous Power (W)": "1160.0"
+            "Back-EMF Constant (V/krpm)": "39.1",
+            "Torque Constant (Nm/A)": "0.601",
+            "Rated Torque (Nm)": "1.70",
+            "Peak Torque (Nm)": "6.06",
+            "Internal Resistance (mΩ)": "5490.0"
         }
     }
 }

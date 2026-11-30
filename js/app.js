@@ -29,6 +29,11 @@
         ]],
         ["Electrical", [
             "KV (RPM/V)",
+            optional("Back-EMF Constant (V/krpm)"),
+            optional("Back-EMF Basis"),
+            optional("Torque Constant (Nm/A)"),
+            optional("Rated Torque (Nm)"),
+            optional("Peak Torque (Nm)"),
             "Internal Resistance (mΩ)",
             optional("Rated Voltage (V)"),
             optional("Cell Count (S)"),

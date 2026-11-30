@@ -15,6 +15,11 @@
         "25",
         "55"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.6",
+    "Peak Torque (Nm)": "1.75",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "",
@@ -55,6 +60,8 @@
     "Link": "https://www.cubemars.com/product/gl60-kv25-gimbal-motor.html",
     "Per-KV Values": {
         "25": {
+            "Back-EMF Constant (V/krpm)": "44.3",
+            "Torque Constant (Nm/A)": "0.45",
             "Internal Resistance (mΩ)": "5500.0",
             "Continuous Current (A)": "1.35",
             "Peak Current (A)": "4.0",
@@ -62,6 +69,8 @@
             "Weight (excl. Cable) (g)": "230.0"
         },
         "55": {
+            "Back-EMF Constant (V/krpm)": "20.05",
+            "Torque Constant (Nm/A)": "0.205",
             "Internal Resistance (mΩ)": "1200.0",
             "Continuous Current (A)": "2.93",
             "Peak Current (A)": "8.9",

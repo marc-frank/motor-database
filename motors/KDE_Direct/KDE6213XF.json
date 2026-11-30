@@ -15,6 +15,11 @@
         "108",
         "185"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
@@ -56,6 +61,7 @@
     "Per-KV Values": {
         "108": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/files/KDE6213XF-108_Rendering_738ca381-0145-4dd7-88c8-b72e15f29584.png",
+            "Torque Constant (Nm/A)": "0.0885",
             "Internal Resistance (mΩ)": "202.0",
             "Rated Voltage (V)": "25.2-58.8",
             "Cell Count (S)": "6-14",
@@ -68,6 +74,7 @@
         },
         "185": {
             "Image": "https://cdn.shopify.com/s/files/1/0496/8205/products/KDE6213XF-185_Rendering_4967eb6a-1903-4867-8104-99ffb227fdc8.JPG",
+            "Torque Constant (Nm/A)": "0.0516",
             "Internal Resistance (mΩ)": "72.0",
             "Rated Voltage (V)": "22.2-52.2",
             "Cell Count (S)": "6-12",

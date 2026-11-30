@@ -17,6 +17,11 @@
         "188",
         "758"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -57,6 +62,10 @@
     "Link": "",
     "Per-KV Values": {
         "351": {
+            "Back-EMF Constant (V/krpm)": "2.85",
+            "Torque Constant (Nm/A)": "0.02698",
+            "Rated Torque (Nm)": "0.01412",
+            "Peak Torque (Nm)": "0.05014",
             "Internal Resistance (mΩ)": "4450.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Current (A)": "0.57",
@@ -65,6 +74,10 @@
             "Link": "https://anaheimautomation.com/blwr132s-12v-3000.html"
         },
         "400": {
+            "Back-EMF Constant (V/krpm)": "2.5",
+            "Torque Constant (Nm/A)": "0.02288",
+            "Rated Torque (Nm)": "0.03178",
+            "Peak Torque (Nm)": "0.1483",
             "Internal Resistance (mΩ)": "3640.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "2.17",
@@ -73,6 +86,10 @@
             "Link": "https://anaheimautomation.com/blwr132s-24v-4000.html"
         },
         "188": {
+            "Back-EMF Constant (V/krpm)": "5.33",
+            "Torque Constant (Nm/A)": "0.04689",
+            "Rated Torque (Nm)": "0.02189",
+            "Peak Torque (Nm)": "0.06567",
             "Internal Resistance (mΩ)": "12800.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "0.48",
@@ -81,6 +98,10 @@
             "Link": "https://anaheimautomation.com/blwr132s-24v-3000.html"
         },
         "758": {
+            "Back-EMF Constant (V/krpm)": "1.32",
+            "Torque Constant (Nm/A)": "0.01772",
+            "Rated Torque (Nm)": "0.01342",
+            "Peak Torque (Nm)": "0.06991",
             "Internal Resistance (mΩ)": "1780.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Current (A)": "0.5",

@@ -16,6 +16,11 @@
         "521",
         "293"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -56,18 +61,24 @@
     "Link": "",
     "Per-KV Values": {
         "937": {
+            "Torque Constant (Nm/A)": "0.0102",
+            "Rated Torque (Nm)": "0.0341",
             "Internal Resistance (mΩ)": "491.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Current (A)": "3.08",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32SZF10R6IL1Y330A"
         },
         "521": {
+            "Torque Constant (Nm/A)": "0.0183",
+            "Rated Torque (Nm)": "0.0339",
             "Internal Resistance (mΩ)": "1510.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "1.7",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-32/ECXA32SZF10R6IL1Y376A"
         },
         "293": {
+            "Torque Constant (Nm/A)": "0.0326",
+            "Rated Torque (Nm)": "0.034",
             "Internal Resistance (mΩ)": "4660.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "0.957",

@@ -15,6 +15,11 @@
         "170",
         "190"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "44.1",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "2-12",

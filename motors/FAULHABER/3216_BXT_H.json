@@ -16,11 +16,16 @@
         "530",
         "267"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -56,19 +61,25 @@
     "Link": "https://www.faulhaber.com/en/products/series/3216bxth/",
     "Per-KV Values": {
         "691": {
-            "Internal Resistance (mΩ)": "550.0",
-            "Rated Voltage (V)": "9.0",
-            "Continuous Current (A)": "2.76"
+            "Back-EMF Constant (V/krpm)": "1.45",
+            "Torque Constant (Nm/A)": "0.0138",
+            "Rated Torque (Nm)": "0.037",
+            "Peak Torque (Nm)": "0.225",
+            "Internal Resistance (mΩ)": "550.0"
         },
         "530": {
-            "Internal Resistance (mΩ)": "880.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "2.18"
+            "Back-EMF Constant (V/krpm)": "1.89",
+            "Torque Constant (Nm/A)": "0.018",
+            "Rated Torque (Nm)": "0.038",
+            "Peak Torque (Nm)": "0.245",
+            "Internal Resistance (mΩ)": "880.0"
         },
         "267": {
-            "Internal Resistance (mΩ)": "3260.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "1.1"
+            "Back-EMF Constant (V/krpm)": "3.75",
+            "Torque Constant (Nm/A)": "0.0358",
+            "Rated Torque (Nm)": "0.038",
+            "Peak Torque (Nm)": "0.263",
+            "Internal Resistance (mΩ)": "3260.0"
         }
     }
 }

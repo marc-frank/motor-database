@@ -14,6 +14,11 @@
     "KV (RPM/V)": [
         "not published"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "4.38",
+    "Rated Torque (Nm)": "18.0",
+    "Peak Torque (Nm)": "41.0",
     "Internal Resistance (mΩ)": "600.0",
     "Rated Voltage (V)": "48.0",
     "Cell Count (S)": "not published",

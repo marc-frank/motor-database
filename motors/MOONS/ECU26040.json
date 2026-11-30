@@ -17,13 +17,18 @@
         "282.3",
         "211"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
-    "Continuous Power (W)": "26.0",
-    "Peak Power (W)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -57,24 +62,24 @@
     "Link": "https://www.moonsindustries.com/series/ecu26040-slotless-brushless-dc-motors-a060121",
     "Per-KV Values": {
         "848.3": {
-            "Internal Resistance (mΩ)": "700.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "2.95"
+            "Torque Constant (Nm/A)": "0.01126",
+            "Rated Torque (Nm)": "0.0307",
+            "Internal Resistance (mΩ)": "700.0"
         },
         "415": {
-            "Internal Resistance (mΩ)": "2740.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "1.49"
+            "Torque Constant (Nm/A)": "0.02301",
+            "Rated Torque (Nm)": "0.0306",
+            "Internal Resistance (mΩ)": "2740.0"
         },
         "282.3": {
-            "Internal Resistance (mΩ)": "5670.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "1.04"
+            "Torque Constant (Nm/A)": "0.03383",
+            "Rated Torque (Nm)": "0.0306",
+            "Internal Resistance (mΩ)": "5670.0"
         },
         "211": {
-            "Internal Resistance (mΩ)": "10740.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "0.75"
+            "Torque Constant (Nm/A)": "0.04526",
+            "Rated Torque (Nm)": "0.0296",
+            "Internal Resistance (mΩ)": "10740.0"
         }
     }
 }

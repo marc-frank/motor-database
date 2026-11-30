@@ -17,6 +17,11 @@
         "1700",
         "1280"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -57,24 +62,32 @@
     "Link": "",
     "Per-KV Values": {
         "3410": {
+            "Torque Constant (Nm/A)": "0.0028",
+            "Rated Torque (Nm)": "0.0155",
             "Internal Resistance (mΩ)": "138.0",
             "Rated Voltage (V)": "18.0",
             "Continuous Current (A)": "5.69",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D399A"
         },
         "2550": {
+            "Torque Constant (Nm/A)": "0.00374",
+            "Rated Torque (Nm)": "0.0161",
             "Internal Resistance (mΩ)": "208.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "4.41",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D428A"
         },
         "1700": {
+            "Torque Constant (Nm/A)": "0.00561",
+            "Rated Torque (Nm)": "0.0154",
             "Internal Resistance (mΩ)": "461.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "2.83",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX16-SPEED/ECXZ16L1KN40N1IL1D468A"
         },
         "1280": {
+            "Torque Constant (Nm/A)": "0.00748",
+            "Rated Torque (Nm)": "0.0148",
             "Internal Resistance (mΩ)": "858.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "2.05",

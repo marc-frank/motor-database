@@ -16,11 +16,16 @@
         "1527",
         "1037"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -56,19 +61,22 @@
     "Link": "https://www.faulhaber.com/en/products/series/1660bhs/",
     "Per-KV Values": {
         "2038": {
-            "Internal Resistance (mΩ)": "290.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "2.94"
+            "Back-EMF Constant (V/krpm)": "0.491",
+            "Torque Constant (Nm/A)": "0.00469",
+            "Rated Torque (Nm)": "0.0116",
+            "Internal Resistance (mΩ)": "290.0"
         },
         "1527": {
-            "Internal Resistance (mΩ)": "510.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "1.98"
+            "Back-EMF Constant (V/krpm)": "0.655",
+            "Torque Constant (Nm/A)": "0.00626",
+            "Rated Torque (Nm)": "0.0103",
+            "Internal Resistance (mΩ)": "510.0"
         },
         "1037": {
-            "Internal Resistance (mΩ)": "1120.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "1.48"
+            "Back-EMF Constant (V/krpm)": "0.964",
+            "Torque Constant (Nm/A)": "0.00921",
+            "Rated Torque (Nm)": "0.0114",
+            "Internal Resistance (mΩ)": "1120.0"
         }
     }
 }

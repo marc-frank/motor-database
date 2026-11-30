@@ -17,11 +17,16 @@
         "323",
         "266"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -57,24 +62,28 @@
     "Link": "https://www.faulhaber.com/en/products/series/3564b/",
     "Per-KV Values": {
         "696": {
-            "Internal Resistance (mΩ)": "560.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "4.43"
+            "Back-EMF Constant (V/krpm)": "1.44",
+            "Torque Constant (Nm/A)": "0.0137",
+            "Rated Torque (Nm)": "0.0562",
+            "Internal Resistance (mΩ)": "560.0"
         },
         "481": {
-            "Internal Resistance (mΩ)": "1100.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "3.04"
+            "Back-EMF Constant (V/krpm)": "2.08",
+            "Torque Constant (Nm/A)": "0.0199",
+            "Rated Torque (Nm)": "0.0553",
+            "Internal Resistance (mΩ)": "1100.0"
         },
         "323": {
-            "Internal Resistance (mΩ)": "2610.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "1.98"
+            "Back-EMF Constant (V/krpm)": "3.1",
+            "Torque Constant (Nm/A)": "0.0296",
+            "Rated Torque (Nm)": "0.0535",
+            "Internal Resistance (mΩ)": "2610.0"
         },
         "266": {
-            "Internal Resistance (mΩ)": "4100.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "1.55"
+            "Back-EMF Constant (V/krpm)": "3.75",
+            "Torque Constant (Nm/A)": "0.0358",
+            "Rated Torque (Nm)": "0.0504",
+            "Internal Resistance (mΩ)": "4100.0"
         }
     }
 }

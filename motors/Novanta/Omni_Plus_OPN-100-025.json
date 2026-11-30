@@ -16,13 +16,18 @@
         "35.2",
         "17.0"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "Peak",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "48.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -56,19 +61,25 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "50.8": {
-            "Internal Resistance (mΩ)": "166.0",
-            "Continuous Current (A)": "18.4",
-            "Peak Current (A)": "50.8"
+            "Back-EMF Constant (V/krpm)": "19.7",
+            "Torque Constant (Nm/A)": "0.188",
+            "Rated Torque (Nm)": "3.07",
+            "Peak Torque (Nm)": "8.48",
+            "Internal Resistance (mΩ)": "166.0"
         },
         "35.2": {
-            "Internal Resistance (mΩ)": "300.0",
-            "Continuous Current (A)": "13.7",
-            "Peak Current (A)": "35.9"
+            "Back-EMF Constant (V/krpm)": "28.4",
+            "Torque Constant (Nm/A)": "0.271",
+            "Rated Torque (Nm)": "3.35",
+            "Peak Torque (Nm)": "8.83",
+            "Internal Resistance (mΩ)": "300.0"
         },
         "17.0": {
-            "Internal Resistance (mΩ)": "1330.0",
-            "Continuous Current (A)": "6.5",
-            "Peak Current (A)": "16.0"
+            "Back-EMF Constant (V/krpm)": "58.8",
+            "Torque Constant (Nm/A)": "0.562",
+            "Rated Torque (Nm)": "3.24",
+            "Peak Torque (Nm)": "7.97",
+            "Internal Resistance (mΩ)": "1330.0"
         }
     }
 }

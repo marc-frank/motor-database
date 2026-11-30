@@ -19,6 +19,11 @@
         "45",
         "35"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -59,6 +64,9 @@
     "Link": "",
     "Per-KV Values": {
         "469": {
+            "Back-EMF Constant (V/krpm)": "2.13",
+            "Torque Constant (Nm/A)": "0.0288",
+            "Rated Torque (Nm)": "0.6002",
             "Internal Resistance (mΩ)": "24.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Current (A)": "20.83",
@@ -69,6 +77,9 @@
             "Link": "https://anaheimautomation.com/bly342s-12v-3000.html"
         },
         "218": {
+            "Back-EMF Constant (V/krpm)": "4.59",
+            "Torque Constant (Nm/A)": "0.056",
+            "Rated Torque (Nm)": "0.7062",
             "Internal Resistance (mΩ)": "66.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "12.61",
@@ -79,6 +90,9 @@
             "Link": "https://anaheimautomation.com/bly342s-24v-3000.html"
         },
         "196": {
+            "Back-EMF Constant (V/krpm)": "5.11",
+            "Torque Constant (Nm/A)": "0.06998",
+            "Rated Torque (Nm)": "0.7062",
             "Internal Resistance (mΩ)": "120.0",
             "Rated Voltage (V)": "30.0",
             "Continuous Current (A)": "10.09",
@@ -89,6 +103,9 @@
             "Link": "https://anaheimautomation.com/bly342s-30v-3000.html"
         },
         "116": {
+            "Back-EMF Constant (V/krpm)": "10.61",
+            "Torque Constant (Nm/A)": "0.144",
+            "Rated Torque (Nm)": "0.7062",
             "Internal Resistance (mΩ)": "180.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "5.88",
@@ -99,6 +116,9 @@
             "Link": "https://anaheimautomation.com/bly342s-48v-3200.html"
         },
         "45": {
+            "Back-EMF Constant (V/krpm)": "22.2",
+            "Torque Constant (Nm/A)": "0.31",
+            "Rated Torque (Nm)": "1.398",
             "Internal Resistance (mΩ)": "800.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "4.51",
@@ -109,6 +129,9 @@
             "Link": "https://anaheimautomation.com/bly342s-48v-1000.html"
         },
         "35": {
+            "Back-EMF Constant (V/krpm)": "28.64",
+            "Torque Constant (Nm/A)": "0.3799",
+            "Rated Torque (Nm)": "0.7062",
             "Internal Resistance (mΩ)": "3260.0",
             "Rated Voltage (V)": "160.0",
             "Continuous Current (A)": "1.86",

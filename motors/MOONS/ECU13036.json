@@ -19,13 +19,18 @@
         "670",
         "500"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -59,34 +64,34 @@
     "Link": "https://www.moonsindustries.com/series/ecu13036-slotless-bldc-motors-a060102",
     "Per-KV Values": {
         "2600": {
-            "Internal Resistance (mΩ)": "650.0",
-            "Rated Voltage (V)": "6.0",
-            "Continuous Current (A)": "2.33"
+            "Torque Constant (Nm/A)": "0.00367",
+            "Rated Torque (Nm)": "0.0079",
+            "Internal Resistance (mΩ)": "650.0"
         },
         "1925": {
-            "Internal Resistance (mΩ)": "1130.0",
-            "Rated Voltage (V)": "9.0",
-            "Continuous Current (A)": "1.76"
+            "Torque Constant (Nm/A)": "0.00496",
+            "Rated Torque (Nm)": "0.0081",
+            "Internal Resistance (mΩ)": "1130.0"
         },
         "1340": {
-            "Internal Resistance (mΩ)": "2300.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "1.24"
+            "Torque Constant (Nm/A)": "0.00713",
+            "Rated Torque (Nm)": "0.0081",
+            "Internal Resistance (mΩ)": "2300.0"
         },
         "975": {
-            "Internal Resistance (mΩ)": "5030.0",
-            "Rated Voltage (V)": "18.0",
-            "Continuous Current (A)": "0.84"
+            "Torque Constant (Nm/A)": "0.00979",
+            "Rated Torque (Nm)": "0.0074",
+            "Internal Resistance (mΩ)": "5030.0"
         },
         "670": {
-            "Internal Resistance (mΩ)": "8700.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "0.64"
+            "Torque Constant (Nm/A)": "0.01425",
+            "Rated Torque (Nm)": "0.008",
+            "Internal Resistance (mΩ)": "8700.0"
         },
         "500": {
-            "Internal Resistance (mΩ)": "22900.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "0.39"
+            "Torque Constant (Nm/A)": "0.0191",
+            "Rated Torque (Nm)": "0.0068",
+            "Internal Resistance (mΩ)": "22900.0"
         }
     }
 }

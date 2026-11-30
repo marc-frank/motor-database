@@ -17,6 +17,11 @@
         "86.8",
         "44.1"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -58,6 +63,8 @@
     "Per-KV Values": {
         "268": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.0356",
+            "Rated Torque (Nm)": "0.458",
             "Internal Resistance (mΩ)": "56.9",
             "Rated Voltage (V)": "12.0",
             "Continuous Current (A)": "12.8",
@@ -65,6 +72,8 @@
         },
         "134": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.0712",
+            "Rated Torque (Nm)": "0.462",
             "Internal Resistance (mΩ)": "213.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "6.44",
@@ -72,6 +81,8 @@
         },
         "86.8": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.11",
+            "Rated Torque (Nm)": "0.457",
             "Internal Resistance (mΩ)": "514.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "4.12",
@@ -79,6 +90,8 @@
         },
         "44.1": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.217",
+            "Rated Torque (Nm)": "0.46",
             "Internal Resistance (mΩ)": "2000.0",
             "Rated Voltage (V)": "60.0",
             "Continuous Current (A)": "2.1",

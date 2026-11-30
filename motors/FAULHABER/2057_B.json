@@ -15,11 +15,16 @@
         "1720",
         "1010"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -55,14 +60,16 @@
     "Link": "https://www.faulhaber.com/en/products/series/2057b/",
     "Per-KV Values": {
         "1720": {
-            "Internal Resistance (mΩ)": "523.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "3.38"
+            "Back-EMF Constant (V/krpm)": "0.582",
+            "Torque Constant (Nm/A)": "0.00555",
+            "Rated Torque (Nm)": "0.0161",
+            "Internal Resistance (mΩ)": "523.0"
         },
         "1010": {
-            "Internal Resistance (mΩ)": "1320.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "1.99"
+            "Back-EMF Constant (V/krpm)": "0.991",
+            "Torque Constant (Nm/A)": "0.00946",
+            "Rated Torque (Nm)": "0.0162",
+            "Internal Resistance (mΩ)": "1320.0"
         }
     }
 }

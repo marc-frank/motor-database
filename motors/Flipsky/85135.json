@@ -15,6 +15,11 @@
         "100",
         "140"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
@@ -55,11 +60,8 @@
     "Link": "https://flipsky.net/products/fully-waterproof-motor-brushless-sensorless-85135-140kv-8000w-for-efoil-ejet-boards-electric-surfboard",
     "Per-KV Values": {
         "140": {
-            "Cell Count (S)": "6-24",
-            "Continuous Current (A)": "125.0",
-            "Peak Current (A)": "190.0",
-            "Continuous Power (W)": "4000.0",
-            "Peak Power (W)": "8000.0"
+            "Rated Torque (Nm)": "12.6",
+            "Peak Torque (Nm)": "21.8"
         }
     }
 }

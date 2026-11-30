@@ -15,6 +15,11 @@
         "917",
         "935"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -55,12 +60,20 @@
     "Link": "",
     "Per-KV Values": {
         "917": {
+            "Back-EMF Constant (V/krpm)": "1.09",
+            "Torque Constant (Nm/A)": "0.01044",
+            "Rated Torque (Nm)": "0.000777",
+            "Peak Torque (Nm)": "0.009321",
             "Internal Resistance (mΩ)": "25200.0",
             "Rated Voltage (V)": "9.0",
             "Continuous Power (W)": "0.5",
             "Link": "https://anaheimautomation.com/blu061s-09v-6200-sl.html"
         },
         "935": {
+            "Back-EMF Constant (V/krpm)": "1.07",
+            "Torque Constant (Nm/A)": "0.0102",
+            "Rated Torque (Nm)": "0.000989",
+            "Peak Torque (Nm)": "0.002775",
             "Internal Resistance (mΩ)": "25500.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Power (W)": "0.9",

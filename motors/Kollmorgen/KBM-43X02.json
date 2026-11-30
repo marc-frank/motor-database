@@ -17,13 +17,18 @@
         "8.6",
         "14.3"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "34.6",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "2160.0",
-    "Peak Power (W)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
     "Base Type": "not published",
@@ -57,28 +62,28 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "7.2": {
-            "Internal Resistance (mΩ)": "3550.0",
-            "Rated Voltage (V)": "480.0",
-            "Continuous Current (A)": "5.10",
-            "Peak Current (A)": "18.0"
+            "Back-EMF Constant (V/krpm)": "139.3",
+            "Torque Constant (Nm/A)": "2.31",
+            "Rated Torque (Nm)": "11.6",
+            "Internal Resistance (mΩ)": "3550.0"
         },
         "25.8": {
-            "Internal Resistance (mΩ)": "277.0",
-            "Rated Voltage (V)": "120.0",
-            "Continuous Current (A)": "18.3",
-            "Peak Current (A)": "64.6"
+            "Back-EMF Constant (V/krpm)": "38.7",
+            "Torque Constant (Nm/A)": "0.641",
+            "Rated Torque (Nm)": "11.6",
+            "Internal Resistance (mΩ)": "277.0"
         },
         "8.6": {
-            "Internal Resistance (mΩ)": "2350.0",
-            "Rated Voltage (V)": "400.0",
-            "Continuous Current (A)": "6.10",
-            "Peak Current (A)": "22.8"
+            "Back-EMF Constant (V/krpm)": "116.0",
+            "Torque Constant (Nm/A)": "1.92",
+            "Rated Torque (Nm)": "11.9",
+            "Internal Resistance (mΩ)": "2350.0"
         },
         "14.3": {
-            "Internal Resistance (mΩ)": "886.0",
-            "Rated Voltage (V)": "240.0",
-            "Continuous Current (A)": "10.2",
-            "Peak Current (A)": "36.2"
+            "Back-EMF Constant (V/krpm)": "69.8",
+            "Torque Constant (Nm/A)": "1.15",
+            "Rated Torque (Nm)": "11.9",
+            "Internal Resistance (mΩ)": "886.0"
         }
     }
 }

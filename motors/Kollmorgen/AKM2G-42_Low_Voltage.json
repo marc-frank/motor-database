@@ -16,13 +16,18 @@
         "50.3",
         "56.8"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "14.5",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "96.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
@@ -56,22 +61,22 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-low-voltage-servo-motor/akm-dc-servo-motor-low-voltage",
     "Per-KV Values": {
         "39.7": {
-            "Internal Resistance (mΩ)": "331.0",
-            "Continuous Current (A)": "13.8",
-            "Peak Current (A)": "55.1",
-            "Continuous Power (W)": "736.0"
+            "Back-EMF Constant (V/krpm)": "25.2",
+            "Torque Constant (Nm/A)": "0.378",
+            "Rated Torque (Nm)": "5.17",
+            "Internal Resistance (mΩ)": "331.0"
         },
         "50.3": {
-            "Internal Resistance (mΩ)": "206.0",
-            "Continuous Current (A)": "17.4",
-            "Peak Current (A)": "69.8",
-            "Continuous Power (W)": "930.0"
+            "Back-EMF Constant (V/krpm)": "19.9",
+            "Torque Constant (Nm/A)": "0.298",
+            "Rated Torque (Nm)": "5.17",
+            "Internal Resistance (mΩ)": "206.0"
         },
         "56.8": {
-            "Internal Resistance (mΩ)": "161.0",
-            "Continuous Current (A)": "19.7",
-            "Peak Current (A)": "78.8",
-            "Continuous Power (W)": "1080.0"
+            "Back-EMF Constant (V/krpm)": "17.6",
+            "Torque Constant (Nm/A)": "0.263",
+            "Rated Torque (Nm)": "5.16",
+            "Internal Resistance (mΩ)": "161.0"
         }
     }
 }

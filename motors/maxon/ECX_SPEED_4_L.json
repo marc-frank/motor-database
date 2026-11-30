@@ -15,6 +15,11 @@
         "14300",
         "5360"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -55,12 +60,16 @@
     "Link": "",
     "Per-KV Values": {
         "14300": {
+            "Torque Constant (Nm/A)": "0.00067",
+            "Rated Torque (Nm)": "0.00034",
             "Internal Resistance (mΩ)": "2420.0",
             "Rated Voltage (V)": "3.0",
             "Continuous Current (A)": "0.549",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX04-SPEED/ECXZ04L1KF50N1IL1D456A"
         },
         "5360": {
+            "Torque Constant (Nm/A)": "0.00178",
+            "Rated Torque (Nm)": "0.000344",
             "Internal Resistance (mΩ)": "16400.0",
             "Rated Voltage (V)": "6.0",
             "Continuous Current (A)": "0.207",

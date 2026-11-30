@@ -45,6 +45,11 @@
         "6600",
         "9900"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "not published",
     "Cell Count (S)": "not published",
@@ -85,161 +90,193 @@
     "Link": "https://neumotors.com/neumotors-1500-series-bldc-motor-500-5000-watts/",
     "Per-KV Values": {
         "825": {
+            "Torque Constant (Nm/A)": "0.011598",
             "Internal Resistance (mΩ)": "58.0",
             "Peak Current (A)": "28.0",
             "Winding Type": "Delta (6D)"
         },
         "861": {
+            "Torque Constant (Nm/A)": "0.011113",
             "Internal Resistance (mΩ)": "53.0",
             "Peak Current (A)": "29.0",
             "Winding Type": "Delta (5.75D)"
         },
         "900": {
+            "Torque Constant (Nm/A)": "0.010632",
             "Internal Resistance (mΩ)": "48.0",
             "Peak Current (A)": "30.0",
             "Winding Type": "Delta (5.5D)"
         },
         "917": {
+            "Torque Constant (Nm/A)": "0.010434",
             "Internal Resistance (mΩ)": "43.0",
             "Peak Current (A)": "31.0",
             "Winding Type": "Wye (3Y)"
         },
         "943": {
+            "Torque Constant (Nm/A)": "0.010147",
             "Internal Resistance (mΩ)": "44.0",
             "Peak Current (A)": "31.0",
             "Winding Type": "Delta (5.25D)"
         },
         "990": {
+            "Torque Constant (Nm/A)": "0.009665",
             "Internal Resistance (mΩ)": "40.0",
             "Peak Current (A)": "33.0",
             "Winding Type": "Delta (5D)"
         },
         "1000": {
+            "Torque Constant (Nm/A)": "0.009568",
             "Internal Resistance (mΩ)": "36.0",
             "Peak Current (A)": "33.0",
             "Winding Type": "Wye (2.75Y)"
         },
         "1042": {
+            "Torque Constant (Nm/A)": "0.009183",
             "Internal Resistance (mΩ)": "36.0",
             "Peak Current (A)": "35.0",
             "Winding Type": "Delta (4.75D)"
         },
         "1100": {
+            "Torque Constant (Nm/A)": "0.008699",
             "Internal Resistance (mΩ)": "30.0",
             "Peak Current (A)": "37.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "1165": {
+            "Torque Constant (Nm/A)": "0.008213",
             "Internal Resistance (mΩ)": "29.0",
             "Peak Current (A)": "39.0",
             "Winding Type": "Delta (4.25D)"
         },
         "1222": {
+            "Torque Constant (Nm/A)": "0.00783",
             "Internal Resistance (mΩ)": "24.0",
             "Peak Current (A)": "41.0",
             "Winding Type": "Wye (2.25Y)"
         },
         "1238": {
+            "Torque Constant (Nm/A)": "0.007729",
             "Internal Resistance (mΩ)": "26.0",
             "Peak Current (A)": "41.0",
             "Winding Type": "Delta (4D)"
         },
         "1320": {
+            "Torque Constant (Nm/A)": "0.007249",
             "Internal Resistance (mΩ)": "22.0",
             "Peak Current (A)": "44.0",
             "Winding Type": "Delta (3.75D)"
         },
         "1375": {
+            "Torque Constant (Nm/A)": "0.006959",
             "Internal Resistance (mΩ)": "19.0",
             "Peak Current (A)": "46.0",
             "Winding Type": "Wye (2Y)"
         },
         "1414": {
+            "Torque Constant (Nm/A)": "0.006767",
             "Internal Resistance (mΩ)": "20.0",
             "Peak Current (A)": "47.0",
             "Winding Type": "Delta (3.5D)"
         },
         "1523": {
+            "Torque Constant (Nm/A)": "0.006283",
             "Internal Resistance (mΩ)": "17.0",
             "Peak Current (A)": "51.0",
             "Winding Type": "Delta (3.25D)"
         },
         "1571": {
+            "Torque Constant (Nm/A)": "0.006091",
             "Internal Resistance (mΩ)": "15.0",
             "Peak Current (A)": "52.0",
             "Winding Type": "Wye (1.75Y)"
         },
         "1650": {
+            "Torque Constant (Nm/A)": "0.005799",
             "Internal Resistance (mΩ)": "14.0",
             "Peak Current (A)": "55.0",
             "Winding Type": "Delta (3D)"
         },
         "1800": {
+            "Torque Constant (Nm/A)": "0.005316",
             "Internal Resistance (mΩ)": "12.0",
             "Peak Current (A)": "60.0",
             "Winding Type": "Delta (2.75D)"
         },
         "1833": {
+            "Torque Constant (Nm/A)": "0.00522",
             "Internal Resistance (mΩ)": "11.0",
             "Peak Current (A)": "61.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "1980": {
+            "Torque Constant (Nm/A)": "0.004833",
             "Internal Resistance (mΩ)": "10.0",
             "Peak Current (A)": "66.0",
             "Winding Type": "Delta (2.5D)"
         },
         "2200": {
+            "Torque Constant (Nm/A)": "0.004349",
             "Internal Resistance (mΩ)": "8.0",
             "Peak Current (A)": "73.0",
             "Winding Type": "Wye (1.25Y)"
         },
         "2475": {
+            "Torque Constant (Nm/A)": "0.003866",
             "Internal Resistance (mΩ)": "6.0",
             "Peak Current (A)": "83.0",
             "Winding Type": "Delta (2D)"
         },
         "2750": {
+            "Torque Constant (Nm/A)": "0.003479",
             "Internal Resistance (mΩ)": "5.0",
             "Peak Current (A)": "92.0",
             "Winding Type": "Wye (1Y)"
         },
         "2829": {
+            "Torque Constant (Nm/A)": "0.003382",
             "Internal Resistance (mΩ)": "5.0",
             "Peak Current (A)": "94.0",
             "Winding Type": "Delta (1.75D)"
         },
         "3300": {
+            "Torque Constant (Nm/A)": "0.0029",
             "Internal Resistance (mΩ)": "4.0",
             "Peak Current (A)": "110.0",
             "Winding Type": "Delta (1.5D)"
         },
         "3667": {
+            "Torque Constant (Nm/A)": "0.002609",
             "Internal Resistance (mΩ)": "3.0",
             "Peak Current (A)": "122.0",
             "Winding Type": "Wye (0.75Y)"
         },
         "3960": {
+            "Torque Constant (Nm/A)": "0.002416",
             "Internal Resistance (mΩ)": "2.0",
             "Peak Current (A)": "132.0",
             "Winding Type": "Delta (1.25D)"
         },
         "4950": {
+            "Torque Constant (Nm/A)": "0.001933",
             "Internal Resistance (mΩ)": "2.0",
             "Peak Current (A)": "165.0",
             "Winding Type": "Delta (1D)"
         },
         "5500": {
+            "Torque Constant (Nm/A)": "0.00174",
             "Internal Resistance (mΩ)": "1.0",
             "Peak Current (A)": "183.0",
             "Winding Type": "Wye (0.5Y)"
         },
         "6600": {
+            "Torque Constant (Nm/A)": "0.00145",
             "Internal Resistance (mΩ)": "1.0",
             "Peak Current (A)": "220.0",
             "Winding Type": "Delta (0.75D)"
         },
         "9900": {
+            "Torque Constant (Nm/A)": "0.000967",
             "Internal Resistance (mΩ)": "0.0",
             "Peak Current (A)": "330.0",
             "Winding Type": "Delta (0.5D)"

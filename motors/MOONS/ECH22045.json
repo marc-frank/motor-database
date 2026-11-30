@@ -17,6 +17,11 @@
         "1050",
         "800"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -57,6 +62,8 @@
     "Link": "https://www.moonsindustries.com/series/ech22045-high-speed-slotless-bldc-motors-a060104",
     "Per-KV Values": {
         "2106": {
+            "Torque Constant (Nm/A)": "0.00453",
+            "Rated Torque (Nm)": "0.0168",
             "Internal Resistance (mΩ)": "260.0",
             "Rated Voltage (V)": "18.0",
             "Continuous Current (A)": "4.65",
@@ -64,6 +71,8 @@
             "Weight (excl. Cable) (g)": "96.0"
         },
         "1740": {
+            "Torque Constant (Nm/A)": "0.00549",
+            "Rated Torque (Nm)": "0.0184",
             "Internal Resistance (mΩ)": "320.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "4.01",
@@ -71,6 +80,8 @@
             "Weight (excl. Cable) (g)": "97.0"
         },
         "1050": {
+            "Torque Constant (Nm/A)": "0.00909",
+            "Rated Torque (Nm)": "0.0167",
             "Internal Resistance (mΩ)": "850.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "2.57",
@@ -78,6 +89,8 @@
             "Weight (excl. Cable) (g)": "98.0"
         },
         "800": {
+            "Torque Constant (Nm/A)": "0.01194",
+            "Rated Torque (Nm)": "0.0161",
             "Internal Resistance (mΩ)": "1420.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "1.99",

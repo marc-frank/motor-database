@@ -16,13 +16,18 @@
         "49.0",
         "85.5"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -56,25 +61,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "25.6": {
-            "Internal Resistance (mΩ)": "20000.0",
-            "Rated Voltage (V)": "640.0",
-            "Continuous Current (A)": "1.19",
-            "Peak Current (A)": "5.56",
-            "Continuous Power (W)": "340.0"
+            "Back-EMF Constant (V/krpm)": "39.0",
+            "Torque Constant (Nm/A)": "0.56",
+            "Rated Torque (Nm)": "0.61",
+            "Peak Torque (Nm)": "2.65",
+            "Internal Resistance (mΩ)": "20000.0"
         },
         "49.0": {
-            "Internal Resistance (mΩ)": "5240.0",
-            "Rated Voltage (V)": "320.0",
-            "Continuous Current (A)": "2.32",
-            "Peak Current (A)": "10.9",
-            "Continuous Power (W)": "220.0"
+            "Back-EMF Constant (V/krpm)": "20.4",
+            "Torque Constant (Nm/A)": "0.30",
+            "Rated Torque (Nm)": "0.65",
+            "Peak Torque (Nm)": "2.70",
+            "Internal Resistance (mΩ)": "5240.0"
         },
         "85.5": {
-            "Internal Resistance (mΩ)": "1790.0",
-            "Rated Voltage (V)": "160.0",
-            "Continuous Current (A)": "3.98",
-            "Peak Current (A)": "19.3",
-            "Continuous Power (W)": "340.0"
+            "Back-EMF Constant (V/krpm)": "11.7",
+            "Torque Constant (Nm/A)": "0.17",
+            "Rated Torque (Nm)": "0.64",
+            "Peak Torque (Nm)": "2.72",
+            "Internal Resistance (mΩ)": "1790.0"
         }
     }
 }

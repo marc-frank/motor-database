@@ -18,6 +18,11 @@
         "485",
         "725"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "not published",
     "Cell Count (S)": "not published",
@@ -58,26 +63,31 @@
     "Link": "https://neumotors.com/neumotors-2200-12-series-bldc-motors-2500-to-10000-watt-class/",
     "Per-KV Values": {
         "240": {
+            "Torque Constant (Nm/A)": "0.039868",
             "Internal Resistance (mΩ)": "40.0",
             "Peak Current (A)": "80.0",
             "Winding Type": "Wye (3Y)"
         },
         "290": {
+            "Torque Constant (Nm/A)": "0.032994",
             "Internal Resistance (mΩ)": "20.0",
             "Peak Current (A)": "97.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "365": {
+            "Torque Constant (Nm/A)": "0.026215",
             "Internal Resistance (mΩ)": "20.0",
             "Peak Current (A)": "122.0",
             "Winding Type": "Wye (2Y)"
         },
         "485": {
+            "Torque Constant (Nm/A)": "0.019729",
             "Internal Resistance (mΩ)": "10.0",
             "Peak Current (A)": "162.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "725": {
+            "Torque Constant (Nm/A)": "0.013198",
             "Internal Resistance (mΩ)": "0.0",
             "Peak Current (A)": "242.0",
             "Winding Type": "Wye (1Y)"

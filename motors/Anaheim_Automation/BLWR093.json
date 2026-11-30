@@ -15,6 +15,11 @@
         "83",
         "250"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -55,12 +60,20 @@
     "Link": "",
     "Per-KV Values": {
         "83": {
+            "Back-EMF Constant (V/krpm)": "12.0",
+            "Torque Constant (Nm/A)": "0.05459",
+            "Rated Torque (Nm)": "0.004237",
+            "Peak Torque (Nm)": "0.012",
             "Internal Resistance (mΩ)": "122000.0",
             "Rated Voltage (V)": "12.0",
             "Continuous Power (W)": "0.2",
             "Link": "https://anaheimautomation.com/blwr093s-12v-500.html"
         },
         "250": {
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.03552",
+            "Rated Torque (Nm)": "0.02189",
+            "Peak Torque (Nm)": "0.05014",
             "Internal Resistance (mΩ)": "11800.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "1.5",

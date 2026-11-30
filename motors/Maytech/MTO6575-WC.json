@@ -16,6 +16,11 @@
         "270",
         "320"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
@@ -56,25 +61,16 @@
     "Link": "https://maytech.cn/products/maytech",
     "Per-KV Values": {
         "230": {
-            "Cell Count (S)": "10-18",
-            "Peak Current (A)": "190.0",
-            "Continuous Power (W)": "6450.0",
-            "Peak Power (W)": "8100.0",
+            "Torque Constant (Nm/A)": "0.0409",
             "Winding Type": "Wye (3Y)",
             "Weight (incl. Cable) (g)": "865.0"
         },
         "270": {
-            "Cell Count (S)": "8-16",
-            "Peak Current (A)": "230.0",
-            "Continuous Power (W)": "6400.0",
-            "Peak Power (W)": "8200.0",
+            "Torque Constant (Nm/A)": "0.0366",
             "Winding Type": "Wye (2.5Y)",
             "Weight (incl. Cable) (g)": "852.0"
         },
         "320": {
-            "Cell Count (S)": "6-12",
-            "Peak Current (A)": "270.0",
-            "Peak Power (W)": "8300.0",
             "Winding Type": "not published",
             "Weight (incl. Cable) (g)": "900.0"
         }

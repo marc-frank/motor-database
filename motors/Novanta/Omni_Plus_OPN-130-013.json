@@ -16,13 +16,18 @@
         "21.5",
         "12.9"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "Peak",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "60.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -56,19 +61,25 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "36.4": {
-            "Internal Resistance (mΩ)": "213.0",
-            "Continuous Current (A)": "18.2",
-            "Peak Current (A)": "50.8"
+            "Back-EMF Constant (V/krpm)": "27.5",
+            "Torque Constant (Nm/A)": "0.263",
+            "Rated Torque (Nm)": "4.08",
+            "Peak Torque (Nm)": "11.4",
+            "Internal Resistance (mΩ)": "213.0"
         },
         "21.5": {
-            "Internal Resistance (mΩ)": "564.0",
-            "Continuous Current (A)": "11.2",
-            "Peak Current (A)": "28.4"
+            "Back-EMF Constant (V/krpm)": "46.5",
+            "Torque Constant (Nm/A)": "0.444",
+            "Rated Torque (Nm)": "4.23",
+            "Peak Torque (Nm)": "10.7",
+            "Internal Resistance (mΩ)": "564.0"
         },
         "12.9": {
-            "Internal Resistance (mΩ)": "1640.0",
-            "Continuous Current (A)": "6.55",
-            "Peak Current (A)": "15.9"
+            "Back-EMF Constant (V/krpm)": "77.3",
+            "Torque Constant (Nm/A)": "0.738",
+            "Rated Torque (Nm)": "4.11",
+            "Peak Torque (Nm)": "9.97",
+            "Internal Resistance (mΩ)": "1640.0"
         }
     }
 }

@@ -52,6 +52,26 @@
             },
             "uniqueItems": true
         },
+        "Back-EMF Constant (V/krpm)": {
+            "type": "string",
+            "description": "Back-EMF constant Ke, line to line, in V per 1000 rpm, as published (not derived from KV). \"Back-EMF Basis\" says whether it is RMS or peak."
+        },
+        "Back-EMF Basis": {
+            "type": "string",
+            "description": "Basis of \"Back-EMF Constant (V/krpm)\": RMS or Peak (line-to-line)."
+        },
+        "Torque Constant (Nm/A)": {
+            "type": "string",
+            "description": "Torque constant Kt in Nm/A, as published."
+        },
+        "Rated Torque (Nm)": {
+            "type": "string",
+            "description": "Rated (continuous) torque in Nm."
+        },
+        "Peak Torque (Nm)": {
+            "type": "string",
+            "description": "Peak torque in Nm."
+        },
         "Internal Resistance (mΩ)": {
             "type": "string"
         },
@@ -212,6 +232,21 @@
                     "Flux Direction": {
                         "type": "string"
                     },
+                    "Back-EMF Constant (V/krpm)": {
+                        "type": "string"
+                    },
+                    "Back-EMF Basis": {
+                        "type": "string"
+                    },
+                    "Torque Constant (Nm/A)": {
+                        "type": "string"
+                    },
+                    "Rated Torque (Nm)": {
+                        "type": "string"
+                    },
+                    "Peak Torque (Nm)": {
+                        "type": "string"
+                    },
                     "Internal Resistance (mΩ)": {
                         "type": "string"
                     },
@@ -344,6 +379,11 @@
         "Stator Lamination Thickness (mm)",
         "Flux Direction",
         "KV (RPM/V)",
+        "Back-EMF Constant (V/krpm)",
+        "Back-EMF Basis",
+        "Torque Constant (Nm/A)",
+        "Rated Torque (Nm)",
+        "Peak Torque (Nm)",
         "Internal Resistance (mΩ)",
         "Rated Voltage (V)",
         "Cell Count (S)",

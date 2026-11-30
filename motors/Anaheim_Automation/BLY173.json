@@ -15,6 +15,11 @@
         "323",
         "53"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "0.5579",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -55,6 +60,9 @@
     "Link": "",
     "Per-KV Values": {
         "323": {
+            "Back-EMF Constant (V/krpm)": "4.14",
+            "Torque Constant (Nm/A)": "0.03799",
+            "Rated Torque (Nm)": "0.1836",
             "Internal Resistance (mΩ)": "460.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "4.9",
@@ -64,6 +72,9 @@
             "Link": "https://anaheimautomation.com/bly173s-24v-4000.html"
         },
         "53": {
+            "Back-EMF Constant (V/krpm)": "18.83",
+            "Torque Constant (Nm/A)": "0.261",
+            "Rated Torque (Nm)": "0.185",
             "Internal Resistance (mΩ)": "26670.0",
             "Rated Voltage (V)": "160.0",
             "Continuous Current (A)": "0.7",

@@ -15,11 +15,16 @@
         "8761",
         "3386"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -55,14 +60,16 @@
     "Link": "https://www.faulhaber.com/en/products/series/0620b/",
     "Per-KV Values": {
         "8761": {
-            "Internal Resistance (mΩ)": "8800.0",
-            "Rated Voltage (V)": "6.0",
-            "Continuous Current (A)": "0.311"
+            "Back-EMF Constant (V/krpm)": "0.114",
+            "Torque Constant (Nm/A)": "0.00109",
+            "Rated Torque (Nm)": "0.00028",
+            "Internal Resistance (mΩ)": "8800.0"
         },
         "3386": {
-            "Internal Resistance (mΩ)": "60200.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "0.122"
+            "Back-EMF Constant (V/krpm)": "0.295",
+            "Torque Constant (Nm/A)": "0.00282",
+            "Rated Torque (Nm)": "0.0003",
+            "Internal Resistance (mΩ)": "60200.0"
         }
     }
 }

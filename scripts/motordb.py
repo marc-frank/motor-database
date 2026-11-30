@@ -72,6 +72,11 @@ FORMATS = {
     "Peak Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "45.0"'),
     "Continuous Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "500.0"'),
     "Peak Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "1000.0"'),
+    "Back-EMF Constant (V/krpm)": (NUMBER, 'a number in V/krpm with a decimal place, e.g. "6.8"'),
+    "Back-EMF Basis": (one_of(("RMS", "Peak")), '"RMS" or "Peak"'),
+    "Torque Constant (Nm/A)": (NUMBER, 'a number in Nm/A with a decimal place, e.g. "0.065"'),
+    "Rated Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "1.2"'),
+    "Peak Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "3.6"'),
     "Sensors": (
         "none|" + one_of(SENSORS, several=True, detail=True),
         f'"none" or one or more of {list(SENSORS)}, comma-separated, each optionally with a detail in parentheses',

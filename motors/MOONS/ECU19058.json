@@ -17,13 +17,18 @@
         "407",
         "308"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "Delta",
     "Enamel Type": "Insulation class F",
     "Base Type": "Closed Bottom",
@@ -57,24 +62,24 @@
     "Link": "https://www.moonsindustries.com/series/ecu19058-slotless-bldc-motors-a060116",
     "Per-KV Values": {
         "1234": {
-            "Internal Resistance (mΩ)": "350.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "4.21"
+            "Torque Constant (Nm/A)": "0.00774",
+            "Rated Torque (Nm)": "0.0306",
+            "Internal Resistance (mΩ)": "350.0"
         },
         "614": {
-            "Internal Resistance (mΩ)": "1290.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "2.13"
+            "Torque Constant (Nm/A)": "0.01555",
+            "Rated Torque (Nm)": "0.0292",
+            "Internal Resistance (mΩ)": "1290.0"
         },
         "407": {
-            "Internal Resistance (mΩ)": "2830.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "1.44"
+            "Torque Constant (Nm/A)": "0.02346",
+            "Rated Torque (Nm)": "0.0292",
+            "Internal Resistance (mΩ)": "2830.0"
         },
         "308": {
-            "Internal Resistance (mΩ)": "5290.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "1.05"
+            "Torque Constant (Nm/A)": "0.031",
+            "Rated Torque (Nm)": "0.0277",
+            "Internal Resistance (mΩ)": "5290.0"
         }
     }
 }

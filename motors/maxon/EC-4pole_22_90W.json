@@ -18,6 +18,11 @@
         "340",
         "145"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -58,30 +63,40 @@
     "Link": "",
     "Per-KV Values": {
         "907": {
+            "Torque Constant (Nm/A)": "0.0105",
+            "Rated Torque (Nm)": "0.0429",
             "Internal Resistance (mΩ)": "323.0",
             "Rated Voltage (V)": "18.0",
             "Continuous Current (A)": "4.32",
             "Link": "https://www.maxongroup.com/maxon/view/product/323217"
         },
         "680": {
+            "Torque Constant (Nm/A)": "0.014",
+            "Rated Torque (Nm)": "0.0451",
             "Internal Resistance (mΩ)": "527.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "3.34",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323218"
         },
         "453": {
+            "Torque Constant (Nm/A)": "0.0211",
+            "Rated Torque (Nm)": "0.0437",
             "Internal Resistance (mΩ)": "1240.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "2.16",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323219"
         },
         "340": {
+            "Torque Constant (Nm/A)": "0.0281",
+            "Rated Torque (Nm)": "0.042",
             "Internal Resistance (mΩ)": "2370.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "1.56",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/323220"
         },
         "145": {
+            "Torque Constant (Nm/A)": "0.066",
+            "Rated Torque (Nm)": "0.0439",
             "Internal Resistance (mΩ)": "13500.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "0.679",

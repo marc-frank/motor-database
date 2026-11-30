@@ -16,13 +16,18 @@
         "8.4",
         "11.3"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "480.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -56,22 +61,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/ekm-series",
     "Per-KV Values": {
         "6.1": {
-            "Internal Resistance (mΩ)": "1350.0",
-            "Continuous Current (A)": "9.8",
-            "Peak Current (A)": "29.4",
-            "Continuous Power (W)": "4480.0"
+            "Back-EMF Constant (V/krpm)": "164.0",
+            "Torque Constant (Nm/A)": "2.54",
+            "Rated Torque (Nm)": "24.6",
+            "Peak Torque (Nm)": "64.3",
+            "Internal Resistance (mΩ)": "1350.0"
         },
         "8.4": {
-            "Internal Resistance (mΩ)": "730.0",
-            "Continuous Current (A)": "13.6",
-            "Peak Current (A)": "40.9",
-            "Continuous Power (W)": "5610.0"
+            "Back-EMF Constant (V/krpm)": "119.0",
+            "Torque Constant (Nm/A)": "1.85",
+            "Rated Torque (Nm)": "24.8",
+            "Peak Torque (Nm)": "65.0",
+            "Internal Resistance (mΩ)": "730.0"
         },
         "11.3": {
-            "Internal Resistance (mΩ)": "430.0",
-            "Continuous Current (A)": "17.8",
-            "Peak Current (A)": "53.3",
-            "Continuous Power (W)": "6050.0"
+            "Back-EMF Constant (V/krpm)": "88.8",
+            "Torque Constant (Nm/A)": "1.38",
+            "Rated Torque (Nm)": "24.1",
+            "Peak Torque (Nm)": "63.5",
+            "Internal Resistance (mΩ)": "430.0"
         }
     }
 }

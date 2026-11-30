@@ -17,6 +17,11 @@
         "1560",
         "1110"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -57,24 +62,32 @@
     "Link": "",
     "Per-KV Values": {
         "2870": {
+            "Torque Constant (Nm/A)": "0.00333",
+            "Rated Torque (Nm)": "0.0202",
             "Internal Resistance (mΩ)": "133.0",
             "Rated Voltage (V)": "18.0",
             "Continuous Current (A)": "6.24",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22M1KN50N1IL1D428A"
         },
         "2460": {
+            "Torque Constant (Nm/A)": "0.00388",
+            "Rated Torque (Nm)": "0.0189",
             "Internal Resistance (mΩ)": "172.0",
             "Rated Voltage (V)": "24.0",
             "Continuous Current (A)": "5.03",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22M1KN50N1IL1D443A"
         },
         "1560": {
+            "Torque Constant (Nm/A)": "0.0061",
+            "Rated Torque (Nm)": "0.0193",
             "Internal Resistance (mΩ)": "412.0",
             "Rated Voltage (V)": "36.0",
             "Continuous Current (A)": "3.27",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/Konfigurierbare-Motoren/Buerstenlose-DC-Motoren/ECX22-SPEED/ECXZ22M1KN50N1IL1D488A"
         },
         "1110": {
+            "Torque Constant (Nm/A)": "0.0086",
+            "Rated Torque (Nm)": "0.018",
             "Internal Resistance (mΩ)": "983.0",
             "Rated Voltage (V)": "48.0",
             "Continuous Current (A)": "2.17",

@@ -19,11 +19,16 @@
         "130",
         "114"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
@@ -59,34 +64,40 @@
     "Link": "https://www.faulhaber.com/en/products/series/3242bx4/",
     "Per-KV Values": {
         "461": {
-            "Internal Resistance (mΩ)": "920.0",
-            "Rated Voltage (V)": "12.0",
-            "Continuous Current (A)": "2.43"
+            "Back-EMF Constant (V/krpm)": "2.168",
+            "Torque Constant (Nm/A)": "0.0207",
+            "Rated Torque (Nm)": "0.0418",
+            "Internal Resistance (mΩ)": "920.0"
         },
         "304": {
-            "Internal Resistance (mΩ)": "2010.0",
-            "Rated Voltage (V)": "18.0",
-            "Continuous Current (A)": "1.64"
+            "Back-EMF Constant (V/krpm)": "3.285",
+            "Torque Constant (Nm/A)": "0.0314",
+            "Rated Torque (Nm)": "0.043",
+            "Internal Resistance (mΩ)": "2010.0"
         },
         "231": {
-            "Internal Resistance (mΩ)": "3670.0",
-            "Rated Voltage (V)": "24.0",
-            "Continuous Current (A)": "1.21"
+            "Back-EMF Constant (V/krpm)": "4.335",
+            "Torque Constant (Nm/A)": "0.0414",
+            "Rated Torque (Nm)": "0.0418",
+            "Internal Resistance (mΩ)": "3670.0"
         },
         "152": {
-            "Internal Resistance (mΩ)": "8960.0",
-            "Rated Voltage (V)": "36.0",
-            "Continuous Current (A)": "0.78"
+            "Back-EMF Constant (V/krpm)": "6.571",
+            "Torque Constant (Nm/A)": "0.0628",
+            "Rated Torque (Nm)": "0.0407",
+            "Internal Resistance (mΩ)": "8960.0"
         },
         "130": {
-            "Internal Resistance (mΩ)": "11700.0",
-            "Rated Voltage (V)": "42.0",
-            "Continuous Current (A)": "0.68"
+            "Back-EMF Constant (V/krpm)": "7.666",
+            "Torque Constant (Nm/A)": "0.0731",
+            "Rated Torque (Nm)": "0.0416",
+            "Internal Resistance (mΩ)": "11700.0"
         },
         "114": {
-            "Internal Resistance (mΩ)": "15100.0",
-            "Rated Voltage (V)": "48.0",
-            "Continuous Current (A)": "0.6"
+            "Back-EMF Constant (V/krpm)": "8.762",
+            "Torque Constant (Nm/A)": "0.0837",
+            "Rated Torque (Nm)": "0.0418",
+            "Internal Resistance (mΩ)": "15100.0"
         }
     }
 }

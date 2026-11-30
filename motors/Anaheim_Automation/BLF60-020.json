@@ -18,6 +18,11 @@
         "123",
         "35"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
@@ -59,6 +64,9 @@
     "Per-KV Values": {
         "250": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "4.0",
+            "Torque Constant (Nm/A)": "0.05367",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "250.0",
             "Rated Voltage (V)": "24.0",
             "Length (mm)": "90.0",
@@ -68,6 +76,9 @@
         },
         "167": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "6.0",
+            "Torque Constant (Nm/A)": "0.08121",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "550.0",
             "Rated Voltage (V)": "36.0",
             "Length (mm)": "90.0",
@@ -77,6 +88,9 @@
         },
         "476": {
             "Price ($)": "237.00",
+            "Back-EMF Constant (V/krpm)": "2.1",
+            "Torque Constant (Nm/A)": "0.108",
+            "Rated Torque (Nm)": "0.1398",
             "Internal Resistance (mΩ)": "60.0",
             "Rated Voltage (V)": "48.0",
             "Length (mm)": "100.0",
@@ -86,6 +100,9 @@
         },
         "123": {
             "Price ($)": "221.00",
+            "Back-EMF Constant (V/krpm)": "8.1",
+            "Torque Constant (Nm/A)": "0.108",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "900.0",
             "Rated Voltage (V)": "48.0",
             "Length (mm)": "90.0",
@@ -95,6 +112,9 @@
         },
         "35": {
             "Price ($)": "237.00",
+            "Back-EMF Constant (V/krpm)": "28.6",
+            "Torque Constant (Nm/A)": "0.3778",
+            "Rated Torque (Nm)": "0.6398",
             "Internal Resistance (mΩ)": "10500.0",
             "Rated Voltage (V)": "170.0",
             "Length (mm)": "90.0",
