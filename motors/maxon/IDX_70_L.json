@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "16",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "70.0",
+    "Length (mm)": "193.0",
+    "Overall Length (mm)": "223.0",
     "Weight (incl. Cable) (g)": "2995.0",
     "Weight (excl. Cable) (g)": "2995.0",
     "Cable length (mm)": "0.0",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,14 +52,14 @@
     "Link": "",
     "Per-KV Values": {
         "58.2": {
+            "Price ($)": "1799.85",
             "Internal Resistance (mΩ)": "71.8",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y558B",
-            "Price ($)": "1799.85"
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y558B"
         },
         "51.4": {
+            "Price ($)": "1220.94",
             "Internal Resistance (mΩ)": "101.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y574B",
-            "Price ($)": "1220.94"
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y574B"
         }
     }
 }

@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "62.0",
     "Stator Height (mm)": "8.0",
     "Stator Configuration": "24N28P",
+    "Pole Count": "28",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "68.7",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "",
@@ -36,6 +40,7 @@
     "Shaft Type": "not published",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "not published",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,14 +52,14 @@
     "Link": "https://www.hobbywing.com/en/products/cmx6se",
     "Per-KV Values": {
         "280": {
+            "Price ($)": "119.99",
             "Weight (incl. Cable) (g)": "173.0",
-            "Cable length (mm)": "450.0",
-            "Price ($)": "119.99"
+            "Cable length (mm)": "450.0"
         },
         "380": {
+            "Price ($)": "139.99",
             "Weight (incl. Cable) (g)": "172.0",
-            "Cable length (mm)": "550.0",
-            "Price ($)": "139.99"
+            "Cable length (mm)": "550.0"
         }
     }
 }

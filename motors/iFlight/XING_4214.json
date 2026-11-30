@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "42.0",
     "Stator Height (mm)": "14.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "Kawasaki Silicon Steel",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "Al 7075",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Al 7075",
+    "Outer Diameter (mm)": "50.0",
+    "Length (mm)": "33.0",
+    "Overall Length (mm)": "59.5",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "805",
@@ -36,6 +40,7 @@
     "Shaft Type": "not published",
     "Shaft Material": "Stainless Steel",
     "Shaft Retention": "Screw",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "15.0",
     "Bearing Inner Diameter": "6.0",
@@ -47,12 +52,12 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing-x4214-2-8s-x-class-fpv-nextgen-motor-pro802",
     "Per-KV Values": {
         "400": {
-            "Weight (incl. Cable) (g)": "255.8",
-            "Internal Resistance (mΩ)": "61.6"
+            "Internal Resistance (mΩ)": "61.6",
+            "Weight (incl. Cable) (g)": "255.8"
         },
         "660": {
-            "Weight (incl. Cable) (g)": "255.2",
-            "Internal Resistance (mΩ)": "35.6"
+            "Internal Resistance (mΩ)": "35.6",
+            "Weight (incl. Cable) (g)": "255.2"
         }
     }
 }

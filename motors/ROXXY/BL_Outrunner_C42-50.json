@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -28,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -38,6 +42,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -50,21 +55,28 @@
     "Per-KV Values": {
         "1000": {
             "Price ($)": "95.72",
+            "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-05-p4811/"
         },
         "800": {
             "Price ($)": "92.43",
+            "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-06-p4812/"
         },
         "720": {
             "Price ($)": "91.34",
+            "Outer Diameter (mm)": "42.5",
+            "Length (mm)": "43.0",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4250-08-p4778/"
         },
         "620": {
             "Price ($)": "51.30",
+            "Outer Diameter (mm)": "43.0",
             "Weight (incl. Cable) (g)": "not published",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c42-50-620kv-antaris-p6532/"
         }

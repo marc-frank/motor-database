@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -26,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "22.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "28.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -36,6 +40,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "Screw",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "not published",
     "Bearing Inner Diameter": "not published",
@@ -47,9 +52,11 @@
     "Link": "",
     "Per-KV Values": {
         "1780": {
+            "Length (mm)": "19.4",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2220-16-p4789/"
         },
         "1330": {
+            "Length (mm)": "19.5",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outr-c22-20-20-1330kv-p4790/"
         }
     }

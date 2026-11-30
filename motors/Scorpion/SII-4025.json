@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "40.0",
     "Stator Height (mm)": "25.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -27,6 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "48.9",
+    "Length (mm)": "54.1",
+    "Overall Length (mm)": "85.0",
     "Weight (incl. Cable) (g)": "353.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -37,6 +41,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Steel",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "13.0",
     "Bearing Inner Diameter": "6.0",
@@ -49,17 +54,17 @@
     "Per-KV Values": {
         "330": {
             "Internal Resistance (mΩ)": "37.0",
-            "Winding Type": "Multi Strand, Delta (17D)",
+            "Winding Type": "Delta (17D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4025-330/"
         },
         "440": {
             "Internal Resistance (mΩ)": "25.0",
-            "Winding Type": "Multi Strand, Delta (13D)",
+            "Winding Type": "Delta (13D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4025-440/"
         },
         "520": {
             "Internal Resistance (mΩ)": "16.0",
-            "Winding Type": "Multi Strand, Delta (11D)",
+            "Winding Type": "Delta (11D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4025-520/"
         }
     }

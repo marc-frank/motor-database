@@ -67,7 +67,13 @@ FORMATS = {
     "Torque Constant (Nm/A)": (NUMBER, 'a number in Nm/A with a decimal place, e.g. "0.065"'),
     "Rated Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "1.2"'),
     "Peak Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "3.6"'),
+    "Outer Diameter (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "28.0"'),
+    "Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "36.0"'),
+    "Overall Length (mm)": (NUMBER, 'a number in mm with a decimal place, e.g. "52.0"'),
+    "Gear Ratio": (r"\d+(?:\.\d+)?:1", 'a ratio "N:1", e.g. "9:1", "6.33:1", or "1:1" for direct drive'),
+    "Pole Count": (COUNT, 'a whole number of magnet poles, e.g. "14"'),
 }
+STATOR_CONFIGURATION = re.compile(r"\d+N(\d+)P", re.I)  # slots N, poles P, e.g. 12N14P
 
 
 def load_schema():
@@ -126,6 +132,15 @@ def format_errors(motor, where):
     return errors
 
 
+def pole_count_errors(row, where):
+    """Pole Count must match the P of Stator Configuration when both are set."""
+    m = STATOR_CONFIGURATION.fullmatch(row.get("Stator Configuration", ""))
+    poles = row.get("Pole Count", "")
+    if m and re.fullmatch(COUNT, poles) and int(m.group(1)) != int(poles):
+        return [f"{where}: 'Pole Count' {poles!r} doesn't match 'Stator Configuration' {row['Stator Configuration']!r}"]
+    return []
+
+
 def validate_motor(motor, schema, columns, where):
     """Validate one motor file (KV list + optional per-KV values)."""
     if not isinstance(motor, dict):
@@ -169,7 +184,9 @@ def validate_motor(motor, schema, columns, where):
     errors += format_errors(motor, where)
     if not errors:
         for row in expand(motor, columns):
-            errors += nonempty_errors(row, f"{where} (KV {row[KV]})" if row[KV] else where)
+            w = f"{where} (KV {row[KV]})" if row[KV] else where
+            errors += nonempty_errors(row, w)
+            errors += pole_count_errors(row, w)
     return errors
 
 

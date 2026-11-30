@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "30.0",
     "Stator Height (mm)": "26.0",
     "Stator Configuration": "12N14P",
+    "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "0.2",
     "Flux Direction": "Radial",
@@ -27,6 +28,9 @@
     "Base Material": "Aluminium",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Aluminium",
+    "Outer Diameter (mm)": "37.5",
+    "Length (mm)": "51.75",
+    "Overall Length (mm)": "80.0",
     "Weight (incl. Cable) (g)": "205.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -37,6 +41,7 @@
     "Shaft Type": "Solid",
     "Shaft Material": "Steel",
     "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "10.0",
     "Bearing Inner Diameter": "5.0",
@@ -49,17 +54,17 @@
     "Per-KV Values": {
         "710": {
             "Internal Resistance (mΩ)": "22.0",
-            "Winding Type": "Multi Strand, Delta (10D)",
+            "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-710KV/"
         },
         "890": {
             "Internal Resistance (mΩ)": "14.0",
-            "Winding Type": "Multi Strand, Delta (7D)",
+            "Winding Type": "Delta (7D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-890KV/"
         },
         "1190": {
             "Internal Resistance (mΩ)": "8.0",
-            "Winding Type": "Multi Strand, Delta (5D)",
+            "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-1190KV/"
         }
     }
