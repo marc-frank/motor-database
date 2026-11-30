@@ -3,7 +3,7 @@
     "Manufacturer": "maxon",
     "Name": "ECX FLAT 42 S",
     "Application": "Industrial",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -42,10 +42,12 @@
     "Link": "",
     "Per-KV Values": {
         "372": {
+            "Price ($)": "174.58",
             "Internal Resistance (mΩ)": "1010.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-42/ECXA42SZF10L8IL1Y601A"
         },
         "192": {
+            "Price ($)": "216.03",
             "Internal Resistance (mΩ)": "3260.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-42/ECXA42SZF10L8IL1Y667A"
         }
