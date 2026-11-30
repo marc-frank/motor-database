@@ -3,7 +3,7 @@
     "Manufacturer": "DYS",
     "Name": "BE5208-25",
     "Application": "Multirotor",
-    "Price ($)": "45.66",
+    "Price ($)": "38.81",
     "Stator Diameter (mm)": "52.0",
     "Stator Height (mm)": "8.0",
     "Stator Configuration": "not published",
@@ -42,7 +42,7 @@
     "Weight (incl. Cable) (g)": "200.0",
     "Weight (excl. Cable) (g)": "200.0",
     "Cable length (mm)": "not published",
-    "Cable Gauge (AWG)": "not published",
+    "Cable Gauge (AWG)": "18",
     "Connector": "bullet",
     "Sensors": "none",
     "Integrated Controller": "none",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "25.0, 32.0",
     "Number of Mounting Screws": "4, 3",
     "Mounting Screw Thread": "M3, M2.5",
-    "Link": "https://www.unmannedtechshop.co.uk/products/be5208-25-330kv-multirotor-motor"
+    "Link": "https://www.dys.hk/product/BE5208.html"
 }

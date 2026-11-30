@@ -34,7 +34,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "not published",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
@@ -62,7 +62,7 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.myfpvstore.com/motors/dys-sun-fun-sf2207-1750kv-4-6s-fpv-motor/",
+    "Link": "https://www.dys.hk/product/SF2207.html",
     "Per-KV Values": {
         "1750": {
             "Price ($)": "12.79",
