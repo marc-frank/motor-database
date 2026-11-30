@@ -1,0 +1,85 @@
+{
+    "Image": "",
+    "Manufacturer": "QX-Motor",
+    "Name": "QA4220",
+    "Application": "RC Airplane",
+    "Price ($)": "41.50",
+    "Stator Diameter (mm)": "35.0",
+    "Stator Height (mm)": "20.0",
+    "Stator Configuration": "12N14P",
+    "Pole Count": "14",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "450",
+        "580",
+        "650",
+        "720",
+        "880"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "not published",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "3-6",
+    "Continuous Current (A)": "80.0",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "2000.0",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "Naked Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "42.5",
+    "Length (mm)": "42.3",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "220.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.qx-motor.com/products/qx-motor-brushless-motor-qa4220-4250-3520-for-rc-fixed-wing-drone-airplane-plane-fpv-aircraft-multicopters-helicopter",
+    "Per-KV Values": {
+        "450": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/450a2.jpg"
+        },
+        "580": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/580a6_5f190ad2-1232-4ca7-b658-f376f3037e1d.jpg"
+        },
+        "650": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/650a7.jpg"
+        },
+        "720": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/720a6.jpg"
+        },
+        "880": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/880a4.jpg"
+        }
+    }
+}
