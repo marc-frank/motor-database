@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "133"
+        "133.3"
     ],
     "Back-EMF Constant (V/krpm)": "7.5",
     "Back-EMF Basis": "",
@@ -26,7 +26,7 @@
     "Peak Current (A)": "6.8",
     "Continuous Power (W)": "46.0",
     "Peak Power (W)": "not published",
-    "Winding Type": "Delta",
+    "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "B",
     "Max Winding Temperature (°C)": "not published",

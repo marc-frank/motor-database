@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "244"
+        "243.9"
     ],
     "Back-EMF Constant (V/krpm)": "4.1",
     "Back-EMF Basis": "",
@@ -43,7 +43,7 @@
     "Weight (excl. Cable) (g)": "800.0",
     "Cable length (mm)": "300.0",
     "Cable Gauge (AWG)": "20",
-    "Connector": "not published",
+    "Connector": "none",
     "Sensors": "Hall",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
