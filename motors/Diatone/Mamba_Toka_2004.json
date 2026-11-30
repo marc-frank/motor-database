@@ -18,9 +18,9 @@
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "Winding wire rated to 240 °C",
@@ -56,10 +56,16 @@
     "Per-KV Values": {
         "1700": {
             "Internal Resistance (mΩ)": "210.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "17.52",
+            "Peak Power (W)": "418.1",
             "Weight (incl. Cable) (g)": "17.5"
         },
         "2900": {
             "Internal Resistance (mΩ)": "90.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "31.63",
+            "Peak Power (W)": "504.5",
             "Weight (incl. Cable) (g)": "18.0"
         }
     }
