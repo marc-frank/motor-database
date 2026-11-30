@@ -57,21 +57,18 @@
             "Internal Resistance (mΩ)": "90.0",
             "Cell Count (S)": "5-6",
             "Peak Current (A)": "29.0",
-            "Continuous Power (W)": "700.0",
             "Peak Power (W)": "700.0"
         },
         "1850": {
             "Internal Resistance (mΩ)": "58.0",
             "Cell Count (S)": "5-6",
             "Peak Current (A)": "36.0",
-            "Continuous Power (W)": "850.0",
             "Peak Power (W)": "850.0"
         },
         "2450": {
             "Internal Resistance (mΩ)": "38.0",
             "Cell Count (S)": "4-5",
             "Peak Current (A)": "49.0",
-            "Continuous Power (W)": "1000.0",
             "Peak Power (W)": "1000.0"
         }
     }

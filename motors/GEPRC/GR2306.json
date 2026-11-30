@@ -57,7 +57,6 @@
             "Internal Resistance (mΩ)": "68.0",
             "Cell Count (S)": "3-6",
             "Peak Current (A)": "35.0",
-            "Continuous Power (W)": "950.0",
             "Peak Power (W)": "950.0",
             "Link": "https://geprc.com/product/gep-gr2306-1600kv-motors/"
         },
@@ -65,7 +64,6 @@
             "Internal Resistance (mΩ)": "33.0",
             "Cell Count (S)": "3-5",
             "Peak Current (A)": "45.0",
-            "Continuous Power (W)": "950.0",
             "Peak Power (W)": "950.0",
             "Link": "https://geprc.com/product/geprc-gep-gr2306-2450kv-motor/"
         },

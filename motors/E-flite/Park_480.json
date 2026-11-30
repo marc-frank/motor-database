@@ -57,7 +57,6 @@
             "Internal Resistance (mΩ)": "80.0",
             "Continuous Current (A)": "20.0",
             "Peak Current (A)": "25.0",
-            "Peak Power (W)": "250.0",
             "Link": "https://www.horizonhobby.com/product/e-flite-park-480-brushless-outrunner-motor-910kv-3.5mm-bullet/EFLM1500.html"
         },
         "1020": {
@@ -65,7 +64,6 @@
             "Internal Resistance (mΩ)": "60.0",
             "Continuous Current (A)": "22.0",
             "Peak Current (A)": "28.0",
-            "Peak Power (W)": "275.0",
             "Link": "https://www.horizonhobby.com/product/e-flite-park-480-brushless-outrunner-motor-1020kv-3.5mm-bullet/EFLM1505.html"
         }
     }

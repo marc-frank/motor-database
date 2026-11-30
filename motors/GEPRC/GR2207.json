@@ -58,7 +58,6 @@
             "Internal Resistance (mΩ)": "48.0",
             "Cell Count (S)": "4-6",
             "Peak Current (A)": "40.0",
-            "Continuous Power (W)": "900.0",
             "Peak Power (W)": "900.0",
             "Link": "https://geprc.com/product/gep-gr2207-1900kv-motors/"
         },
@@ -67,7 +66,6 @@
             "Internal Resistance (mΩ)": "39.0",
             "Cell Count (S)": "4-5",
             "Peak Current (A)": "45.0",
-            "Continuous Power (W)": "950.0",
             "Peak Power (W)": "950.0",
             "Link": "https://geprc.com/product/gep-gr2207-2400kv-motors/"
         },
@@ -76,7 +74,6 @@
             "Internal Resistance (mΩ)": "29.0",
             "Cell Count (S)": "4-5",
             "Peak Current (A)": "48.0",
-            "Continuous Power (W)": "1000.0",
             "Peak Power (W)": "1000.0",
             "Link": "https://geprc.com/product/gep-gr2207-2700kv-motors/"
         }
