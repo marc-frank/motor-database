@@ -128,19 +128,30 @@ select {
     min-width: 0;
 }
 
-/* Title and counts share one text baseline (their fonts differ, so centring the boxes misaligns them). */
+/* Icon, title and counts share one centre line: the title's capitals and the counts' digits are
+   centred on the icon. Their fonts sit differently in their line boxes, hence the small nudges
+   (measured from rendered pixels). */
 .brand-text {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     gap: 16px;
     min-width: 0;
+}
+
+.brand-text .wordmark {
+    position: relative;
+    top: -0.07em;
+}
+
+.brand-text .stats {
+    position: relative;
+    top: 1px;
 }
 
 .wordmark {
     font-family: "Josefin Sans", system-ui, sans-serif;
     font-size: 22px;
     letter-spacing: 0.01em;
-    padding-top: 3px;
     white-space: nowrap;
 }
 
