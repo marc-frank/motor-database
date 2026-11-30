@@ -24,6 +24,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "44.7",
     "Length (mm)": "30.5",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "166.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "600.0",
@@ -46,7 +47,8 @@
     "Link": "https://en.rcsunnysky.com/v-multi-rotorefficiencytype/1083.html",
     "Per-KV Values": {
         "330": {
-            "Internal Resistance (mΩ)": "104.0"
+            "Internal Resistance (mΩ)": "104.0",
+            "Overall Length (mm)": "35.9"
         },
         "400": {
             "Internal Resistance (mΩ)": "83.0"

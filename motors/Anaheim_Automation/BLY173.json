@@ -24,6 +24,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "42.01",
     "Length (mm)": "81.03",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "648.6",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "400.1",
@@ -47,6 +48,7 @@
     "Per-KV Values": {
         "323": {
             "Internal Resistance (mΩ)": "460.0",
+            "Overall Length (mm)": "102.87",
             "Mounting Pattern Diameter (mm)": "36.0",
             "Mounting Screw Thread": "M4",
             "Link": "https://anaheimautomation.com/bly173s-24v-4000.html"

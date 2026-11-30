@@ -24,6 +24,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "57.2",
     "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "997.9",
     "Weight (excl. Cable) (g)": "997.9",
     "Cable length (mm)": "300.0",
@@ -48,11 +49,13 @@
         "323": {
             "Internal Resistance (mΩ)": "190.0",
             "Length (mm)": "98.4",
+            "Overall Length (mm)": "119.0",
             "Link": "https://anaheimautomation.com/blws65234s-24v-4000.html"
         },
         "152": {
             "Internal Resistance (mΩ)": "450.0",
             "Length (mm)": "98.0",
+            "Overall Length (mm)": "118.6",
             "Link": "https://anaheimautomation.com/blws65234s-36v-4000.html"
         }
     }
