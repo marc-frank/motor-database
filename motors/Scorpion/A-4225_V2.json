@@ -43,11 +43,11 @@
     "Link": "",
     "Per-KV Values": {
         "250": {
-            "Winding Type": "Multi Strand, Delta (10D)",
+            "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_42_series/A_4225_250/"
         },
         "500": {
-            "Winding Type": "Multi Strand, Delta (5D)",
+            "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_42_series/A_4225_500_v2/"
         }
     }

@@ -44,12 +44,12 @@
     "Per-KV Values": {
         "690": {
             "Internal Resistance (mΩ)": "22.0",
-            "Winding Type": "Multi Strand, Delta (8D)",
+            "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3032-690KV/"
         },
         "880": {
             "Internal Resistance (mΩ)": "12.0",
-            "Winding Type": "Multi Strand, Delta (6D)",
+            "Winding Type": "Delta (6D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3032-880KV/"
         }
     }

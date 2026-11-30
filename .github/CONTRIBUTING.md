@@ -105,12 +105,25 @@ Consistent values keep sorting and filtering on the website working.
 
 ### KV
 
-- Whole numbers only, one list item per KV version.
+- One list item per KV version, digits only. Keep decimals the maker publishes (`"10.14"`); don't round them.
+- If the maker publishes a back-EMF constant instead, KV = 1000 / Ke (Ke in V/krpm, as published).
+- If the maker publishes only the no-load speed at a voltage, KV = speed ÷ voltage, to one decimal (7000 rpm at 72 V → `"97.2"`). Not for geared motors whose speed is measured after the gearbox.
 
 | ❌ | ✅ |
 | --- | --- |
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
+
+### Winding Type
+
+- The termination first, then the wire, comma-separated; either part alone is fine.
+- Termination: `Delta` or `Wye`, optionally with turns, e.g. `Delta (10D)`, `Wye (7T 4Y)`.
+- Wire: `Single Strand`, `Multi Strand`, `Flat Wire` or `Strip`.
+- Examples: `"Delta (10D), Multi Strand"`, `"Wye"`, `"Single Strand"`.
+
+### Weight
+
+- If the maker publishes one weight and the motor has no cable to subtract (terminal studs, plug on the housing, sealed drive units), put it in both weight fields.
 
 ### Counts
 
