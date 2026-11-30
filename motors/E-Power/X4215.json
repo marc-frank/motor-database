@@ -20,7 +20,7 @@
     "Torque Constant (Nm/A)": "not published",
     "Rated Torque (Nm)": "not published",
     "Peak Torque (Nm)": "not published",
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
     "Continuous Current (A)": "not published",
@@ -48,7 +48,7 @@
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "6.0",
-    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "6.0",
     "Shaft Type": "not published",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
@@ -66,12 +66,14 @@
         "400": {
             "Cell Count (S)": "3-8",
             "Peak Current (A)": "43.0",
-            "Peak Power (W)": "1026.0"
+            "Peak Power (W)": "1026.0",
+            "Internal Resistance (mΩ)": "45.0"
         },
         "650": {
             "Cell Count (S)": "3-6",
             "Peak Current (A)": "92.0",
-            "Peak Power (W)": "2102.0"
+            "Peak Power (W)": "2102.0",
+            "Internal Resistance (mΩ)": "24.0"
         }
     }
 }

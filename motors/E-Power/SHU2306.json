@@ -50,9 +50,9 @@
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "not published",
-    "Shaft Type": "not published",
+    "Shaft Type": "Hollow",
     "Shaft Material": "not published",
-    "Shaft Retention": "not published",
+    "Shaft Retention": "Screw",
     "Gear Ratio": "1:1",
     "Bearing Type": "not published",
     "Bearing Outer Diameter": "not published",
@@ -65,11 +65,11 @@
     "Link": "https://www.e-powerrc.com/products/shu2306-motor",
     "Per-KV Values": {
         "1750": {
-            "Internal Resistance (mΩ)": "not published",
-            "Cell Count (S)": "not published",
-            "Continuous Current (A)": "not published",
-            "Continuous Power (W)": "not published",
-            "Weight (incl. Cable) (g)": "not published",
+            "Internal Resistance (mΩ)": "70.0",
+            "Cell Count (S)": "3-6",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "750.0",
+            "Weight (incl. Cable) (g)": "33.59",
             "Weight (excl. Cable) (g)": "not published"
         },
         "2500": {
