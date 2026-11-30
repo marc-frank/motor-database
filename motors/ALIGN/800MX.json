@@ -24,8 +24,8 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
+    "Outer Diameter (mm)": "56.7",
+    "Length (mm)": "57.5",
     "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
@@ -50,6 +50,7 @@
     "Per-KV Values": {
         "440": {
             "Price ($)": "230.99",
+            "Overall Length (mm)": "94.5",
             "Weight (incl. Cable) (g)": "508.0",
             "Connector": "4mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=4957&language=en"
@@ -62,12 +63,14 @@
         },
         "570": {
             "Price ($)": "216.99",
+            "Overall Length (mm)": "92.5",
             "Weight (incl. Cable) (g)": "525.0",
             "Connector": "5.5mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=9603&language=en"
         },
         "720": {
             "Price ($)": "230.99",
+            "Overall Length (mm)": "94.5",
             "Weight (incl. Cable) (g)": "515.0",
             "Connector": "5.5mm bullet",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=6967&language=en"

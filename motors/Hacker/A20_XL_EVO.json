@@ -49,15 +49,18 @@
     "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektromotorA20-6-XL-EVO-kv3500.htm?a=article&ProdNr=97800009&p=1157",
     "Per-KV Values": {
         "1039": {
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "75"
         },
         "1500": {
             "Internal Resistance (mΩ)": "26"
         },
         "2500": {
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "20"
         },
         "3500": {
+            "Pole Count": "8",
             "Internal Resistance (mΩ)": "14"
         }
     }

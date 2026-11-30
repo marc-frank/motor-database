@@ -28,9 +28,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "",
-    "Length (mm)": "",
-    "Overall Length (mm)": "",
+    "Outer Diameter (mm)": "36.0",
+    "Length (mm)": "49.5",
+    "Overall Length (mm)": "64.5",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -55,50 +55,50 @@
         "1900": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0068-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-1406-1900kv-four-pole-brushless-motor-060-0068-00",
-            "Weight (incl. Cable) (g)": "197.0"
+            "Weight (incl. Cable) (g)": "197.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-1406-1900kv-four-pole-brushless-motor-060-0068-00"
         },
         "2280": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0069-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-1406-2280kv-four-pole-brushless-motor-060-0069-00",
-            "Weight (incl. Cable) (g)": "197.0"
+            "Weight (incl. Cable) (g)": "197.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-1406-2280kv-four-pole-brushless-motor-060-0069-00"
         },
         "2850": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0070-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-1406-2850kv-four-pole-brushless-motor-060-0070-00",
-            "Weight (incl. Cable) (g)": "197.0"
+            "Weight (incl. Cable) (g)": "197.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-1406-2850kv-four-pole-brushless-motor-060-0070-00"
         },
         "3800": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0071-00.jpg",
             "Price ($)": "99.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-1406-3800kv-four-pole-brushless-motor-060-0071-00",
-            "Weight (incl. Cable) (g)": "197.0"
+            "Weight (incl. Cable) (g)": "197.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-1406-3800kv-four-pole-brushless-motor-060-0071-00"
         },
         "4600": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0056-00.jpg",
             "Price ($)": "99.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-4600kv-motor-060-0056-00",
-            "Weight (incl. Cable) (g)": "197.0"
+            "Weight (incl. Cable) (g)": "197.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-4600kv-motor-060-0056-00"
         },
         "5700": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0057-00.jpg",
             "Price ($)": "99.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-5700kv-motor-060-0057-00",
-            "Weight (incl. Cable) (g)": "202.0"
+            "Weight (incl. Cable) (g)": "202.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-5700kv-motor-060-0057-00"
         },
         "6900": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0058-00.jpg",
             "Price ($)": "99.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-6900kv-motor-060-0058-00",
-            "Weight (incl. Cable) (g)": "193.0"
+            "Weight (incl. Cable) (g)": "193.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-6900kv-motor-060-0058-00"
         },
         "7700": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0059-00.jpg",
             "Price ($)": "104.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-7700kv-motor-060-0059-00",
-            "Weight (incl. Cable) (g)": "189.0"
+            "Weight (incl. Cable) (g)": "189.0",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1406-7700kv-motor-060-0059-00"
         }
     }
 }
