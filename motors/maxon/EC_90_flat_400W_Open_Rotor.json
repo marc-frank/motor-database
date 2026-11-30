@@ -32,8 +32,8 @@
     "Cable length (mm)": "",
     "Cable Gauge (AWG)": "",
     "Connector": "",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "Hall",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "10.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -56,7 +56,6 @@
             "Cable length (mm)": "300.0",
             "Cable Gauge (AWG)": "14",
             "Connector": "Molex 171692-0104 (motor), Molex 43025-0600 (Hall)",
-            "Sensors": "Hall",
             "Link": "https://www.maxongroup.com/maxon/view/product/607933"
         },
         "70.2": {
