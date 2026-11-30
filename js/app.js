@@ -31,6 +31,8 @@
             "Internal Resistance (mΩ)",
             "Winding Type",
             "Enamel Type",
+            optional("Insulation Class"),
+            optional("Max Winding Temperature (°C)"),
             "Magnet Type",
         ]],
         ["Construction", [
@@ -38,6 +40,10 @@
             "Base Material",
             "Bell Type",
             "Bell Material",
+        ]],
+        ["Protection & cooling", [
+            optional("IP Rating"),
+            optional("Cooling"),
         ]],
         ["Weight & wiring", [
             "Weight (incl. Cable) (g)",

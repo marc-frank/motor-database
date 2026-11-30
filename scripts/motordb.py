@@ -59,9 +59,17 @@ def one_of(values, several=False, detail=False):
     return item + (f"(?:, {item})*" if several else "")
 
 
+# Allowed values. Keep in sync with .github/CONTRIBUTING.md.
+INSULATION_CLASSES = ("A", "E", "B", "F", "H", "N", "R", "200", "220", "250")
+COOLING = ("Air", "Liquid", "Oil", "Conduction")
+
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Insulation Class": (one_of(INSULATION_CLASSES), f"one of {list(INSULATION_CLASSES)}"),
+    "Max Winding Temperature (°C)": (NUMBER, 'a number in °C with a decimal place, e.g. "155.0"'),
+    "IP Rating": (r"IP[0-9X]{2}(?:, IP[0-9X]{2})*", 'an IP code such as "IP65" or "IPX7" (several comma-separated)'),
+    "Cooling": (one_of(COOLING, several=True), f"one or more of {list(COOLING)}, comma-separated"),
 }
 
 
