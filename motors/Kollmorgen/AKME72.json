@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.kollmorgen.cn/sites/default/files/2026-02/Kollmorgen%20AKME%20IECEx%20ATEX%20Servo%20Motor_ed.png",
     "Manufacturer": "Kollmorgen",
     "Name": "AKME72",
     "Application": "Industrial",
@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
-    "Enamel Type": "not published",
+    "Enamel Type": "Insulation class F (155 °C)",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
