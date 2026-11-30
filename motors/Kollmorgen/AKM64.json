@@ -14,7 +14,7 @@
         "6.8",
         "9.3",
         "14.1",
-        "1562"
+        "15.5"
     ],
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -52,7 +52,7 @@
         "14.1": {
             "Internal Resistance (mΩ)": "360.0"
         },
-        "1562": {
+        "15.5": {
             "Internal Resistance (mΩ)": "300.0"
         }
     }
