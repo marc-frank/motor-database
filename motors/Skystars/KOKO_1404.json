@@ -40,7 +40,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "19.0",
     "Length (mm)": "12.5",
-    "Overall Length (mm)": "not published",
+    "Overall Length (mm)": "14.5",
     "Weight (incl. Cable) (g)": "9.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "120.0",
@@ -52,7 +52,7 @@
     "Shaft Diameter (internal) (mm)": "2.0",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
-    "Shaft Retention": "not published",
+    "Shaft Retention": "Clip",
     "Gear Ratio": "1:1",
     "Bearing Type": "Ball Bearing",
     "Bearing Outer Diameter": "5.0",
@@ -62,7 +62,7 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "",
+    "Link": "https://pyrodrone.com/products/skystars-1404-brushless-motor-for-2-5-inch-to-4-inch-lighweight-drones-4s-3800kv-2-pcs",
     "Per-KV Values": {
         "3000": {
             "Cell Count (S)": "4-6",
