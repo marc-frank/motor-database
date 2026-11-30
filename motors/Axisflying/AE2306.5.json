@@ -16,11 +16,11 @@
         "1960"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -54,10 +54,14 @@
     "Per-KV Values": {
         "1860": {
             "Internal Resistance (mΩ)": "60.7",
+            "Peak Current (A)": "36.86",
+            "Peak Power (W)": "859.58",
             "Weight (incl. Cable) (g)": "33.5"
         },
         "1960": {
             "Internal Resistance (mΩ)": "60.16",
+            "Peak Current (A)": "44.54",
+            "Peak Power (W)": "1041.79",
             "Weight (incl. Cable) (g)": "33.7"
         }
     }
