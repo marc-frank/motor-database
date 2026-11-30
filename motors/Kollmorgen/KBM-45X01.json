@@ -24,11 +24,11 @@
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
     "Base Type": "not published",
@@ -66,28 +66,44 @@
             "Torque Constant (Nm/A)": "3.014",
             "Rated Torque (Nm)": "31.7",
             "Peak Torque (Nm)": "120.32",
-            "Internal Resistance (mΩ)": "1379.0"
+            "Internal Resistance (mΩ)": "1379.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "10.67",
+            "Peak Current (A)": "46.70",
+            "Continuous Power (W)": "5578.0"
         },
         "6.3": {
             "Back-EMF Constant (V/krpm)": "158.6",
             "Torque Constant (Nm/A)": "2.441",
             "Rated Torque (Nm)": "31.4",
             "Peak Torque (Nm)": "119.55",
-            "Internal Resistance (mΩ)": "921.0"
+            "Internal Resistance (mΩ)": "921.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "13.07",
+            "Peak Current (A)": "57.10",
+            "Continuous Power (W)": "6282.0"
         },
         "7.1": {
             "Back-EMF Constant (V/krpm)": "141.0",
             "Torque Constant (Nm/A)": "2.170",
             "Rated Torque (Nm)": "32.1",
             "Peak Torque (Nm)": "121.10",
-            "Internal Resistance (mΩ)": "700.0"
+            "Internal Resistance (mΩ)": "700.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "15.02",
+            "Peak Current (A)": "65.50",
+            "Continuous Power (W)": "6840.0"
         },
         "10.4": {
             "Back-EMF Constant (V/krpm)": "96.0",
             "Torque Constant (Nm/A)": "1.477",
             "Rated Torque (Nm)": "30.6",
             "Peak Torque (Nm)": "116.91",
-            "Internal Resistance (mΩ)": "360.0"
+            "Internal Resistance (mΩ)": "360.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "21.05",
+            "Peak Current (A)": "91.30",
+            "Continuous Power (W)": "6361.0"
         }
     }
 }

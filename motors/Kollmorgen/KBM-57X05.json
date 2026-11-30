@@ -23,11 +23,11 @@
     "Peak Torque (Nm)": "441.0",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "2675.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
     "Base Type": "not published",
@@ -63,17 +63,26 @@
         "0.74": {
             "Back-EMF Constant (V/krpm)": "1356.0",
             "Torque Constant (Nm/A)": "22.4",
-            "Internal Resistance (mΩ)": "10500.0"
+            "Internal Resistance (mΩ)": "10500.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "5.00",
+            "Peak Current (A)": "26.1"
         },
         "0.90": {
             "Back-EMF Constant (V/krpm)": "1113.0",
             "Torque Constant (Nm/A)": "18.4",
-            "Internal Resistance (mΩ)": "6860.0"
+            "Internal Resistance (mΩ)": "6860.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "6.20",
+            "Peak Current (A)": "32.9"
         },
         "1.5": {
             "Back-EMF Constant (V/krpm)": "677.0",
             "Torque Constant (Nm/A)": "11.2",
-            "Internal Resistance (mΩ)": "2630.0"
+            "Internal Resistance (mΩ)": "2630.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "10.0",
+            "Peak Current (A)": "52.4"
         }
     }
 }

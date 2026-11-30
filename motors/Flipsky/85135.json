@@ -61,7 +61,12 @@
     "Per-KV Values": {
         "140": {
             "Rated Torque (Nm)": "12.6",
-            "Peak Torque (Nm)": "21.8"
+            "Peak Torque (Nm)": "21.8",
+            "Cell Count (S)": "6-24",
+            "Continuous Current (A)": "125.0",
+            "Peak Current (A)": "190.0",
+            "Continuous Power (W)": "4000.0",
+            "Peak Power (W)": "8000.0"
         }
     }
 }

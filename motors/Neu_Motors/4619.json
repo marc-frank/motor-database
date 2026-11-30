@@ -71,12 +71,12 @@
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "850.0",
+    "Peak Power (W)": "1700.0",
     "Winding Type": "not published",
     "Enamel Type": "Winding rated to 180 °C",
     "Base Type": "Naked Bottom",
@@ -111,211 +111,263 @@
     "Per-KV Values": {
         "19": {
             "Torque Constant (Nm/A)": "0.5036",
-            "Internal Resistance (mΩ)": "12422.0"
+            "Internal Resistance (mΩ)": "12422.0",
+            "Peak Current (A)": "5.0"
         },
         "20": {
             "Torque Constant (Nm/A)": "0.4784",
-            "Internal Resistance (mΩ)": "11213.0"
+            "Internal Resistance (mΩ)": "11213.0",
+            "Peak Current (A)": "6.0"
         },
         "21": {
             "Torque Constant (Nm/A)": "0.4556",
-            "Internal Resistance (mΩ)": "10066.0"
+            "Internal Resistance (mΩ)": "10066.0",
+            "Peak Current (A)": "6.0"
         },
         "22": {
             "Torque Constant (Nm/A)": "0.4349",
-            "Internal Resistance (mΩ)": "8981.0"
+            "Internal Resistance (mΩ)": "8981.0",
+            "Peak Current (A)": "6.0"
         },
         "24": {
             "Torque Constant (Nm/A)": "0.3987",
-            "Internal Resistance (mΩ)": "7958.0"
+            "Internal Resistance (mΩ)": "7958.0",
+            "Peak Current (A)": "7.0"
         },
         "25": {
             "Torque Constant (Nm/A)": "0.3827",
-            "Internal Resistance (mΩ)": "6997.0"
+            "Internal Resistance (mΩ)": "6997.0",
+            "Peak Current (A)": "7.0"
         },
         "27": {
             "Torque Constant (Nm/A)": "0.3544",
-            "Internal Resistance (mΩ)": "6098.0"
+            "Internal Resistance (mΩ)": "6098.0",
+            "Peak Current (A)": "8.0"
         },
         "29": {
             "Torque Constant (Nm/A)": "0.3299",
-            "Internal Resistance (mΩ)": "5260.0"
+            "Internal Resistance (mΩ)": "5260.0",
+            "Peak Current (A)": "8.0"
         },
         "31": {
             "Torque Constant (Nm/A)": "0.3087",
-            "Internal Resistance (mΩ)": "4485.0"
+            "Internal Resistance (mΩ)": "4485.0",
+            "Peak Current (A)": "9.0"
         },
         "34": {
             "Torque Constant (Nm/A)": "0.2814",
-            "Internal Resistance (mΩ)": "3771.0"
+            "Internal Resistance (mΩ)": "3771.0",
+            "Peak Current (A)": "10.0"
         },
         "38": {
             "Torque Constant (Nm/A)": "0.2518",
-            "Internal Resistance (mΩ)": "3119.0"
+            "Internal Resistance (mΩ)": "3119.0",
+            "Peak Current (A)": "11.0"
         },
         "42": {
             "Torque Constant (Nm/A)": "0.2278",
-            "Internal Resistance (mΩ)": "2528.0"
+            "Internal Resistance (mΩ)": "2528.0",
+            "Peak Current (A)": "12.0"
         },
         "47": {
             "Torque Constant (Nm/A)": "0.2036",
-            "Internal Resistance (mΩ)": "2000.0"
+            "Internal Resistance (mΩ)": "2000.0",
+            "Peak Current (A)": "13.0"
         },
         "50": {
             "Torque Constant (Nm/A)": "0.1914",
-            "Internal Resistance (mΩ)": "1806.0"
+            "Internal Resistance (mΩ)": "1806.0",
+            "Peak Current (A)": "14.0"
         },
         "52": {
             "Torque Constant (Nm/A)": "0.184",
-            "Internal Resistance (mΩ)": "1622.0"
+            "Internal Resistance (mΩ)": "1622.0",
+            "Peak Current (A)": "15.0"
         },
         "55": {
             "Torque Constant (Nm/A)": "0.174",
-            "Internal Resistance (mΩ)": "1448.0"
+            "Internal Resistance (mΩ)": "1448.0",
+            "Peak Current (A)": "16.0"
         },
         "59": {
             "Torque Constant (Nm/A)": "0.1622",
-            "Internal Resistance (mΩ)": "1283.0"
+            "Internal Resistance (mΩ)": "1283.0",
+            "Peak Current (A)": "17.0"
         },
         "63": {
             "Torque Constant (Nm/A)": "0.1519",
-            "Internal Resistance (mΩ)": "1129.0"
+            "Internal Resistance (mΩ)": "1129.0",
+            "Peak Current (A)": "18.0"
         },
         "67": {
             "Torque Constant (Nm/A)": "0.1428",
-            "Internal Resistance (mΩ)": "985.0"
+            "Internal Resistance (mΩ)": "985.0",
+            "Peak Current (A)": "19.0"
         },
         "72": {
             "Torque Constant (Nm/A)": "0.1329",
-            "Internal Resistance (mΩ)": "850.0"
+            "Internal Resistance (mΩ)": "850.0",
+            "Peak Current (A)": "21.0"
         },
         "78": {
             "Torque Constant (Nm/A)": "0.1227",
-            "Internal Resistance (mΩ)": "725.0"
+            "Internal Resistance (mΩ)": "725.0",
+            "Peak Current (A)": "22.0"
         },
         "86": {
             "Torque Constant (Nm/A)": "0.1113",
-            "Internal Resistance (mΩ)": "610.0"
+            "Internal Resistance (mΩ)": "610.0",
+            "Peak Current (A)": "24.0"
         },
         "94": {
             "Torque Constant (Nm/A)": "0.1018",
-            "Internal Resistance (mΩ)": "505.0"
+            "Internal Resistance (mΩ)": "505.0",
+            "Peak Current (A)": "27.0"
         },
         "99": {
             "Torque Constant (Nm/A)": "0.0967",
-            "Internal Resistance (mΩ)": "457.0"
+            "Internal Resistance (mΩ)": "457.0",
+            "Peak Current (A)": "28.0"
         },
         "105": {
             "Torque Constant (Nm/A)": "0.0911",
-            "Internal Resistance (mΩ)": "410.0"
+            "Internal Resistance (mΩ)": "410.0",
+            "Peak Current (A)": "30.0"
         },
         "111": {
             "Torque Constant (Nm/A)": "0.0862",
-            "Internal Resistance (mΩ)": "366.0"
+            "Internal Resistance (mΩ)": "366.0",
+            "Peak Current (A)": "32.0"
         },
         "118": {
             "Torque Constant (Nm/A)": "0.0811",
-            "Internal Resistance (mΩ)": "325.0"
+            "Internal Resistance (mΩ)": "325.0",
+            "Peak Current (A)": "34.0"
         },
         "125": {
             "Torque Constant (Nm/A)": "0.0765",
-            "Internal Resistance (mΩ)": "286.0"
+            "Internal Resistance (mΩ)": "286.0",
+            "Peak Current (A)": "36.0"
         },
         "134": {
             "Torque Constant (Nm/A)": "0.0714",
-            "Internal Resistance (mΩ)": "250.0"
+            "Internal Resistance (mΩ)": "250.0",
+            "Peak Current (A)": "38.0"
         },
         "145": {
             "Torque Constant (Nm/A)": "0.066",
-            "Internal Resistance (mΩ)": "216.0"
+            "Internal Resistance (mΩ)": "216.0",
+            "Peak Current (A)": "41.0"
         },
         "157": {
             "Torque Constant (Nm/A)": "0.0609",
-            "Internal Resistance (mΩ)": "184.0"
+            "Internal Resistance (mΩ)": "184.0",
+            "Peak Current (A)": "45.0"
         },
         "171": {
             "Torque Constant (Nm/A)": "0.056",
-            "Internal Resistance (mΩ)": "155.0"
+            "Internal Resistance (mΩ)": "155.0",
+            "Peak Current (A)": "49.0"
         },
         "188": {
             "Torque Constant (Nm/A)": "0.0509",
-            "Internal Resistance (mΩ)": "129.0"
+            "Internal Resistance (mΩ)": "129.0",
+            "Peak Current (A)": "54.0"
         },
         "198": {
             "Torque Constant (Nm/A)": "0.0483",
-            "Internal Resistance (mΩ)": "117.0"
+            "Internal Resistance (mΩ)": "117.0",
+            "Peak Current (A)": "57.0"
         },
         "209": {
             "Torque Constant (Nm/A)": "0.0458",
-            "Internal Resistance (mΩ)": "105.0"
+            "Internal Resistance (mΩ)": "105.0",
+            "Peak Current (A)": "60.0"
         },
         "221": {
             "Torque Constant (Nm/A)": "0.0433",
-            "Internal Resistance (mΩ)": "94.0"
+            "Internal Resistance (mΩ)": "94.0",
+            "Peak Current (A)": "63.0"
         },
         "235": {
             "Torque Constant (Nm/A)": "0.0407",
-            "Internal Resistance (mΩ)": "83.0"
+            "Internal Resistance (mΩ)": "83.0",
+            "Peak Current (A)": "67.0"
         },
         "251": {
             "Torque Constant (Nm/A)": "0.0381",
-            "Internal Resistance (mΩ)": "74.0"
+            "Internal Resistance (mΩ)": "74.0",
+            "Peak Current (A)": "72.0"
         },
         "269": {
             "Torque Constant (Nm/A)": "0.0356",
-            "Internal Resistance (mΩ)": "64.0"
+            "Internal Resistance (mΩ)": "64.0",
+            "Peak Current (A)": "77.0"
         },
         "289": {
             "Torque Constant (Nm/A)": "0.0331",
-            "Internal Resistance (mΩ)": "56.0"
+            "Internal Resistance (mΩ)": "56.0",
+            "Peak Current (A)": "83.0"
         },
         "314": {
             "Torque Constant (Nm/A)": "0.0305",
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Peak Current (A)": "90.0"
         },
         "342": {
             "Torque Constant (Nm/A)": "0.028",
-            "Internal Resistance (mΩ)": "40.0"
+            "Internal Resistance (mΩ)": "40.0",
+            "Peak Current (A)": "98.0"
         },
         "376": {
             "Torque Constant (Nm/A)": "0.0254",
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Peak Current (A)": "108.0"
         },
         "418": {
             "Torque Constant (Nm/A)": "0.0229",
-            "Internal Resistance (mΩ)": "27.0"
+            "Internal Resistance (mΩ)": "27.0",
+            "Peak Current (A)": "120.0"
         },
         "470": {
             "Torque Constant (Nm/A)": "0.0204",
-            "Internal Resistance (mΩ)": "22.0"
+            "Internal Resistance (mΩ)": "22.0",
+            "Peak Current (A)": "135.0"
         },
         "538": {
             "Torque Constant (Nm/A)": "0.0178",
-            "Internal Resistance (mΩ)": "17.0"
+            "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "154.0"
         },
         "627": {
             "Torque Constant (Nm/A)": "0.0153",
-            "Internal Resistance (mΩ)": "13.0"
+            "Internal Resistance (mΩ)": "13.0",
+            "Peak Current (A)": "179.0"
         },
         "753": {
             "Torque Constant (Nm/A)": "0.0127",
-            "Internal Resistance (mΩ)": "9.0"
+            "Internal Resistance (mΩ)": "9.0",
+            "Peak Current (A)": "215.0"
         },
         "941": {
             "Torque Constant (Nm/A)": "0.0102",
-            "Internal Resistance (mΩ)": "6.0"
+            "Internal Resistance (mΩ)": "6.0",
+            "Peak Current (A)": "269.0"
         },
         "1254": {
             "Torque Constant (Nm/A)": "0.0076",
-            "Internal Resistance (mΩ)": "4.0"
+            "Internal Resistance (mΩ)": "4.0",
+            "Peak Current (A)": "359.0"
         },
         "1882": {
             "Torque Constant (Nm/A)": "0.0051",
-            "Internal Resistance (mΩ)": "2.0"
+            "Internal Resistance (mΩ)": "2.0",
+            "Peak Current (A)": "538.0"
         },
         "3763": {
             "Torque Constant (Nm/A)": "0.0025",
-            "Internal Resistance (mΩ)": "1.0"
+            "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "1076.0"
         }
     }
 }

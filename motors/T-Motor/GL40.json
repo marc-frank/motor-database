@@ -21,7 +21,7 @@
     "Rated Torque (Nm)": "0.25",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "16.0",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
@@ -63,13 +63,18 @@
             "Back-EMF Constant (V/krpm)": "15.0",
             "Torque Constant (Nm/A)": "0.15",
             "Peak Torque (Nm)": "0.5",
-            "Internal Resistance (mΩ)": "4500.0"
+            "Internal Resistance (mΩ)": "4500.0",
+            "Continuous Current (A)": "1.62",
+            "Peak Current (A)": "3.3",
+            "Continuous Power (W)": "12.0"
         },
         "210": {
             "Back-EMF Constant (V/krpm)": "4.88",
             "Torque Constant (Nm/A)": "0.05",
             "Peak Torque (Nm)": "0.75",
-            "Internal Resistance (mΩ)": "500.0"
+            "Internal Resistance (mΩ)": "500.0",
+            "Continuous Current (A)": "4.9",
+            "Peak Current (A)": "14.9"
         }
     }
 }
