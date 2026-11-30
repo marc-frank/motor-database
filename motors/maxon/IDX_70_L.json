@@ -3,7 +3,7 @@
     "Manufacturer": "maxon",
     "Name": "IDX 70 L",
     "Application": "Industrial",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -43,11 +43,13 @@
     "Per-KV Values": {
         "58.2": {
             "Internal Resistance (mΩ)": "71.8",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y558B"
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y558B",
+            "Price ($)": "1799.85"
         },
         "51.4": {
             "Internal Resistance (mΩ)": "101.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y574B"
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-L-MOTOR/IDX70LA0STD4Y574B",
+            "Price ($)": "1220.94"
         }
     }
 }
