@@ -16,9 +16,24 @@
         "10000",
         "11000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -54,10 +69,12 @@
             "Connector": "JST-1.25"
         },
         "9000": {
+            "Cell Count (S)": "2",
             "Cable length (mm)": "not published",
             "Connector": "JST-1.25"
         },
         "10000": {
+            "Cell Count (S)": "2-3",
             "Cable length (mm)": "not published",
             "Connector": "JST-1.25"
         }

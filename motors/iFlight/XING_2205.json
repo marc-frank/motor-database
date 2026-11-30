@@ -16,9 +16,24 @@
         "2450",
         "3200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -51,12 +66,16 @@
     "Per-KV Values": {
         "2300": {
             "Internal Resistance (mΩ)": "72.41",
+            "Peak Current (A)": "17.91",
+            "Peak Power (W)": "451.33",
             "Overall Length (mm)": "29.5",
             "Weight (incl. Cable) (g)": "23.7",
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "2450": {
             "Internal Resistance (mΩ)": "77.4",
+            "Peak Current (A)": "38.43",
+            "Peak Power (W)": "910.0",
             "Length (mm)": "16.0",
             "Overall Length (mm)": "29.55",
             "Weight (incl. Cable) (g)": "25.3",
@@ -64,6 +83,9 @@
         },
         "3200": {
             "Internal Resistance (mΩ)": "50.63",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "33.06",
+            "Peak Power (W)": "548.1",
             "Overall Length (mm)": "29.55",
             "Weight (incl. Cable) (g)": "24.6",
             "Shaft Diameter (external) (mm)": "4.0"

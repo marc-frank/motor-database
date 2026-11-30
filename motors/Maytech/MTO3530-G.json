@@ -16,9 +16,24 @@
         "1400",
         "1700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -47,5 +62,19 @@
     "Mounting Pattern Diameter (mm)": "19.0, 25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://maytech.cn/products/brushless-3530-1100-1400-1700-kv-sensorless-outrunner-motor-for-rc-hobby-airplane-helicopter"
+    "Link": "https://maytech.cn/products/brushless-3530-1100-1400-1700-kv-sensorless-outrunner-motor-for-rc-hobby-airplane-helicopter",
+    "Per-KV Values": {
+        "1100": {
+            "Peak Current (A)": "21.6",
+            "Peak Power (W)": "313.0"
+        },
+        "1400": {
+            "Peak Current (A)": "30.8",
+            "Peak Power (W)": "446.0"
+        },
+        "1700": {
+            "Peak Current (A)": "33.1",
+            "Peak Power (W)": "480.0"
+        }
+    }
 }

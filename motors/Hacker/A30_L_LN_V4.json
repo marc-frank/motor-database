@@ -15,9 +15,24 @@
         "1000",
         "800"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,10 +65,12 @@
     "Per-KV Values": {
         "1000": {
             "Internal Resistance (mΩ)": "30",
+            "Peak Power (W)": "500.0",
             "Link": "https://www.hacker-motor-shop.com/A30-12-L-LN-V4-kv1000.htm?a=article&ProdNr=10109252&p=1228"
         },
         "800": {
             "Internal Resistance (mΩ)": "36",
+            "Peak Power (W)": "600.0",
             "Link": "https://www.hacker-motor-shop.com/A30-14-L-LN-V4-kv800.htm?ProdNr=10109253&a=article&p=1228"
         }
     }

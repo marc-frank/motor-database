@@ -15,9 +15,24 @@
         "1500",
         "3550"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "not published",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://www.mepsking.shop/neon-2203-5-fpv-brushless-motor.html",
     "Per-KV Values": {
         "1500": {
-            "Internal Resistance (mΩ)": "246"
+            "Internal Resistance (mΩ)": "246",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "8.7",
+            "Peak Power (W)": "206.7"
         },
         "3550": {
-            "Internal Resistance (mΩ)": "80"
+            "Internal Resistance (mΩ)": "80",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "29.5",
+            "Peak Power (W)": "461.3"
         }
     }
 }

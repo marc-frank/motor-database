@@ -15,9 +15,24 @@
         "330",
         "560"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -51,11 +66,15 @@
         "330": {
             "Price ($)": "62.00",
             "Internal Resistance (mΩ)": "62.7",
+            "Peak Current (A)": "54.73",
+            "Peak Power (W)": "2292.6",
             "Weight (incl. Cable) (g)": "295.0"
         },
         "560": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "32.8",
+            "Peak Current (A)": "97.06",
+            "Peak Power (W)": "3219.5",
             "Weight (incl. Cable) (g)": "294.0"
         }
     }

@@ -16,9 +16,24 @@
         "3100",
         "5200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -47,5 +62,17 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.flashhobby.com/a1204-brushless-dc-motor.html"
+    "Link": "https://www.flashhobby.com/a1204-brushless-dc-motor.html",
+    "Per-KV Values": {
+        "3100": {
+            "Rated Voltage (V)": "7.4-15.0",
+            "Cell Count (S)": "2-4",
+            "Peak Power (W)": "77.0"
+        },
+        "5200": {
+            "Rated Voltage (V)": "7.4-12.0",
+            "Cell Count (S)": "2-3",
+            "Peak Power (W)": "109.0"
+        }
+    }
 }

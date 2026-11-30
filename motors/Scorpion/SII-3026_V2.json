@@ -16,9 +16,24 @@
         "890",
         "1190"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
-    "Enamel Type": "Winding wire rated 180 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Aluminium",
     "Bell Type": "Assembled Bell",
@@ -51,16 +66,22 @@
     "Per-KV Values": {
         "710": {
             "Internal Resistance (mΩ)": "22.0",
+            "Continuous Current (A)": "60.0",
+            "Continuous Power (W)": "1000.0",
             "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-710KV/"
         },
         "890": {
             "Internal Resistance (mΩ)": "14.0",
+            "Continuous Current (A)": "70.0",
+            "Continuous Power (W)": "1025.0",
             "Winding Type": "Delta (7D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-890KV/"
         },
         "1190": {
             "Internal Resistance (mΩ)": "8.0",
+            "Continuous Current (A)": "80.0",
+            "Continuous Power (W)": "1050.0",
             "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3026-1190KV/"
         }

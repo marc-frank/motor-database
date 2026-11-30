@@ -15,9 +15,24 @@
         "250",
         "550"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,14 @@
     "Link": "https://www.surpass-hobby.com/f5055-motor/",
     "Per-KV Values": {
         "250": {
-            "Internal Resistance (mΩ)": "62.0"
+            "Internal Resistance (mΩ)": "62.0",
+            "Peak Current (A)": "37.0",
+            "Peak Power (W)": "1550.0"
         },
         "550": {
-            "Internal Resistance (mΩ)": "17.0"
+            "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "91.0",
+            "Peak Power (W)": "2000.0"
         }
     }
 }

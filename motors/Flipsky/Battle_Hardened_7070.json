@@ -16,9 +16,24 @@
         "140",
         "170"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "9.5",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6-18",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "100.0",
+    "Continuous Power (W)": "2200.0",
+    "Peak Power (W)": "4200.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,6 +65,7 @@
     "Link": "https://flipsky.net/products/flipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-7070-110kv-140kv-170kv-4200w",
     "Per-KV Values": {
         "110": {
+            "Torque Constant (Nm/A)": "0.0958",
             "Internal Resistance (mΩ)": "54.0"
         },
         "140": {

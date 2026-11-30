@@ -15,9 +15,24 @@
         "1780",
         "1980"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
-    "Enamel Type": "Wire insulation class C (220 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "R",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://www.hobbywing.com/en/products/xrotor-22075",
     "Per-KV Values": {
         "1780": {
-            "Internal Resistance (mΩ)": "76.0"
+            "Internal Resistance (mΩ)": "76.0",
+            "Peak Current (A)": "41.0",
+            "Continuous Power (W)": "130.0",
+            "Peak Power (W)": "988.0"
         },
         "1980": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Peak Current (A)": "49.0",
+            "Continuous Power (W)": "150.0",
+            "Peak Power (W)": "1166.0"
         }
     }
 }

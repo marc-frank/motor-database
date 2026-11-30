@@ -17,9 +17,24 @@
         "14.1",
         "15.5"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
-    "Enamel Type": "Insulation class F (155 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "IP64",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,47 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
     "Per-KV Values": {
         "6.8": {
-            "Internal Resistance (mΩ)": "1410.0"
+            "Back-EMF Constant (V/krpm)": "147.0",
+            "Torque Constant (Nm/A)": "2.28",
+            "Rated Torque (Nm)": "20.1",
+            "Peak Torque (Nm)": "53.0",
+            "Internal Resistance (mΩ)": "1410.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "8.9",
+            "Peak Current (A)": "27.5",
+            "Continuous Power (W)": "3430.0"
         },
         "9.3": {
-            "Internal Resistance (mΩ)": "750.0"
+            "Back-EMF Constant (V/krpm)": "107.0",
+            "Torque Constant (Nm/A)": "1.66",
+            "Rated Torque (Nm)": "20.4",
+            "Peak Torque (Nm)": "54.0",
+            "Internal Resistance (mΩ)": "750.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "12.5",
+            "Peak Current (A)": "38.4",
+            "Continuous Power (W)": "4110.0"
         },
         "14.1": {
-            "Internal Resistance (mΩ)": "360.0"
+            "Back-EMF Constant (V/krpm)": "71.0",
+            "Torque Constant (Nm/A)": "1.1",
+            "Rated Torque (Nm)": "19.8",
+            "Peak Torque (Nm)": "53.0",
+            "Internal Resistance (mΩ)": "360.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "18.2",
+            "Peak Current (A)": "56.0",
+            "Continuous Power (W)": "3980.0"
         },
         "15.5": {
-            "Internal Resistance (mΩ)": "300.0"
+            "Torque Constant (Nm/A)": "0.99",
+            "Rated Torque (Nm)": "20.0",
+            "Peak Torque (Nm)": "53.0",
+            "Internal Resistance (mΩ)": "300.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "20.2",
+            "Peak Current (A)": "62.0",
+            "Continuous Power (W)": "4030.0"
         }
     }
 }

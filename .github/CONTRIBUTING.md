@@ -114,6 +114,36 @@ Consistent values keep sorting and filtering on the website working.
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
 
+### Voltage, current and power ratings
+
+- **`Rated Voltage (V)`**: the rated or nominal operating voltage, a number such as `"48.0"`, or the range the maker gives: `"24.0-48.0"`.
+- **`Cell Count (S)`**: the LiPo cell count a hobby motor is rated for, a whole number or a range: `"6"`, `"4-6"` (from "4-6S" or "Lipo cells: 4-6S"). Fill it as published; don't convert it to or from `Rated Voltage (V)`.
+- **`Continuous Current (A)`** and **`Continuous Power (W)`**: the rated or maximum continuous values.
+- **`Peak Current (A)`** and **`Peak Power (W)`**: the peak, burst or "max" values. Store the number as published, whatever its duration (FPV makers' "max current" is usually a few seconds; industrial makers' peak is often 1-3 s). If the maker states the duration, mention it in the pull request, not in the value.
+- FPV and RC makers often publish only a "max current" and "max power": that's the peak pair. Use the continuous fields only for values the maker calls continuous or rated.
+- These usually differ per KV, so set them in `Per-KV Values` when they do.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Cell Count (S)`: `"4-6S"` | `"4-6"` |
+| `Rated Voltage (V)`: `"24-48 V"` | `"24.0-48.0"` |
+| `Peak Current (A)`: `"45A (10s)"` | `"45.0"` (duration in the pull request) |
+
+### Back-EMF and torque
+
+`KV (RPM/V)` stays the field for comparing motors. Many industrial, robotics and EV makers publish a back-EMF constant (Ke) or torque constant (Kt) instead of, or as well as, KV. Store those as published, in their own fields:
+
+- **`Back-EMF Constant (V/krpm)`**: Ke, line to line, in volts per 1000 rpm. mV/rpm is the same number; V/(rad/s) is multiplied by 104.72. Only change the unit like this: never convert between RMS and peak, and never fill it by inverting KV, or KV by inverting it.
+- **`Back-EMF Basis`**: `RMS` or `Peak` (amplitude), whichever the maker states for the line-to-line value. Set it whenever the constant is set; if the maker doesn't say, leave the constant's basis `""` and mention it in the pull request.
+- **`Torque Constant (Nm/A)`**: Kt in Nm/A (mNm/A ÷ 1000), as published.
+- **`Rated Torque (Nm)`**: the rated or continuous torque. **`Peak Torque (Nm)`**: the peak or maximum torque. For a geared motor, the torque at the output shaft if that's what the maker gives; say which in the pull request.
+- These usually differ per winding, so set them in `Per-KV Values` when they do.
+
+| ❌ | ✅ |
+| --- | --- |
+| `"6.8 Vrms/krpm"` | `Back-EMF Constant (V/krpm)`: `"6.8"`, `Back-EMF Basis`: `"RMS"` |
+| `Torque Constant (Nm/A)`: `"65 mNm/A"` | `"0.065"` |
+| Ke computed from KV | `""` |
 ### Winding Type
 
 - The termination first, then the wire, comma-separated; either part alone is fine.
@@ -163,6 +193,20 @@ What the motor is made for, as the maker markets it (product category, series pa
 
 Example: `"RC Airplane, Multirotor"`. The check rejects other values; open an issue to propose a new one.
 
+### Insulation, temperature, IP rating and cooling
+
+- **`Enamel Type`** is the wire's enamel or coating material only (e.g. `Polyimide`). An insulation class or temperature rating goes in the fields below, not here.
+- **`Insulation Class`**: the thermal class of the winding insulation (IEC 60085), one of `A`, `E`, `B`, `F`, `H`, `N` (200 °C), `R` (220 °C) or `250`. Use the letter for the 200 and 220 °C classes; a maker's "class C (220 °C)" is `R`.
+- **`Max Winding Temperature (°C)`**: the highest rated winding or winding-wire temperature, a number such as `"180.0"`. Fill it only with a temperature the maker states; don't derive it from the insulation class.
+- **`IP Rating`**: the ingress protection code as published, `IP` and two characters (a digit or `X`), plus `K` for the ISO 20653 road-vehicle ratings: `IP65`, `IPX7`, `IP69K`, `IP6K9K`. Several codes are comma-separated: `"IP65, IP67"`. "Waterproof" without a code isn't a rating.
+- **`Cooling`**: one or more of `Air` (including fan-cooled and open motors cooled by the propeller's airflow), `Liquid` (water or coolant jacket), `Oil`, `Conduction` (heat leaves through the mount), comma-separated, primary first. A motor sold in air- and liquid-cooled versions gets the value of the version in its file.
+
+| ❌ | ✅ |
+| --- | --- |
+| `Enamel Type`: `"Polyimide, class H"` | `Enamel Type`: `"Polyimide"`, `Insulation Class`: `"H"` |
+| `Max Winding Temperature (°C)`: `"180 °C"` | `"180.0"` |
+| `IP Rating`: `"IP 67"` | `"IP67"` |
+| `Cooling`: `"water cooled"` | `"Liquid"` |
 ### Sensors and integrated controller
 
 They tell apart versions of a motor that differ in what's built in, which changes its weight, price and connectors. A motor sold with and without a sensor or drive gets one file per version, as the maker lists them.

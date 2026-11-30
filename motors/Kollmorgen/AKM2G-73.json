@@ -16,9 +16,24 @@
         "4.5",
         "7.1"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
-    "Enamel Type": "Insulation class F (155 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "IP54, IP65",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,15 +65,36 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "3.0": {
+            "Back-EMF Constant (V/krpm)": "328.0",
+            "Torque Constant (Nm/A)": "4.90",
+            "Rated Torque (Nm)": "56.6",
+            "Peak Torque (Nm)": "127.3",
             "Internal Resistance (mΩ)": "1240.0",
+            "Continuous Current (A)": "11.6",
+            "Peak Current (A)": "29.0",
+            "Continuous Power (W)": "6890.0",
             "Length (mm)": "237.00"
         },
         "4.5": {
+            "Back-EMF Constant (V/krpm)": "221.0",
+            "Torque Constant (Nm/A)": "3.30",
+            "Rated Torque (Nm)": "57.9",
+            "Peak Torque (Nm)": "129.6",
             "Internal Resistance (mΩ)": "537.0",
+            "Continuous Current (A)": "17.6",
+            "Peak Current (A)": "43.9",
+            "Continuous Power (W)": "9300.0",
             "Length (mm)": "237.00"
         },
         "7.1": {
+            "Back-EMF Constant (V/krpm)": "140.0",
+            "Torque Constant (Nm/A)": "2.09",
+            "Rated Torque (Nm)": "57.1",
+            "Peak Torque (Nm)": "128.1",
             "Internal Resistance (mΩ)": "217.0",
+            "Continuous Current (A)": "27.4",
+            "Peak Current (A)": "68.5",
+            "Continuous Power (W)": "10300.0",
             "Length (mm)": "212.20"
         }
     }

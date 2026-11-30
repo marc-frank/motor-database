@@ -15,9 +15,24 @@
         "7900",
         "3040"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "1.5",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,11 +64,19 @@
     "Link": "",
     "Per-KV Values": {
         "7900": {
+            "Torque Constant (Nm/A)": "0.00121",
+            "Rated Torque (Nm)": "0.000334",
             "Internal Resistance (mΩ)": "8720.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.314",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX06-SPEED/ECXZ06M1VF44N1IL1D564A"
         },
         "3040": {
+            "Torque Constant (Nm/A)": "0.00314",
+            "Rated Torque (Nm)": "0.000322",
             "Internal Resistance (mΩ)": "63800.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.116",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX06-SPEED/ECXZ06M1VF44N1IL1D659A"
         }
     }

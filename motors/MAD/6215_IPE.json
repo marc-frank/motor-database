@@ -15,9 +15,24 @@
         "170",
         "320"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 180 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://www.mad-motor.com/products/mad-components-6215-ipe-waterproof-brushless-motor-for-drone-sprayer-fora-griculture?VariantsId=10374",
     "Per-KV Values": {
         "170": {
-            "Internal Resistance (mΩ)": "43.0"
+            "Internal Resistance (mΩ)": "43.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "59.7",
+            "Peak Power (W)": "2808.0"
         },
         "320": {
-            "Internal Resistance (mΩ)": "20.0"
+            "Internal Resistance (mΩ)": "20.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "73.0",
+            "Peak Power (W)": "1660.0"
         }
     }
 }

@@ -15,9 +15,24 @@
         "4400",
         "5600"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,11 +65,13 @@
     "Per-KV Values": {
         "4400": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0098-00.jpg",
+            "Cell Count (S)": "2-4",
             "Weight (incl. Cable) (g)": "146.5",
             "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-4400kv-motor-060-0098-00"
         },
         "5600": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0099-00.jpg",
+            "Cell Count (S)": "2-3",
             "Weight (incl. Cable) (g)": "144.6",
             "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1010-5600kv-motor-060-0099-00"
         }

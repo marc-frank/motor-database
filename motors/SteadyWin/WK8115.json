@@ -15,9 +15,24 @@
         "47.8",
         "14.8"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,22 @@
     "Link": "https://www.steadywin.cn/en/h-pd-67.html",
     "Per-KV Values": {
         "47.8": {
-            "Internal Resistance (mΩ)": "350.0"
+            "Torque Constant (Nm/A)": "0.19",
+            "Rated Torque (Nm)": "1.1",
+            "Peak Torque (Nm)": "5.17",
+            "Internal Resistance (mΩ)": "350.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.8",
+            "Peak Current (A)": "33.1"
         },
         "14.8": {
-            "Internal Resistance (mΩ)": "3810.0"
+            "Torque Constant (Nm/A)": "0.67",
+            "Rated Torque (Nm)": "1.26",
+            "Peak Torque (Nm)": "4.11",
+            "Internal Resistance (mΩ)": "3810.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.1",
+            "Peak Current (A)": "6.6"
         }
     }
 }

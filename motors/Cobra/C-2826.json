@@ -17,9 +17,24 @@
         "930",
         "760"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -53,6 +68,8 @@
         "1470": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2826-6-v2-l.jpg",
             "Internal Resistance (mΩ)": "18.0",
+            "Continuous Current (A)": "65.0",
+            "Continuous Power (W)": "960.0",
             "Winding Type": "Delta (6D)",
             "Cable Gauge (AWG)": "14",
             "Link": "https://innov8tivedesigns.com/cobra-c-2826-6-brushless-motor-kv-1470.html"
@@ -60,6 +77,8 @@
         "1130": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2826-8-v2-l.jpg",
             "Internal Resistance (mΩ)": "25.0",
+            "Continuous Current (A)": "55.0",
+            "Continuous Power (W)": "810.0",
             "Winding Type": "Delta (8D)",
             "Cable Gauge (AWG)": "not published",
             "Link": "https://innov8tivedesigns.com/cobra-c-2826-8-brushless-motor-kv-1130.html"
@@ -67,6 +86,8 @@
         "930": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2826-10-v2-l.jpg",
             "Internal Resistance (mΩ)": "32.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "830.0",
             "Winding Type": "Delta (10D)",
             "Cable Gauge (AWG)": "not published",
             "Link": "https://innov8tivedesigns.com/cobra-c-2826-10-brushless-motor-kv-930.html"
@@ -74,6 +95,8 @@
         "760": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-2826-12-v2-l.jpg",
             "Internal Resistance (mΩ)": "45.0",
+            "Continuous Current (A)": "42.0",
+            "Continuous Power (W)": "780.0",
             "Winding Type": "Delta (12D)",
             "Cable Gauge (AWG)": "not published",
             "Link": "https://innov8tivedesigns.com/cobra-c-2826-12-brushless-motor-kv-760.html"

@@ -15,9 +15,24 @@
         "2800",
         "3650"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "53.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,15 @@
     "Link": "https://www.flashhobby.com/a1408-m5-brushless-dc-motor.html",
     "Per-KV Values": {
         "2800": {
-            "Internal Resistance (mΩ)": "160.0"
+            "Internal Resistance (mΩ)": "160.0",
+            "Rated Voltage (V)": "20.0",
+            "Cell Count (S)": "5"
         },
         "3650": {
-            "Internal Resistance (mΩ)": "109.0"
+            "Internal Resistance (mΩ)": "109.0",
+            "Rated Voltage (V)": "16.0",
+            "Cell Count (S)": "4",
+            "Peak Power (W)": "365.0"
         }
     }
 }

@@ -18,9 +18,24 @@
         "3300",
         "4200"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated to 240 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "240.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -53,22 +68,37 @@
     "Per-KV Values": {
         "1650": {
             "Internal Resistance (mΩ)": "232",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "15.59",
+            "Peak Power (W)": "380.8",
             "Weight (incl. Cable) (g)": "20.8"
         },
         "2200": {
             "Internal Resistance (mΩ)": "160",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "19.43",
+            "Peak Power (W)": "466.5",
             "Weight (incl. Cable) (g)": "not published"
         },
         "2650": {
             "Internal Resistance (mΩ)": "120",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "27.64",
+            "Peak Power (W)": "441.24",
             "Weight (incl. Cable) (g)": "not published"
         },
         "3300": {
             "Internal Resistance (mΩ)": "80",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "29.78",
+            "Peak Power (W)": "475.1",
             "Weight (incl. Cable) (g)": "not published"
         },
         "4200": {
             "Internal Resistance (mΩ)": "65",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "35.21",
+            "Peak Power (W)": "567.23",
             "Weight (incl. Cable) (g)": "20.8"
         }
     }

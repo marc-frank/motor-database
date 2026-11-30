@@ -15,9 +15,24 @@
         "2400",
         "3400"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,9 +64,15 @@
     "Link": "https://www.t-hobby.com/products/p1804",
     "Per-KV Values": {
         "2400": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "16.0",
+            "Peak Power (W)": "379.8",
             "Weight (incl. Cable) (g)": "14.3"
         },
         "3400": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "20.2",
+            "Peak Power (W)": "318.3",
             "Weight (incl. Cable) (g)": "14.9"
         }
     }

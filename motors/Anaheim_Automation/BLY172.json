@@ -17,9 +17,24 @@
         "299",
         "200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
-    "Enamel Type": "Insulation class B",
+    "Enamel Type": "not published",
+    "Insulation Class": "B",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,19 +66,47 @@
     "Link": "",
     "Per-KV Values": {
         "1111": {
+            "Back-EMF Constant (V/krpm)": "0.9",
+            "Torque Constant (Nm/A)": "0.01102",
+            "Rated Torque (Nm)": "0.06991",
+            "Peak Torque (Nm)": "0.2118",
             "Internal Resistance (mΩ)": "90.0",
+            "Rated Voltage (V)": "17.0",
+            "Continuous Current (A)": "6.4",
+            "Continuous Power (W)": "70.0",
             "Link": "https://anaheimautomation.com/bly172s-17v-9500.html"
         },
         "524": {
+            "Back-EMF Constant (V/krpm)": "1.91",
+            "Torque Constant (Nm/A)": "0.02599",
+            "Rated Torque (Nm)": "0.1095",
+            "Peak Torque (Nm)": "0.03531",
             "Internal Resistance (mΩ)": "330.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.23",
+            "Continuous Power (W)": "69.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-6000.html"
         },
         "299": {
+            "Back-EMF Constant (V/krpm)": "3.35",
+            "Torque Constant (Nm/A)": "0.04103",
+            "Rated Torque (Nm)": "0.1271",
+            "Peak Torque (Nm)": "0.3813",
             "Internal Resistance (mΩ)": "800.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.5",
+            "Continuous Power (W)": "53.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-4000.html"
         },
         "200": {
+            "Back-EMF Constant (V/krpm)": "5.0",
+            "Torque Constant (Nm/A)": "0.062",
+            "Rated Torque (Nm)": "0.2",
+            "Peak Torque (Nm)": "0.4519",
             "Internal Resistance (mΩ)": "1600.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.6",
+            "Continuous Power (W)": "41.0",
             "Link": "https://anaheimautomation.com/bly172s-24v-2000.html"
         }
     }

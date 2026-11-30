@@ -17,9 +17,24 @@
         "800",
         "1050"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,20 @@
     "Link": "https://www.xnovamotors.com/new-xnova-3215-cinelifter-line-motor-series-1050kv_800kv_700kv_430kv/",
     "Per-KV Values": {
         "1050": {
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Cell Count (S)": "6"
         },
         "800": {
-            "Internal Resistance (mΩ)": "46.0"
+            "Internal Resistance (mΩ)": "46.0",
+            "Cell Count (S)": "8"
         },
         "700": {
-            "Internal Resistance (mΩ)": "56.0"
+            "Internal Resistance (mΩ)": "56.0",
+            "Cell Count (S)": "8"
         },
         "430": {
-            "Internal Resistance (mΩ)": "120.0"
+            "Internal Resistance (mΩ)": "120.0",
+            "Cell Count (S)": "12"
         }
     }
 }

@@ -16,9 +16,24 @@
         "0.51",
         "0.82"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "1329.0",
+    "Peak Torque (Nm)": "3932.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Encapsulated stator windings",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "Conduction",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,31 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "0.46": {
-            "Internal Resistance (mΩ)": "640.0"
+            "Back-EMF Constant (V/krpm)": "2188.0",
+            "Torque Constant (Nm/A)": "36.2",
+            "Internal Resistance (mΩ)": "640.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "38.6",
+            "Peak Current (A)": "140.0",
+            "Continuous Power (W)": "20100.0"
         },
         "0.51": {
-            "Internal Resistance (mΩ)": "495.0"
+            "Back-EMF Constant (V/krpm)": "1945.0",
+            "Torque Constant (Nm/A)": "32.2",
+            "Internal Resistance (mΩ)": "495.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "44.0",
+            "Peak Current (A)": "157.0",
+            "Continuous Power (W)": "18810.0"
         },
         "0.82": {
-            "Internal Resistance (mΩ)": "195.0"
+            "Back-EMF Constant (V/krpm)": "1216.0",
+            "Torque Constant (Nm/A)": "20.1",
+            "Internal Resistance (mΩ)": "195.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "70.0",
+            "Peak Current (A)": "253.0",
+            "Continuous Power (W)": "17420.0"
         }
     }
 }

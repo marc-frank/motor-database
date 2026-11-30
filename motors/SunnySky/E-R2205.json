@@ -15,9 +15,24 @@
         "2300",
         "2500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,12 +66,16 @@
         "2300": {
             "Price ($)": "17.90",
             "Internal Resistance (mΩ)": "53.0",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "670.0",
             "Weight (incl. Cable) (g)": "30.5",
             "Weight (excl. Cable) (g)": "27.5"
         },
         "2500": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "46.7",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "756.0",
             "Weight (incl. Cable) (g)": "30.0",
             "Weight (excl. Cable) (g)": "27.0"
         }

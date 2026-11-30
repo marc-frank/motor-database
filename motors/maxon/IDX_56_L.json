@@ -15,9 +15,24 @@
         "144",
         "114"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "400.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "IP65",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,11 +64,19 @@
     "Link": "",
     "Per-KV Values": {
         "144": {
+            "Torque Constant (Nm/A)": "0.0662",
+            "Rated Torque (Nm)": "1.04",
             "Internal Resistance (mΩ)": "93.8",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "14.8",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y543B"
         },
         "114": {
+            "Torque Constant (Nm/A)": "0.0836",
+            "Rated Torque (Nm)": "0.897",
             "Internal Resistance (mΩ)": "146.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "10.3",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-56-MOTOR/IDX-56-L-MOTOR/IDX56LA0STD4Y566B"
         }
     }

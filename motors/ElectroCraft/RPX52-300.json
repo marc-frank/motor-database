@@ -16,9 +16,24 @@
         "227",
         "115"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.2",
+    "Peak Torque (Nm)": "0.7",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,15 +66,30 @@
     "Per-KV Values": {
         "417": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "150.0"
+            "Back-EMF Constant (V/krpm)": "2.4",
+            "Torque Constant (Nm/A)": "0.019",
+            "Internal Resistance (mΩ)": "150.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "13.7",
+            "Peak Current (A)": "36.8"
         },
         "227": {
             "Price ($)": "447.30",
-            "Internal Resistance (mΩ)": "460.0"
+            "Back-EMF Constant (V/krpm)": "4.4",
+            "Torque Constant (Nm/A)": "0.0402",
+            "Internal Resistance (mΩ)": "460.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.8",
+            "Peak Current (A)": "17.4"
         },
         "115": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "1740.0"
+            "Back-EMF Constant (V/krpm)": "8.7",
+            "Torque Constant (Nm/A)": "0.0817",
+            "Internal Resistance (mΩ)": "1740.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "3.5",
+            "Peak Current (A)": "8.6"
         }
     }
 }

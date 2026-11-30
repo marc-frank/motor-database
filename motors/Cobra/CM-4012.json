@@ -15,9 +15,24 @@
         "450",
         "300"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,6 +66,8 @@
         "450": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4012-20-l.jpg",
             "Internal Resistance (mΩ)": "57.0",
+            "Continuous Current (A)": "30.0",
+            "Continuous Power (W)": "670.0",
             "Winding Type": "Wye (20Y)",
             "Weight (incl. Cable) (g)": "141.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4012-20-brushless-motor-kv-450.html"
@@ -58,6 +75,8 @@
         "300": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4012-30-l.jpg",
             "Internal Resistance (mΩ)": "124.0",
+            "Continuous Current (A)": "22.0",
+            "Continuous Power (W)": "4900.0",
             "Winding Type": "Wye (30Y)",
             "Weight (incl. Cable) (g)": "140.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4012-30-multirotor-motor-kv-300.html"

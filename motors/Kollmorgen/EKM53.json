@@ -17,9 +17,24 @@
         "18.3",
         "26.0"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "IP67",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,48 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/ekm-series",
     "Per-KV Values": {
         "6.5": {
-            "Internal Resistance (mΩ)": "3970.0"
+            "Back-EMF Constant (V/krpm)": "154.0",
+            "Torque Constant (Nm/A)": "2.39",
+            "Rated Torque (Nm)": "11.3",
+            "Peak Torque (Nm)": "29.6",
+            "Internal Resistance (mΩ)": "3970.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "4.77",
+            "Peak Current (A)": "14.3",
+            "Continuous Power (W)": "2350.0"
         },
         "12.5": {
-            "Internal Resistance (mΩ)": "1060.0"
+            "Back-EMF Constant (V/krpm)": "79.8",
+            "Torque Constant (Nm/A)": "1.24",
+            "Rated Torque (Nm)": "11.5",
+            "Peak Torque (Nm)": "30.0",
+            "Internal Resistance (mΩ)": "1060.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "9.40",
+            "Peak Current (A)": "28.1",
+            "Continuous Power (W)": "3170.0"
         },
         "18.3": {
-            "Internal Resistance (mΩ)": "510.0"
+            "Back-EMF Constant (V/krpm)": "54.7",
+            "Torque Constant (Nm/A)": "0.85",
+            "Rated Torque (Nm)": "11.3",
+            "Peak Torque (Nm)": "29.7",
+            "Internal Resistance (mΩ)": "510.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "13.4",
+            "Peak Current (A)": "40.3",
+            "Continuous Power (W)": "2700.0"
         },
         "26.0": {
-            "Internal Resistance (mΩ)": "280.0"
+            "Back-EMF Constant (V/krpm)": "38.4",
+            "Torque Constant (Nm/A)": "0.60",
+            "Rated Torque (Nm)": "11.3",
+            "Peak Torque (Nm)": "29.7",
+            "Internal Resistance (mΩ)": "280.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "19.1",
+            "Peak Current (A)": "57.4",
+            "Continuous Power (W)": "3010.0"
         }
     }
 }

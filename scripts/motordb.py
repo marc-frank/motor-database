@@ -60,12 +60,29 @@ def one_of(values, several=False, detail=False):
 
 
 # Allowed values. Keep in sync with .github/CONTRIBUTING.md.
+INSULATION_CLASSES = ("A", "E", "B", "F", "H", "N", "R", "250")
+COOLING = ("Air", "Liquid", "Oil", "Conduction")
 SENSORS = ("Hall", "Encoder", "Absolute Encoder", "Resolver", "Thermistor")
 CONTROLLERS = ("none", "ESC", "Servo Drive", "Inverter", "Motor Controller")
 
 # Fields whose values must have a set format: field -> (regex for the whole value, what it should be).
 # "" (unknown) and "not published" are always allowed. Checked at the top level and in "Per-KV Values".
 FORMATS = {
+    "Insulation Class": (one_of(INSULATION_CLASSES), f"one of {list(INSULATION_CLASSES)}"),
+    "Max Winding Temperature (°C)": (NUMBER, 'a number in °C with a decimal place, e.g. "155.0"'),
+    "IP Rating": (r"IP[0-9X]K?[0-9X]K?(?:, IP[0-9X]K?[0-9X]K?)*", 'an IP code such as "IP65", "IPX7", "IP69K" or "IP6K9K" (several comma-separated)'),
+    "Cooling": (one_of(COOLING, several=True), f"one or more of {list(COOLING)}, comma-separated"),
+    "Rated Voltage (V)": (f"{NUMBER}(?:-{NUMBER})?", 'a number in V with a decimal place or a range, e.g. "48.0" or "24.0-48.0"'),
+    "Cell Count (S)": (f"{COUNT}(?:-{COUNT})?", 'a whole number or a range, e.g. "6" or "4-6"'),
+    "Continuous Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "30.0"'),
+    "Peak Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "45.0"'),
+    "Continuous Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "500.0"'),
+    "Peak Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "1000.0"'),
+    "Back-EMF Constant (V/krpm)": (NUMBER, 'a number in V/krpm with a decimal place, e.g. "6.8"'),
+    "Back-EMF Basis": (one_of(("RMS", "Peak")), '"RMS" or "Peak"'),
+    "Torque Constant (Nm/A)": (NUMBER, 'a number in Nm/A with a decimal place, e.g. "0.065"'),
+    "Rated Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "1.2"'),
+    "Peak Torque (Nm)": (NUMBER, 'a number in Nm with a decimal place, e.g. "3.6"'),
     "Sensors": (
         "none|" + one_of(SENSORS, several=True, detail=True),
         f'"none" or one or more of {list(SENSORS)}, comma-separated, each optionally with a detail in parentheses',

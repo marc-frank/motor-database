@@ -17,9 +17,24 @@
         "1800",
         "2600"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -48,5 +63,23 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://maytech.cn/products/brushless-2822-1200-1800-2600-kv-outrunner-sensorless-motor-for-airplane-helicopter-rov"
+    "Link": "https://maytech.cn/products/brushless-2822-1200-1800-2600-kv-outrunner-sensorless-motor-for-airplane-helicopter-rov",
+    "Per-KV Values": {
+        "1200": {
+            "Peak Current (A)": "9.9",
+            "Peak Power (W)": "102.0"
+        },
+        "1400": {
+            "Peak Current (A)": "14.8",
+            "Peak Power (W)": "102.0"
+        },
+        "1800": {
+            "Peak Current (A)": "16.6",
+            "Peak Power (W)": "180.0"
+        },
+        "2600": {
+            "Peak Current (A)": "24.0",
+            "Peak Power (W)": "260.0"
+        }
+    }
 }

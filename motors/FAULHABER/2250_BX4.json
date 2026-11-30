@@ -16,9 +16,24 @@
         "354",
         "255"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Stainless Steel",
     "Bell Type": "not published",
@@ -50,13 +65,28 @@
     "Link": "https://www.faulhaber.com/en/products/series/2250bx4/",
     "Per-KV Values": {
         "502": {
-            "Internal Resistance (mΩ)": "1550.0"
+            "Back-EMF Constant (V/krpm)": "1.994",
+            "Torque Constant (Nm/A)": "0.019",
+            "Rated Torque (Nm)": "0.0262",
+            "Internal Resistance (mΩ)": "1550.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.66"
         },
         "354": {
-            "Internal Resistance (mΩ)": "3170.0"
+            "Back-EMF Constant (V/krpm)": "2.825",
+            "Torque Constant (Nm/A)": "0.027",
+            "Rated Torque (Nm)": "0.0255",
+            "Internal Resistance (mΩ)": "3170.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "1.15"
         },
         "255": {
-            "Internal Resistance (mΩ)": "5900.0"
+            "Back-EMF Constant (V/krpm)": "3.927",
+            "Torque Constant (Nm/A)": "0.0375",
+            "Rated Torque (Nm)": "0.0262",
+            "Internal Resistance (mΩ)": "5900.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.85"
         }
     }
 }

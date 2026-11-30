@@ -15,9 +15,24 @@
         "210",
         "132"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "6.5",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "5000.0",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "120.0",
+    "IP Rating": "IP20",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,12 @@
     "Link": "https://plettenbergmotors.com/product/advance-5-en/",
     "Per-KV Values": {
         "210": {
-            "Internal Resistance (mΩ)": "21.0"
+            "Internal Resistance (mΩ)": "21.0",
+            "Rated Voltage (V)": "15.0-40.0"
         },
         "132": {
-            "Internal Resistance (mΩ)": "59.0"
+            "Internal Resistance (mΩ)": "59.0",
+            "Rated Voltage (V)": "15.0-60.0"
         }
     }
 }

@@ -15,9 +15,24 @@
         "153",
         "115"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "21.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "11000.0",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "120.0",
+    "IP Rating": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -49,10 +64,12 @@
     "Link": "https://plettenbergmotors.com/product/orbit-15-en/",
     "Per-KV Values": {
         "153": {
-            "Internal Resistance (mΩ)": "10.0"
+            "Internal Resistance (mΩ)": "10.0",
+            "Rated Voltage (V)": "20.0-45.0"
         },
         "115": {
-            "Internal Resistance (mΩ)": "16.0"
+            "Internal Resistance (mΩ)": "16.0",
+            "Rated Voltage (V)": "20.0-60.0"
         }
     }
 }

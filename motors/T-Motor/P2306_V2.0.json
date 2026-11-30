@@ -15,9 +15,24 @@
         "1950",
         "2550"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://www.t-hobby.com/products/fpv-brushless-motor-p2306-v2",
     "Per-KV Values": {
         "1950": {
-            "Internal Resistance (mΩ)": "63.0"
+            "Internal Resistance (mΩ)": "63.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "39.7",
+            "Peak Power (W)": "949.0"
         },
         "2550": {
-            "Internal Resistance (mΩ)": "43.0"
+            "Internal Resistance (mΩ)": "43.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "628.0"
         }
     }
 }

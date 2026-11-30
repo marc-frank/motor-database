@@ -15,9 +15,24 @@
         "900",
         "1100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,14 @@
     "Link": "https://www.t-hobby.com/products/fixed-wing-brushless-motor-at2826-long-shaft",
     "Per-KV Values": {
         "900": {
-            "Internal Resistance (mΩ)": "24.0"
+            "Internal Resistance (mΩ)": "24.0",
+            "Peak Current (A)": "57.0",
+            "Peak Power (W)": "820.0"
         },
         "1100": {
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "59.0",
+            "Peak Power (W)": "1100.0"
         }
     }
 }

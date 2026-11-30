@@ -16,9 +16,24 @@
         "3500",
         "4000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,16 @@
     "Link": "https://www.xnovamotors.com/new-xnova-1406-racing-motor-series/",
     "Per-KV Values": {
         "3100": {
-            "Internal Resistance (mΩ)": "180.0"
+            "Internal Resistance (mΩ)": "180.0",
+            "Cell Count (S)": "3-4"
         },
         "3500": {
-            "Internal Resistance (mΩ)": "160.0"
+            "Internal Resistance (mΩ)": "160.0",
+            "Cell Count (S)": "3-4"
         },
         "4000": {
-            "Internal Resistance (mΩ)": "120.0"
+            "Internal Resistance (mΩ)": "120.0",
+            "Cell Count (S)": "3"
         }
     }
 }

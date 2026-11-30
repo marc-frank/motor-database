@@ -19,9 +19,24 @@
         "124",
         "111"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Stainless Steel",
     "Bell Type": "not published",
@@ -53,22 +68,52 @@
     "Link": "https://www.faulhaber.com/en/products/series/3268bx4/",
     "Per-KV Values": {
         "278": {
-            "Internal Resistance (mΩ)": "920.0"
+            "Back-EMF Constant (V/krpm)": "3.595",
+            "Torque Constant (Nm/A)": "0.0343",
+            "Rated Torque (Nm)": "0.0745",
+            "Internal Resistance (mΩ)": "920.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "2.63"
         },
         "220": {
-            "Internal Resistance (mΩ)": "1470.0"
+            "Back-EMF Constant (V/krpm)": "4.534",
+            "Torque Constant (Nm/A)": "0.0433",
+            "Rated Torque (Nm)": "0.072",
+            "Internal Resistance (mΩ)": "1470.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.0"
         },
         "185": {
-            "Internal Resistance (mΩ)": "2080.0"
+            "Back-EMF Constant (V/krpm)": "5.392",
+            "Torque Constant (Nm/A)": "0.0515",
+            "Rated Torque (Nm)": "0.0698",
+            "Internal Resistance (mΩ)": "2080.0",
+            "Rated Voltage (V)": "30.0",
+            "Continuous Current (A)": "1.66"
         },
         "148": {
-            "Internal Resistance (mΩ)": "3230.0"
+            "Back-EMF Constant (V/krpm)": "6.741",
+            "Torque Constant (Nm/A)": "0.0644",
+            "Rated Torque (Nm)": "0.0719",
+            "Internal Resistance (mΩ)": "3230.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.36"
         },
         "124": {
-            "Internal Resistance (mΩ)": "4830.0"
+            "Back-EMF Constant (V/krpm)": "8.088",
+            "Torque Constant (Nm/A)": "0.0772",
+            "Rated Torque (Nm)": "0.0717",
+            "Internal Resistance (mΩ)": "4830.0",
+            "Rated Voltage (V)": "42.0",
+            "Continuous Current (A)": "1.13"
         },
         "111": {
-            "Internal Resistance (mΩ)": "6060.0"
+            "Back-EMF Constant (V/krpm)": "8.987",
+            "Torque Constant (Nm/A)": "0.0858",
+            "Rated Torque (Nm)": "0.07",
+            "Internal Resistance (mΩ)": "6060.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.0"
         }
     }
 }

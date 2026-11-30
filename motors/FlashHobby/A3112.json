@@ -16,9 +16,24 @@
         "1250",
         "1600"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,7 +65,10 @@
     "Link": "https://www.flashhobby.com/a3112-brushless-motor.html",
     "Per-KV Values": {
         "900": {
-            "Internal Resistance (mΩ)": "58.2"
+            "Internal Resistance (mΩ)": "58.2",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "61.8",
+            "Peak Power (W)": "1545.0"
         },
         "1250": {
             "Internal Resistance (mΩ)": "not published"

@@ -16,9 +16,24 @@
         "3800",
         "4600"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,13 +65,19 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing2-1404-toothpick-ultralight-build-unibell-pro1482",
     "Per-KV Values": {
         "3000": {
-            "Internal Resistance (mΩ)": "309.0"
+            "Internal Resistance (mΩ)": "309.0",
+            "Peak Current (A)": "13.8",
+            "Peak Power (W)": "220.8"
         },
         "3800": {
-            "Internal Resistance (mΩ)": "220.0"
+            "Internal Resistance (mΩ)": "220.0",
+            "Peak Current (A)": "15.84",
+            "Peak Power (W)": "253.4"
         },
         "4600": {
-            "Internal Resistance (mΩ)": "159.0"
+            "Internal Resistance (mΩ)": "159.0",
+            "Peak Current (A)": "17.99",
+            "Peak Power (W)": "287.8"
         }
     }
 }

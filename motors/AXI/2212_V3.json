@@ -17,9 +17,24 @@
         "920",
         "710"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -52,18 +67,26 @@
     "Per-KV Values": {
         "710": {
             "Internal Resistance (mΩ)": "207.0",
+            "Peak Current (A)": "12.0",
+            "Peak Power (W)": "150.0",
             "Link": "https://www.modelmotors.cz/product/detail/352/"
         },
         "920": {
             "Internal Resistance (mΩ)": "124.0",
+            "Peak Current (A)": "14.0",
+            "Peak Power (W)": "138.0",
             "Link": "https://www.modelmotors.cz/product/detail/348/"
         },
         "1150": {
             "Internal Resistance (mΩ)": "78.0",
+            "Peak Current (A)": "18.0",
+            "Peak Power (W)": "180.0",
             "Link": "https://www.modelmotors.cz/product/detail/344/"
         },
         "1950": {
             "Internal Resistance (mΩ)": "26.0",
+            "Peak Current (A)": "30.0",
+            "Peak Power (W)": "300.0",
             "Link": "https://www.modelmotors.cz/product/detail/342/"
         }
     }

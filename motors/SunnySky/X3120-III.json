@@ -19,9 +19,24 @@
         "880",
         "1025"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -54,26 +69,44 @@
     "Per-KV Values": {
         "480": {
             "Internal Resistance (mΩ)": "51.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "22.0",
+            "Continuous Power (W)": "492.0",
             "Weight (incl. Cable) (g)": "159.0"
         },
         "550": {
             "Internal Resistance (mΩ)": "53.0",
+            "Cell Count (S)": "3-5",
+            "Continuous Current (A)": "25.0",
+            "Continuous Power (W)": "555.0",
             "Weight (incl. Cable) (g)": "167.0"
         },
         "585": {
             "Internal Resistance (mΩ)": "43.5",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "32.0",
+            "Continuous Power (W)": "710.0",
             "Weight (incl. Cable) (g)": "159.0"
         },
         "760": {
             "Internal Resistance (mΩ)": "27.5",
+            "Cell Count (S)": "3-5",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "630.0",
             "Weight (incl. Cable) (g)": "157.0"
         },
         "880": {
             "Internal Resistance (mΩ)": "20.0",
+            "Cell Count (S)": "3-4",
+            "Continuous Current (A)": "38.0",
+            "Continuous Power (W)": "560.0",
             "Weight (incl. Cable) (g)": "157.0"
         },
         "1025": {
             "Internal Resistance (mΩ)": "16.0",
+            "Cell Count (S)": "3-4",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "592.0",
             "Weight (incl. Cable) (g)": "158.0"
         }
     }

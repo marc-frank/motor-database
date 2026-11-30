@@ -15,9 +15,24 @@
         "950",
         "1200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "275.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -46,5 +61,13 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/bl2215"
+    "Link": "https://shop.emaxmodel.com/products/bl2215",
+    "Per-KV Values": {
+        "950": {
+            "Peak Current (A)": "16.5"
+        },
+        "1200": {
+            "Peak Current (A)": "24.5"
+        }
+    }
 }

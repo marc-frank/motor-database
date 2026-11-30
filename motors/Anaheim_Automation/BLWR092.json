@@ -15,9 +15,24 @@
         "917",
         "292"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
-    "Enamel Type": "Insulation class B",
+    "Enamel Type": "not published",
+    "Insulation Class": "B",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,11 +64,25 @@
     "Link": "",
     "Per-KV Values": {
         "917": {
+            "Back-EMF Constant (V/krpm)": "1.09",
+            "Torque Constant (Nm/A)": "0.008827",
+            "Rated Torque (Nm)": "0.004943",
+            "Peak Torque (Nm)": "0.01977",
             "Internal Resistance (mΩ)": "3500.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.2",
+            "Continuous Power (W)": "4.1",
             "Link": "https://anaheimautomation.com/blwr092s-12v-8000.html"
         },
         "292": {
+            "Back-EMF Constant (V/krpm)": "3.43",
+            "Torque Constant (Nm/A)": "0.03022",
+            "Rated Torque (Nm)": "0.007768",
+            "Peak Torque (Nm)": "0.02683",
             "Internal Resistance (mΩ)": "23000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.1",
+            "Continuous Power (W)": "3.8",
             "Link": "https://anaheimautomation.com/blwr092s-24v-4600.html"
         }
     }

@@ -15,9 +15,24 @@
         "490",
         "540"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "250.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "11000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -49,9 +64,13 @@
     "Link": "",
     "Per-KV Values": {
         "490": {
+            "Continuous Current (A)": "115.0",
+            "Continuous Power (W)": "5100.0",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=8922&language=en"
         },
         "540": {
+            "Continuous Current (A)": "120.0",
+            "Continuous Power (W)": "5330.0",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=8921&language=en"
         }
     }

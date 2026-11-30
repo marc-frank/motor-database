@@ -15,9 +15,24 @@
         "927",
         "450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminium, black anodized",
     "Bell Type": "not published",
@@ -49,10 +64,20 @@
     "Link": "https://www.faulhaber.com/en/products/series/2444b/",
     "Per-KV Values": {
         "927": {
-            "Internal Resistance (mΩ)": "2000.0"
+            "Back-EMF Constant (V/krpm)": "1.08",
+            "Torque Constant (Nm/A)": "0.0103",
+            "Rated Torque (Nm)": "0.0142",
+            "Internal Resistance (mΩ)": "2000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.58"
         },
         "450": {
-            "Internal Resistance (mΩ)": "8540.0"
+            "Back-EMF Constant (V/krpm)": "2.22",
+            "Torque Constant (Nm/A)": "0.0212",
+            "Rated Torque (Nm)": "0.0143",
+            "Internal Resistance (mΩ)": "8540.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.772"
         }
     }
 }

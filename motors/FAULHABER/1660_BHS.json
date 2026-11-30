@@ -16,9 +16,24 @@
         "1527",
         "1037"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Stainless Steel",
     "Bell Type": "not published",
@@ -50,13 +65,28 @@
     "Link": "https://www.faulhaber.com/en/products/series/1660bhs/",
     "Per-KV Values": {
         "2038": {
-            "Internal Resistance (mΩ)": "290.0"
+            "Back-EMF Constant (V/krpm)": "0.491",
+            "Torque Constant (Nm/A)": "0.00469",
+            "Rated Torque (Nm)": "0.0116",
+            "Internal Resistance (mΩ)": "290.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.94"
         },
         "1527": {
-            "Internal Resistance (mΩ)": "510.0"
+            "Back-EMF Constant (V/krpm)": "0.655",
+            "Torque Constant (Nm/A)": "0.00626",
+            "Rated Torque (Nm)": "0.0103",
+            "Internal Resistance (mΩ)": "510.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.98"
         },
         "1037": {
-            "Internal Resistance (mΩ)": "1120.0"
+            "Back-EMF Constant (V/krpm)": "0.964",
+            "Torque Constant (Nm/A)": "0.00921",
+            "Rated Torque (Nm)": "0.0114",
+            "Internal Resistance (mΩ)": "1120.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.48"
         }
     }
 }

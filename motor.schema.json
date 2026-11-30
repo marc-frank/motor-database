@@ -52,14 +52,74 @@
             },
             "uniqueItems": true
         },
+        "Back-EMF Constant (V/krpm)": {
+            "type": "string",
+            "description": "Back-EMF constant Ke, line to line, in V per 1000 rpm, as published (not derived from KV). \"Back-EMF Basis\" says whether it is RMS or peak."
+        },
+        "Back-EMF Basis": {
+            "type": "string",
+            "description": "Basis of \"Back-EMF Constant (V/krpm)\": RMS or Peak (line-to-line)."
+        },
+        "Torque Constant (Nm/A)": {
+            "type": "string",
+            "description": "Torque constant Kt in Nm/A, as published."
+        },
+        "Rated Torque (Nm)": {
+            "type": "string",
+            "description": "Rated (continuous) torque in Nm."
+        },
+        "Peak Torque (Nm)": {
+            "type": "string",
+            "description": "Peak torque in Nm."
+        },
         "Internal Resistance (mΩ)": {
             "type": "string"
+        },
+        "Rated Voltage (V)": {
+            "type": "string",
+            "description": "Rated (nominal) operating voltage in V, or the published range, e.g. \"48.0\" or \"24.0-48.0\"."
+        },
+        "Cell Count (S)": {
+            "type": "string",
+            "description": "LiPo cell count the maker rates the motor for: a whole number or a range, e.g. \"6\" or \"4-6\"."
+        },
+        "Continuous Current (A)": {
+            "type": "string",
+            "description": "Rated or maximum continuous current in A."
+        },
+        "Peak Current (A)": {
+            "type": "string",
+            "description": "Peak (burst) current in A, as published."
+        },
+        "Continuous Power (W)": {
+            "type": "string",
+            "description": "Rated or maximum continuous power in W."
+        },
+        "Peak Power (W)": {
+            "type": "string",
+            "description": "Peak (burst) power in W, as published."
         },
         "Winding Type": {
             "type": "string"
         },
         "Enamel Type": {
             "type": "string"
+        },
+        "Insulation Class": {
+            "type": "string",
+            "description": "Thermal class of the winding insulation (IEC 60085): A, E, B, F, H, N, R, 200, 220 or 250."
+        },
+        "Max Winding Temperature (°C)": {
+            "type": "string",
+            "description": "Highest rated winding or winding-wire temperature in °C, e.g. \"155.0\"."
+        },
+        "IP Rating": {
+            "type": "string",
+            "description": "Ingress protection code, e.g. \"IP65\" or \"IPX7\"; several comma-separated."
+        },
+        "Cooling": {
+            "type": "string",
+            "description": "How the motor is cooled: one or more of Air, Liquid, Oil, Conduction, comma-separated."
         },
         "Base Type": {
             "type": "string"
@@ -188,13 +248,58 @@
                     "Flux Direction": {
                         "type": "string"
                     },
+                    "Back-EMF Constant (V/krpm)": {
+                        "type": "string"
+                    },
+                    "Back-EMF Basis": {
+                        "type": "string"
+                    },
+                    "Torque Constant (Nm/A)": {
+                        "type": "string"
+                    },
+                    "Rated Torque (Nm)": {
+                        "type": "string"
+                    },
+                    "Peak Torque (Nm)": {
+                        "type": "string"
+                    },
                     "Internal Resistance (mΩ)": {
+                        "type": "string"
+                    },
+                    "Rated Voltage (V)": {
+                        "type": "string"
+                    },
+                    "Cell Count (S)": {
+                        "type": "string"
+                    },
+                    "Continuous Current (A)": {
+                        "type": "string"
+                    },
+                    "Peak Current (A)": {
+                        "type": "string"
+                    },
+                    "Continuous Power (W)": {
+                        "type": "string"
+                    },
+                    "Peak Power (W)": {
                         "type": "string"
                     },
                     "Winding Type": {
                         "type": "string"
                     },
                     "Enamel Type": {
+                        "type": "string"
+                    },
+                    "Insulation Class": {
+                        "type": "string"
+                    },
+                    "Max Winding Temperature (°C)": {
+                        "type": "string"
+                    },
+                    "IP Rating": {
+                        "type": "string"
+                    },
+                    "Cooling": {
                         "type": "string"
                     },
                     "Base Type": {
@@ -302,9 +407,24 @@
         "Stator Lamination Thickness (mm)",
         "Flux Direction",
         "KV (RPM/V)",
+        "Back-EMF Constant (V/krpm)",
+        "Back-EMF Basis",
+        "Torque Constant (Nm/A)",
+        "Rated Torque (Nm)",
+        "Peak Torque (Nm)",
         "Internal Resistance (mΩ)",
+        "Rated Voltage (V)",
+        "Cell Count (S)",
+        "Continuous Current (A)",
+        "Peak Current (A)",
+        "Continuous Power (W)",
+        "Peak Power (W)",
         "Winding Type",
         "Enamel Type",
+        "Insulation Class",
+        "Max Winding Temperature (°C)",
+        "IP Rating",
+        "Cooling",
         "Base Type",
         "Base Material",
         "Bell Type",

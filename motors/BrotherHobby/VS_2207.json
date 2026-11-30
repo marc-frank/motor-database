@@ -16,9 +16,24 @@
         "2400",
         "2700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "Assembled Bell",
@@ -50,13 +65,22 @@
     "Link": "https://www.brotherhobby.com/vs-2207-motor-p00195p1.html",
     "Per-KV Values": {
         "1720": {
-            "Internal Resistance (mΩ)": "72.34"
+            "Internal Resistance (mΩ)": "72.34",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "38.8",
+            "Peak Power (W)": "923.44"
         },
         "2400": {
-            "Internal Resistance (mΩ)": "42.46"
+            "Internal Resistance (mΩ)": "42.46",
+            "Cell Count (S)": "5",
+            "Peak Current (A)": "51.6",
+            "Peak Power (W)": "1026.84"
         },
         "2700": {
-            "Internal Resistance (mΩ)": "39.66"
+            "Internal Resistance (mΩ)": "39.66",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "47.9",
+            "Peak Power (W)": "752.03"
         }
     }
 }

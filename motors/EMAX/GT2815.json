@@ -16,9 +16,24 @@
         "1280",
         "1500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -47,5 +62,13 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/gt2815"
+    "Link": "https://shop.emaxmodel.com/products/gt2815",
+    "Per-KV Values": {
+        "1100": {
+            "Peak Current (A)": "36.0"
+        },
+        "1500": {
+            "Peak Current (A)": "34.0"
+        }
+    }
 }

@@ -17,9 +17,24 @@
         "110",
         "160"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,13 +66,22 @@
     "Link": "https://www.mad-motor.com/products/mad-components-m20-mini-ipe-for-heavy-hexacopter-fireflighting-drone-motor?VariantsId=10477",
     "Per-KV Values": {
         "90": {
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "112.3",
+            "Peak Power (W)": "5365.0"
         },
         "110": {
-            "Internal Resistance (mΩ)": "21.0"
+            "Internal Resistance (mΩ)": "21.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "162.6",
+            "Peak Power (W)": "7703.0"
         },
         "160": {
-            "Internal Resistance (mΩ)": "10.7"
+            "Internal Resistance (mΩ)": "10.7",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "139.4",
+            "Peak Power (W)": "6629.0"
         },
         "100": {
             "Internal Resistance (mΩ)": "not published"

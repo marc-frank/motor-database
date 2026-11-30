@@ -15,9 +15,24 @@
         "140",
         "300"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "844.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated to 250 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "250.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "Unibell",
@@ -49,9 +64,15 @@
     "Link": "",
     "Per-KV Values": {
         "140": {
+            "Continuous Current (A)": "19.0",
+            "Peak Current (A)": "36.0",
+            "Peak Power (W)": "1600.0",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/im_series-motors/IM_6008_140/"
         },
         "300": {
+            "Continuous Current (A)": "38.0",
+            "Peak Current (A)": "60.0",
+            "Peak Power (W)": "1450.0",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/im_series-motors/IM_6008_300/"
         }
     }

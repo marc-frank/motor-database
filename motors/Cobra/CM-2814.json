@@ -15,9 +15,24 @@
         "700",
         "470"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,6 +66,8 @@
         "700": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-2814-24-l.jpg",
             "Internal Resistance (mΩ)": "95.0",
+            "Continuous Current (A)": "23.0",
+            "Continuous Power (W)": "340.0",
             "Winding Type": "Delta (24D)",
             "Weight (incl. Cable) (g)": "114.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-2814-24-multirotor-motor-kv-700.html"
@@ -58,6 +75,8 @@
         "470": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-2814-36-l.jpg",
             "Internal Resistance (mΩ)": "188.0",
+            "Continuous Current (A)": "17.0",
+            "Continuous Power (W)": "375.0",
             "Winding Type": "Delta (36D)",
             "Weight (incl. Cable) (g)": "117.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-2814-36-multirotor-motor-kv-470.html"

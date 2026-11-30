@@ -15,9 +15,24 @@
         "350",
         "280"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,10 +65,16 @@
     "Per-KV Values": {
         "280": {
             "Internal Resistance (mΩ)": "37.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "79.0",
+            "Peak Power (W)": "2500.0",
             "Link": "https://www.modelmotors.cz/product/detail/458/"
         },
         "350": {
             "Internal Resistance (mΩ)": "13.0",
+            "Cell Count (S)": "6-8",
+            "Peak Current (A)": "86.0",
+            "Peak Power (W)": "2700.0",
             "Link": "https://www.modelmotors.cz/product/detail/261/"
         }
     }

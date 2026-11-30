@@ -16,9 +16,24 @@
         "450",
         "400"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "4000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,16 @@
     "Link": "https://www.hacker-motor-shop.com/A50-10L-Turnado-V3-kv530-Glider.htm?a=article&ProdNr=97826733&p=7382",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "26"
+            "Internal Resistance (mΩ)": "26",
+            "Peak Current (A)": "80.0"
         },
         "450": {
-            "Internal Resistance (mΩ)": "19"
+            "Internal Resistance (mΩ)": "19",
+            "Peak Current (A)": "80.0"
         },
         "530": {
-            "Internal Resistance (mΩ)": "15"
+            "Internal Resistance (mΩ)": "15",
+            "Peak Current (A)": "85.0"
         }
     }
 }

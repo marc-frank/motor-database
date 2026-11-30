@@ -16,9 +16,24 @@
         "19000",
         "22000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,22 @@
     "Link": "https://www.racedayquads.com/products/rcinpower-gts-v3-1002-14000kv-motor-choose-color",
     "Per-KV Values": {
         "14000": {
-            "Internal Resistance (mΩ)": "175.0"
+            "Internal Resistance (mΩ)": "175.0",
+            "Cell Count (S)": "1-2",
+            "Peak Current (A)": "9.0",
+            "Continuous Power (W)": "67.0"
         },
         "19000": {
-            "Internal Resistance (mΩ)": "89.0"
+            "Internal Resistance (mΩ)": "89.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "11.8",
+            "Continuous Power (W)": "44.0"
         },
         "22000": {
-            "Internal Resistance (mΩ)": "75.0"
+            "Internal Resistance (mΩ)": "75.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "14.0",
+            "Continuous Power (W)": "52.0"
         }
     }
 }

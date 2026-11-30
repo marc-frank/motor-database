@@ -15,9 +15,24 @@
         "1220",
         "1316"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
-    "Enamel Type": "Insulation class F",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,11 +64,25 @@
     "Link": "",
     "Per-KV Values": {
         "1220": {
+            "Back-EMF Constant (V/krpm)": "0.82",
+            "Torque Constant (Nm/A)": "0.01057",
+            "Rated Torque (Nm)": "0.001483",
+            "Peak Torque (Nm)": "0.009321",
             "Internal Resistance (mΩ)": "14900.0",
+            "Rated Voltage (V)": "9.0",
+            "Continuous Current (A)": "0.33",
+            "Continuous Power (W)": "0.96",
             "Link": "https://anaheimautomation.com/blu062s-09v-6200-sl.html"
         },
         "1316": {
+            "Back-EMF Constant (V/krpm)": "0.76",
+            "Torque Constant (Nm/A)": "0.009841",
+            "Rated Torque (Nm)": "0.001765",
+            "Peak Torque (Nm)": "0.002556",
             "Internal Resistance (mΩ)": "14880.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.36",
+            "Continuous Power (W)": "1.66",
             "Link": "https://anaheimautomation.com/blu062s-12v-9000-sl.html"
         }
     }

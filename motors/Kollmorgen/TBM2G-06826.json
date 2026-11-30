@@ -16,9 +16,24 @@
         "67",
         "116"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "1.54",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Varnish coated copper coils",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "Conduction",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,31 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
     "Per-KV Values": {
         "33": {
-            "Internal Resistance (mΩ)": "2600.0"
+            "Back-EMF Constant (V/krpm)": "30.0",
+            "Torque Constant (Nm/A)": "0.496",
+            "Peak Torque (Nm)": "3.96",
+            "Internal Resistance (mΩ)": "2600.0",
+            "Continuous Current (A)": "3.48",
+            "Peak Current (A)": "10.0",
+            "Continuous Power (W)": "112.0"
         },
         "67": {
-            "Internal Resistance (mΩ)": "651.0"
+            "Back-EMF Constant (V/krpm)": "15.0",
+            "Torque Constant (Nm/A)": "0.248",
+            "Peak Torque (Nm)": "4.12",
+            "Internal Resistance (mΩ)": "651.0",
+            "Continuous Current (A)": "6.96",
+            "Peak Current (A)": "20.8",
+            "Continuous Power (W)": "283.0"
         },
         "116": {
-            "Internal Resistance (mΩ)": "217.0"
+            "Back-EMF Constant (V/krpm)": "8.65",
+            "Torque Constant (Nm/A)": "0.143",
+            "Peak Torque (Nm)": "4.13",
+            "Internal Resistance (mΩ)": "217.0",
+            "Continuous Current (A)": "12.1",
+            "Peak Current (A)": "36.1",
+            "Continuous Power (W)": "521.0"
         }
     }
 }

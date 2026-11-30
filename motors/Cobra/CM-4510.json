@@ -15,9 +15,24 @@
         "420",
         "310"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,6 +66,8 @@
         "420": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4510-28-side-l.jpg",
             "Internal Resistance (mΩ)": "58.0",
+            "Continuous Current (A)": "35.0",
+            "Continuous Power (W)": "780.0",
             "Winding Type": "Delta (28D)",
             "Cable length (mm)": "330.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4510-28-brushless-motor-kv-420.html"
@@ -58,6 +75,8 @@
         "310": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4510-40-l_1.jpg",
             "Internal Resistance (mΩ)": "113.0",
+            "Continuous Current (A)": "22.0",
+            "Continuous Power (W)": "490.0",
             "Winding Type": "Delta (38D)",
             "Cable length (mm)": "430.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4510-38-brushless-motor-kv-310.html"

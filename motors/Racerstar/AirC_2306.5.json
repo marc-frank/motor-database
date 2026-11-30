@@ -15,9 +15,24 @@
         "1650",
         "2450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://www.racerstar.com/Racerstar-AirC-2306_5-1650KV-4-6S-or-2450KV-4S-NextGen-Unibell-Brushless-Motor-for-RC-Drone-FPV-Racing-p-429.html",
     "Per-KV Values": {
         "1650": {
-            "Internal Resistance (mΩ)": "84.6"
+            "Internal Resistance (mΩ)": "84.6",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "28.33",
+            "Continuous Power (W)": "763.0"
         },
         "2450": {
-            "Internal Resistance (mΩ)": "46.5"
+            "Internal Resistance (mΩ)": "46.5",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "38.6",
+            "Continuous Power (W)": "903.0"
         }
     }
 }

@@ -16,9 +16,24 @@
         "310",
         "415"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
-    "Enamel Type": "Winding wire rated 250 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "250.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,16 +66,28 @@
     "Per-KV Values": {
         "215": {
             "Internal Resistance (mΩ)": "17.5",
+            "Continuous Current (A)": "70.0",
+            "Peak Current (A)": "90.0",
+            "Continuous Power (W)": "3108.0",
+            "Peak Power (W)": "4000.0",
             "Winding Type": "Delta (9T/10T), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_50_series/A_5025_215/"
         },
         "310": {
             "Internal Resistance (mΩ)": "8.65",
+            "Continuous Current (A)": "91.0",
+            "Peak Current (A)": "130.0",
+            "Continuous Power (W)": "2693.0",
+            "Peak Power (W)": "3850.0",
             "Winding Type": "Delta (6T/7T), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_50_series/A_5025_310/"
         },
         "415": {
             "Internal Resistance (mΩ)": "5.45",
+            "Continuous Current (A)": "108.0",
+            "Peak Current (A)": "155.0",
+            "Continuous Power (W)": "2400.0",
+            "Peak Power (W)": "3441.0",
             "Winding Type": "Delta (5D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_50_series/A_5025_415/"
         }

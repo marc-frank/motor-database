@@ -15,9 +15,24 @@
         "710",
         "600"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "10.0-20.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -50,10 +65,14 @@
     "Per-KV Values": {
         "710": {
             "Price ($)": "104.91",
+            "Peak Current (A)": "85.0",
+            "Continuous Power (W)": "1100.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4260-05-p4813/"
         },
         "600": {
             "Price ($)": "102.72",
+            "Peak Current (A)": "75.0",
+            "Continuous Power (W)": "1000.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-4260-06-p4814/"
         }
     }

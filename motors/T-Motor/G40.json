@@ -15,9 +15,24 @@
         "70",
         "210"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.25",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "16.0",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Wire insulation class H (180 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "H",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,20 @@
     "Link": "https://www.cubemars.com/product/g40-kv70-kv210-gimbal-motor.html",
     "Per-KV Values": {
         "70": {
-            "Internal Resistance (mΩ)": "4500.0"
+            "Back-EMF Constant (V/krpm)": "15.0",
+            "Torque Constant (Nm/A)": "0.15",
+            "Peak Torque (Nm)": "0.5",
+            "Internal Resistance (mΩ)": "4500.0",
+            "Continuous Current (A)": "1.62",
+            "Peak Current (A)": "3.3"
         },
         "210": {
-            "Internal Resistance (mΩ)": "500.0"
+            "Back-EMF Constant (V/krpm)": "4.88",
+            "Torque Constant (Nm/A)": "0.05",
+            "Peak Torque (Nm)": "0.75",
+            "Internal Resistance (mΩ)": "500.0",
+            "Continuous Current (A)": "4.9",
+            "Peak Current (A)": "14.9"
         }
     }
 }

@@ -15,9 +15,24 @@
         "200",
         "380"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 6063",
     "Bell Type": "Assembled Bell",
@@ -49,10 +64,15 @@
     "Link": "https://maytech.cn/products/brushless-sensorless-motor-mto5065-220-g",
     "Per-KV Values": {
         "200": {
-            "Internal Resistance (mΩ)": "36.1"
+            "Internal Resistance (mΩ)": "36.1",
+            "Continuous Current (A)": "42.5",
+            "Peak Current (A)": "50.0"
         },
         "380": {
-            "Internal Resistance (mΩ)": "28.5"
+            "Internal Resistance (mΩ)": "28.5",
+            "Cell Count (S)": "2-10",
+            "Continuous Current (A)": "51.0",
+            "Peak Current (A)": "60.0"
         }
     }
 }

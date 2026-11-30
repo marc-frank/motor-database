@@ -16,9 +16,24 @@
         "2318",
         "1237"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminium, black anodized",
     "Bell Type": "not published",
@@ -50,13 +65,28 @@
     "Link": "https://www.faulhaber.com/en/products/series/1226b/",
     "Per-KV Values": {
         "3563": {
-            "Internal Resistance (mΩ)": "2200.0"
+            "Back-EMF Constant (V/krpm)": "0.281",
+            "Torque Constant (Nm/A)": "0.00268",
+            "Rated Torque (Nm)": "0.00213",
+            "Internal Resistance (mΩ)": "2200.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.932"
         },
         "2318": {
-            "Internal Resistance (mΩ)": "5450.0"
+            "Back-EMF Constant (V/krpm)": "0.431",
+            "Torque Constant (Nm/A)": "0.00412",
+            "Rated Torque (Nm)": "0.00197",
+            "Internal Resistance (mΩ)": "5450.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.573"
         },
         "1237": {
-            "Internal Resistance (mΩ)": "18100.0"
+            "Back-EMF Constant (V/krpm)": "0.808",
+            "Torque Constant (Nm/A)": "0.00772",
+            "Rated Torque (Nm)": "0.00199",
+            "Internal Resistance (mΩ)": "18100.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.311"
         }
     }
 }

@@ -16,9 +16,24 @@
         "2500",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
-    "Enamel Type": "Winding wire rated to 260 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "260.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,13 +65,22 @@
     "Link": "https://www.rcinpower.com/G-SERIES/2018/11-17/27.html",
     "Per-KV Values": {
         "1800": {
-            "Internal Resistance (mΩ)": "71.0"
+            "Internal Resistance (mΩ)": "71.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "42.0",
+            "Continuous Power (W)": "1000.0"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "39.0"
+            "Internal Resistance (mΩ)": "39.0",
+            "Cell Count (S)": "3-5",
+            "Peak Current (A)": "55.0",
+            "Continuous Power (W)": "1100.0"
         },
         "2750": {
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "55.0",
+            "Continuous Power (W)": "900.0"
         }
     }
 }

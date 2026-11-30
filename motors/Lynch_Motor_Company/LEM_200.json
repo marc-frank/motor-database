@@ -21,9 +21,24 @@
         "81",
         "104"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "400.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Strip",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP20",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -56,35 +71,82 @@
     "Per-KV Values": {
         "40": {
             "Price ($)": "2475.39",
-            "Internal Resistance (mΩ)": "16.95"
+            "Torque Constant (Nm/A)": "0.21",
+            "Rated Torque (Nm)": "42.0",
+            "Internal Resistance (mΩ)": "16.95",
+            "Rated Voltage (V)": "110.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "18000.0",
+            "Peak Power (W)": "36000.0"
         },
         "42": {
             "Price ($)": "2366.45",
-            "Internal Resistance (mΩ)": "16.95"
+            "Torque Constant (Nm/A)": "0.207",
+            "Rated Torque (Nm)": "39.9",
+            "Internal Resistance (mΩ)": "16.95",
+            "Rated Voltage (V)": "96.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "16000.0",
+            "Peak Power (W)": "34320.0"
         },
         "45": {
             "Price ($)": "2257.52",
-            "Internal Resistance (mΩ)": "16.75"
+            "Torque Constant (Nm/A)": "0.185",
+            "Rated Torque (Nm)": "36.4",
+            "Internal Resistance (mΩ)": "16.75",
+            "Rated Voltage (V)": "84.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "14000.0",
+            "Peak Power (W)": "29040.0"
         },
         "52": {
             "Price ($)": "2203.04",
-            "Internal Resistance (mΩ)": "17.5"
+            "Torque Constant (Nm/A)": "0.17",
+            "Rated Torque (Nm)": "33.3",
+            "Internal Resistance (mΩ)": "17.5",
+            "Rated Voltage (V)": "72.0",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "13000.0",
+            "Peak Power (W)": "25380.0"
         },
         "60": {
             "Price ($)": "2061.37",
-            "Internal Resistance (mΩ)": "22.5"
+            "Torque Constant (Nm/A)": "0.15",
+            "Rated Torque (Nm)": "31.5",
+            "Internal Resistance (mΩ)": "22.5",
+            "Continuous Current (A)": "200.0",
+            "Continuous Power (W)": "8000.0",
+            "Peak Power (W)": "16080.0"
         },
         "76": {
             "Price ($)": "1699.99",
-            "Internal Resistance (mΩ)": "20.5"
+            "Torque Constant (Nm/A)": "0.14",
+            "Rated Torque (Nm)": "30.0",
+            "Internal Resistance (mΩ)": "20.5",
+            "Rated Voltage (V)": "72.0",
+            "Continuous Current (A)": "210.0",
+            "Continuous Power (W)": "15000.0",
+            "Peak Power (W)": "28500.0"
         },
         "81": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "21.5"
+            "Torque Constant (Nm/A)": "0.113",
+            "Rated Torque (Nm)": "28.0",
+            "Internal Resistance (mΩ)": "21.5",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "220.0",
+            "Continuous Power (W)": "10000.0",
+            "Peak Power (W)": "18000.0"
         },
         "104": {
             "Price ($)": "2342.90",
-            "Internal Resistance (mΩ)": "13.8"
+            "Torque Constant (Nm/A)": "0.0748",
+            "Rated Torque (Nm)": "18.3",
+            "Internal Resistance (mΩ)": "13.8",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "250.0",
+            "Continuous Power (W)": "6000.0",
+            "Peak Power (W)": "11140.0"
         }
     }
 }

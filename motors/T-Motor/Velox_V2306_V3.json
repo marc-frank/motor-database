@@ -17,9 +17,24 @@
         "1950",
         "2550"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,15 +66,27 @@
     "Link": "https://www.t-hobby.com/products/tmotor-v2306-v3-brushless-racing-motor",
     "Per-KV Values": {
         "1500": {
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "34.5",
+            "Peak Power (W)": "1969.9",
             "Weight (incl. Cable) (g)": "32.7"
         },
         "1750": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "34.9",
+            "Peak Power (W)": "820.7",
             "Weight (incl. Cable) (g)": "33.8"
         },
         "1950": {
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "41.7",
+            "Peak Power (W)": "976.0",
             "Weight (incl. Cable) (g)": "33.7"
         },
         "2550": {
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "34.5",
+            "Peak Power (W)": "533.7",
             "Weight (incl. Cable) (g)": "32.6"
         }
     }

@@ -17,9 +17,24 @@
         "575",
         "396"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminium, black anodized",
     "Bell Type": "not published",
@@ -51,16 +66,36 @@
     "Link": "https://www.faulhaber.com/en/products/series/2036b/",
     "Per-KV Values": {
         "1602": {
-            "Internal Resistance (mΩ)": "3240.0"
+            "Back-EMF Constant (V/krpm)": "0.624",
+            "Torque Constant (Nm/A)": "0.00596",
+            "Rated Torque (Nm)": "0.00608",
+            "Internal Resistance (mΩ)": "3240.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "1.14"
         },
         "783": {
-            "Internal Resistance (mΩ)": "13400.0"
+            "Back-EMF Constant (V/krpm)": "1.28",
+            "Torque Constant (Nm/A)": "0.0122",
+            "Rated Torque (Nm)": "0.00614",
+            "Internal Resistance (mΩ)": "13400.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.559"
         },
         "575": {
-            "Internal Resistance (mΩ)": "26400.0"
+            "Back-EMF Constant (V/krpm)": "1.74",
+            "Torque Constant (Nm/A)": "0.0166",
+            "Rated Torque (Nm)": "0.00587",
+            "Internal Resistance (mΩ)": "26400.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.396"
         },
         "396": {
-            "Internal Resistance (mΩ)": "62300.0"
+            "Back-EMF Constant (V/krpm)": "2.52",
+            "Torque Constant (Nm/A)": "0.0241",
+            "Rated Torque (Nm)": "0.00562",
+            "Internal Resistance (mΩ)": "62300.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.26"
         }
     }
 }

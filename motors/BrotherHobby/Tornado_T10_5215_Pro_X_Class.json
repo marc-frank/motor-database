@@ -17,9 +17,24 @@
         "380",
         "500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "not published",
@@ -51,7 +66,9 @@
     "Link": "https://www.brotherhobby.com/tornado-t10-5215-pro-motor-x-class-p00161p1.html",
     "Per-KV Values": {
         "330": {
-            "Internal Resistance (mΩ)": "47.75"
+            "Internal Resistance (mΩ)": "47.75",
+            "Peak Current (A)": "41.18",
+            "Peak Power (W)": "892.84"
         },
         "170": {
             "Internal Resistance (mΩ)": "not published"

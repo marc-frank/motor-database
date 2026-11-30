@@ -15,9 +15,24 @@
         "2300",
         "2700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -50,12 +65,16 @@
     "Per-KV Values": {
         "2300": {
             "Internal Resistance (mΩ)": "70.0",
+            "Continuous Current (A)": "24.0",
+            "Continuous Power (W)": "266.0",
             "Winding Type": "Delta (23D), Multi Strand",
             "Weight (incl. Cable) (g)": "26.0",
             "Link": "https://www.scorpionsystem.com/catalog/fpv_racer/motors_6/mii_2204_2300/"
         },
         "2700": {
             "Internal Resistance (mΩ)": "50.0",
+            "Continuous Current (A)": "30.0",
+            "Continuous Power (W)": "444.0",
             "Winding Type": "Delta (19D), Multi Strand",
             "Weight (incl. Cable) (g)": "27.0",
             "Link": "https://www.scorpionsystem.com/catalog/fpv_racer/motors_6/mii_2204_2700/"

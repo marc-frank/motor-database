@@ -16,9 +16,24 @@
         "23",
         "16"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "31.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,17 +65,32 @@
     "Link": "https://www.alliedmotion.com/brushless-motors/brushless-direct-drive-torque-motors/megaflux-frameless-direct-drive-torque-motors/",
     "Per-KV Values": {
         "48": {
+            "Back-EMF Constant (V/krpm)": "21.0",
+            "Torque Constant (Nm/A)": "0.20",
+            "Rated Torque (Nm)": "2.56",
             "Internal Resistance (mΩ)": "280.0",
+            "Rated Voltage (V)": "48.0",
+            "Peak Current (A)": "152.0",
             "Weight (incl. Cable) (g)": "1030.0",
             "Weight (excl. Cable) (g)": "1030.0"
         },
         "23": {
+            "Back-EMF Constant (V/krpm)": "43.0",
+            "Torque Constant (Nm/A)": "0.41",
+            "Rated Torque (Nm)": "2.61",
             "Internal Resistance (mΩ)": "1080.0",
+            "Rated Voltage (V)": "150.0",
+            "Peak Current (A)": "76.0",
             "Weight (incl. Cable) (g)": "1020.0",
             "Weight (excl. Cable) (g)": "1020.0"
         },
         "16": {
+            "Back-EMF Constant (V/krpm)": "64.0",
+            "Torque Constant (Nm/A)": "0.61",
+            "Rated Torque (Nm)": "2.76",
             "Internal Resistance (mΩ)": "2170.0",
+            "Rated Voltage (V)": "300.0",
+            "Peak Current (A)": "51.0",
             "Weight (incl. Cable) (g)": "1020.0",
             "Weight (excl. Cable) (g)": "1020.0"
         }

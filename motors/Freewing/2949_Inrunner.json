@@ -15,9 +15,24 @@
         "2300",
         "2500"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,12 +66,18 @@
         "2300": {
             "Image": "https://img.motionrc.com/web/image/product.template/2573/image_1920/1020x680/6aa01d47_freewing-2949-2300kv-brushless-inrunner-motor",
             "Price ($)": "37.79",
+            "Continuous Current (A)": "44.0",
+            "Peak Current (A)": "46.0",
+            "Peak Power (W)": "980.0",
             "Weight (incl. Cable) (g)": "141.0",
             "Link": "https://motionrc.com/products/freewing-2949-2300kv-brushless-inrunner-motor-mi029491"
         },
         "2500": {
             "Image": "https://img.motionrc.com/web/image/product.template/4210/image_1920/1020x680/6aa01d47_freewing-2949-2500kv-brushless-inrunner-motor",
             "Price ($)": "39.43",
+            "Continuous Current (A)": "60.0",
+            "Peak Current (A)": "64.0",
+            "Peak Power (W)": "1330.0",
             "Weight (incl. Cable) (g)": "142.4",
             "Link": "https://motionrc.com/products/freewing-2949-2500kv-brushless-inrunner-motor-mi029492"
         }

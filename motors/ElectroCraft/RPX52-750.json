@@ -15,9 +15,24 @@
         "152",
         "76"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.6",
+    "Peak Torque (Nm)": "3.15",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,11 +65,21 @@
     "Per-KV Values": {
         "152": {
             "Price ($)": "523.81",
-            "Internal Resistance (mΩ)": "260.0"
+            "Back-EMF Constant (V/krpm)": "6.6",
+            "Torque Constant (Nm/A)": "0.0627",
+            "Internal Resistance (mΩ)": "260.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "11.4",
+            "Peak Current (A)": "55.8"
         },
         "76": {
             "Price ($)": "not published",
-            "Internal Resistance (mΩ)": "950.0"
+            "Back-EMF Constant (V/krpm)": "13.2",
+            "Torque Constant (Nm/A)": "0.1261",
+            "Internal Resistance (mΩ)": "950.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "5.8",
+            "Peak Current (A)": "28.6"
         }
     }
 }

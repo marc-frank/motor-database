@@ -15,9 +15,24 @@
         "1380",
         "1270"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.0-15.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -49,9 +64,13 @@
     "Link": "",
     "Per-KV Values": {
         "1380": {
+            "Peak Current (A)": "13.0",
+            "Continuous Power (W)": "100.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2822-25-p4791/"
         },
         "1270": {
+            "Peak Current (A)": "11.0",
+            "Continuous Power (W)": "90.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2822-27-p4792/"
         }
     }

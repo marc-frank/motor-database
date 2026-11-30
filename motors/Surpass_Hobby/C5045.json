@@ -15,9 +15,24 @@
         "890",
         "720"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "860.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,11 +65,13 @@
     "Per-KV Values": {
         "890": {
             "Price ($)": "49.01",
-            "Internal Resistance (mΩ)": "21.5"
+            "Internal Resistance (mΩ)": "21.5",
+            "Peak Current (A)": "48.0"
         },
         "720": {
             "Price ($)": "49.20",
-            "Internal Resistance (mΩ)": "27.5"
+            "Internal Resistance (mΩ)": "27.5",
+            "Peak Current (A)": "43.0"
         }
     }
 }

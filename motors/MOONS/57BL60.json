@@ -15,9 +15,24 @@
         "297",
         "143"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.145",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "60.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
-    "Enamel Type": "Insulation class E",
+    "Enamel Type": "not published",
+    "Insulation Class": "E",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP40",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,16 @@
     "Link": "https://www.moonsindustries.com/series/s57-series-brushless-dc-motors-a050102",
     "Per-KV Values": {
         "297": {
-            "Internal Resistance (mΩ)": "480.0"
+            "Back-EMF Constant (V/krpm)": "3.37",
+            "Internal Resistance (mΩ)": "480.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.2"
         },
         "143": {
-            "Internal Resistance (mΩ)": "1800.0"
+            "Back-EMF Constant (V/krpm)": "7.0",
+            "Internal Resistance (mΩ)": "1800.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.6"
         }
     }
 }

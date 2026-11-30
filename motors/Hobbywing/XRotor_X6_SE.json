@@ -15,9 +15,24 @@
         "280",
         "380"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "23.0",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "30.0",
+    "Peak Current (A)": "60.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "IP43",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,11 +65,13 @@
     "Per-KV Values": {
         "280": {
             "Price ($)": "119.99",
+            "Continuous Power (W)": "190.0",
             "Weight (incl. Cable) (g)": "173.0",
             "Cable length (mm)": "450.0"
         },
         "380": {
             "Price ($)": "139.99",
+            "Continuous Power (W)": "200.0",
             "Weight (incl. Cable) (g)": "172.0",
             "Cable length (mm)": "550.0"
         }

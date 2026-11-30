@@ -15,9 +15,24 @@
         "80",
         "100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -50,10 +65,14 @@
     "Per-KV Values": {
         "80": {
             "Internal Resistance (mΩ)": "31.0",
+            "Peak Current (A)": "127.5",
+            "Peak Power (W)": "6045.0",
             "Weight (incl. Cable) (g)": "1028.0"
         },
         "100": {
             "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "171.9",
+            "Peak Power (W)": "8420.0",
             "Weight (incl. Cable) (g)": "1031.0"
         }
     }

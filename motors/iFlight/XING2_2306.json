@@ -15,9 +15,24 @@
         "1755",
         "2555"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,14 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing2-2306-4s-6s-fpv-motor-unibell-pro1465",
     "Per-KV Values": {
         "1755": {
-            "Internal Resistance (mΩ)": "76.4"
+            "Internal Resistance (mΩ)": "76.4",
+            "Peak Current (A)": "36.21",
+            "Peak Power (W)": "869.0"
         },
         "2555": {
-            "Internal Resistance (mΩ)": "50.0"
+            "Internal Resistance (mΩ)": "50.0",
+            "Peak Current (A)": "51.3",
+            "Peak Power (W)": "820.8"
         }
     }
 }

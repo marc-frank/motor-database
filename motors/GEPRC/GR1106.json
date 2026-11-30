@@ -16,9 +16,24 @@
         "6000",
         "7500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Winding wire rated 180 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 6061",
     "Bell Type": "not published",
@@ -51,14 +66,23 @@
     "Per-KV Values": {
         "4500": {
             "Internal Resistance (mΩ)": "266.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "9.59",
+            "Continuous Power (W)": "153.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-4500kv-motor/"
         },
         "6000": {
             "Internal Resistance (mΩ)": "170.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "15.27",
+            "Continuous Power (W)": "183.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-6000kv-motor/"
         },
         "7500": {
             "Internal Resistance (mΩ)": "120.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "11.72",
+            "Continuous Power (W)": "94.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-7500kv-motor/"
         }
     }

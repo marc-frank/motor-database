@@ -15,9 +15,24 @@
         "20.6",
         "12.2"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
-    "Enamel Type": "Insulation class F (155 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "IP54, IP65",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,25 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/kollmorgen-essentials-servo-motors",
     "Per-KV Values": {
         "20.6": {
-            "Internal Resistance (mΩ)": "1060.0"
+            "Back-EMF Constant (V/krpm)": "48.5",
+            "Torque Constant (Nm/A)": "0.75",
+            "Rated Torque (Nm)": "5.9",
+            "Peak Torque (Nm)": "13.3",
+            "Internal Resistance (mΩ)": "1060.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "8.0",
+            "Peak Current (A)": "20.0"
         },
         "12.2": {
-            "Internal Resistance (mΩ)": "3190.0"
+            "Back-EMF Constant (V/krpm)": "82.0",
+            "Torque Constant (Nm/A)": "1.27",
+            "Rated Torque (Nm)": "5.8",
+            "Peak Torque (Nm)": "13.1",
+            "Internal Resistance (mΩ)": "3190.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "4.58",
+            "Peak Current (A)": "11.5",
+            "Continuous Power (W)": "1550.0"
         }
     }
 }

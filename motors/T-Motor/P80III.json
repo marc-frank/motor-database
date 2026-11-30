@@ -15,9 +15,24 @@
         "100",
         "120"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminium",
     "Bell Type": "Assembled Bell",
@@ -49,10 +64,14 @@
     "Link": "https://store.tmotor.com/product/P80-v3-pin-kv100-p-type.html",
     "Per-KV Values": {
         "100": {
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Peak Current (A)": "60.0",
+            "Peak Power (W)": "2700.0"
         },
         "120": {
-            "Internal Resistance (mΩ)": "38.5"
+            "Internal Resistance (mΩ)": "38.5",
+            "Peak Current (A)": "70.0",
+            "Peak Power (W)": "3600.0"
         }
     }
 }

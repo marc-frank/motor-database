@@ -16,9 +16,24 @@
         "2550",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,13 +65,16 @@
     "Link": "https://shop.emaxmodel.com/products/emax-rs2306-white-editions-racespec-motor-2750kv-2400kv-3-4s-racing-brushess-motor-for-fpv-racing",
     "Per-KV Values": {
         "2400": {
-            "Price ($)": "22.99"
+            "Price ($)": "22.99",
+            "Cell Count (S)": "3-4"
         },
         "2550": {
-            "Price ($)": "8.00"
+            "Price ($)": "8.00",
+            "Cell Count (S)": "not published"
         },
         "2750": {
-            "Price ($)": "22.99"
+            "Price ($)": "22.99",
+            "Cell Count (S)": "3-4"
         }
     }
 }

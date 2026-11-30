@@ -15,9 +15,24 @@
         "2682",
         "1339"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "80.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Plastic",
     "Bell Type": "not published",
@@ -49,10 +64,20 @@
     "Link": "https://www.faulhaber.com/en/products/series/1509b/",
     "Per-KV Values": {
         "2682": {
-            "Internal Resistance (mΩ)": "22000.0"
+            "Back-EMF Constant (V/krpm)": "0.373",
+            "Torque Constant (Nm/A)": "0.00356",
+            "Rated Torque (Nm)": "0.00045",
+            "Internal Resistance (mΩ)": "22000.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.147"
         },
         "1339": {
-            "Internal Resistance (mΩ)": "92700.0"
+            "Back-EMF Constant (V/krpm)": "0.747",
+            "Torque Constant (Nm/A)": "0.00713",
+            "Rated Torque (Nm)": "0.00044",
+            "Internal Resistance (mΩ)": "92700.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.071"
         }
     }
 }

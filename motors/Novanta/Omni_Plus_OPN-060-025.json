@@ -16,9 +16,24 @@
         "97.1",
         "57.5"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "Peak",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "Conduction",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,13 +65,31 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "149": {
-            "Internal Resistance (mΩ)": "152.0"
+            "Back-EMF Constant (V/krpm)": "6.69",
+            "Torque Constant (Nm/A)": "0.064",
+            "Rated Torque (Nm)": "0.789",
+            "Peak Torque (Nm)": "2.44",
+            "Internal Resistance (mΩ)": "152.0",
+            "Continuous Current (A)": "13.6",
+            "Peak Current (A)": "42.0"
         },
         "97.1": {
-            "Internal Resistance (mΩ)": "310.0"
+            "Back-EMF Constant (V/krpm)": "10.3",
+            "Torque Constant (Nm/A)": "0.098",
+            "Rated Torque (Nm)": "0.798",
+            "Peak Torque (Nm)": "2.6",
+            "Internal Resistance (mΩ)": "310.0",
+            "Continuous Current (A)": "9.52",
+            "Peak Current (A)": "30.0"
         },
         "57.5": {
-            "Internal Resistance (mΩ)": "1060.0"
+            "Back-EMF Constant (V/krpm)": "17.4",
+            "Torque Constant (Nm/A)": "0.166",
+            "Rated Torque (Nm)": "0.778",
+            "Peak Torque (Nm)": "2.27",
+            "Internal Resistance (mΩ)": "1060.0",
+            "Continuous Current (A)": "5.15",
+            "Peak Current (A)": "15.0"
         }
     }
 }

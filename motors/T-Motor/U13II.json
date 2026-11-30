@@ -15,9 +15,24 @@
         "65",
         "130"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,10 +65,16 @@
     "Per-KV Values": {
         "65": {
             "Internal Resistance (mΩ)": "73.0",
+            "Cell Count (S)": "22-25",
+            "Peak Current (A)": "68.0",
+            "Continuous Power (W)": "1854.0",
             "Weight (incl. Cable) (g)": "975.0"
         },
         "130": {
             "Internal Resistance (mΩ)": "18.0",
+            "Cell Count (S)": "10-14",
+            "Peak Current (A)": "118.0",
+            "Continuous Power (W)": "1478.0",
             "Weight (incl. Cable) (g)": "990.0"
         }
     }

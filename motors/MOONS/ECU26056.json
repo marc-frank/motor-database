@@ -17,9 +17,24 @@
         "280.5",
         "213"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "55.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
-    "Enamel Type": "Insulation class F",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,32 @@
     "Link": "https://www.moonsindustries.com/series/ecu26056-slotless-brushless-dc-motors-a060113",
     "Per-KV Values": {
         "833.5": {
-            "Internal Resistance (mΩ)": "230.0"
+            "Torque Constant (Nm/A)": "0.01146",
+            "Rated Torque (Nm)": "0.05971",
+            "Internal Resistance (mΩ)": "230.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "5.54"
         },
         "418": {
-            "Internal Resistance (mΩ)": "860.0"
+            "Torque Constant (Nm/A)": "0.02285",
+            "Rated Torque (Nm)": "0.0584",
+            "Internal Resistance (mΩ)": "860.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.87"
         },
         "280.5": {
-            "Internal Resistance (mΩ)": "1850.0"
+            "Torque Constant (Nm/A)": "0.03404",
+            "Rated Torque (Nm)": "0.05775",
+            "Internal Resistance (mΩ)": "1850.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.95"
         },
         "213": {
-            "Internal Resistance (mΩ)": "3220.0"
+            "Torque Constant (Nm/A)": "0.04483",
+            "Rated Torque (Nm)": "0.0571",
+            "Internal Resistance (mΩ)": "3220.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.48"
         }
     }
 }

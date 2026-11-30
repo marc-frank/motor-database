@@ -15,9 +15,24 @@
         "1800",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "71.0",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "42.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -46,5 +61,15 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "not published",
     "Mounting Screw Thread": "not published",
-    "Link": "https://hobbymatehobby.com/en-de/collections/drone-motor/products/hobbymate-2306-v2-fpv-drone-motor-1800kv-2750-kv"
+    "Link": "https://hobbymatehobby.com/en-de/collections/drone-motor/products/hobbymate-2306-v2-fpv-drone-motor-1800kv-2750-kv",
+    "Per-KV Values": {
+        "1800": {
+            "Cell Count (S)": "5-6",
+            "Continuous Power (W)": "1000.0"
+        },
+        "2750": {
+            "Cell Count (S)": "3-4",
+            "Continuous Power (W)": "900.0"
+        }
+    }
 }

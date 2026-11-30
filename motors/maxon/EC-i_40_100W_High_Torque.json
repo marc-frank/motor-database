@@ -16,9 +16,24 @@
         "127",
         "105"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "100.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Steel",
     "Bell Type": "not published",
@@ -51,17 +66,29 @@
     "Per-KV Values": {
         "255": {
             "Price ($)": "433.97",
+            "Torque Constant (Nm/A)": "0.0375",
+            "Rated Torque (Nm)": "0.207",
             "Internal Resistance (mΩ)": "233.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "5.46",
             "Link": "https://www.maxongroup.com/maxon/view/product/496660"
         },
         "127": {
             "Price ($)": "433.97",
+            "Torque Constant (Nm/A)": "0.0749",
+            "Rated Torque (Nm)": "0.208",
             "Internal Resistance (mΩ)": "829.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.74",
             "Link": "https://www.maxongroup.com/maxon/view/product/496661"
         },
         "105": {
             "Price ($)": "433.97",
+            "Torque Constant (Nm/A)": "0.091",
+            "Rated Torque (Nm)": "0.224",
             "Internal Resistance (mΩ)": "994.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.41",
             "Link": "https://www.maxongroup.com/maxon/view/product/488607"
         }
     }

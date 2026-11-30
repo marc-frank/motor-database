@@ -15,9 +15,24 @@
         "1300",
         "1700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "Al 7075",
     "Bell Type": "not published",
@@ -49,10 +64,14 @@
     "Link": "https://brotherhobby.cn/products/brotherhobby-venom-28065-motor-cw",
     "Per-KV Values": {
         "1300": {
-            "Internal Resistance (mΩ)": "64.06"
+            "Internal Resistance (mΩ)": "64.06",
+            "Peak Current (A)": "44.4",
+            "Peak Power (W)": "1056.72"
         },
         "1700": {
-            "Internal Resistance (mΩ)": "44.27"
+            "Internal Resistance (mΩ)": "44.27",
+            "Peak Current (A)": "49.2",
+            "Peak Power (W)": "1170.96"
         }
     }
 }

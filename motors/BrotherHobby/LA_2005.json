@@ -17,9 +17,24 @@
         "2800",
         "3450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "Assembled Bell",
@@ -52,18 +67,30 @@
     "Per-KV Values": {
         "1450": {
             "Internal Resistance (mΩ)": "296.6",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "15.0",
+            "Peak Power (W)": "360.0",
             "Weight (incl. Cable) (g)": "20.35"
         },
         "2450": {
             "Internal Resistance (mΩ)": "114.34",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "28.8",
+            "Peak Power (W)": "457.92",
             "Weight (incl. Cable) (g)": "20.77"
         },
         "2800": {
             "Internal Resistance (mΩ)": "84.57",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "26.1",
+            "Peak Power (W)": "623.79",
             "Weight (incl. Cable) (g)": "21.07"
         },
         "3450": {
             "Internal Resistance (mΩ)": "67.59",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "23.1",
+            "Peak Power (W)": "367.29",
             "Weight (incl. Cable) (g)": "21.01"
         }
     }

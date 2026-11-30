@@ -17,9 +17,24 @@
         "126",
         "110"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -52,18 +67,22 @@
     "Per-KV Values": {
         "110": {
             "Internal Resistance (mΩ)": "10.6",
+            "Peak Power (W)": "7100.0",
             "Link": "https://www.hacker-motor-shop.com/Q100-9M-kv110.htm?ProdNr=19990926&a=article&p=8589"
         },
         "126": {
             "Internal Resistance (mΩ)": "8.6",
+            "Peak Power (W)": "8800.0",
             "Link": "https://www.hacker-motor-shop.com/Q100-8M-kv126.htm?ProdNr=19990826&a=article&p=8589"
         },
         "140": {
             "Internal Resistance (mΩ)": "6.6",
+            "Peak Power (W)": "9500.0",
             "Link": "https://www.hacker-motor-shop.com/Q100-7M-kv140.htm?ProdNr=19990726&a=article&p=8589"
         },
         "168": {
             "Internal Resistance (mΩ)": "4.9",
+            "Peak Power (W)": "9300.0",
             "Link": "https://www.hacker-motor-shop.com/Q100-6M-kv168.htm?a=article&ProdNr=19990626&p=8589"
         }
     }

@@ -15,9 +15,24 @@
         "80",
         "100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "12-24",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,14 @@
     "Link": "https://store.tmotor.com/product/u15-v2-motor-u-power-kv80.html",
     "Per-KV Values": {
         "80": {
-            "Internal Resistance (mΩ)": "17.0"
+            "Internal Resistance (mΩ)": "17.0",
+            "Continuous Current (A)": "143.0",
+            "Continuous Power (W)": "1932.0"
         },
         "100": {
-            "Internal Resistance (mΩ)": "12.0"
+            "Internal Resistance (mΩ)": "12.0",
+            "Continuous Current (A)": "167.0",
+            "Continuous Power (W)": "2150.0"
         }
     }
 }

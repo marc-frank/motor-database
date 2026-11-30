@@ -15,9 +15,24 @@
         "330",
         "560"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,14 @@
     "Link": "https://www.surpass-hobby.com/bat-b4218-fpv-brushless-motor/",
     "Per-KV Values": {
         "330": {
-            "Internal Resistance (mΩ)": "58.0"
+            "Internal Resistance (mΩ)": "58.0",
+            "Peak Current (A)": "74.56",
+            "Peak Power (W)": "2898.9"
         },
         "560": {
-            "Internal Resistance (mΩ)": "29.0"
+            "Internal Resistance (mΩ)": "29.0",
+            "Peak Current (A)": "78.58",
+            "Peak Power (W)": "1781.4"
         }
     }
 }

@@ -15,9 +15,24 @@
         "21",
         "14"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "16.04",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,22 @@
     "Link": "https://electrocraft.com/products/bldc/rpp34/",
     "Per-KV Values": {
         "21": {
-            "Internal Resistance (mΩ)": "1100.0"
+            "Back-EMF Constant (V/krpm)": "47.0",
+            "Torque Constant (Nm/A)": "0.449",
+            "Rated Torque (Nm)": "2.217",
+            "Internal Resistance (mΩ)": "1100.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "7.0",
+            "Peak Current (A)": "26.8"
         },
         "14": {
-            "Internal Resistance (mΩ)": "2600.0"
+            "Back-EMF Constant (V/krpm)": "72.4",
+            "Torque Constant (Nm/A)": "0.691",
+            "Rated Torque (Nm)": "2.16",
+            "Internal Resistance (mΩ)": "2600.0",
+            "Rated Voltage (V)": "325.0",
+            "Continuous Current (A)": "4.4",
+            "Peak Current (A)": "17.4"
         }
     }
 }

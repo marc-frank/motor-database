@@ -15,9 +15,24 @@
         "5276",
         "2721"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "125.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "Aluminium, black anodized",
     "Bell Type": "not published",
@@ -49,10 +64,20 @@
     "Link": "https://www.faulhaber.com/en/products/series/1218b/",
     "Per-KV Values": {
         "5276": {
-            "Internal Resistance (mΩ)": "3140.0"
+            "Back-EMF Constant (V/krpm)": "0.19",
+            "Torque Constant (Nm/A)": "0.00181",
+            "Rated Torque (Nm)": "0.00096",
+            "Internal Resistance (mΩ)": "3140.0",
+            "Rated Voltage (V)": "6.0",
+            "Continuous Current (A)": "0.663"
         },
         "2721": {
-            "Internal Resistance (mΩ)": "12000.0"
+            "Back-EMF Constant (V/krpm)": "0.368",
+            "Torque Constant (Nm/A)": "0.00351",
+            "Rated Torque (Nm)": "0.00095",
+            "Internal Resistance (mΩ)": "12000.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "0.34"
         }
     }
 }

@@ -15,9 +15,24 @@
         "610",
         "850"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "Al 7075",
     "Bell Type": "not published",
@@ -49,10 +64,14 @@
     "Link": "https://www.brotherhobby.com/nipple-3320-610kv-850kv-motor-p00200p1.html",
     "Per-KV Values": {
         "610": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Peak Current (A)": "45.1",
+            "Peak Power (W)": "749.0"
         },
         "850": {
-            "Internal Resistance (mΩ)": "33.0"
+            "Internal Resistance (mΩ)": "33.0",
+            "Peak Current (A)": "73.2",
+            "Peak Power (W)": "1183.71"
         }
     }
 }

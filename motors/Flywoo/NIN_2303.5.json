@@ -15,9 +15,24 @@
         "1750",
         "3000"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,16 @@
     "Link": "https://flywoo.net/products/nin-2303-5-1750-3000-silver",
     "Per-KV Values": {
         "1750": {
-            "Internal Resistance (mΩ)": "173.0"
+            "Internal Resistance (mΩ)": "173.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "23.3",
+            "Continuous Power (W)": "559.0"
         },
         "3000": {
-            "Internal Resistance (mΩ)": "71.0"
+            "Internal Resistance (mΩ)": "71.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "41.0",
+            "Continuous Power (W)": "656.0"
         }
     }
 }

@@ -16,9 +16,24 @@
         "5300",
         "8200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,19 @@
     "Per-KV Values": {
         "4100": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0037-00.jpg",
+            "Cell Count (S)": "2-3",
             "Overall Length (mm)": "51.0",
             "Link": "https://castlecreations.com/products/sensorless-motor-inrunner-0808-4100kv-motor-060-0037-00"
         },
         "5300": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0038-00.jpg",
+            "Cell Count (S)": "2-3",
             "Overall Length (mm)": "50.0",
             "Link": "https://castlecreations.com/products/sensorless-motor-0808-5300kv-060-0038-00"
         },
         "8200": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0039-00.jpg",
+            "Cell Count (S)": "2",
             "Overall Length (mm)": "51.0",
             "Link": "https://castlecreations.com/products/sensorless-motor-inrunner-0808-8200kv-motor-060-0039-00"
         }

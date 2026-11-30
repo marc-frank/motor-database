@@ -16,9 +16,24 @@
         "140",
         "240"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-14",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,17 +65,29 @@
     "Link": "https://www.vertiq.co/81-08-g2",
     "Per-KV Values": {
         "85": {
+            "Torque Constant (Nm/A)": "0.1123",
+            "Rated Torque (Nm)": "2.0",
             "Internal Resistance (mΩ)": "202.0",
+            "Continuous Current (A)": "17.8",
+            "Peak Current (A)": "50.0",
             "Weight (incl. Cable) (g)": "422.0",
             "Weight (excl. Cable) (g)": "309.0"
         },
         "140": {
+            "Torque Constant (Nm/A)": "0.0707",
+            "Rated Torque (Nm)": "1.8",
             "Internal Resistance (mΩ)": "79.0",
+            "Continuous Current (A)": "25.4",
+            "Peak Current (A)": "80.0",
             "Weight (incl. Cable) (g)": "414.0",
             "Weight (excl. Cable) (g)": "301.0"
         },
         "240": {
+            "Torque Constant (Nm/A)": "0.039",
+            "Rated Torque (Nm)": "1.7",
             "Internal Resistance (mΩ)": "25.5",
+            "Continuous Current (A)": "43.6",
+            "Peak Current (A)": "120.0",
             "Weight (incl. Cable) (g)": "426.0",
             "Weight (excl. Cable) (g)": "313.0"
         }

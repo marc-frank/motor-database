@@ -16,9 +16,24 @@
         "1250",
         "2200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,12 +65,15 @@
     "Link": "https://maytech.cn/products/brushless-2826-930-1250-2200kv-sensorless-outrunner-motor-for-rc-hobby-plane-helicopter",
     "Per-KV Values": {
         "930": {
+            "Peak Current (A)": "12.0",
             "Weight (incl. Cable) (g)": "53.0"
         },
         "1250": {
+            "Peak Current (A)": "13.8",
             "Weight (incl. Cable) (g)": "53.0"
         },
         "2200": {
+            "Peak Current (A)": "31.5",
             "Weight (incl. Cable) (g)": "43.0"
         }
     }

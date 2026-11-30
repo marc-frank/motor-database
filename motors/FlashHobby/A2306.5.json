@@ -17,9 +17,24 @@
         "2300",
         "2550"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -48,5 +63,31 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/a2306-5-brushless-motor.html"
+    "Link": "https://www.flashhobby.com/a2306-5-brushless-motor.html",
+    "Per-KV Values": {
+        "1400": {
+            "Rated Voltage (V)": "7.4-24.0",
+            "Cell Count (S)": "2-6",
+            "Peak Current (A)": "35.16",
+            "Peak Power (W)": "843.0"
+        },
+        "1900": {
+            "Rated Voltage (V)": "7.4-24.0",
+            "Cell Count (S)": "2-6",
+            "Peak Current (A)": "51.32",
+            "Peak Power (W)": "1231.0"
+        },
+        "2300": {
+            "Rated Voltage (V)": "7.4-16.0",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "42.96",
+            "Peak Power (W)": "687.0"
+        },
+        "2550": {
+            "Rated Voltage (V)": "7.4-16.0",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "47.34",
+            "Peak Power (W)": "757.0"
+        }
+    }
 }

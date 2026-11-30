@@ -17,9 +17,24 @@
         "2500",
         "2700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,20 @@
     "Link": "https://www.xnovamotors.com/v2-xnova-2207-lightning-racing-motor-series/",
     "Per-KV Values": {
         "1700": {
-            "Internal Resistance (mΩ)": "70.0"
+            "Internal Resistance (mΩ)": "70.0",
+            "Cell Count (S)": "5-6"
         },
         "1900": {
-            "Internal Resistance (mΩ)": "60.0"
+            "Internal Resistance (mΩ)": "60.0",
+            "Cell Count (S)": "5"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Cell Count (S)": "3-4"
         },
         "2700": {
-            "Internal Resistance (mΩ)": "34.0"
+            "Internal Resistance (mΩ)": "34.0",
+            "Cell Count (S)": "3-4"
         }
     }
 }

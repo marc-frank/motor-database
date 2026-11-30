@@ -17,9 +17,24 @@
         "239",
         "191"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "70.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,19 +66,35 @@
     "Link": "",
     "Per-KV Values": {
         "682": {
+            "Torque Constant (Nm/A)": "0.014",
+            "Rated Torque (Nm)": "0.0897",
             "Internal Resistance (mΩ)": "360.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "6.88",
             "Link": "https://www.maxongroup.com/maxon/view/product/283866"
         },
         "341": {
+            "Torque Constant (Nm/A)": "0.028",
+            "Rated Torque (Nm)": "0.0896",
             "Internal Resistance (mΩ)": "1350.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.44",
             "Link": "https://www.maxongroup.com/maxon/view/product/283867"
         },
         "239": {
+            "Torque Constant (Nm/A)": "0.04",
+            "Rated Torque (Nm)": "0.095",
             "Internal Resistance (mΩ)": "2420.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.55",
             "Link": "https://www.maxongroup.com/maxon/view/product/283868"
         },
         "191": {
+            "Torque Constant (Nm/A)": "0.05",
+            "Rated Torque (Nm)": "0.0942",
             "Internal Resistance (mΩ)": "3780.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.02",
             "Link": "https://www.maxongroup.com/maxon/view/product/283869"
         }
     }

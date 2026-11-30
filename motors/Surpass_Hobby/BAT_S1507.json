@@ -15,9 +15,24 @@
         "3250",
         "4350"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,14 @@
     "Link": "https://www.surpass-hobby.com/bat-s15-series-fpv-brushless-motor/",
     "Per-KV Values": {
         "3250": {
-            "Internal Resistance (mΩ)": "104.0"
+            "Internal Resistance (mΩ)": "104.0",
+            "Peak Current (A)": "19.0",
+            "Peak Power (W)": "420.0"
         },
         "4350": {
-            "Internal Resistance (mΩ)": "74.0"
+            "Internal Resistance (mΩ)": "74.0",
+            "Peak Current (A)": "22.0",
+            "Peak Power (W)": "360.0"
         }
     }
 }

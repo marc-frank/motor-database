@@ -15,9 +15,24 @@
         "700",
         "1000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
-    "Enamel Type": "Wire insulation class C (220 °C)",
+    "Enamel Type": "not published",
+    "Insulation Class": "R",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,10 +65,18 @@
     "Per-KV Values": {
         "700": {
             "Internal Resistance (mΩ)": "32.5",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "96.5",
+            "Continuous Power (W)": "600.0",
+            "Peak Power (W)": "3086.0",
             "Weight (incl. Cable) (g)": "160.0"
         },
         "1000": {
             "Internal Resistance (mΩ)": "21.5",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "122.2",
+            "Continuous Power (W)": "620.0",
+            "Peak Power (W)": "2930.0",
             "Weight (incl. Cable) (g)": "158.0"
         }
     }

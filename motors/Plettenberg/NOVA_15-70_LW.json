@@ -15,9 +15,24 @@
         "83",
         "48"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "55.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "20000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP54",
+    "Cooling": "Air",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,10 +64,12 @@
     "Link": "https://plettenbergmotors.com/product/nova-15-lw/",
     "Per-KV Values": {
         "83": {
-            "Internal Resistance (mΩ)": "14.0"
+            "Internal Resistance (mΩ)": "14.0",
+            "Rated Voltage (V)": "30.0-100.0"
         },
         "48": {
-            "Internal Resistance (mΩ)": "33.0"
+            "Internal Resistance (mΩ)": "33.0",
+            "Rated Voltage (V)": "40.0-160.0"
         }
     }
 }

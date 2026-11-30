@@ -16,9 +16,24 @@
         "1850",
         "2100"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,13 +65,22 @@
     "Link": "https://sequremall.com/products/sequre-s2207-6s-8s-brushless-motor-for-5-inch-fpv-drones",
     "Per-KV Values": {
         "1500": {
-            "Price ($)": "29.99"
+            "Price ($)": "29.99",
+            "Cell Count (S)": "4-8",
+            "Peak Current (A)": "36.0",
+            "Peak Power (W)": "1210.0"
         },
         "1850": {
-            "Price ($)": "17.99"
+            "Price ($)": "17.99",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "37.3",
+            "Peak Power (W)": "940.0"
         },
         "2100": {
-            "Price ($)": "17.99"
+            "Price ($)": "17.99",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "1134.0"
         }
     }
 }

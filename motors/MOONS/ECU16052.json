@@ -17,9 +17,24 @@
         "432",
         "334"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "21.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
-    "Enamel Type": "Insulation class F",
+    "Enamel Type": "not published",
+    "Insulation Class": "F",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,32 @@
     "Link": "https://www.moonsindustries.com/series/ecu16052-slotless-bldc-motors-a060110",
     "Per-KV Values": {
         "1298": {
-            "Internal Resistance (mΩ)": "770.0"
+            "Torque Constant (Nm/A)": "0.00736",
+            "Rated Torque (Nm)": "0.0162",
+            "Internal Resistance (mΩ)": "770.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.42"
         },
         "643": {
-            "Internal Resistance (mΩ)": "3160.0"
+            "Torque Constant (Nm/A)": "0.01485",
+            "Rated Torque (Nm)": "0.0155",
+            "Internal Resistance (mΩ)": "3160.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.19"
         },
         "432": {
-            "Internal Resistance (mΩ)": "6740.0"
+            "Torque Constant (Nm/A)": "0.0221",
+            "Rated Torque (Nm)": "0.0162",
+            "Internal Resistance (mΩ)": "6740.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "0.82"
         },
         "334": {
-            "Internal Resistance (mΩ)": "11590.0"
+            "Torque Constant (Nm/A)": "0.02859",
+            "Rated Torque (Nm)": "0.015",
+            "Internal Resistance (mΩ)": "11590.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "0.62"
         }
     }
 }

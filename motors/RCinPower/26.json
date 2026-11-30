@@ -15,9 +15,24 @@
         "2450",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "48.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-5",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "518.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -46,5 +61,13 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4, 4",
     "Mounting Screw Thread": "M3, M3",
-    "Link": "https://www.rcinpower.com/G-SERIES/2017/05-05/26.html"
+    "Link": "https://www.rcinpower.com/G-SERIES/2017/05-05/26.html",
+    "Per-KV Values": {
+        "2450": {
+            "Peak Current (A)": "40.0"
+        },
+        "2750": {
+            "Peak Current (A)": "45.0"
+        }
+    }
 }

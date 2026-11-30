@@ -16,9 +16,24 @@
         "260",
         "182"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.05579",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
-    "Enamel Type": "Insulation class B",
+    "Enamel Type": "not published",
+    "Insulation Class": "B",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,15 +65,33 @@
     "Link": "",
     "Per-KV Values": {
         "685": {
+            "Back-EMF Constant (V/krpm)": "1.46",
+            "Torque Constant (Nm/A)": "0.0197",
+            "Peak Torque (Nm)": "0.2097",
             "Internal Resistance (mΩ)": "480.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "2.87",
+            "Continuous Power (W)": "25.0",
             "Link": "https://anaheimautomation.com/blwr172s-12v-4200.html"
         },
         "260": {
+            "Back-EMF Constant (V/krpm)": "3.84",
+            "Torque Constant (Nm/A)": "0.03849",
+            "Peak Torque (Nm)": "0.1794",
             "Internal Resistance (mΩ)": "1600.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.45",
+            "Continuous Power (W)": "25.0",
             "Link": "https://anaheimautomation.com/blwr172s-24v-4200.html"
         },
         "182": {
+            "Back-EMF Constant (V/krpm)": "5.48",
+            "Torque Constant (Nm/A)": "0.0685",
+            "Peak Torque (Nm)": "0.1794",
             "Internal Resistance (mΩ)": "6000.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "0.82",
+            "Continuous Power (W)": "12.0",
             "Link": "https://anaheimautomation.com/blwr172s-24v-2000.html"
         }
     }

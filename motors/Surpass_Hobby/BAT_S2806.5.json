@@ -15,9 +15,24 @@
         "1300",
         "1700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
-    "Enamel Type": "Winding wire rated 220 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "220.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -49,10 +64,14 @@
     "Link": "https://rcdrone.top/products/surpass-hobby-bat-s2806-5-2806-1300kv-1700kv-brushless-motor-alloy-shaft-compatible-5-6inch-propeller-for-rc-fpv-racing-drone",
     "Per-KV Values": {
         "1300": {
-            "Internal Resistance (mΩ)": "80.0"
+            "Internal Resistance (mΩ)": "80.0",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "1056.0"
         },
         "1700": {
-            "Internal Resistance (mΩ)": "52.0"
+            "Internal Resistance (mΩ)": "52.0",
+            "Peak Current (A)": "49.0",
+            "Peak Power (W)": "1170.0"
         }
     }
 }

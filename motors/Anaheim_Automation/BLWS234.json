@@ -16,9 +16,24 @@
         "208",
         "62"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
-    "Enamel Type": "Insulation class B",
+    "Enamel Type": "not published",
+    "Insulation Class": "B",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,15 +65,30 @@
     "Link": "",
     "Per-KV Values": {
         "323": {
+            "Back-EMF Constant (V/krpm)": "3.1",
+            "Torque Constant (Nm/A)": "0.03785",
+            "Rated Torque (Nm)": "0.32",
             "Internal Resistance (mΩ)": "200.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Power (W)": "134.0",
             "Link": "https://anaheimautomation.com/blws234s-24v-4000.html"
         },
         "208": {
+            "Back-EMF Constant (V/krpm)": "4.8",
+            "Torque Constant (Nm/A)": "0.06002",
+            "Rated Torque (Nm)": "0.3178",
             "Internal Resistance (mΩ)": "450.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Power (W)": "134.0",
             "Link": "https://anaheimautomation.com/blws234s-36v-4000.html"
         },
         "62": {
+            "Back-EMF Constant (V/krpm)": "16.0",
+            "Torque Constant (Nm/A)": "0.2",
+            "Rated Torque (Nm)": "0.2966",
             "Internal Resistance (mΩ)": "4200.0",
+            "Rated Voltage (V)": "45.0",
+            "Continuous Power (W)": "44.0",
             "Link": "https://anaheimautomation.com/blws234s-45v-1400.html"
         }
     }

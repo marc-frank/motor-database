@@ -19,9 +19,24 @@
         "28.19",
         "40.30"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "220.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "IP21",
+    "Cooling": "Liquid, Air",
     "Base Type": "not published",
     "Base Material": "Aluminium",
     "Bell Type": "Assembled Bell",
@@ -53,22 +68,58 @@
     "Link": "https://emrax.com/e-motors/emrax-228/",
     "Per-KV Values": {
         "7.13": {
-            "Internal Resistance (mΩ)": "33.17"
+            "Back-EMF Constant (V/krpm)": "98.5",
+            "Torque Constant (Nm/A)": "1.33",
+            "Rated Torque (Nm)": "127.0",
+            "Internal Resistance (mΩ)": "33.17",
+            "Peak Current (A)": "165.0",
+            "Continuous Power (W)": "59000.0",
+            "Peak Power (W)": "73000.0"
         },
         "10.14": {
-            "Internal Resistance (mΩ)": "16.09"
+            "Back-EMF Constant (V/krpm)": "68.81",
+            "Torque Constant (Nm/A)": "0.98",
+            "Rated Torque (Nm)": "130.0",
+            "Internal Resistance (mΩ)": "16.09",
+            "Peak Current (A)": "235.0",
+            "Continuous Power (W)": "75000.0",
+            "Peak Power (W)": "104000.0"
         },
         "15.53": {
-            "Internal Resistance (mΩ)": "6.95"
+            "Back-EMF Constant (V/krpm)": "44.74",
+            "Torque Constant (Nm/A)": "0.64",
+            "Rated Torque (Nm)": "130.0",
+            "Internal Resistance (mΩ)": "6.95",
+            "Peak Current (A)": "360.0",
+            "Continuous Power (W)": "75000.0",
+            "Peak Power (W)": "124000.0"
         },
         "20.15": {
-            "Internal Resistance (mΩ)": "5.31"
+            "Back-EMF Constant (V/krpm)": "36.6",
+            "Torque Constant (Nm/A)": "0.47",
+            "Rated Torque (Nm)": "130.0",
+            "Internal Resistance (mΩ)": "5.31",
+            "Peak Current (A)": "460.0",
+            "Continuous Power (W)": "75000.0",
+            "Peak Power (W)": "124000.0"
         },
         "28.19": {
-            "Internal Resistance (mΩ)": "2.55"
+            "Back-EMF Constant (V/krpm)": "25.38",
+            "Torque Constant (Nm/A)": "0.34",
+            "Rated Torque (Nm)": "130.0",
+            "Internal Resistance (mΩ)": "2.55",
+            "Peak Current (A)": "650.0",
+            "Continuous Power (W)": "75000.0",
+            "Peak Power (W)": "124000.0"
         },
         "40.30": {
-            "Internal Resistance (mΩ)": "1.36"
+            "Back-EMF Constant (V/krpm)": "17.67",
+            "Torque Constant (Nm/A)": "0.24",
+            "Rated Torque (Nm)": "130.0",
+            "Internal Resistance (mΩ)": "1.36",
+            "Peak Current (A)": "920.0",
+            "Continuous Power (W)": "75000.0",
+            "Peak Power (W)": "124000.0"
         }
     }
 }

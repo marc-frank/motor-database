@@ -17,9 +17,24 @@
         "1000",
         "1300"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,16 +66,24 @@
     "Link": "https://racer.lt/item/surpass-hobby-c2830-750kv-850kv-1000kv-1300kv-outrunner-brushless-motor-for-rc-airplane-fixed-wing-edf-ducted-fan-unit-24483.html",
     "Per-KV Values": {
         "750": {
-            "Internal Resistance (mΩ)": "221.0"
+            "Internal Resistance (mΩ)": "221.0",
+            "Peak Current (A)": "18.0",
+            "Peak Power (W)": "230.0"
         },
         "850": {
-            "Internal Resistance (mΩ)": "189.0"
+            "Internal Resistance (mΩ)": "189.0",
+            "Peak Current (A)": "19.0",
+            "Peak Power (W)": "240.0"
         },
         "1000": {
-            "Internal Resistance (mΩ)": "152.0"
+            "Internal Resistance (mΩ)": "152.0",
+            "Peak Current (A)": "21.0",
+            "Peak Power (W)": "260.0"
         },
         "1300": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Peak Current (A)": "25.0",
+            "Peak Power (W)": "300.0"
         }
     }
 }

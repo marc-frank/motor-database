@@ -15,9 +15,24 @@
         "400",
         "650"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "250.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -49,10 +64,14 @@
     "Link": "https://en.rcsunnysky.com/v-multi-rotorefficiencytype/1077.html",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "610.0"
+            "Internal Resistance (mΩ)": "610.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "10.0"
         },
         "650": {
-            "Internal Resistance (mΩ)": "227.0"
+            "Internal Resistance (mΩ)": "227.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "16.0"
         }
     }
 }

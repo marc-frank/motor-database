@@ -15,9 +15,24 @@
         "658",
         "311"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "155.0",
+    "IP Rating": "not published",
+    "Cooling": "Air",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -49,11 +64,19 @@
     "Link": "",
     "Per-KV Values": {
         "658": {
+            "Torque Constant (Nm/A)": "0.0145",
+            "Rated Torque (Nm)": "0.0331",
             "Internal Resistance (mΩ)": "1430.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "2.28",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-22/ECXA22LZF50E6ILACV1Y546A"
         },
         "311": {
+            "Torque Constant (Nm/A)": "0.0307",
+            "Rated Torque (Nm)": "0.0323",
             "Internal Resistance (mΩ)": "6450.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.05",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX-Flat/ECX-Flat-22/ECXA22LZF50E6ILACV1Y620A"
         }
     }

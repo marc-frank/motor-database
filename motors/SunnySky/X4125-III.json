@@ -19,9 +19,24 @@
         "480",
         "610"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -54,31 +69,49 @@
     "Per-KV Values": {
         "210": {
             "Internal Resistance (mΩ)": "72.7",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "50.0",
+            "Peak Power (W)": "2500.0",
             "Weight (incl. Cable) (g)": "344.0",
             "Cable Gauge (AWG)": "not published"
         },
         "250": {
             "Internal Resistance (mΩ)": "62.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "60.0",
+            "Peak Power (W)": "2880.0",
             "Weight (incl. Cable) (g)": "344.0",
             "Cable Gauge (AWG)": "not published"
         },
         "420": {
             "Internal Resistance (mΩ)": "20.5",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "90.0",
+            "Peak Power (W)": "2250.0",
             "Weight (incl. Cable) (g)": "351.0",
             "Cable Gauge (AWG)": "not published"
         },
         "440": {
             "Internal Resistance (mΩ)": "18.2",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "97.0",
+            "Peak Power (W)": "2430.0",
             "Weight (incl. Cable) (g)": "344.0",
             "Cable Gauge (AWG)": "not published"
         },
         "480": {
             "Internal Resistance (mΩ)": "14.3",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "110.0",
+            "Peak Power (W)": "2750.0",
             "Weight (incl. Cable) (g)": "355.0",
             "Cable Gauge (AWG)": "20"
         },
         "610": {
             "Internal Resistance (mΩ)": "9.7",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "120.0",
+            "Peak Power (W)": "2760.0",
             "Weight (incl. Cable) (g)": "355.0",
             "Cable Gauge (AWG)": "20"
         }

@@ -17,9 +17,24 @@
         "880",
         "750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.4-11.1",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -48,5 +63,19 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/d2836-fixed-wing-motor.html"
+    "Link": "https://www.flashhobby.com/d2836-fixed-wing-motor.html",
+    "Per-KV Values": {
+        "1500": {
+            "Peak Power (W)": "368.0"
+        },
+        "1120": {
+            "Peak Power (W)": "336.0"
+        },
+        "880": {
+            "Peak Power (W)": "243.0"
+        },
+        "750": {
+            "Peak Power (W)": "206.0"
+        }
+    }
 }

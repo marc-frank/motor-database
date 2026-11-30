@@ -16,9 +16,24 @@
         "323",
         "179"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.1497",
+    "Peak Torque (Nm)": "0.4498",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
-    "Enamel Type": "Insulation class B",
+    "Enamel Type": "not published",
+    "Insulation Class": "B",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -50,17 +65,32 @@
     "Link": "",
     "Per-KV Values": {
         "654": {
+            "Back-EMF Constant (V/krpm)": "1.53",
+            "Torque Constant (Nm/A)": "0.01928",
             "Internal Resistance (mΩ)": "190.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "7.69",
+            "Continuous Power (W)": "63.0",
             "Weight (incl. Cable) (g)": "698.5",
             "Link": "https://anaheimautomation.com/blwr173s-12v-4000.html"
         },
         "323": {
+            "Back-EMF Constant (V/krpm)": "3.1",
+            "Torque Constant (Nm/A)": "0.03863",
             "Internal Resistance (mΩ)": "710.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.08",
+            "Continuous Power (W)": "62.0",
             "Weight (incl. Cable) (g)": "698.5",
             "Link": "https://anaheimautomation.com/blwr173s-24v-4000.html"
         },
         "179": {
+            "Back-EMF Constant (V/krpm)": "5.6",
+            "Torque Constant (Nm/A)": "0.06977",
             "Internal Resistance (mΩ)": "2180.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.15",
+            "Continuous Power (W)": "31.0",
             "Weight (incl. Cable) (g)": "544.3",
             "Link": "https://anaheimautomation.com/blwr173s-24v-2000.html"
         }

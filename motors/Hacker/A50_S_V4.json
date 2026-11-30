@@ -16,9 +16,24 @@
         "425",
         "365"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,14 +66,17 @@
     "Per-KV Values": {
         "365": {
             "Internal Resistance (mΩ)": "21",
+            "Peak Power (W)": "1200.0",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A50/A50-14pol/A50-16-S-V4-kv365.htm?ProdNr=15726839&a=article&p=6681"
         },
         "425": {
             "Internal Resistance (mΩ)": "21",
+            "Peak Power (W)": "1250.0",
             "Link": "https://www.hacker-motor-shop.com/A50-14-S-V4-kv425.htm?ProdNr=15726838&a=article&p=6681"
         },
         "480": {
             "Internal Resistance (mΩ)": "16",
+            "Peak Power (W)": "1250.0",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-A50/A50-14pol/A50-12-S-V4-kv480.htm?a=article&ProdNr=15726837&p=6681"
         }
     }

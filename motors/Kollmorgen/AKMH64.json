@@ -15,9 +15,24 @@
         "6.8",
         "9.4"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "640.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "IP69K",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "316L Stainless Steel",
     "Bell Type": "not published",
@@ -49,10 +64,24 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "6.8": {
-            "Internal Resistance (mΩ)": "1400.0"
+            "Back-EMF Constant (V/krpm)": "146.5",
+            "Torque Constant (Nm/A)": "2.09",
+            "Rated Torque (Nm)": "18.0",
+            "Peak Torque (Nm)": "48.7",
+            "Internal Resistance (mΩ)": "1400.0",
+            "Continuous Current (A)": "8.74",
+            "Peak Current (A)": "27.6",
+            "Continuous Power (W)": "3710.0"
         },
         "9.4": {
-            "Internal Resistance (mΩ)": "770.0"
+            "Back-EMF Constant (V/krpm)": "106.6",
+            "Torque Constant (Nm/A)": "1.53",
+            "Rated Torque (Nm)": "17.9",
+            "Peak Torque (Nm)": "49.2",
+            "Internal Resistance (mΩ)": "770.0",
+            "Continuous Current (A)": "11.9",
+            "Peak Current (A)": "38.4",
+            "Continuous Power (W)": "3400.0"
         }
     }
 }

@@ -16,9 +16,24 @@
         "3300",
         "4100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -50,13 +65,19 @@
     "Link": "https://shop.emaxmodel.com/products/emax-eco-micro-series-1407-2-4s-2800kv-3300kv-4100kv-brushless-motor-for-fpv-racing-rc-drone",
     "Per-KV Values": {
         "2800": {
-            "Internal Resistance (mΩ)": "180.0"
+            "Internal Resistance (mΩ)": "180.0",
+            "Peak Current (A)": "13.6",
+            "Peak Power (W)": "218.0"
         },
         "3300": {
-            "Internal Resistance (mΩ)": "148.0"
+            "Internal Resistance (mΩ)": "148.0",
+            "Peak Current (A)": "17.7",
+            "Peak Power (W)": "284.0"
         },
         "4100": {
-            "Internal Resistance (mΩ)": "102.0"
+            "Internal Resistance (mΩ)": "102.0",
+            "Peak Current (A)": "21.6",
+            "Peak Power (W)": "346.0"
         }
     }
 }

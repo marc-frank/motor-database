@@ -17,9 +17,24 @@
         "850",
         "1275"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "2800.0",
+    "Peak Power (W)": "5600.0",
     "Winding Type": "",
-    "Enamel Type": "Winding rated to 180 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "180.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -51,19 +66,27 @@
     "Link": "https://neumotors.com/neumotors-2200-12-series-bldc-motors-2500-to-10000-watt-class/",
     "Per-KV Values": {
         "425": {
+            "Torque Constant (Nm/A)": "0.022514",
             "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "79.0",
             "Winding Type": "Wye (3Y)"
         },
         "510": {
+            "Torque Constant (Nm/A)": "0.018762",
             "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "95.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "850": {
+            "Torque Constant (Nm/A)": "0.011257",
             "Internal Resistance (mΩ)": "10.0",
+            "Peak Current (A)": "159.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "1275": {
+            "Torque Constant (Nm/A)": "0.007505",
             "Internal Resistance (mΩ)": "0.0",
+            "Peak Current (A)": "238.0",
             "Winding Type": "Wye (1Y)"
         }
     }

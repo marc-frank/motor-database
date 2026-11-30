@@ -16,9 +16,24 @@
         "540",
         "630"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -51,16 +66,22 @@
     "Per-KV Values": {
         "420": {
             "Internal Resistance (mΩ)": "32.0",
+            "Continuous Current (A)": "70.0",
+            "Continuous Power (W)": "1500.0",
             "Winding Type": "Delta (17D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII_4020-420/"
         },
         "540": {
             "Internal Resistance (mΩ)": "20.0",
+            "Continuous Current (A)": "85.0",
+            "Continuous Power (W)": "1850.0",
             "Winding Type": "Delta (13D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII_4020-540/"
         },
         "630": {
             "Internal Resistance (mΩ)": "15.0",
+            "Continuous Current (A)": "95.0",
+            "Continuous Power (W)": "1500.0",
             "Winding Type": "Delta (11D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII_4020-630/"
         }

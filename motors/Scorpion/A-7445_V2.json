@@ -15,9 +15,24 @@
         "140",
         "165"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "10000.0",
     "Winding Type": "",
-    "Enamel Type": "Winding wire rated 200 °C",
+    "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "200.0",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -49,11 +64,17 @@
     "Link": "",
     "Per-KV Values": {
         "140": {
+            "Continuous Current (A)": "136.0",
+            "Peak Current (A)": "192.0",
+            "Continuous Power (W)": "7100.0",
             "Winding Type": "Wye (5T/6T 4Y), Single Strand",
             "Weight (incl. Cable) (g)": "1688.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_74series/A_7445_140_V2/"
         },
         "165": {
+            "Continuous Current (A)": "160.0",
+            "Peak Current (A)": "225.0",
+            "Continuous Power (W)": "7104.0",
             "Winding Type": "Wye (5T/4T 4Y), Single Strand",
             "Weight (incl. Cable) (g)": "1701.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_74series/A_7445_165_V2/"

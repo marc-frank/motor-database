@@ -15,9 +15,24 @@
         "1100",
         "875"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
+    "Insulation Class": "",
+    "Max Winding Temperature (°C)": "",
+    "IP Rating": "",
+    "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -50,11 +65,19 @@
     "Per-KV Values": {
         "1100": {
             "Internal Resistance (mΩ)": "55.0",
+            "Continuous Current (A)": "38.0",
+            "Peak Current (A)": "60.0",
+            "Continuous Power (W)": "844.0",
+            "Peak Power (W)": "1332.0",
             "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/MII_30/MII_3011_1100/"
         },
         "875": {
             "Internal Resistance (mΩ)": "40.0",
+            "Continuous Current (A)": "30.0",
+            "Peak Current (A)": "43.0",
+            "Continuous Power (W)": "666.0",
+            "Peak Power (W)": "954.6",
             "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/MII_30/MII_3011_875/"
         }

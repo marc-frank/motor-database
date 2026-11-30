@@ -16,9 +16,24 @@
         "3750",
         "4850"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "150.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Naked Bottom",
     "Base Material": "Al 7075",
     "Bell Type": "Unibell",
@@ -50,13 +65,19 @@
     "Link": "https://flywoo.net/products/nin-1404-v2-ultralight-fpv-motor",
     "Per-KV Values": {
         "2750": {
-            "Internal Resistance (mΩ)": "400"
+            "Internal Resistance (mΩ)": "400",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "6.8"
         },
         "3750": {
-            "Internal Resistance (mΩ)": "260"
+            "Internal Resistance (mΩ)": "260",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "9.5"
         },
         "4850": {
-            "Internal Resistance (mΩ)": "160"
+            "Internal Resistance (mΩ)": "160",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "13.0"
         }
     }
 }
