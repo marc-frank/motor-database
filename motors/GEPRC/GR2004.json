@@ -55,12 +55,14 @@
     "Link": "https://geprc.com/product/geprc-gr2004-motors/",
     "Per-KV Values": {
         "1750": {
+            "Cell Count (S)": "2-6",
             "Shaft Diameter (external) (mm)": "1.5"
         },
         "2150": {
             "Shaft Diameter (external) (mm)": "5.0"
         },
         "2550": {
+            "Cell Count (S)": "2-4",
             "Shaft Diameter (external) (mm)": "1.5"
         },
         "3150": {

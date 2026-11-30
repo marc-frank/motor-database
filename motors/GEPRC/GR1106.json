@@ -55,14 +55,23 @@
     "Per-KV Values": {
         "4500": {
             "Internal Resistance (mΩ)": "266.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "9.59",
+            "Continuous Power (W)": "153.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-4500kv-motor/"
         },
         "6000": {
             "Internal Resistance (mΩ)": "170.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "15.27",
+            "Continuous Power (W)": "183.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-6000kv-motor/"
         },
         "7500": {
             "Internal Resistance (mΩ)": "120.0",
+            "Cell Count (S)": "2-3",
+            "Peak Current (A)": "11.72",
+            "Continuous Power (W)": "94.0",
             "Link": "https://geprc.com/product/geprc-gep-gr1106-7500kv-motor/"
         }
     }

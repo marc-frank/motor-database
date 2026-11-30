@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "2-4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -55,13 +55,19 @@
     "Link": "https://geprc.com/product/geprc-gep-gr1507-motor/",
     "Per-KV Values": {
         "2800": {
-            "Internal Resistance (mΩ)": "149.0"
+            "Internal Resistance (mΩ)": "149.0",
+            "Peak Current (A)": "22.59",
+            "Continuous Power (W)": "338.9"
         },
         "3600": {
-            "Internal Resistance (mΩ)": "104.0"
+            "Internal Resistance (mΩ)": "104.0",
+            "Peak Current (A)": "26.47",
+            "Continuous Power (W)": "333.8"
         },
         "4200": {
-            "Internal Resistance (mΩ)": "96.0"
+            "Internal Resistance (mΩ)": "96.0",
+            "Peak Current (A)": "29.21",
+            "Continuous Power (W)": "329.7"
         },
         "3200": {
             "Internal Resistance (mΩ)": "not published"

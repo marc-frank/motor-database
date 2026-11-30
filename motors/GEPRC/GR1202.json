@@ -51,5 +51,16 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://geprc.com/product/geprc-gr1202-6000kv-8000kv-10000kv/"
+    "Link": "https://geprc.com/product/geprc-gr1202-6000kv-8000kv-10000kv/",
+    "Per-KV Values": {
+        "6000": {
+            "Cell Count (S)": "3-4"
+        },
+        "8000": {
+            "Cell Count (S)": "2-3"
+        },
+        "10000": {
+            "Cell Count (S)": "1-2"
+        }
+    }
 }

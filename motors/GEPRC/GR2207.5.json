@@ -52,5 +52,19 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://geprc.com/product/gr2207-5/"
+    "Link": "https://geprc.com/product/gr2207-5/",
+    "Per-KV Values": {
+        "1700": {
+            "Cell Count (S)": "6"
+        },
+        "1920": {
+            "Cell Count (S)": "6"
+        },
+        "2400": {
+            "Cell Count (S)": "4"
+        },
+        "2750": {
+            "Cell Count (S)": "4"
+        }
+    }
 }

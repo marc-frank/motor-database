@@ -50,5 +50,13 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://geprc.com/product/gep-gr1105-motor/"
+    "Link": "https://geprc.com/product/gep-gr1105-motor/",
+    "Per-KV Values": {
+        "5000": {
+            "Cell Count (S)": "2-4"
+        },
+        "6000": {
+            "Cell Count (S)": "2-3"
+        }
+    }
 }

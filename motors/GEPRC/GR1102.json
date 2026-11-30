@@ -54,14 +54,16 @@
     "Link": "https://geprc.com/product/gr1102-motors/",
     "Per-KV Values": {
         "11000": {
-            "Connector": "JST-1.25",
-            "Cable length (mm)": "40.0"
+            "Cable length (mm)": "40.0",
+            "Connector": "JST-1.25"
         },
         "9000": {
+            "Cell Count (S)": "2",
             "Cable length (mm)": "not published",
             "Connector": "JST-1.25"
         },
         "10000": {
+            "Cell Count (S)": "2-3",
             "Cable length (mm)": "not published",
             "Connector": "JST-1.25"
         }
