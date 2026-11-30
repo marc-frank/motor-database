@@ -62,7 +62,7 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://pyrodrone.com/products/skystars-1404-brushless-motor-for-2-5-inch-to-4-inch-lighweight-drones-4s-3800kv-2-pcs",
+    "Link": "",
     "Per-KV Values": {
         "3000": {
             "Cell Count (S)": "4-6",
