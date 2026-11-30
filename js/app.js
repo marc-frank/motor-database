@@ -4,17 +4,69 @@
     var REPO = "https://github.com/marc-frank/motor-database";
     var IDENTITY = ["Image", "Manufacturer", "Name", "Link"];
 
+    // Columns the table hides until they're picked in the Columns menu (or a link filters or sorts by them).
+    // Mark a field with optional() in GROUPS below; the details panel shows it either way.
+    var OPTIONAL = [];
+
+    function optional(key) {
+        OPTIONAL.push(key);
+        return key;
+    }
+
     // Order and grouping of fields in the details panel. Anything not listed lands in "Other".
     var GROUPS = [
-        ["Use", ["Application"]],
-        ["Stator", ["Stator Diameter (mm)", "Stator Height (mm)", "Stator Configuration", "Stator Material", "Stator Lamination Thickness (mm)", "Flux Direction"]],
-        ["Electrical", ["KV (RPM/V)", "Internal Resistance (mΩ)", "Winding Type", "Enamel Type", "Magnet Type"]],
-        ["Construction", ["Base Type", "Base Material", "Bell Type", "Bell Material"]],
-        ["Weight & wiring", ["Weight (incl. Cable) (g)", "Weight (excl. Cable) (g)", "Cable length (mm)", "Cable Gauge (AWG)", "Connector"]],
-        ["Shaft", ["Shaft Diameter (external) (mm)", "Shaft Diameter (internal) (mm)", "Shaft Type", "Shaft Material", "Shaft Retention"]],
-        ["Bearings", ["Bearing Type", "Bearing Outer Diameter", "Bearing Inner Diameter", "Bearing Thickness"]],
-        ["Mounting", ["Mounting Pattern Diameter (mm)", "Number of Mounting Screws", "Mounting Screw Thread"]],
-        ["Purchase", ["Price ($)"]],
+        ["Use", [
+            "Application",
+        ]],
+        ["Stator", [
+            "Stator Diameter (mm)",
+            "Stator Height (mm)",
+            "Stator Configuration",
+            "Stator Material",
+            "Stator Lamination Thickness (mm)",
+            "Flux Direction",
+        ]],
+        ["Electrical", [
+            "KV (RPM/V)",
+            "Internal Resistance (mΩ)",
+            "Winding Type",
+            "Enamel Type",
+            "Magnet Type",
+        ]],
+        ["Construction", [
+            "Base Type",
+            "Base Material",
+            "Bell Type",
+            "Bell Material",
+        ]],
+        ["Weight & wiring", [
+            "Weight (incl. Cable) (g)",
+            "Weight (excl. Cable) (g)",
+            "Cable length (mm)",
+            "Cable Gauge (AWG)",
+            "Connector",
+        ]],
+        ["Shaft", [
+            "Shaft Diameter (external) (mm)",
+            "Shaft Diameter (internal) (mm)",
+            "Shaft Type",
+            "Shaft Material",
+            "Shaft Retention",
+        ]],
+        ["Bearings", [
+            "Bearing Type",
+            "Bearing Outer Diameter",
+            "Bearing Inner Diameter",
+            "Bearing Thickness",
+        ]],
+        ["Mounting", [
+            "Mounting Pattern Diameter (mm)",
+            "Number of Mounting Screws",
+            "Mounting Screw Thread",
+        ]],
+        ["Purchase", [
+            "Price ($)",
+        ]],
     ];
 
     // Columns kept to the left of the spec columns, in this order.
@@ -128,7 +180,9 @@
 
     var rows = [];
     var specKeys = [];
-    var columns = [];
+    var allColumns = [];
+    var columns = []; // the visible ones
+    var shown = new Set(); // optional columns picked in the Columns menu
     var filtered = [];
     var sort = { id: null, dir: 1 };
     var state = { q: "", f: {} }; // f: column id -> filter text
@@ -226,8 +280,42 @@
     }
 
     function col(id) {
-        for (var i = 0; i < columns.length; i++) if (columns[i].id === id) return columns[i];
+        for (var i = 0; i < allColumns.length; i++) if (allColumns[i].id === id) return allColumns[i];
         return null;
+    }
+
+    function isOptional(c) {
+        return OPTIONAL.indexOf(c.id) !== -1;
+    }
+
+    function visibleColumns() {
+        return allColumns.filter(function (c) { return !isOptional(c) || shown.has(c.id); });
+    }
+
+    // ---------- Columns menu ----------
+
+    function renderColumnMenu() {
+        var opts = allColumns.filter(isOptional);
+        $("colMenu").hidden = !opts.length;
+        $("colList").innerHTML = opts
+            .map(function (c) {
+                return '<label><input type="checkbox" data-col="' + esc(c.id) + '"' + (shown.has(c.id) ? " checked" : "") + " /> " +
+                    esc(c.label) + (c.unit ? ' <span class="unit">' + esc(c.unit) + "</span>" : "") + "</label>";
+            })
+            .join("");
+    }
+
+    function setShown(id, on) {
+        if (on) shown.add(id);
+        else {
+            shown.delete(id);
+            delete state.f[id];
+            if (sort.id === id) sort = { id: null, dir: 1 };
+        }
+        columns = visibleColumns();
+        sizeColumns();
+        renderFilterRow();
+        render();
     }
 
     // ---------- filtering & sorting ----------
@@ -583,7 +671,7 @@
     function colByParam(k) {
         if (PARAM_ALIASES[k]) return col(PARAM_ALIASES[k]);
         if (k.indexOf("f.") === 0) return col(k.slice(2));
-        for (var i = 0; i < columns.length; i++) if (paramKey(columns[i]) === k) return columns[i];
+        for (var i = 0; i < allColumns.length; i++) if (paramKey(allColumns[i]) === k) return allColumns[i];
         return null;
     }
 
@@ -605,6 +693,14 @@
             var c = colByParam(s.replace(/^-/, "")) || col(s.replace(/^-/, ""));
             sort = c ? { id: c.id, dir: s.charAt(0) === "-" ? -1 : 1 } : { id: null, dir: 1 };
         }
+        // Optional columns: the ones listed in ?columns= and any the link filters or sorts by.
+        (p.get("columns") || "").split(",").forEach(function (k) {
+            var c = colByParam(k.trim());
+            if (c && isOptional(c)) shown.add(c.id);
+        });
+        Object.keys(state.f).concat(sort.id ? [sort.id] : []).forEach(function (id) {
+            if (OPTIONAL.indexOf(id) !== -1) shown.add(id);
+        });
     }
 
     function writeUrl() {
@@ -614,6 +710,8 @@
             if (state.f[c.id]) p.set(paramKey(c), state.f[c.id]);
         });
         if (sort.id) p.set("sort", (sort.dir < 0 ? "-" : "") + paramKey(col(sort.id)));
+        var picked = allColumns.filter(function (c) { return shown.has(c.id); }).map(paramKey);
+        if (picked.length) p.set("columns", picked.join(","));
         var qs = p.toString();
         history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
     }
@@ -749,7 +847,16 @@
         document.addEventListener("keydown", function (e) {
             if (e.key === "Escape") {
                 if ($("drawer").classList.contains("open")) closeDrawer();
+                else if ($("colMenu").open) $("colMenu").open = false;
             }
+        });
+
+        $("colList").addEventListener("change", function (e) {
+            var id = e.target.getAttribute("data-col");
+            if (id) setShown(id, e.target.checked);
+        });
+        document.addEventListener("click", function (e) {
+            if ($("colMenu").open && !e.target.closest("#colMenu")) $("colMenu").open = false;
         });
 
         $("csv").addEventListener("click", exportCsv);
@@ -803,8 +910,10 @@
 
     function boot(data) {
         prepare(data);
-        columns = buildColumns();
+        allColumns = buildColumns();
         readUrl();
+        columns = visibleColumns();
+        renderColumnMenu();
 
         var stubs = rows.filter(function (r) { return !r._hasSpecs; }).length;
         if (stubs) {

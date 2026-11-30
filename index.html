@@ -41,6 +41,10 @@
             </div>
             <p class="hint">Filter any column in the boxes under its header. Number columns take a value, a range or conditions: <code>1950</code>, <code>1700-2000</code>, <code>&gt;1900 &lt;2500</code>.</p>
             <div class="filter-actions">
+                <details class="col-menu" id="colMenu" hidden>
+                    <summary class="btn btn-ghost" title="Show or hide extra columns">Columns</summary>
+                    <div class="col-menu-panel" id="colList"></div>
+                </details>
                 <button class="btn btn-ghost" id="reset" type="button">Reset</button>
                 <button class="btn btn-ghost" id="csv" type="button" title="Download the rows currently shown as CSV">Export CSV</button>
                 <button class="btn btn-ghost" id="json" type="button" title="Download the rows currently shown as JSON">Export JSON</button>
