@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -69,6 +69,7 @@
         "1500": {
             "Price ($)": "59.84",
             "Rated Voltage (V)": "7.0-12.0",
+            "Cell Count (S)": "not published",
             "Peak Current (A)": "55.0",
             "Continuous Power (W)": "550.0",
             "Weight (incl. Cable) (g)": "109.0",
@@ -78,6 +79,7 @@
         "1250": {
             "Price ($)": "65.63",
             "Rated Voltage (V)": "7.0-12.0",
+            "Cell Count (S)": "not published",
             "Peak Current (A)": "50.0",
             "Continuous Power (W)": "440.0",
             "Weight (incl. Cable) (g)": "109.0",

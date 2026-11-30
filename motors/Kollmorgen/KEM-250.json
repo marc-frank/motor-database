@@ -19,7 +19,7 @@
     "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "2610.0",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -57,7 +57,8 @@
             "Internal Resistance (mΩ)": "1720.0",
             "Rated Voltage (V)": "480.0",
             "Continuous Current (A)": "6.9",
-            "Peak Current (A)": "17.2"
+            "Peak Current (A)": "17.2",
+            "Continuous Power (W)": "2610.0"
         }
     }
 }

@@ -17,8 +17,8 @@
         "810"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "7.0-15.0",
-    "Cell Count (S)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -57,6 +57,8 @@
         },
         "1100": {
             "Price ($)": "59.62",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
             "Peak Current (A)": "65.0",
             "Continuous Power (W)": "680.0",
             "Weight (incl. Cable) (g)": "132.0",
@@ -65,6 +67,8 @@
         },
         "930": {
             "Price ($)": "66.62",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
             "Peak Current (A)": "55.0",
             "Continuous Power (W)": "570.0",
             "Weight (incl. Cable) (g)": "132.0",
@@ -73,6 +77,8 @@
         },
         "810": {
             "Price ($)": "66.62",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
             "Peak Current (A)": "45.0",
             "Continuous Power (W)": "510.0",
             "Weight (incl. Cable) (g)": "132.0",
