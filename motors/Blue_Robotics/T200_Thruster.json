@@ -40,7 +40,7 @@
     "Length (mm)": "113.4",
     "Overall Length (mm)": "113.4",
     "Weight (incl. Cable) (g)": "427.0",
-    "Weight (excl. Cable) (g)": "427.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "1010.0",
     "Cable Gauge (AWG)": "16",
     "Connector": "none",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "19.0",
-    "Number of Mounting Screws": "4",
-    "Mounting Screw Thread": "M3",
+    "Mounting Pattern Diameter (mm)": "19.0, 0.0",
+    "Number of Mounting Screws": "4, 1",
+    "Mounting Screw Thread": "M3, M6",
     "Link": "https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/"
 }
