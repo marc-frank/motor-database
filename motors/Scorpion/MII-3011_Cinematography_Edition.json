@@ -44,12 +44,12 @@
     "Per-KV Values": {
         "1100": {
             "Internal Resistance (mΩ)": "55.0",
-            "Winding Type": "Multi Strand, Delta (8D)",
+            "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/MII_30/MII_3011_1100/"
         },
         "875": {
             "Internal Resistance (mΩ)": "40.0",
-            "Winding Type": "Multi Strand, Delta (10D)",
+            "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/multicopter/motor_5/MII_30/MII_3011_875/"
         }
     }

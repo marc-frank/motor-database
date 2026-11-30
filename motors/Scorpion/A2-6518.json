@@ -44,12 +44,12 @@
     "Per-KV Values": {
         "180": {
             "Internal Resistance (mΩ)": "28.97",
-            "Winding Type": "Multi Strand, Delta (10+11T)",
+            "Winding Type": "Delta (10+11T), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_65/A2_6518_180/"
         },
         "210": {
             "Internal Resistance (mΩ)": "21.5",
-            "Winding Type": "Multi Strand, Delta (9D)",
+            "Winding Type": "Delta (9D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_65/A2_6518_210/"
         }
     }

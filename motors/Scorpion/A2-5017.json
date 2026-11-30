@@ -45,19 +45,19 @@
     "Per-KV Values": {
         "250": {
             "Internal Resistance (mΩ)": "42.37",
-            "Winding Type": "Multi Strand, Delta (12D)",
+            "Winding Type": "Delta (12D), Multi Strand",
             "Weight (incl. Cable) (g)": "362.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_250/"
         },
         "380": {
             "Internal Resistance (mΩ)": "19.97",
-            "Winding Type": "Multi Strand, Delta (8D)",
+            "Winding Type": "Delta (8D), Multi Strand",
             "Weight (incl. Cable) (g)": "365.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_380/"
         },
         "505": {
             "Internal Resistance (mΩ)": "12.63",
-            "Winding Type": "Multi Strand, Delta (6D)",
+            "Winding Type": "Delta (6D), Multi Strand",
             "Weight (incl. Cable) (g)": "366.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/A2_50/A2_5017_505/"
         }

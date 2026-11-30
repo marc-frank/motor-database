@@ -48,7 +48,7 @@
             "Stator Configuration": "12N14P",
             "Pole Count": "14",
             "Internal Resistance (mΩ)": "37.0",
-            "Winding Type": "Multi Strand, Delta (15D)",
+            "Winding Type": "Delta (15D), Multi Strand",
             "Weight (incl. Cable) (g)": "450.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-250/"
         },
@@ -56,7 +56,7 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "31.0",
-            "Winding Type": "Multi Strand, Delta (14D)",
+            "Winding Type": "Delta (14D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-330/"
         },
@@ -64,7 +64,7 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "25.0",
-            "Winding Type": "Multi Strand, Delta (12D)",
+            "Winding Type": "Delta (12D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-380/"
         },
@@ -72,7 +72,7 @@
             "Stator Configuration": "12N10P",
             "Pole Count": "10",
             "Internal Resistance (mΩ)": "26.0",
-            "Winding Type": "Multi Strand, Delta (11D)",
+            "Winding Type": "Delta (11D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/sii-40/SII-4035-450/"
         }
