@@ -114,6 +114,13 @@ Consistent values keep sorting and filtering on the website working.
 | `"1550/1950/2550"` | `["1550", "1950", "2550"]` |
 | `["1550 KV"]` | `["1550"]` |
 
+### Winding Type
+
+- The termination first, then the wire, comma-separated; either part alone is fine.
+- Termination: `Delta` or `Wye`, optionally with turns, e.g. `Delta (10D)`, `Wye (7T 4Y)`.
+- Wire: `Single Strand`, `Multi Strand`, `Flat Wire` or `Strip`.
+- Examples: `"Delta (10D), Multi Strand"`, `"Wye"`, `"Single Strand"`.
+
 ### Weight
 
 - If the maker publishes one weight and the motor has no cable to subtract (terminal studs, plug on the housing, sealed drive units), put it in both weight fields.
