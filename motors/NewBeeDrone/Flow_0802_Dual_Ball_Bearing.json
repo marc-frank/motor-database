@@ -20,9 +20,9 @@
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,32 +55,40 @@
     "Link": "",
     "Per-KV Values": {
         "13000": {
-            "Link": "https://newbeedrone.com/collections/newbeedrone-1/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-13000kv-set-of-4",
+            "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "2.15",
             "Weight (excl. Cable) (g)": "1.95",
-            "Internal Resistance (mΩ)": "not published",
-            "Cable length (mm)": "not published"
+            "Cable length (mm)": "not published",
+            "Link": "https://newbeedrone.com/collections/newbeedrone-1/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-13000kv-set-of-4"
         },
         "19000": {
             "Internal Resistance (mΩ)": "248",
-            "Cable length (mm)": "30",
+            "Rated Voltage (V)": "4.2",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "2.5",
+            "Peak Power (W)": "10.0",
             "Weight (incl. Cable) (g)": "2.15",
             "Weight (excl. Cable) (g)": "1.95",
+            "Cable length (mm)": "30",
             "Link": "https://newbeedrone.com/collections/all/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-19000kv-set-of-4"
         },
         "27000": {
             "Internal Resistance (mΩ)": "142",
-            "Cable length (mm)": "50",
+            "Rated Voltage (V)": "4.2",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "6.2",
+            "Peak Power (W)": "24.8",
             "Weight (incl. Cable) (g)": "2.15",
             "Weight (excl. Cable) (g)": "1.95",
+            "Cable length (mm)": "50",
             "Link": "https://newbeedrone.com/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-27000kv-set-of-4"
         },
         "30000": {
-            "Link": "https://newbeedrone.com/collections/newbeedrone-1/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-30000kv-set-of-4",
-            "Weight (excl. Cable) (g)": "not published",
             "Internal Resistance (mΩ)": "not published",
             "Weight (incl. Cable) (g)": "not published",
-            "Cable length (mm)": "not published"
+            "Weight (excl. Cable) (g)": "not published",
+            "Cable length (mm)": "not published",
+            "Link": "https://newbeedrone.com/collections/newbeedrone-1/products/newbeedrone-flow-0802-dual-ball-bearing-whoop-motor-30000kv-set-of-4"
         }
     }
 }

@@ -19,10 +19,10 @@
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -51,5 +51,10 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "not published",
     "Mounting Screw Thread": "not published",
-    "Link": "https://newbeedrone.com/products/newbeedrone-flow-0804-dual-ball-bearing-whoop-motor"
+    "Link": "https://newbeedrone.com/products/newbeedrone-flow-0804-dual-ball-bearing-whoop-motor",
+    "Per-KV Values": {
+        "14000": {
+            "Cell Count (S)": "2"
+        }
+    }
 }

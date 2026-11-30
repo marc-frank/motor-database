@@ -16,12 +16,12 @@
         "3000"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -53,10 +53,14 @@
     "Link": "https://www.mepsking.shop/sz2104-fpv-motor.html",
     "Per-KV Values": {
         "1800": {
-            "Internal Resistance (mΩ)": "240"
+            "Internal Resistance (mΩ)": "240",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "12.5"
         },
         "3000": {
-            "Internal Resistance (mΩ)": "93"
+            "Internal Resistance (mΩ)": "93",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "24.5"
         }
     }
 }

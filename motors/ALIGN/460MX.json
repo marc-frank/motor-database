@@ -53,9 +53,19 @@
     "Link": "",
     "Per-KV Values": {
         "1800": {
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "30.0",
+            "Peak Current (A)": "45.0",
+            "Continuous Power (W)": "650.0",
+            "Peak Power (W)": "970.0",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=5070&language=en"
         },
         "3200": {
+            "Cell Count (S)": "3",
+            "Continuous Current (A)": "46.0",
+            "Peak Current (A)": "68.0",
+            "Continuous Power (W)": "500.0",
+            "Peak Power (W)": "730.0",
             "Link": "https://shop.align.com.tw/product_info.php?products_id=5105&language=en"
         }
     }

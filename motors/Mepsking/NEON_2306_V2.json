@@ -17,11 +17,11 @@
         "2550"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,14 +55,23 @@
     "Per-KV Values": {
         "1950": {
             "Internal Resistance (mΩ)": "58",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "44.95",
+            "Peak Power (W)": "1082.0",
             "Cable Gauge (AWG)": "not published"
         },
         "2050": {
             "Internal Resistance (mΩ)": "55",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "49.02",
+            "Peak Power (W)": "1175.0",
             "Cable Gauge (AWG)": "24"
         },
         "2550": {
             "Internal Resistance (mΩ)": "42",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "44.12",
+            "Peak Power (W)": "692.0",
             "Cable Gauge (AWG)": "not published"
         }
     }

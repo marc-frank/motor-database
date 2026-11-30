@@ -56,29 +56,32 @@
         "2100": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0095-00.jpg",
             "Price ($)": "124.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-2100kv-5mm-motor-060-0095-00",
+            "Cell Count (S)": "2-4",
             "Weight (incl. Cable) (g)": "265.4",
             "Cable length (mm)": "not published",
             "Cable Gauge (AWG)": "13",
-            "Connector": "4mm bullet"
+            "Connector": "4mm bullet",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-2100kv-5mm-motor-060-0095-00"
         },
         "3200": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0096-00.jpg",
             "Price ($)": "129.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-3200kv-5mm-motor-060-0096-00",
+            "Cell Count (S)": "2-4",
             "Weight (incl. Cable) (g)": "266.0",
             "Cable length (mm)": "not published",
             "Cable Gauge (AWG)": "13",
-            "Connector": "4mm bullet"
+            "Connector": "4mm bullet",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-3200kv-5mm-motor-060-0096-00"
         },
         "6400": {
             "Image": "https://cdn.shopify.com/s/files/1/0753/5306/3612/files/060-0089-00..jpg",
             "Price ($)": "154.95",
-            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-6400kv-motor-060-0089-00",
+            "Cell Count (S)": "2",
             "Weight (incl. Cable) (g)": "283.0",
             "Cable length (mm)": "260.0",
             "Cable Gauge (AWG)": "12",
-            "Connector": "6.5mm bullet"
+            "Connector": "6.5mm bullet",
+            "Link": "https://castlecreations.com/products/sensored-motor-4-pole-sensored-brushless-1412-6400kv-motor-060-0089-00"
         }
     }
 }

@@ -16,11 +16,11 @@
         "1350"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,10 +53,14 @@
     "Link": "https://www.mepsking.shop/neon-2810-fpv-drone-motor.html",
     "Per-KV Values": {
         "1180": {
-            "Internal Resistance (mΩ)": "65"
+            "Internal Resistance (mΩ)": "65",
+            "Peak Current (A)": "51.6",
+            "Peak Power (W)": "1262.0"
         },
         "1350": {
-            "Internal Resistance (mΩ)": "46"
+            "Internal Resistance (mΩ)": "46",
+            "Peak Current (A)": "65.4",
+            "Peak Power (W)": "1310.0"
         }
     }
 }

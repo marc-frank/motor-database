@@ -16,11 +16,11 @@
         "1900"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,10 +53,14 @@
     "Link": "https://www.mepsking.shop/sz2808-fpv-cinematic-motor.html",
     "Per-KV Values": {
         "1350": {
-            "Internal Resistance (mΩ)": "59"
+            "Internal Resistance (mΩ)": "59",
+            "Peak Current (A)": "75.97",
+            "Peak Power (W)": "1752.0"
         },
         "1900": {
-            "Internal Resistance (mΩ)": "33"
+            "Internal Resistance (mΩ)": "33",
+            "Peak Current (A)": "65.45",
+            "Peak Power (W)": "1537.0"
         }
     }
 }
