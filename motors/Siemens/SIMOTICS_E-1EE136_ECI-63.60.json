@@ -17,7 +17,7 @@
     ],
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
+    "Torque Constant (Nm/A)": "not published",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
@@ -52,9 +52,15 @@
     "Link": "https://www.siemens.com/en-us/products/sinamics/drive-system-simotics-e/",
     "Per-KV Values": {
         "236": {
+            "Back-EMF Constant (V/krpm)": "4.23",
+            "Rated Torque (Nm)": "0.8",
+            "Peak Torque (Nm)": "5.3",
             "Internal Resistance (mΩ)": "40.0"
         },
         "114": {
+            "Back-EMF Constant (V/krpm)": "8.78",
+            "Rated Torque (Nm)": "0.88",
+            "Peak Torque (Nm)": "4.4",
             "Internal Resistance (mΩ)": "150.0"
         }
     }
