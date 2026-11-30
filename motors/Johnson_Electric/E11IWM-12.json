@@ -45,7 +45,7 @@
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
     "Sensors": "not published",
-    "Integrated Controller": "not published",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "8.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "Rare earth",
-    "Mounting Pattern Diameter (mm)": "not published",
+    "Mounting Pattern Diameter (mm)": "81.0",
     "Number of Mounting Screws": "2",
-    "Mounting Screw Thread": "not published",
+    "Mounting Screw Thread": "Unthreaded",
     "Link": "https://www.johnsonelectric.com/en/products/ec-motors-brushless/industry-ec-motors?series=automotive-ec-motors"
 }
