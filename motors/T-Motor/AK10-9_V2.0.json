@@ -14,11 +14,11 @@
     "KV (RPM/V)": [
         "60"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "17.2",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Torque Constant (Nm/A)": "0.198",
+    "Rated Torque (Nm)": "18.0",
+    "Peak Torque (Nm)": "48.0",
     "Internal Resistance (mΩ)": "195.0",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class C (220 °C)",

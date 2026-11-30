@@ -18,7 +18,7 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.25",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -52,9 +52,15 @@
     "Link": "https://www.cubemars.com/product/gl40-kv70-gimbal-motor.html",
     "Per-KV Values": {
         "70": {
+            "Back-EMF Constant (V/krpm)": "15.0",
+            "Torque Constant (Nm/A)": "0.15",
+            "Peak Torque (Nm)": "0.5",
             "Internal Resistance (mΩ)": "4500.0"
         },
         "210": {
+            "Back-EMF Constant (V/krpm)": "4.88",
+            "Torque Constant (Nm/A)": "0.05",
+            "Peak Torque (Nm)": "0.75",
             "Internal Resistance (mΩ)": "500.0"
         }
     }

@@ -18,8 +18,8 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.6",
+    "Peak Torque (Nm)": "1.75",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Wire insulation class H (180 °C)",
@@ -52,10 +52,14 @@
     "Link": "https://www.cubemars.com/product/gl60-kv25-gimbal-motor.html",
     "Per-KV Values": {
         "25": {
+            "Back-EMF Constant (V/krpm)": "44.3",
+            "Torque Constant (Nm/A)": "0.45",
             "Internal Resistance (mΩ)": "5500.0",
             "Weight (excl. Cable) (g)": "230.0"
         },
         "55": {
+            "Back-EMF Constant (V/krpm)": "20.05",
+            "Torque Constant (Nm/A)": "0.205",
             "Internal Resistance (mΩ)": "1200.0",
             "Weight (excl. Cable) (g)": "226.0"
         }
