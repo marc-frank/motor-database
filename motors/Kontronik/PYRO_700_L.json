@@ -51,18 +51,22 @@
     "Link": "",
     "Per-KV Values": {
         "340": {
+            "Pole Count": "14",
             "Weight (incl. Cable) (g)": "415.0",
             "Link": "https://kontronik.com/en/produkt/pyro-700-34-l"
         },
         "450": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "395.0",
             "Link": "https://kontronik.com/en/produkt/pyro-700-45-l"
         },
         "520": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "395.0",
             "Link": "https://kontronik.com/en/produkt/pyro-700-52-l"
         },
         "560": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "395.0",
             "Link": "https://kontronik.com/en/produkt/pyro-700-56-l"
         }

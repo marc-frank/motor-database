@@ -50,14 +50,17 @@
     "Link": "",
     "Per-KV Values": {
         "1000": {
+            "Pole Count": "14",
             "Weight (incl. Cable) (g)": "195.0",
             "Link": "https://kontronik.com/en/produkt/minipyro-400-10"
         },
         "1300": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "190.0",
             "Link": "https://kontronik.com/en/produkt/minipyro-400-13"
         },
         "1500": {
+            "Pole Count": "10",
             "Weight (incl. Cable) (g)": "190.0",
             "Link": "https://kontronik.com/en/produkt/minipyro-400-15"
         }

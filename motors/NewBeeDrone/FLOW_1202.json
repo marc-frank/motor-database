@@ -49,7 +49,9 @@
     "Link": "https://newbeedrone.com/collections/all/products/newbeedrone-flow-1202-racing-and-freestyle-fpv-micro-motor",
     "Per-KV Values": {
         "8420": {
-            "Internal Resistance (mΩ)": "220"
+            "Internal Resistance (mΩ)": "220",
+            "Outer Diameter (mm)": "15.7",
+            "Overall Length (mm)": "14.3"
         },
         "11420": {
             "Internal Resistance (mΩ)": "not published"
