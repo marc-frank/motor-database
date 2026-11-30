@@ -18,7 +18,7 @@
         "61"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -54,15 +54,31 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/kbm-series-frameless",
     "Per-KV Values": {
         "21": {
+            "Back-EMF Constant (V/krpm)": "48.3",
+            "Torque Constant (Nm/A)": "0.743",
+            "Rated Torque (Nm)": "1.13",
+            "Peak Torque (Nm)": "3.73",
             "Internal Resistance (mΩ)": "21240.0"
         },
         "32": {
+            "Back-EMF Constant (V/krpm)": "31.5",
+            "Torque Constant (Nm/A)": "0.485",
+            "Rated Torque (Nm)": "1.17",
+            "Peak Torque (Nm)": "3.81",
             "Internal Resistance (mΩ)": "8520.0"
         },
         "40": {
+            "Back-EMF Constant (V/krpm)": "25.2",
+            "Torque Constant (Nm/A)": "0.388",
+            "Rated Torque (Nm)": "1.18",
+            "Peak Torque (Nm)": "3.82",
             "Internal Resistance (mΩ)": "5380.0"
         },
         "61": {
+            "Back-EMF Constant (V/krpm)": "16.4",
+            "Torque Constant (Nm/A)": "0.252",
+            "Rated Torque (Nm)": "1.18",
+            "Peak Torque (Nm)": "3.81",
             "Internal Resistance (mΩ)": "2290.0"
         }
     }

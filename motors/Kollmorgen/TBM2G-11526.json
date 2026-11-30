@@ -17,9 +17,9 @@
         "102"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Rated Torque (Nm)": "6.03",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
@@ -53,12 +53,21 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
     "Per-KV Values": {
         "12": {
+            "Back-EMF Constant (V/krpm)": "85.3",
+            "Torque Constant (Nm/A)": "1.41",
+            "Peak Torque (Nm)": "12.7",
             "Internal Resistance (mΩ)": "2060.0"
         },
         "58": {
+            "Back-EMF Constant (V/krpm)": "17.1",
+            "Torque Constant (Nm/A)": "0.282",
+            "Peak Torque (Nm)": "14.5",
             "Internal Resistance (mΩ)": "83.0"
         },
         "102": {
+            "Back-EMF Constant (V/krpm)": "9.8",
+            "Torque Constant (Nm/A)": "0.163",
+            "Peak Torque (Nm)": "14.5",
             "Internal Resistance (mΩ)": "28.0"
         }
     }

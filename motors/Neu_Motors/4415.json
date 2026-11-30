@@ -56,26 +56,32 @@
     "Link": "https://neumotors.com/motors/neumotors-4400-series-bldc-motors-1000-to-4000-watt-class/",
     "Per-KV Values": {
         "60": {
+            "Torque Constant (Nm/A)": "0.159473",
             "Internal Resistance (mΩ)": "64.0",
             "Winding Type": "Wye (3Y)"
         },
         "72": {
+            "Torque Constant (Nm/A)": "0.132894",
             "Internal Resistance (mΩ)": "44.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "83": {
+            "Torque Constant (Nm/A)": "0.115282",
             "Internal Resistance (mΩ)": "28.0",
             "Winding Type": "Wye (2Y)"
         },
         "120": {
+            "Torque Constant (Nm/A)": "0.079737",
             "Internal Resistance (mΩ)": "16.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "180": {
+            "Torque Constant (Nm/A)": "0.053158",
             "Internal Resistance (mΩ)": "7.0",
             "Winding Type": "Wye (1Y)"
         },
         "360": {
+            "Torque Constant (Nm/A)": "0.026579",
             "Internal Resistance (mΩ)": "2.0",
             "Winding Type": "Wye (0.5Y)"
         }

@@ -16,7 +16,7 @@
         "85"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -52,9 +52,17 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm-series",
     "Per-KV Values": {
         "51": {
+            "Back-EMF Constant (V/krpm)": "19.7",
+            "Torque Constant (Nm/A)": "0.325",
+            "Rated Torque (Nm)": "2.87",
+            "Peak Torque (Nm)": "11.0",
             "Internal Resistance (mΩ)": "360.0"
         },
         "85": {
+            "Back-EMF Constant (V/krpm)": "11.8",
+            "Torque Constant (Nm/A)": "0.195",
+            "Rated Torque (Nm)": "2.89",
+            "Peak Torque (Nm)": "7.36",
             "Internal Resistance (mΩ)": "129.0"
         }
     }

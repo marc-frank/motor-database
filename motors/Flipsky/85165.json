@@ -55,6 +55,8 @@
             "Internal Resistance (mΩ)": "14.5"
         },
         "150": {
+            "Rated Torque (Nm)": "12.6",
+            "Peak Torque (Nm)": "26.0",
             "Internal Resistance (mΩ)": "13.0"
         }
     }

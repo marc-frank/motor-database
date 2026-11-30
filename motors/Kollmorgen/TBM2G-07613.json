@@ -17,10 +17,10 @@
         "182"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "1.23",
+    "Peak Torque (Nm)": "3.42",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Varnish coated copper coils",
@@ -53,12 +53,18 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/direct-drive/tbm2g-series-frameless",
     "Per-KV Values": {
         "52": {
+            "Back-EMF Constant (V/krpm)": "19.1",
+            "Torque Constant (Nm/A)": "0.315",
             "Internal Resistance (mΩ)": "1640.0"
         },
         "105": {
+            "Back-EMF Constant (V/krpm)": "9.53",
+            "Torque Constant (Nm/A)": "0.158",
             "Internal Resistance (mΩ)": "409.0"
         },
         "182": {
+            "Back-EMF Constant (V/krpm)": "5.50",
+            "Torque Constant (Nm/A)": "0.091",
             "Internal Resistance (mΩ)": "136.0"
         }
     }

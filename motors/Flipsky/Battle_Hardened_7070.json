@@ -20,7 +20,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "9.5",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,6 +53,7 @@
     "Link": "https://flipsky.net/products/flipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-7070-110kv-140kv-170kv-4200w",
     "Per-KV Values": {
         "110": {
+            "Torque Constant (Nm/A)": "0.0958",
             "Internal Resistance (mΩ)": "54.0"
         },
         "140": {
