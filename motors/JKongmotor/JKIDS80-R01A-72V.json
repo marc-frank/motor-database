@@ -1,13 +1,13 @@
 {
     "Image": "https://static.jkongmotor.com/cloud/llBprKrkloSRjljikniikn/1.jpg",
     "Manufacturer": "JKongmotor",
-    "Name": "JKIDS80-P01A",
+    "Name": "JKIDS80-R01A (72 V)",
     "Application": "Industrial",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
-    "Pole Count": "8",
+    "Pole Count": "4",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -20,9 +20,9 @@
     "Rated Torque (Nm)": "2.4",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "48.0-72.0",
+    "Rated Voltage (V)": "72.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "not published",
+    "Continuous Current (A)": "12.0",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "750.0",
     "Peak Power (W)": "not published",
@@ -45,7 +45,7 @@
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
     "Sensors": "Absolute Encoder (17-bit)",
-    "Integrated Controller": "Servo Drive (pulse/direction)",
+    "Integrated Controller": "Servo Drive (RS485 Modbus RTU)",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "90.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "Unthreaded",
-    "Link": "https://www.jkongmotor.com/jkids80-p01a-integrated-brushless-dc-servo-motor.html"
+    "Link": "https://www.jkongmotor.com/jkids80-r01a-integrated-brushless-dc-servo-motor.html"
 }

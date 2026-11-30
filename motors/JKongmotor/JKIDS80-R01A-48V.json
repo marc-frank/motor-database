@@ -1,7 +1,7 @@
 {
     "Image": "https://static.jkongmotor.com/cloud/llBprKrkloSRjljikniikn/1.jpg",
     "Manufacturer": "JKongmotor",
-    "Name": "JKIDS80-C01A",
+    "Name": "JKIDS80-R01A (48 V)",
     "Application": "Industrial",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
@@ -20,9 +20,9 @@
     "Rated Torque (Nm)": "2.4",
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "48.0-72.0",
+    "Rated Voltage (V)": "48.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "not published",
+    "Continuous Current (A)": "19.0",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "750.0",
     "Peak Power (W)": "not published",
@@ -45,7 +45,7 @@
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
     "Sensors": "Absolute Encoder (17-bit)",
-    "Integrated Controller": "Servo Drive (CANopen)",
+    "Integrated Controller": "Servo Drive (RS485 Modbus RTU)",
     "Shaft Diameter (external) (mm)": "19.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "90.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "Unthreaded",
-    "Link": "https://www.jkongmotor.com/nema-24-jkids80-c01a-integrated-brushless-dc-servo-motor.html"
+    "Link": "https://www.jkongmotor.com/jkids80-r01a-integrated-brushless-dc-servo-motor.html"
 }
