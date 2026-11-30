@@ -59,6 +59,7 @@
             "Shaft Type",
             "Shaft Material",
             "Shaft Retention",
+            optional("Gear Ratio"),
         ]],
         ["Bearings", [
             "Bearing Type",
@@ -120,6 +121,11 @@
 
     function isPureNumber(v) {
         return /^\s*-?\d+(\.\d+)?\s*$/.test(String(v));
+    }
+
+    // A reduction ratio such as "9:1" or "6.33:1": sorts and filters as its number (9, 6.33).
+    function isRatio(v) {
+        return /^\s*\d+(\.\d+)?:1\s*$/.test(String(v));
     }
 
     // A range such as "4-6" or "24.0-48.0" (cell counts, voltages). In a number column it sorts by its
@@ -217,10 +223,12 @@
     function rawColumn(key) {
         var parts = splitLabel(key);
         var values = rows.map(function (r) { return r[key]; }).filter(known);
+        var ratio = values.length > 0 && values.filter(isRatio).length / values.length >= 0.8;
         var range = values.some(isRange) && values.filter(function (v) { return isPureNumber(v) || isRange(v); }).length / values.length >= 0.8;
-        var numeric = range || (values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8);
+        var numeric = ratio || range || (values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8);
         return {
             id: key,
+            ratio: ratio,
             label: parts.label,
             unit: parts.unit,
             num: numeric,
@@ -410,6 +418,8 @@
             var val = c.id === "size"
                 ? function (r) { return /^\d{4}$/.test(r._size) ? +r._size : null; }
                 : function (r) { return num(r[c.id]); };
+            // Ratio columns take "8:1" as 8, so "8:1" doesn't also find 48:1.
+            if (c.ratio) q = q.replace(/(\d)\s*:\s*1\b/g, "$1");
             var norm = q
                 .replace(/(<=|>=|<|>|=)\s+/g, "$1")
                 .replace(/(\d)\s*(?:–|\.\.|-)\s*(?=-?\d)/g, "$1-");

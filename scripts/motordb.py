@@ -68,6 +68,7 @@ FORMATS = {
     "Peak Current (A)": (NUMBER, 'a number in A with a decimal place, e.g. "45.0"'),
     "Continuous Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "500.0"'),
     "Peak Power (W)": (NUMBER, 'a number in W with a decimal place, e.g. "1000.0"'),
+    "Gear Ratio": (r"\d+(?:\.\d+)?:1", 'a ratio "N:1", e.g. "9:1", "6.33:1", or "1:1" for direct drive'),
     "Pole Count": (COUNT, 'a whole number of magnet poles, e.g. "14"'),
 }
 STATOR_CONFIGURATION = re.compile(r"\d+N(\d+)P", re.I)  # slots N, poles P, e.g. 12N14P
