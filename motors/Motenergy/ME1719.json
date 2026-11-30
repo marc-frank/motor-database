@@ -17,7 +17,7 @@
     "Back-EMF Constant (V/krpm)": "",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
+    "Rated Torque (Nm)": "14.3",
     "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "5.17",
     "Winding Type": "Wye",
