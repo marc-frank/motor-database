@@ -1,7 +1,7 @@
 {
     "Image": "https://www.hurst-motors.com/img/DYNAMO_FAMILY.gif",
     "Manufacturer": "Hurst",
-    "Name": "NT Dynamo DMA0102024A2010",
+    "Name": "NT Dynamo Model 3",
     "Application": "Industrial",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "not published",
@@ -12,19 +12,23 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "260.9"
+        "232.9",
+        "155.5",
+        "114.0",
+        "78.2",
+        "51.4"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "not published",
-    "Rated Torque (Nm)": "0.0706",
-    "Peak Torque (Nm)": "0.2916",
-    "Internal Resistance (mΩ)": "1100.0",
+    "Rated Torque (Nm)": "0.1412",
+    "Peak Torque (Nm)": "",
+    "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "2.2",
+    "Continuous Current (A)": "",
     "Peak Current (A)": "not published",
-    "Continuous Power (W)": "33.3",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -39,8 +43,8 @@
     "Outer Diameter (mm)": "57.66",
     "Length (mm)": "not published",
     "Overall Length (mm)": "not published",
-    "Weight (incl. Cable) (g)": "431.0",
-    "Weight (excl. Cable) (g)": "431.0",
+    "Weight (incl. Cable) (g)": "544.0",
+    "Weight (excl. Cable) (g)": "544.0",
     "Cable length (mm)": "610.0",
     "Cable Gauge (AWG)": "22",
     "Connector": "none",
@@ -60,5 +64,37 @@
     "Mounting Pattern Diameter (mm)": "66.68, 50.8",
     "Number of Mounting Screws": "4, 4",
     "Mounting Screw Thread": "Unthreaded, #6-32 UNC",
-    "Link": "https://www.hurst-motors.com/ntdynamo.html"
+    "Link": "https://www.hurst-motors.com/ntdynamo.html",
+    "Per-KV Values": {
+        "232.9": {
+            "Peak Torque (Nm)": "0.4887",
+            "Internal Resistance (mΩ)": "450.0",
+            "Continuous Current (A)": "4.0",
+            "Continuous Power (W)": "63.6"
+        },
+        "155.5": {
+            "Peak Torque (Nm)": "0.6475",
+            "Internal Resistance (mΩ)": "1160.0",
+            "Continuous Current (A)": "2.5",
+            "Continuous Power (W)": "41.4"
+        },
+        "114.0": {
+            "Peak Torque (Nm)": "0.5141",
+            "Internal Resistance (mΩ)": "2000.0",
+            "Continuous Current (A)": "1.9",
+            "Continuous Power (W)": "30.3"
+        },
+        "78.2": {
+            "Peak Torque (Nm)": "0.3171",
+            "Internal Resistance (mΩ)": "4000.0",
+            "Continuous Current (A)": "1.3",
+            "Continuous Power (W)": "19.2"
+        },
+        "51.4": {
+            "Peak Torque (Nm)": "0.3022",
+            "Internal Resistance (mΩ)": "10500.0",
+            "Continuous Current (A)": "0.9",
+            "Continuous Power (W)": "9.6"
+        }
+    }
 }
