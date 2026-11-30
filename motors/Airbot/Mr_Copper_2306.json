@@ -64,7 +64,7 @@
     "Link": "https://www.unmannedtechshop.co.uk/products/mr-copper-2306-brushless-motor-2400kv-2700kv",
     "Per-KV Values": {
         "2400": {
-            "Price ($)": "20.86",
+            "Price ($)": "21.28",
             "Internal Resistance (mΩ)": "not published",
             "Cell Count (S)": "not published",
             "Peak Current (A)": "not published",
@@ -72,7 +72,7 @@
             "Weight (incl. Cable) (g)": "not published"
         },
         "2700": {
-            "Price ($)": "11.73",
+            "Price ($)": "11.97",
             "Internal Resistance (mΩ)": "26.0",
             "Cell Count (S)": "3-5",
             "Peak Current (A)": "45.0",
