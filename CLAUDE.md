@@ -106,3 +106,9 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
 - `scripts/motordb.py` has no writer. Serialize with
   `json.dumps(motor, indent=4, ensure_ascii=False) + "\n"` *before* opening the file, so a failure
   can't truncate it. Then run `python3 scripts/motordb.py validate`.
+
+## Merging
+
+- The owner wants finished work live without being asked each time: once a change is done and
+  tested (site checked in a browser, `python3 scripts/motordb.py validate` passing for data),
+  merge its branch into `main` and push. Say in the summary what was merged.
