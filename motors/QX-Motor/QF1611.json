@@ -1,0 +1,81 @@
+{
+    "Image": "",
+    "Manufacturer": "QX-Motor",
+    "Name": "QF1611",
+    "Application": "RC Airplane",
+    "Price ($)": "18.00",
+    "Stator Diameter (mm)": "13.0",
+    "Stator Height (mm)": "11.0",
+    "Stator Configuration": "9N6P",
+    "Pole Count": "6",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5000",
+        "6000",
+        "7000",
+        "14000"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "not published",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "2-4",
+    "Continuous Current (A)": "20.0",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "145.0",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "16.0",
+    "Length (mm)": "25.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "19.5",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "not published",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.qx-motor.com/products/qx-motor-brushless-motor-qf1611-5000kv-6000kv-7000kv-14000kv-metal-brushless-motor-for-30mm-edf-rc-diy-airplane-parts",
+    "Per-KV Values": {
+        "5000": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/z3-1.jpg"
+        },
+        "6000": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/6004-1.jpg"
+        },
+        "7000": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/7005.jpg"
+        },
+        "14000": {
+            "Image": "https://cdn.shopify.com/s/files/1/0713/6424/7837/files/14005_4a12f963-fbcf-4663-9fa9-7497eff0883a.jpg"
+        }
+    }
+}
