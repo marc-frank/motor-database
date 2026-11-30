@@ -752,27 +752,44 @@ main {
     overflow: auto;
 }
 
+/* Details panel: product photo across the full width, key facts in one row underneath. */
 .hero {
-    display: flex;
+    display: grid;
     gap: 16px;
-    align-items: center;
     margin-bottom: 20px;
 }
 
 .hero .thumb {
-    width: 112px;
-    height: 112px;
-    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 360px;
+    border-radius: var(--radius);
+}
+
+.hero .thumb.no-image {
+    aspect-ratio: auto;
+    height: 120px;
+}
+
+.hero .thumb svg {
+    width: 48px;
+    height: 48px;
 }
 
 .hero-facts {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px 16px;
-    flex: 1;
 }
 
-.fact span {
+@media (max-width: 420px) {
+    .hero-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.fact > span {
     display: block;
     font-size: 11px;
     text-transform: uppercase;
@@ -936,10 +953,5 @@ main {
 
     .footer #stubNote {
         display: none;
-    }
-
-    .hero {
-        flex-direction: column;
-        align-items: flex-start;
     }
 }

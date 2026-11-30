@@ -272,7 +272,7 @@
                 cls: "c-image",
                 noFilter: true,
                 html: function (r) {
-                    return '<div class="thumb">' + (r.Image ? '<img loading="lazy" referrerpolicy="no-referrer" alt="" src="' + esc(r.Image) + '" />' : MOTOR_ICON) + "</div>";
+                    return '<div class="thumb">' + (known(r.Image) ? '<img loading="lazy" referrerpolicy="no-referrer" alt="" src="' + esc(r.Image) + '" />' : MOTOR_ICON) + "</div>";
                 },
                 text: function (r) { return r.Image || ""; },
             },
@@ -716,8 +716,8 @@
         var specFilled = specKeys.filter(function (k) { return filled(r[k]); }).length;
         var pct = Math.round((specFilled / specKeys.length) * 100);
 
-        var h = '<div class="hero"><div class="thumb">' +
-            (r.Image ? '<img referrerpolicy="no-referrer" alt="" src="' + esc(r.Image) + '" />' : MOTOR_ICON) +
+        var h = '<div class="hero"><div class="thumb' + (known(r.Image) ? "" : " no-image") + '">' +
+            (known(r.Image) ? '<img referrerpolicy="no-referrer" alt="" src="' + esc(r.Image) + '" />' : MOTOR_ICON) +
             '</div><div class="hero-facts">' +
             fact("Size", r._size) +
             fact("KV", fmtNum(r["KV (RPM/V)"])) +
@@ -765,7 +765,8 @@
     }
 
     function fact(label, value) {
-        return '<div class="fact"><span>' + esc(label) + "</span><b>" + (filled(value) ? esc(value) : "—") + "</b></div>";
+        var shown = known(value) ? esc(value) : isNP(value) ? '<span title="' + NOT_PUBLISHED + '">—</span>' : "—";
+        return '<div class="fact"><span>' + esc(label) + "</span><b>" + shown + "</b></div>";
     }
 
     function group(title, keys, r) {
