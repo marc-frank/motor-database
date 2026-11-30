@@ -18,7 +18,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "3-4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -51,13 +51,19 @@
     "Link": "https://www.flashhobby.com/3530evo-fixed-wing-motor.html",
     "Per-KV Values": {
         "1100": {
-            "Internal Resistance (mΩ)": "97.5"
+            "Internal Resistance (mΩ)": "97.5",
+            "Peak Current (A)": "23.27",
+            "Continuous Power (W)": "226.0"
         },
         "1400": {
-            "Internal Resistance (mΩ)": "54.4"
+            "Internal Resistance (mΩ)": "54.4",
+            "Peak Current (A)": "42.97",
+            "Continuous Power (W)": "247.0"
         },
         "1700": {
-            "Internal Resistance (mΩ)": "34.3"
+            "Internal Resistance (mΩ)": "34.3",
+            "Peak Current (A)": "44.92",
+            "Continuous Power (W)": "230.0"
         }
     }
 }

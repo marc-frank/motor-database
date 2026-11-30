@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "3-5",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -50,10 +50,12 @@
     "Link": "https://shop.emaxmodel.com/products/gt3520",
     "Per-KV Values": {
         "925": {
-            "Price ($)": "30.00"
+            "Price ($)": "30.00",
+            "Peak Current (A)": "65.0"
         },
         "1150": {
-            "Price ($)": "34.48"
+            "Price ($)": "34.48",
+            "Peak Current (A)": "54.0"
         }
     }
 }

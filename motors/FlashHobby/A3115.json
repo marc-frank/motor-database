@@ -48,5 +48,10 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/a3115-brushless-motor.html"
+    "Link": "https://www.flashhobby.com/a3115-brushless-motor.html",
+    "Per-KV Values": {
+        "900": {
+            "Continuous Power (W)": "272.0"
+        }
+    }
 }

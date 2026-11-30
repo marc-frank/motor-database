@@ -51,6 +51,10 @@
     "Per-KV Values": {
         "100": {
             "Internal Resistance (mΩ)": "137.5",
+            "Rated Voltage (V)": "48.0-52.0",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "31.0",
+            "Continuous Power (W)": "387.0",
             "Weight (incl. Cable) (g)": "253.0"
         },
         "85": {

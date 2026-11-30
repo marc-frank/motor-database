@@ -20,9 +20,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -48,5 +48,16 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "not published",
-    "Link": "https://shop.emaxmodel.com/products/emax-rs1106-ii-4500kv-6000kv-7500kv-micro-brushless-motor-ccw-for-fpv-racer"
+    "Link": "https://shop.emaxmodel.com/products/emax-rs1106-ii-4500kv-6000kv-7500kv-micro-brushless-motor-ccw-for-fpv-racer",
+    "Per-KV Values": {
+        "4500": {
+            "Cell Count (S)": "2-3"
+        },
+        "6000": {
+            "Cell Count (S)": "2"
+        },
+        "7500": {
+            "Cell Count (S)": "2"
+        }
+    }
 }

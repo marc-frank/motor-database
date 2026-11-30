@@ -17,11 +17,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "6-8",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -47,5 +47,13 @@
     "Mounting Pattern Diameter (mm)": "44.1",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://shop.emaxmodel.com/products/gt5325"
+    "Link": "https://shop.emaxmodel.com/products/gt5325",
+    "Per-KV Values": {
+        "260": {
+            "Peak Current (A)": "80.0"
+        },
+        "325": {
+            "Peak Current (A)": "83.0"
+        }
+    }
 }

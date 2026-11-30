@@ -50,10 +50,14 @@
     "Link": "https://store.tmotor.com/product/mn2806-motor-antigravity-type.html",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "645.0"
+            "Internal Resistance (mΩ)": "645.0",
+            "Peak Current (A)": "9.4",
+            "Peak Power (W)": "216.0"
         },
         "650": {
-            "Internal Resistance (mΩ)": "275.0"
+            "Internal Resistance (mΩ)": "275.0",
+            "Peak Current (A)": "12.3",
+            "Peak Power (W)": "187.0"
         }
     }
 }

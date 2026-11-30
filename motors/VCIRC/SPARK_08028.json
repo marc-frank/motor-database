@@ -54,7 +54,9 @@
             "Internal Resistance (mΩ)": "375.0"
         },
         "22000": {
-            "Internal Resistance (mΩ)": "145.0"
+            "Internal Resistance (mΩ)": "145.0",
+            "Rated Voltage (V)": "4.0",
+            "Cell Count (S)": "1"
         },
         "27000": {
             "Internal Resistance (mΩ)": "105.0"

@@ -56,6 +56,10 @@
         },
         "2450": {
             "Internal Resistance (mΩ)": "40.0",
+            "Rated Voltage (V)": "16.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "50.46",
+            "Peak Power (W)": "807.36",
             "Weight (incl. Cable) (g)": "36.3"
         },
         "1850": {

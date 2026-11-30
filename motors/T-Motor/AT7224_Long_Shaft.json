@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "10-12",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://store.tmotor.com/product/at7224-fixed-wing-motor.html",
     "Per-KV Values": {
         "160": {
-            "Internal Resistance (mΩ)": "24.0"
+            "Internal Resistance (mΩ)": "24.0",
+            "Peak Current (A)": "105.0",
+            "Peak Power (W)": "4800.0"
         },
         "190": {
-            "Internal Resistance (mΩ)": "16.0"
+            "Internal Resistance (mΩ)": "16.0",
+            "Peak Current (A)": "135.0",
+            "Peak Power (W)": "6000.0"
         }
     }
 }

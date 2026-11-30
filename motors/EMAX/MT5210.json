@@ -19,9 +19,9 @@
     "Rated Voltage (V)": "",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -47,5 +47,13 @@
     "Mounting Pattern Diameter (mm)": "30.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/emax-mt-series-mt5210-160kv-290kv-brushless-multi-copters-motor-multi-rotor-quadcopter-rc-models-spare-parts-black"
+    "Link": "https://shop.emaxmodel.com/products/emax-mt-series-mt5210-160kv-290kv-brushless-multi-copters-motor-multi-rotor-quadcopter-rc-models-spare-parts-black",
+    "Per-KV Values": {
+        "160": {
+            "Cell Count (S)": "8"
+        },
+        "290": {
+            "Cell Count (S)": "6"
+        }
+    }
 }

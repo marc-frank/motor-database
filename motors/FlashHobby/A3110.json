@@ -51,7 +51,10 @@
     "Link": "https://www.flashhobby.com/a3110-brushless-motor.html",
     "Per-KV Values": {
         "900": {
-            "Internal Resistance (mΩ)": "80.0"
+            "Internal Resistance (mΩ)": "80.0",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "51.54",
+            "Peak Power (W)": "1275.0"
         },
         "1250": {
             "Internal Resistance (mΩ)": "not published"

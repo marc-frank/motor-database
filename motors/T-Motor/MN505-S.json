@@ -17,7 +17,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "6",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,10 +50,14 @@
     "Link": "https://store.tmotor.com/product/mn505-s-kv320-motor-navigator-type.html",
     "Per-KV Values": {
         "320": {
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Peak Current (A)": "55.0",
+            "Peak Power (W)": "1300.0"
         },
         "380": {
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Peak Current (A)": "50.0",
+            "Peak Power (W)": "1200.0"
         }
     }
 }

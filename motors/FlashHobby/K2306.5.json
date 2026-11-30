@@ -48,5 +48,25 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/k2306-5-brushless-dc-motor.html"
+    "Link": "https://www.flashhobby.com/k2306-5-brushless-dc-motor.html",
+    "Per-KV Values": {
+        "1900": {
+            "Rated Voltage (V)": "16.0-25.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "23.89",
+            "Peak Power (W)": "705.9"
+        },
+        "2300": {
+            "Rated Voltage (V)": "12.0-24.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "34.21",
+            "Peak Power (W)": "695.5"
+        },
+        "2550": {
+            "Rated Voltage (V)": "12.0-16.8",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "32.86",
+            "Peak Power (W)": "531.3"
+        }
+    }
 }

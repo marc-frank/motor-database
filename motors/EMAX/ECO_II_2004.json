@@ -53,23 +53,35 @@
     "Per-KV Values": {
         "1600": {
             "Internal Resistance (mΩ)": "200.0",
-            "Weight (excl. Cable) (g)": "16.6",
-            "Weight (incl. Cable) (g)": "not published"
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "18.0",
+            "Peak Power (W)": "450.0",
+            "Weight (incl. Cable) (g)": "not published",
+            "Weight (excl. Cable) (g)": "16.6"
         },
         "2000": {
             "Internal Resistance (mΩ)": "158.0",
-            "Weight (excl. Cable) (g)": "16.6",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "23.0",
+            "Peak Power (W)": "580.0",
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.6"
         },
         "2400": {
             "Internal Resistance (mΩ)": "110.0",
-            "Weight (excl. Cable) (g)": "16.4",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "25.0",
+            "Peak Power (W)": "630.0",
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.4"
         },
         "3000": {
             "Internal Resistance (mΩ)": "80.0",
-            "Weight (excl. Cable) (g)": "16.4",
-            "Weight (incl. Cable) (g)": "18.0"
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "32.0",
+            "Peak Power (W)": "810.0",
+            "Weight (incl. Cable) (g)": "18.0",
+            "Weight (excl. Cable) (g)": "16.4"
         }
     }
 }

@@ -48,5 +48,10 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "3",
     "Mounting Screw Thread": "not published",
-    "Link": "https://www.racerstar.com/Racerstar-BR0802-15000KV-19500KV-25000KV-1-2S-Brushless-Motor-1mm-Shaft-for-Tinywhoop-FPV-Racing-Drone-p-326.html"
+    "Link": "https://www.racerstar.com/Racerstar-BR0802-15000KV-19500KV-25000KV-1-2S-Brushless-Motor-1mm-Shaft-for-Tinywhoop-FPV-Racing-Drone-p-326.html",
+    "Per-KV Values": {
+        "25000": {
+            "Cell Count (S)": "1"
+        }
+    }
 }

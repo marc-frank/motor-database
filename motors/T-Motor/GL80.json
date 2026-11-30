@@ -16,7 +16,7 @@
         "60"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "24.0",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
@@ -50,10 +50,16 @@
     "Link": "https://www.cubemars.com/product/gl80-kv30-gimbal-motor.html",
     "Per-KV Values": {
         "30": {
-            "Internal Resistance (mΩ)": "1800.0"
+            "Internal Resistance (mΩ)": "1800.0",
+            "Continuous Current (A)": "2.8",
+            "Peak Current (A)": "8.2",
+            "Continuous Power (W)": "48.0"
         },
         "60": {
-            "Internal Resistance (mΩ)": "450.0"
+            "Internal Resistance (mΩ)": "450.0",
+            "Continuous Current (A)": "5.6",
+            "Peak Current (A)": "16.3",
+            "Continuous Power (W)": "106.0"
         }
     }
 }

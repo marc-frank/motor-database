@@ -20,12 +20,12 @@
         "2600"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -54,22 +54,28 @@
     "Link": "https://www.xnovamotors.com/new-xnova-2207-freestyle-hardline-v2-motor-series-1650kv_1800kv_1900kv_2150_2450kv_2600kv/",
     "Per-KV Values": {
         "1650": {
-            "Internal Resistance (mΩ)": "80.0"
+            "Internal Resistance (mΩ)": "80.0",
+            "Cell Count (S)": "6"
         },
         "1800": {
-            "Internal Resistance (mΩ)": "68.0"
+            "Internal Resistance (mΩ)": "68.0",
+            "Cell Count (S)": "5-6"
         },
         "1900": {
-            "Internal Resistance (mΩ)": "60.0"
+            "Internal Resistance (mΩ)": "60.0",
+            "Cell Count (S)": "5-6"
         },
         "2150": {
-            "Internal Resistance (mΩ)": "55.0"
+            "Internal Resistance (mΩ)": "55.0",
+            "Cell Count (S)": "4-5"
         },
         "2450": {
-            "Internal Resistance (mΩ)": "45.0"
+            "Internal Resistance (mΩ)": "45.0",
+            "Cell Count (S)": "3-4"
         },
         "2600": {
-            "Internal Resistance (mΩ)": "40.0"
+            "Internal Resistance (mΩ)": "40.0",
+            "Cell Count (S)": "3-4"
         }
     }
 }

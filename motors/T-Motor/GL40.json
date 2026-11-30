@@ -16,7 +16,7 @@
         "210"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "16.0",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
@@ -50,10 +50,15 @@
     "Link": "https://www.cubemars.com/product/gl40-kv70-gimbal-motor.html",
     "Per-KV Values": {
         "70": {
-            "Internal Resistance (mΩ)": "4500.0"
+            "Internal Resistance (mΩ)": "4500.0",
+            "Continuous Current (A)": "1.62",
+            "Peak Current (A)": "3.3",
+            "Continuous Power (W)": "12.0"
         },
         "210": {
-            "Internal Resistance (mΩ)": "500.0"
+            "Internal Resistance (mΩ)": "500.0",
+            "Continuous Current (A)": "4.9",
+            "Peak Current (A)": "14.9"
         }
     }
 }

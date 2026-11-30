@@ -16,8 +16,8 @@
         "6500"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Rated Voltage (V)": "12.0",
+    "Cell Count (S)": "3",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -50,7 +50,8 @@
     "Link": "https://www.flashhobby.com/a1106-brushless-dc-motor.html",
     "Per-KV Values": {
         "4500": {
-            "Price ($)": "10.99"
+            "Price ($)": "10.99",
+            "Continuous Power (W)": "15.0"
         },
         "6500": {
             "Price ($)": "11.99"

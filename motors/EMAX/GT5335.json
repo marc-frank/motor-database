@@ -18,11 +18,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "10",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -48,5 +48,13 @@
     "Mounting Pattern Diameter (mm)": "44.1",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://shop.emaxmodel.com/products/gt5335"
+    "Link": "https://shop.emaxmodel.com/products/gt5335",
+    "Per-KV Values": {
+        "200": {
+            "Peak Current (A)": "70.0"
+        },
+        "250": {
+            "Peak Current (A)": "80.0"
+        }
+    }
 }

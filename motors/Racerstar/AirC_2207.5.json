@@ -50,10 +50,16 @@
     "Link": "https://www.racerstar.com/Racerstar-AirC-2207_5-1850KV-4-6S-or-2250KV-4S-NextGen-Unibell-Brushless-Motor-for-RC-Drone-FPV-Racing-p-428.html",
     "Per-KV Values": {
         "1850": {
-            "Internal Resistance (mΩ)": "82.0"
+            "Internal Resistance (mΩ)": "82.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "32.45",
+            "Continuous Power (W)": "860.0"
         },
         "2250": {
-            "Internal Resistance (mΩ)": "98.0"
+            "Internal Resistance (mΩ)": "98.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "38.6",
+            "Continuous Power (W)": "690.0"
         }
     }
 }

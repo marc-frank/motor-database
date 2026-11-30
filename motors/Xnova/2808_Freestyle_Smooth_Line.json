@@ -17,12 +17,12 @@
         "1900"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Naked Bottom",
@@ -51,16 +51,16 @@
     "Link": "https://www.xnovamotors.com/new-xnova-2808-freestyle-smooth-line-motor-series-1350kv_1500kv_1900kv/",
     "Per-KV Values": {
         "1350": {
-            "Weight (incl. Cable) (g)": "57.0",
-            "Internal Resistance (mΩ)": "56.0"
+            "Internal Resistance (mΩ)": "56.0",
+            "Weight (incl. Cable) (g)": "57.0"
         },
         "1500": {
-            "Weight (incl. Cable) (g)": "56.0",
-            "Internal Resistance (mΩ)": "50.0"
+            "Internal Resistance (mΩ)": "50.0",
+            "Weight (incl. Cable) (g)": "56.0"
         },
         "1900": {
-            "Weight (incl. Cable) (g)": "55.0",
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Weight (incl. Cable) (g)": "55.0"
         }
     }
 }

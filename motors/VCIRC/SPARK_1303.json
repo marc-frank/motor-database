@@ -53,19 +53,39 @@
     "Link": "https://vci-rc.com/en/pd.jsp?id=61",
     "Per-KV Values": {
         "5400": {
-            "Internal Resistance (mΩ)": "240.0"
+            "Internal Resistance (mΩ)": "240.0",
+            "Rated Voltage (V)": "12.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "9.25",
+            "Peak Power (W)": "111.0"
         },
         "6000": {
-            "Internal Resistance (mΩ)": "190.0"
+            "Internal Resistance (mΩ)": "190.0",
+            "Rated Voltage (V)": "12.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "11.2",
+            "Peak Power (W)": "134.4"
         },
         "7200": {
-            "Internal Resistance (mΩ)": "145.0"
+            "Internal Resistance (mΩ)": "145.0",
+            "Rated Voltage (V)": "12.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "12.2",
+            "Peak Power (W)": "146.4"
         },
         "8800": {
-            "Internal Resistance (mΩ)": "125.0"
+            "Internal Resistance (mΩ)": "125.0",
+            "Rated Voltage (V)": "8.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "13.03",
+            "Peak Power (W)": "104.24"
         },
         "9600": {
-            "Internal Resistance (mΩ)": "100.0"
+            "Internal Resistance (mΩ)": "100.0",
+            "Rated Voltage (V)": "8.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "15.48",
+            "Peak Power (W)": "123.84"
         }
     }
 }

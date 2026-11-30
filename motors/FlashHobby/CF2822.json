@@ -17,7 +17,7 @@
         "2840"
     ],
     "Internal Resistance (mΩ)": "not published",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "7.4-16.8",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
@@ -48,5 +48,16 @@
     "Mounting Pattern Diameter (mm)": "22.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/cf2822-fixed-wing-motor.html"
+    "Link": "https://www.flashhobby.com/cf2822-fixed-wing-motor.html",
+    "Per-KV Values": {
+        "1534": {
+            "Peak Power (W)": "206.0"
+        },
+        "1200": {
+            "Peak Power (W)": "200.0"
+        },
+        "2840": {
+            "Peak Power (W)": "128.0"
+        }
+    }
 }

@@ -47,5 +47,18 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.flashhobby.com/k1303-brushless-motor.html"
+    "Link": "https://www.flashhobby.com/k1303-brushless-motor.html",
+    "Per-KV Values": {
+        "5000": {
+            "Rated Voltage (V)": "14.8",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "10.14",
+            "Continuous Power (W)": "35.0"
+        },
+        "8000": {
+            "Rated Voltage (V)": "11.1",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "17.84"
+        }
+    }
 }

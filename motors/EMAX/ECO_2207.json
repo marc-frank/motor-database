@@ -48,5 +48,22 @@
     "Mounting Pattern Diameter (mm)": "16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/emax-eco-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing"
+    "Link": "https://shop.emaxmodel.com/products/emax-eco-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing",
+    "Per-KV Values": {
+        "1700": {
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "34.5",
+            "Peak Power (W)": "869.4"
+        },
+        "1900": {
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "42.3",
+            "Peak Power (W)": "1065.96"
+        },
+        "2400": {
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "40.4",
+            "Peak Power (W)": "678.72"
+        }
+    }
 }

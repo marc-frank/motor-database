@@ -20,7 +20,7 @@
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "",
+    "Continuous Power (W)": "346.0",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -47,5 +47,12 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/a3215-brushless-motor.html"
+    "Link": "https://www.flashhobby.com/a3215-brushless-motor.html",
+    "Per-KV Values": {
+        "900": {
+            "Cell Count (S)": "3-8",
+            "Peak Current (A)": "78.47",
+            "Peak Power (W)": "1910.0"
+        }
+    }
 }

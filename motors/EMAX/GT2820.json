@@ -19,11 +19,11 @@
     ],
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "2-4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "Closed Bottom",
@@ -52,7 +52,8 @@
     "Link": "https://shop.emaxmodel.com/products/gt2820",
     "Per-KV Values": {
         "850": {
-            "Price ($)": "10.00"
+            "Price ($)": "10.00",
+            "Peak Current (A)": "41.0"
         },
         "985": {
             "Price ($)": "20.00"
@@ -61,7 +62,8 @@
             "Price ($)": "20.00"
         },
         "1460": {
-            "Price ($)": "20.00"
+            "Price ($)": "20.00",
+            "Peak Current (A)": "48.0"
         }
     }
 }

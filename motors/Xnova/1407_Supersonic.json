@@ -18,12 +18,12 @@
         "4000"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
-    "Continuous Current (A)": "",
-    "Peak Current (A)": "",
-    "Continuous Power (W)": "",
-    "Peak Power (W)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Base Type": "not published",
@@ -52,16 +52,20 @@
     "Link": "https://www.xnovamotors.com/new-xnova-1407-racing-motor-series/",
     "Per-KV Values": {
         "2800": {
-            "Internal Resistance (mΩ)": "190.0"
+            "Internal Resistance (mΩ)": "190.0",
+            "Cell Count (S)": "4-6"
         },
         "3100": {
-            "Internal Resistance (mΩ)": "165.0"
+            "Internal Resistance (mΩ)": "165.0",
+            "Cell Count (S)": "3-4"
         },
         "3500": {
-            "Internal Resistance (mΩ)": "125.0"
+            "Internal Resistance (mΩ)": "125.0",
+            "Cell Count (S)": "3-4"
         },
         "4000": {
-            "Internal Resistance (mΩ)": "110.0"
+            "Internal Resistance (mΩ)": "110.0",
+            "Cell Count (S)": "3"
         }
     }
 }

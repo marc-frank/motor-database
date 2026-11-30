@@ -19,7 +19,7 @@
     ],
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "3-4",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
@@ -52,16 +52,24 @@
     "Link": "https://www.flashhobby.com/3536-brushless-motor.html",
     "Per-KV Values": {
         "910": {
-            "Internal Resistance (mΩ)": "66.7"
+            "Internal Resistance (mΩ)": "66.7",
+            "Peak Current (A)": "21.45",
+            "Peak Power (W)": "347.7"
         },
         "1000": {
-            "Internal Resistance (mΩ)": "46.5"
+            "Internal Resistance (mΩ)": "46.5",
+            "Peak Current (A)": "24.44",
+            "Peak Power (W)": "300.1"
         },
         "1250": {
-            "Internal Resistance (mΩ)": "30.2"
+            "Internal Resistance (mΩ)": "30.2",
+            "Peak Current (A)": "57.31",
+            "Peak Power (W)": "919.3"
         },
         "1450": {
-            "Internal Resistance (mΩ)": "26.8"
+            "Internal Resistance (mΩ)": "26.8",
+            "Peak Current (A)": "51.45",
+            "Peak Power (W)": "609.2"
         }
     }
 }

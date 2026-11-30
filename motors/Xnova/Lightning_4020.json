@@ -19,10 +19,10 @@
         "1350"
     ],
     "Internal Resistance (mΩ)": "",
-    "Rated Voltage (V)": "",
+    "Rated Voltage (V)": "not published",
     "Cell Count (S)": "",
     "Continuous Current (A)": "",
-    "Peak Current (A)": "",
+    "Peak Current (A)": "not published",
     "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "",
@@ -53,34 +53,49 @@
     "Link": "https://www.xnovamotors.com/xnova-lightning-4020-series-specifications/",
     "Per-KV Values": {
         "850": {
-            "Internal Resistance (mΩ)": "12.6",
-            "Weight (incl. Cable) (g)": "340.0",
             "Stator Lamination Thickness (mm)": "not published",
-            "Winding Type": "not published"
+            "Internal Resistance (mΩ)": "12.6",
+            "Continuous Current (A)": "75.0",
+            "Continuous Power (W)": "2000.0",
+            "Peak Power (W)": "2500.0",
+            "Winding Type": "not published",
+            "Weight (incl. Cable) (g)": "340.0"
         },
         "900": {
+            "Stator Lamination Thickness (mm)": "not published",
             "Internal Resistance (mΩ)": "12.5",
-            "Weight (incl. Cable) (g)": "330.0",
+            "Continuous Current (A)": "80.0",
+            "Continuous Power (W)": "2000.0",
+            "Peak Power (W)": "2600.0",
             "Winding Type": "Wye (2.5Y)",
-            "Stator Lamination Thickness (mm)": "not published"
+            "Weight (incl. Cable) (g)": "330.0"
         },
         "1000": {
+            "Stator Lamination Thickness (mm)": "0.15",
             "Internal Resistance (mΩ)": "7.5",
-            "Weight (incl. Cable) (g)": "350.0",
+            "Continuous Current (A)": "100.0",
+            "Continuous Power (W)": "2200.0",
+            "Peak Power (W)": "2800.0",
             "Winding Type": "Wye (2Y)",
-            "Stator Lamination Thickness (mm)": "0.15"
+            "Weight (incl. Cable) (g)": "350.0"
         },
         "1200": {
+            "Stator Lamination Thickness (mm)": "not published",
             "Internal Resistance (mΩ)": "6.8",
-            "Weight (incl. Cable) (g)": "350.0",
+            "Continuous Current (A)": "105.0",
+            "Continuous Power (W)": "2300.0",
+            "Peak Power (W)": "2900.0",
             "Winding Type": "Wye (2Y)",
-            "Stator Lamination Thickness (mm)": "not published"
+            "Weight (incl. Cable) (g)": "350.0"
         },
         "1350": {
+            "Stator Lamination Thickness (mm)": "not published",
             "Internal Resistance (mΩ)": "6.0",
-            "Weight (incl. Cable) (g)": "350.0",
+            "Continuous Current (A)": "130.0",
+            "Continuous Power (W)": "2600.0",
+            "Peak Power (W)": "3200.0",
             "Winding Type": "Wye (1.5Y)",
-            "Stator Lamination Thickness (mm)": "not published"
+            "Weight (incl. Cable) (g)": "350.0"
         }
     }
 }

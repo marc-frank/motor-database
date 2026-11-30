@@ -50,10 +50,16 @@
     "Link": "https://store.tmotor.com/product/mn605-s-kv170-motor-navigator-type.html",
     "Per-KV Values": {
         "170": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "35.0",
+            "Peak Power (W)": "1700.0"
         },
         "320": {
-            "Internal Resistance (mΩ)": "21.0"
+            "Internal Resistance (mΩ)": "21.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "55.0",
+            "Peak Power (W)": "1400.0"
         }
     }
 }

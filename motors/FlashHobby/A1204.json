@@ -48,5 +48,17 @@
     "Mounting Pattern Diameter (mm)": "9.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.flashhobby.com/a1204-brushless-dc-motor.html"
+    "Link": "https://www.flashhobby.com/a1204-brushless-dc-motor.html",
+    "Per-KV Values": {
+        "3100": {
+            "Rated Voltage (V)": "7.4-15.0",
+            "Cell Count (S)": "2-4",
+            "Peak Power (W)": "77.0"
+        },
+        "5200": {
+            "Rated Voltage (V)": "7.4-12.0",
+            "Cell Count (S)": "2-3",
+            "Peak Power (W)": "109.0"
+        }
+    }
 }
