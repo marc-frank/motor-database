@@ -1,0 +1,67 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845943046174/EC-i-40-666601-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC-i 40 130 W High Torque",
+    "Application": "Industrial",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "262",
+        "199",
+        "131",
+        "97.7"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "Steel",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "587.0",
+    "Weight (excl. Cable) (g)": "587.0",
+    "Cable length (mm)": "300.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "Molex 39-01-2040 (motor), Molex 43025-0600 (Hall)",
+    "Shaft Diameter (external) (mm)": "6.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "262": {
+            "Internal Resistance (mΩ)": "195.0",
+            "Price ($)": "479.12",
+            "Link": "https://www.maxongroup.com/maxon/view/product/666601"
+        },
+        "199": {
+            "Internal Resistance (mΩ)": "277.0",
+            "Price ($)": "479.12",
+            "Link": "https://www.maxongroup.com/maxon/view/product/676600"
+        },
+        "131": {
+            "Internal Resistance (mΩ)": "521.0",
+            "Price ($)": "479.12",
+            "Link": "https://www.maxongroup.com/maxon/view/product/666602"
+        },
+        "97.7": {
+            "Internal Resistance (mΩ)": "862.0",
+            "Price ($)": "479.12",
+            "Link": "https://www.maxongroup.com/maxon/view/product/666603"
+        }
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "Image": "https://www.moonsindustries.com/medias/en-A060119-1.jpg?context=bWFzdGVyfGltYWdlc3w4MDkwNnxpbWFnZS9qcGVnfGltYWdlcy9oNzkvaDgyLzg4NDc0MjM0NzE2NDYuanBnfDAyYzE3MTEwMjMyNDFiOThhNmNmNmU1YTE2NDk0YzVkMjRkOWFlZDA3MjdjY2Q3M2MwYTUwYjMyN2RhYTNjOGQ",
+    "Manufacturer": "MOONS'",
+    "Name": "ECH19058",
+    "Application": "Industrial",
+    "Price ($)": "245.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "2650",
+        "2190",
+        "1390",
+        "1050"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Delta",
+    "Enamel Type": "Insulation class F",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "97.7",
+    "Weight (excl. Cable) (g)": "97.7",
+    "Cable length (mm)": "200.0",
+    "Cable Gauge (AWG)": "20",
+    "Connector": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "15.5",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M2",
+    "Link": "https://www.moonsindustries.com/series/ech19058-high-speed-slotless-brushless-dc-motors-a060119",
+    "Per-KV Values": {
+        "2650": {
+            "Internal Resistance (mΩ)": "106.0"
+        },
+        "2190": {
+            "Internal Resistance (mΩ)": "148.0"
+        },
+        "1390": {
+            "Internal Resistance (mΩ)": "330.0"
+        },
+        "1050": {
+            "Internal Resistance (mΩ)": "600.0"
+        }
+    }
+}
