@@ -7,7 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
-    "Pole Count": "",
+    "Pole Count": "22",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -45,36 +45,36 @@
     "Link": "",
     "Per-KV Values": {
         "117": {
-            "Internal Resistance (mΩ)": "96.8",
             "Price ($)": "399.52",
-            "Link": "https://www.maxongroup.com/maxon/view/product/607937",
+            "Internal Resistance (mΩ)": "96.8",
             "Cable length (mm)": "300.0",
             "Cable Gauge (AWG)": "14",
-            "Connector": "Molex 171692-0104 (motor), Molex 43025-0600 (Hall)"
+            "Connector": "Molex 171692-0104 (motor), Molex 43025-0600 (Hall)",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607937"
         },
         "70.2": {
-            "Internal Resistance (mΩ)": "275.0",
             "Price ($)": "388.96",
-            "Link": "https://www.maxongroup.com/maxon/view/product/597974",
+            "Internal Resistance (mΩ)": "275.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/597974"
         },
         "41.3": {
-            "Internal Resistance (mΩ)": "831.0",
             "Price ($)": "388.96",
-            "Link": "https://www.maxongroup.com/maxon/view/product/597975",
+            "Internal Resistance (mΩ)": "831.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/597975"
         },
         "33.4": {
-            "Internal Resistance (mΩ)": "1260.0",
             "Price ($)": "388.96",
-            "Link": "https://www.maxongroup.com/maxon/view/product/597976",
+            "Internal Resistance (mΩ)": "1260.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
-            "Connector": "Molex 46015-0806"
+            "Connector": "Molex 46015-0806",
+            "Link": "https://www.maxongroup.com/maxon/view/product/597976"
         }
     }
 }
