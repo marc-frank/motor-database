@@ -19,6 +19,7 @@ The interactive table reads filters from the URL:
 - `?<column>=<value>`: filter one column; the parameter is the column label in snake_case, e.g. `manufacturer`, `name`, `size`, `kv`, `price`, `stator_diameter`, `stator_height`, `stator_configuration`, `internal_resistance`, `weight_incl_cable`, `magnet_type`
 - Number columns take an exact value, a range or conditions, which can be combined (all must hold): `1950`, `1700-2000`, `>1900`, `<=30`, `>1900 <2500`. `size` is the 4-digit stator code: `?size=2207` is exact, `?size=22` matches every size containing "22", `?size=2207-2306` is a range.
 - `?sort=kv` or `?sort=-price` (descending)
+- `?columns=<column>,<column>`: show optional columns, which the table hides until they're picked in its Columns menu (newer, sparsely filled fields). Filtering or sorting by an optional column shows it too. database.json and database.csv always contain every field.
 
 Example: `?manufacturer=T-Motor&kv=>1700 <2000&size=>=2207&sort=price`
 
