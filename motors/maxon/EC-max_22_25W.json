@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "2",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -46,33 +47,33 @@
     "Per-KV Values": {
         "1050": {
             "Internal Resistance (mΩ)": "955.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283856",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283856"
         },
         "732": {
             "Internal Resistance (mΩ)": "2100.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283857",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283857"
         },
         "549": {
             "Internal Resistance (mΩ)": "3440.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858",
             "Weight (incl. Cable) (g)": "124.0",
-            "Weight (excl. Cable) (g)": "124.0"
+            "Weight (excl. Cable) (g)": "124.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283858"
         },
         "345": {
             "Internal Resistance (mΩ)": "9010.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/283859",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283859"
         },
         "274": {
             "Internal Resistance (mΩ)": "13100.0",
-            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283860",
             "Weight (incl. Cable) (g)": "110.0",
-            "Weight (excl. Cable) (g)": "110.0"
+            "Weight (excl. Cable) (g)": "110.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283860"
         }
     }
 }

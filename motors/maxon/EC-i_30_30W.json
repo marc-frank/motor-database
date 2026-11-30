@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
+    "Pole Count": "4",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -44,23 +45,23 @@
     "Link": "",
     "Per-KV Values": {
         "775": {
-            "Internal Resistance (mΩ)": "435.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "435.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539472"
         },
         "387": {
-            "Internal Resistance (mΩ)": "1650.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "1650.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539473"
         },
         "258": {
-            "Internal Resistance (mΩ)": "3950.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "3950.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539474"
         },
         "190": {
-            "Internal Resistance (mΩ)": "6780.0",
             "Price ($)": "284.51",
+            "Internal Resistance (mΩ)": "6780.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/539475"
         }
     }

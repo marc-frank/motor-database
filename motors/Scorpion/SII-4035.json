@@ -7,6 +7,7 @@
     "Stator Diameter (mm)": "40.0",
     "Stator Height (mm)": "35.0",
     "Stator Configuration": "",
+    "Pole Count": "",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
@@ -45,6 +46,7 @@
     "Per-KV Values": {
         "250": {
             "Stator Configuration": "12N14P",
+            "Pole Count": "14",
             "Internal Resistance (mΩ)": "37.0",
             "Winding Type": "Delta (15D), Multi Strand",
             "Weight (incl. Cable) (g)": "450.0",
@@ -52,6 +54,7 @@
         },
         "330": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "31.0",
             "Winding Type": "Delta (14D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
@@ -59,6 +62,7 @@
         },
         "380": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "25.0",
             "Winding Type": "Delta (12D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
@@ -66,6 +70,7 @@
         },
         "450": {
             "Stator Configuration": "12N10P",
+            "Pole Count": "10",
             "Internal Resistance (mΩ)": "26.0",
             "Winding Type": "Delta (11D), Multi Strand",
             "Weight (incl. Cable) (g)": "435.0",
