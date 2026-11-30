@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "10.6",
+    "Length (mm)": "9.8",
+    "Overall Length (mm)": "15.7",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "",
     "Cable length (mm)": "",
@@ -44,19 +47,19 @@
     "Link": "",
     "Per-KV Values": {
         "19000": {
-            "Weight (incl. Cable) (g)": "1.91",
-            "Cable length (mm)": "33.5",
             "Image": "https://www.tmotorhobby.com/images/202305/source_img/1262_P_1683798754882.jpg",
-            "Link": "https://www.tmotorhobby.com/goods-1262-M0803+KV19000.html",
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "1.91",
             "Weight (excl. Cable) (g)": "not published",
-            "Internal Resistance (mΩ)": "not published"
+            "Cable length (mm)": "33.5",
+            "Link": "https://www.tmotorhobby.com/goods-1262-M0803+KV19000.html"
         },
         "22000": {
+            "Image": "https://www.tmotorhobby.com/images/202305/source_img/1263_P_1683798825834.jpg",
             "Internal Resistance (mΩ)": "122.0",
             "Weight (incl. Cable) (g)": "2.47",
             "Weight (excl. Cable) (g)": "2.24",
             "Cable length (mm)": "33.5",
-            "Image": "https://www.tmotorhobby.com/images/202305/source_img/1263_P_1683798825834.jpg",
             "Link": "https://www.tmotorhobby.com/goods-1263-M0803+KV22000.html"
         }
     }

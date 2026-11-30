@@ -24,6 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "49.5",
+    "Length (mm)": "56.2",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -47,23 +50,23 @@
     "Per-KV Values": {
         "560": {
             "Internal Resistance (mΩ)": "19.0",
-            "Weight (incl. Cable) (g)": "400.0",
-            "Winding Type": "Wye (3Y)"
+            "Winding Type": "Wye (3Y)",
+            "Weight (incl. Cable) (g)": "400.0"
         },
         "670": {
             "Internal Resistance (mΩ)": "16.5",
-            "Weight (incl. Cable) (g)": "400.0",
-            "Winding Type": "Wye (2.5Y)"
+            "Winding Type": "Wye (2.5Y)",
+            "Weight (incl. Cable) (g)": "400.0"
         },
         "830": {
             "Internal Resistance (mΩ)": "9.0",
-            "Weight (incl. Cable) (g)": "408.0",
-            "Winding Type": "Wye (2Y)"
+            "Winding Type": "Wye (2Y)",
+            "Weight (incl. Cable) (g)": "408.0"
         },
         "1120": {
             "Internal Resistance (mΩ)": "6.8",
-            "Weight (incl. Cable) (g)": "395.0",
-            "Winding Type": "Wye (1.5Y)"
+            "Winding Type": "Wye (1.5Y)",
+            "Weight (incl. Cable) (g)": "395.0"
         }
     }
 }

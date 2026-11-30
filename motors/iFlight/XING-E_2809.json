@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "33.2",
+    "Length (mm)": "23.8",
+    "Overall Length (mm)": "39.3",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "260",
@@ -44,12 +47,12 @@
     "Link": "https://shop.iflight.com/motors-cat88/XING-E-2809-Cinelifter-Motor-Pro2064",
     "Per-KV Values": {
         "800": {
-            "Weight (incl. Cable) (g)": "61.0",
-            "Internal Resistance (mΩ)": "129.3"
+            "Internal Resistance (mΩ)": "129.3",
+            "Weight (incl. Cable) (g)": "61.0"
         },
         "1250": {
-            "Weight (incl. Cable) (g)": "60.4",
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Weight (incl. Cable) (g)": "60.4"
         }
     }
 }

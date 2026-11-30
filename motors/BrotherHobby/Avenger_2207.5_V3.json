@@ -24,6 +24,9 @@
     "Base Material": "Al 7075",
     "Bell Type": "Assembled Bell",
     "Bell Material": "Al 7075",
+    "Outer Diameter (mm)": "27.0",
+    "Length (mm)": "19.9",
+    "Overall Length (mm)": "33.9",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "160",
@@ -46,8 +49,8 @@
     "Link": "https://www.brotherhobby.com/avenger-22075-v3-motor-p00177p1.html",
     "Per-KV Values": {
         "1700": {
-            "Weight (incl. Cable) (g)": "33.6",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Weight (incl. Cable) (g)": "33.6"
         },
         "1750": {
             "Internal Resistance (mΩ)": "62.49",

@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "80.0",
+    "Length (mm)": "50.0",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "730.0",
     "Cable length (mm)": "1250.0",
@@ -44,14 +47,14 @@
     "Link": "https://uav-en.tmotor.com/html/2018/u_0330/6.html",
     "Per-KV Values": {
         "90": {
+            "Price ($)": "349.90",
             "Internal Resistance (mΩ)": "99.0",
-            "Weight (incl. Cable) (g)": "815.0",
-            "Price ($)": "349.90"
+            "Weight (incl. Cable) (g)": "815.0"
         },
         "120": {
+            "Price ($)": "349.99",
             "Internal Resistance (mΩ)": "57.0",
-            "Weight (incl. Cable) (g)": "792.0",
-            "Price ($)": "349.99"
+            "Weight (incl. Cable) (g)": "792.0"
         }
     }
 }

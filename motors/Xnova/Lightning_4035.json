@@ -24,6 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "49.5",
+    "Length (mm)": "66.2",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -46,24 +49,24 @@
     "Link": "https://www.xnovamotors.com/xnova-lightning-4035-series-specifications/",
     "Per-KV Values": {
         "300": {
+            "Price ($)": "not published",
             "Internal Resistance (mΩ)": "42.0",
-            "Weight (incl. Cable) (g)": "495.0",
-            "Price ($)": "not published"
+            "Weight (incl. Cable) (g)": "495.0"
         },
         "400": {
+            "Price ($)": "399.99",
             "Internal Resistance (mΩ)": "22.0",
-            "Weight (incl. Cable) (g)": "498.0",
-            "Price ($)": "399.99"
+            "Weight (incl. Cable) (g)": "498.0"
         },
         "480": {
+            "Price ($)": "not published",
             "Internal Resistance (mΩ)": "19.0",
-            "Weight (incl. Cable) (g)": "486.0",
-            "Price ($)": "not published"
+            "Weight (incl. Cable) (g)": "486.0"
         },
         "600": {
+            "Price ($)": "not published",
             "Internal Resistance (mΩ)": "10.5",
-            "Weight (incl. Cable) (g)": "506.0",
-            "Price ($)": "not published"
+            "Weight (incl. Cable) (g)": "506.0"
         }
     }
 }

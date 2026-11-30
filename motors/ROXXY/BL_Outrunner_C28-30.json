@@ -24,6 +24,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -46,16 +49,19 @@
     "Link": "",
     "Per-KV Values": {
         "1280": {
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-09-p4796/"
         },
         "910": {
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-12-p4797/"
         },
         "700": {
+            "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-16-p4798/"

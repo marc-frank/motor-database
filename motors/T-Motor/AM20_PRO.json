@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "25.4",
+    "Length (mm)": "15.0",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "10.1",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "40.0",
@@ -44,8 +47,8 @@
     "Link": "https://www.t-hobby.com/products/fixed-wing-brushless-motor-aircraft-am20pro-f3p-a",
     "Per-KV Values": {
         "1500": {
-            "Number of Mounting Screws": "4",
-            "Internal Resistance (mΩ)": "630.0"
+            "Internal Resistance (mΩ)": "630.0",
+            "Number of Mounting Screws": "4"
         },
         "1900": {
             "Internal Resistance (mΩ)": "455.0",

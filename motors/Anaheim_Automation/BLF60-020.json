@@ -25,6 +25,9 @@
     "Base Material": "Aluminum",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "60.0",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "350.0",
@@ -49,30 +52,40 @@
         "250": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "250.0",
+            "Length (mm)": "90.0",
+            "Overall Length (mm)": "120.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-24v-3000.html"
         },
         "167": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "550.0",
+            "Length (mm)": "90.0",
+            "Overall Length (mm)": "120.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-36v-3000.html"
         },
         "476": {
             "Price ($)": "237.00",
             "Internal Resistance (mΩ)": "60.0",
+            "Length (mm)": "100.0",
+            "Overall Length (mm)": "130.0",
             "Weight (incl. Cable) (g)": "1229.2",
             "Link": "https://anaheimautomation.com/blf60s-020-48v-14400.html"
         },
         "123": {
             "Price ($)": "221.00",
             "Internal Resistance (mΩ)": "900.0",
+            "Length (mm)": "90.0",
+            "Overall Length (mm)": "120.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-48v-3000.html"
         },
         "35": {
             "Price ($)": "237.00",
             "Internal Resistance (mΩ)": "10500.0",
+            "Length (mm)": "90.0",
+            "Overall Length (mm)": "120.0",
             "Weight (incl. Cable) (g)": "1197.5",
             "Link": "https://anaheimautomation.com/blf60s-020-170v-3000.html"
         }

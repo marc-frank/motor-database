@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -46,6 +49,8 @@
         "1400": {
             "Price ($)": "74.39",
             "Internal Resistance (mΩ)": "260.0",
+            "Outer Diameter (mm)": "27.5",
+            "Length (mm)": "23.0",
             "Weight (incl. Cable) (g)": "27.4",
             "Shaft Type": "Solid",
             "Mounting Screw Thread": "M3, M3",
@@ -54,6 +59,8 @@
         "2300": {
             "Price ($)": "78.76",
             "Internal Resistance (mΩ)": "102.0",
+            "Outer Diameter (mm)": "27.7",
+            "Length (mm)": "21.0",
             "Weight (incl. Cable) (g)": "22.5",
             "Shaft Type": "Hollow",
             "Mounting Screw Thread": "M2.5, M2.5",

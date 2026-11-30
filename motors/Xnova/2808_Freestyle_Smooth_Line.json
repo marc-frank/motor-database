@@ -23,6 +23,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "33.3",
+    "Length (mm)": "20.6",
+    "Overall Length (mm)": "34.7",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "300",
@@ -45,16 +48,16 @@
     "Link": "https://www.xnovamotors.com/new-xnova-2808-freestyle-smooth-line-motor-series-1350kv_1500kv_1900kv/",
     "Per-KV Values": {
         "1350": {
-            "Weight (incl. Cable) (g)": "57.0",
-            "Internal Resistance (mΩ)": "56.0"
+            "Internal Resistance (mΩ)": "56.0",
+            "Weight (incl. Cable) (g)": "57.0"
         },
         "1500": {
-            "Weight (incl. Cable) (g)": "56.0",
-            "Internal Resistance (mΩ)": "50.0"
+            "Internal Resistance (mΩ)": "50.0",
+            "Weight (incl. Cable) (g)": "56.0"
         },
         "1900": {
-            "Weight (incl. Cable) (g)": "55.0",
-            "Internal Resistance (mΩ)": "38.0"
+            "Internal Resistance (mΩ)": "38.0",
+            "Weight (incl. Cable) (g)": "55.0"
         }
     }
 }

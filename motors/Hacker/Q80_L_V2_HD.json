@@ -23,6 +23,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "88.5",
+    "Length (mm)": "89.3",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "1335",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -49,12 +52,12 @@
             "Link": "https://www.hacker-motor-shop.com/Q80-6L-V2-HD-kv165.htm?ProdNr=37418032&a=article&p=2986"
         },
         "200": {
-            "Link": "https://www.hacker-motor-shop.com/Q80-5L-V2-HD-kv200.htm?a=article&ProdNr=10109879&p=2986",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Link": "https://www.hacker-motor-shop.com/Q80-5L-V2-HD-kv200.htm?a=article&ProdNr=10109879&p=2986"
         },
         "140": {
-            "Link": "https://www.hacker-motor-shop.com/Q80-7L-V2-HD-kv140.htm?ProdNr=10109880&a=article&p=2986",
-            "Internal Resistance (mΩ)": "not published"
+            "Internal Resistance (mΩ)": "not published",
+            "Link": "https://www.hacker-motor-shop.com/Q80-7L-V2-HD-kv140.htm?ProdNr=10109880&a=article&p=2986"
         }
     }
 }

@@ -23,6 +23,9 @@
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "",
+    "Length (mm)": "60.57",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -47,18 +50,21 @@
         "145": {
             "Internal Resistance (mΩ)": "28.9",
             "Winding Type": "Wye (10T 4Y), Multi Strand",
+            "Outer Diameter (mm)": "86.4",
             "Weight (incl. Cable) (g)": "948.4",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7422_145/"
         },
         "170": {
             "Internal Resistance (mΩ)": "19.77",
             "Winding Type": "Wye (8+9T 4Y), Multi Strand",
+            "Outer Diameter (mm)": "86.4",
             "Weight (incl. Cable) (g)": "959.4",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7422_170/"
         },
         "200": {
             "Internal Resistance (mΩ)": "15.7",
             "Winding Type": "Wye (7+8T 4Y), Multi Strand",
+            "Outer Diameter (mm)": "86.5",
             "Weight (incl. Cable) (g)": "963.8",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7422_200/"
         }

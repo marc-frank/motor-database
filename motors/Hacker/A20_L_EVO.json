@@ -23,6 +23,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "27.8",
+    "Length (mm)": "32.6",
+    "Overall Length (mm)": "46.6",
     "Weight (incl. Cable) (g)": "55",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -45,19 +48,19 @@
     "Link": "",
     "Per-KV Values": {
         "924": {
+            "Price ($)": "77.00",
             "Internal Resistance (mΩ)": "109",
-            "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektromotor-a20-22-l-evo-kv924.htm?ProdNr=97800007&a=article&p=1157",
-            "Price ($)": "77.00"
+            "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektromotor-a20-22-l-evo-kv924.htm?ProdNr=97800007&a=article&p=1157"
         },
         "1022": {
+            "Price ($)": "77.00",
             "Internal Resistance (mΩ)": "89",
-            "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektronmotor-a20-20l-evo-kv1022.htm?ProdNr=97800006&a=article&p=1157",
-            "Price ($)": "77.00"
+            "Link": "https://www.hacker-motor-shop.com/aussenlaeufer-elektronmotor-a20-20l-evo-kv1022.htm?ProdNr=97800006&a=article&p=1157"
         },
         "2100": {
+            "Price ($)": "77.66",
             "Internal Resistance (mΩ)": "30",
-            "Link": "https://www.hacker-motor-shop.com/A20-12-L-EVO-kv2100.htm?a=article&ProdNr=97800017&p=1157",
-            "Price ($)": "77.66"
+            "Link": "https://www.hacker-motor-shop.com/A20-12-L-EVO-kv2100.htm?a=article&ProdNr=97800017&p=1157"
         }
     }
 }

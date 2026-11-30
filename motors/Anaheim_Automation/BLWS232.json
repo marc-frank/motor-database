@@ -27,6 +27,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "56.79",
+    "Length (mm)": "53.59",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "499.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "330.2",
@@ -51,26 +54,31 @@
         "62": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "22000.0",
+            "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-12v-500.html"
         },
         "250": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "820.0",
+            "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-24v-4000.html"
         },
         "105": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "6880.0",
+            "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-24v-1350.html"
         },
         "222": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "2400.0",
+            "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-36v-4000.html"
         },
         "333": {
             "Price ($)": "69.00",
             "Internal Resistance (mΩ)": "240.0",
+            "Overall Length (mm)": "74.17",
             "Link": "https://anaheimautomation.com/blws232s-47v-12000.html"
         },
         "2381": {

@@ -22,6 +22,9 @@
     "Base Material": "not published",
     "Bell Type": "Unibell",
     "Bell Material": "Al 7075",
+    "Outer Diameter (mm)": "31.7",
+    "Length (mm)": "19.6",
+    "Overall Length (mm)": "34.6",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "160",
@@ -44,14 +47,14 @@
     "Link": "https://shop.iflight.com/motors-cat88/XING2-2506-FPV-Long-Range-Motor-Black-Pro1748",
     "Per-KV Values": {
         "1500": {
-            "Weight (incl. Cable) (g)": "38.2",
             "Internal Resistance (mΩ)": "74.88",
-            "Winding Type": "Single Strand"
+            "Winding Type": "Single Strand",
+            "Weight (incl. Cable) (g)": "38.2"
         },
         "1850": {
-            "Weight (incl. Cable) (g)": "43.6",
             "Internal Resistance (mΩ)": "47.6",
-            "Winding Type": "Single Strand"
+            "Winding Type": "Single Strand",
+            "Weight (incl. Cable) (g)": "43.6"
         }
     }
 }

@@ -29,6 +29,9 @@
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
+    "Outer Diameter (mm)": "85.85",
+    "Length (mm)": "",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "300.0",
@@ -52,46 +55,61 @@
     "Per-KV Values": {
         "89": {
             "Internal Resistance (mΩ)": "330.0",
+            "Length (mm)": "98.04",
+            "Overall Length (mm)": "129.79",
             "Weight (incl. Cable) (g)": "3030.0",
             "Link": "https://anaheimautomation.com/bly343s-24v-1000.html"
         },
         "198": {
             "Internal Resistance (mΩ)": "580.0",
+            "Length (mm)": "96.77",
+            "Overall Length (mm)": "128.52",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343s-30v-3000.html"
         },
         "128": {
             "Internal Resistance (mΩ)": "90.0",
+            "Length (mm)": "95.76",
+            "Overall Length (mm)": "127.51",
             "Weight (incl. Cable) (g)": "3147.9",
             "Link": "https://anaheimautomation.com/bly343s-48v-4200.html"
         },
         "94": {
             "Internal Resistance (mΩ)": "110.0",
+            "Length (mm)": "96.77",
+            "Overall Length (mm)": "128.52",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343s-48v-3200.html"
         },
         "33": {
             "Internal Resistance (mΩ)": "1240.0",
+            "Length (mm)": "96.77",
+            "Overall Length (mm)": "128.52",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343s-160v-3000.html"
         },
         "26": {
             "Internal Resistance (mΩ)": "3100.0",
+            "Length (mm)": "96.77",
+            "Overall Length (mm)": "128.52",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343s-240v-3000.html"
         },
         "160": {
             "Internal Resistance (mΩ)": "85.0",
+            "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343d-24v-2000.html"
         },
         "81": {
             "Internal Resistance (mΩ)": "130.0",
+            "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343d-36v-1700.html"
         },
         "45": {
             "Internal Resistance (mΩ)": "420.0",
+            "Length (mm)": "98.04",
             "Weight (incl. Cable) (g)": "2599.1",
             "Link": "https://anaheimautomation.com/bly343d-48v-1000.html"
         }
