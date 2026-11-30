@@ -53,10 +53,16 @@
     "Link": "https://www.rcinpower.com/G-SERIES/2018/11-17/27.html",
     "Per-KV Values": {
         "2550": {
-            "Internal Resistance (mΩ)": "45.0"
+            "Internal Resistance (mΩ)": "45.0",
+            "Cell Count (S)": "3-5",
+            "Peak Current (A)": "45.0",
+            "Continuous Power (W)": "950.0"
         },
         "2750": {
-            "Internal Resistance (mΩ)": "40.0"
+            "Internal Resistance (mΩ)": "40.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "50.0",
+            "Continuous Power (W)": "800.0"
         }
     }
 }

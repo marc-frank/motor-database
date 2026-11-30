@@ -54,6 +54,9 @@
     "Per-KV Values": {
         "5000": {
             "Internal Resistance (mΩ)": "125.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "6.0",
+            "Continuous Power (W)": "89.0",
             "Shaft Diameter (internal) (mm)": "2.0"
         },
         "8000": {

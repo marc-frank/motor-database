@@ -54,13 +54,22 @@
     "Link": "https://www.rcinpower.com/G-SERIES/2020/10-13/30.html",
     "Per-KV Values": {
         "360": {
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Cell Count (S)": "10-12",
+            "Peak Current (A)": "80.0",
+            "Continuous Power (W)": "3600.0"
         },
         "490": {
-            "Internal Resistance (mΩ)": "20.0"
+            "Internal Resistance (mΩ)": "20.0",
+            "Cell Count (S)": "6-8",
+            "Peak Current (A)": "90.0",
+            "Continuous Power (W)": "3000.0"
         },
         "650": {
-            "Internal Resistance (mΩ)": "14.0"
+            "Internal Resistance (mΩ)": "14.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "100.0",
+            "Continuous Power (W)": "2500.0"
         }
     }
 }

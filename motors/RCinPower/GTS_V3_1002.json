@@ -54,13 +54,22 @@
     "Link": "https://www.racedayquads.com/products/rcinpower-gts-v3-1002-14000kv-motor-choose-color",
     "Per-KV Values": {
         "14000": {
-            "Internal Resistance (mΩ)": "175.0"
+            "Internal Resistance (mΩ)": "175.0",
+            "Cell Count (S)": "1-2",
+            "Peak Current (A)": "9.0",
+            "Continuous Power (W)": "67.0"
         },
         "19000": {
-            "Internal Resistance (mΩ)": "89.0"
+            "Internal Resistance (mΩ)": "89.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "11.8",
+            "Continuous Power (W)": "44.0"
         },
         "22000": {
-            "Internal Resistance (mΩ)": "75.0"
+            "Internal Resistance (mΩ)": "75.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "14.0",
+            "Continuous Power (W)": "52.0"
         }
     }
 }

@@ -54,13 +54,22 @@
     "Link": "https://www.racedayquads.com/products/rcinpower-smoox-plus-1507-2680kv-motor",
     "Per-KV Values": {
         "2680": {
-            "Internal Resistance (mΩ)": "113.0"
+            "Internal Resistance (mΩ)": "113.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "19.0",
+            "Continuous Power (W)": "420.0"
         },
         "3800": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "29.0",
+            "Continuous Power (W)": "430.0"
         },
         "4200": {
-            "Internal Resistance (mΩ)": "59.0"
+            "Internal Resistance (mΩ)": "59.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "30.0",
+            "Continuous Power (W)": "450.0"
         }
     }
 }

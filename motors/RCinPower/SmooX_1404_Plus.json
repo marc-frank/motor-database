@@ -53,7 +53,10 @@
     "Link": "https://pyrodrone.com/products/rcinpower-smoox-plus-1404-2750kv-fpv-drone-motor-gun-metal-orange",
     "Per-KV Values": {
         "2750": {
-            "Internal Resistance (mΩ)": "400.0"
+            "Internal Resistance (mΩ)": "400.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "6.9",
+            "Continuous Power (W)": "155.0"
         },
         "3850": {
             "Internal Resistance (mΩ)": "250.0"
