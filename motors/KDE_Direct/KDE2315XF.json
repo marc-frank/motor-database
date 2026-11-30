@@ -21,8 +21,8 @@
     "Enamel Type": "",
     "Insulation Class": "",
     "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "IP Rating": "not published",
+    "Cooling": "Air",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "Assembled Bell",
@@ -56,6 +56,7 @@
             "Price ($)": "85.00",
             "Internal Resistance (mΩ)": "127.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "200",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-885"
         },
@@ -64,6 +65,7 @@
             "Price ($)": "85.00",
             "Internal Resistance (mΩ)": "102.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "200",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-965"
         },
@@ -72,6 +74,7 @@
             "Price ($)": "63.95",
             "Internal Resistance (mΩ)": "34.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "not published",
             "Max Winding Temperature (°C)": "240.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-2050"
         }
