@@ -63,31 +63,35 @@
     "Mounting Pattern Diameter (mm)": "19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.e-powerrc.com/products/x2801-motor",
+    "Link": "",
     "Per-KV Values": {
         "900": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "71.2",
             "Peak Current (A)": "43.8",
-            "Peak Power (W)": "1095.0"
+            "Peak Power (W)": "1095.0",
+            "Link": "https://www.e-powerrc.com/products/x2801-motor"
         },
         "1100": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "63.56",
             "Peak Current (A)": "52.0",
-            "Peak Power (W)": "1300.0"
+            "Peak Power (W)": "1300.0",
+            "Link": "https://www.e-powerrc.com/products/x2801-motor"
         },
         "1300": {
             "Price ($)": "18.80",
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "57.0",
-            "Peak Power (W)": "1351.0"
+            "Peak Power (W)": "1351.0",
+            "Link": "https://rcdrone.top/products/e-power-x2810-1300kv-2807-brushless-motor"
         },
         "1500": {
             "Price ($)": "not published",
             "Internal Resistance (mΩ)": "55.0",
             "Peak Current (A)": "60.0",
-            "Peak Power (W)": "1500.0"
+            "Peak Power (W)": "1500.0",
+            "Link": "https://www.e-powerrc.com/products/x2801-motor"
         }
     }
 }
