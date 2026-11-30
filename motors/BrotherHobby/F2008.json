@@ -15,7 +15,18 @@
         "1000",
         "1400"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://www.brotherhobby.com/f2008-motor-p00203p1.html",
     "Per-KV Values": {
         "1000": {
-            "Internal Resistance (mΩ)": "379.3"
+            "Internal Resistance (mΩ)": "379.3",
+            "Peak Current (A)": "8.9",
+            "Peak Power (W)": "112.14"
         },
         "1400": {
-            "Internal Resistance (mΩ)": "179.8"
+            "Internal Resistance (mΩ)": "179.8",
+            "Peak Current (A)": "12.9",
+            "Peak Power (W)": "161.25"
         }
     }
 }

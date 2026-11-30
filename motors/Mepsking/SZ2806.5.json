@@ -15,7 +15,18 @@
         "1300",
         "1800"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://www.mepsking.shop/sz28065-fpv-cinematic-motor.html",
     "Per-KV Values": {
         "1300": {
-            "Internal Resistance (mΩ)": "77"
+            "Internal Resistance (mΩ)": "77",
+            "Peak Current (A)": "36.8",
+            "Peak Power (W)": "1100.9"
         },
         "1800": {
-            "Internal Resistance (mΩ)": "54"
+            "Internal Resistance (mΩ)": "54",
+            "Peak Current (A)": "63.1",
+            "Peak Power (W)": "1533.7"
         }
     }
 }

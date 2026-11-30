@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "320"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "62.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "30.0",
+    "Peak Current (A)": "40.0",
+    "Continuous Power (W)": "1110.0",
+    "Peak Power (W)": "1480.0",
     "Winding Type": "Wye (8Y), Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",

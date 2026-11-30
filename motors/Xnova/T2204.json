@@ -16,7 +16,18 @@
         "1800",
         "2900"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,16 @@
     "Link": "https://www.xnovamotors.com/new-xnova-t2204-fpv-racing-serie-1700kv_1800kv_2900kv/",
     "Per-KV Values": {
         "1700": {
-            "Internal Resistance (mΩ)": "140.0"
+            "Internal Resistance (mΩ)": "140.0",
+            "Cell Count (S)": "5-6"
         },
         "1800": {
-            "Internal Resistance (mΩ)": "130.0"
+            "Internal Resistance (mΩ)": "130.0",
+            "Cell Count (S)": "5-6"
         },
         "2900": {
-            "Internal Resistance (mΩ)": "56.0"
+            "Internal Resistance (mΩ)": "56.0",
+            "Cell Count (S)": "3-6"
         }
     }
 }

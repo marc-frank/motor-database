@@ -15,7 +15,18 @@
         "2900",
         "4100"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "376.3",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -53,10 +64,14 @@
     "Link": "https://www.getfpv.com/diatone-mamba-toka-1408-motor-2900kv-4100kv.html",
     "Per-KV Values": {
         "2900": {
-            "Internal Resistance (mΩ)": "135.0"
+            "Internal Resistance (mΩ)": "135.0",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "15.75"
         },
         "4100": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "19.5"
         }
     }
 }

@@ -16,7 +16,18 @@
         "170",
         "190"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "10.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "100.0",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "5500.0",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,16 @@
     "Link": "https://flipsky.net/products/flipsky-sensored-outrunner-brushless-dc-motor-battle-hardened-63100-140kv-170kv-190kv-5500w",
     "Per-KV Values": {
         "140": {
-            "Internal Resistance (mΩ)": "33.5"
+            "Internal Resistance (mΩ)": "33.5",
+            "Cell Count (S)": "4-14"
         },
         "170": {
-            "Internal Resistance (mΩ)": "26.0"
+            "Internal Resistance (mΩ)": "26.0",
+            "Cell Count (S)": "4-14"
         },
         "190": {
-            "Internal Resistance (mΩ)": "19.7"
+            "Internal Resistance (mΩ)": "19.7",
+            "Cell Count (S)": "4-12"
         }
     }
 }

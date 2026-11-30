@@ -16,7 +16,18 @@
         "950",
         "740"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -56,18 +67,24 @@
         "1100": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/3/5/3515-12-l_2.jpg",
             "Internal Resistance (mΩ)": "24.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "830.0",
             "Winding Type": "Delta (12D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3515-12-brushless-motor-kv-1100.html"
         },
         "950": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3515-14-v2-l.jpg",
             "Internal Resistance (mΩ)": "29.0",
+            "Continuous Current (A)": "44.0",
+            "Continuous Power (W)": "970.0",
             "Winding Type": "Delta (14D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3515-14-brushless-motor-kv-950.html"
         },
         "740": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/-/c-3515-18-v2-l.jpg",
             "Internal Resistance (mΩ)": "43.0",
+            "Continuous Current (A)": "36.0",
+            "Continuous Power (W)": "790.0",
             "Winding Type": "Delta (18D)",
             "Link": "https://innov8tivedesigns.com/cobra-c-3515-18-brushless-motor-kv-740.html"
         }

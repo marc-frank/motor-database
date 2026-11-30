@@ -17,7 +17,18 @@
         "487",
         "365"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "100.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -55,19 +66,35 @@
     "Link": "",
     "Per-KV Values": {
         "974": {
+            "Torque Constant (Nm/A)": "0.0098",
+            "Rated Torque (Nm)": "0.072",
             "Internal Resistance (mΩ)": "135.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "7.74",
             "Link": "https://www.maxongroup.com/maxon/view/product/309755"
         },
         "731": {
+            "Torque Constant (Nm/A)": "0.0131",
+            "Rated Torque (Nm)": "0.0688",
             "Internal Resistance (mΩ)": "248.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.56",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/309756"
         },
         "487": {
+            "Torque Constant (Nm/A)": "0.0196",
+            "Rated Torque (Nm)": "0.0743",
             "Internal Resistance (mΩ)": "466.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "3.98",
             "Link": "https://www.maxongroup.com/maxon/view/product/309757"
         },
         "365": {
+            "Torque Constant (Nm/A)": "0.0261",
+            "Rated Torque (Nm)": "0.0734",
             "Internal Resistance (mΩ)": "836.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.95",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ec4pole/309758"
         }
     }

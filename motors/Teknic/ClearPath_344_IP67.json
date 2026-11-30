@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "not published"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "1.96",
+    "Peak Torque (Nm)": "6.51",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "24.0-75.0",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Wye or Delta (by part number: H = series-wye, F = parallel-wye, J = parallel-delta)",
     "Enamel Type": "not published",
     "Insulation Class": "not published",

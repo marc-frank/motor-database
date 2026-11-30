@@ -16,7 +16,18 @@
         "580",
         "700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,14 +66,23 @@
     "Per-KV Values": {
         "380": {
             "Internal Resistance (mΩ)": "205.0",
+            "Cell Count (S)": "3-6",
+            "Continuous Current (A)": "14.0",
+            "Peak Power (W)": "310.0",
             "Weight (incl. Cable) (g)": "103.0"
         },
         "580": {
             "Internal Resistance (mΩ)": "110.0",
+            "Cell Count (S)": "3-4",
+            "Continuous Current (A)": "18.0",
+            "Peak Power (W)": "400.0",
             "Weight (incl. Cable) (g)": "103.0"
         },
         "700": {
             "Internal Resistance (mΩ)": "72.0",
+            "Cell Count (S)": "3-4",
+            "Continuous Current (A)": "23.0",
+            "Peak Power (W)": "510.0",
             "Weight (incl. Cable) (g)": "104.0"
         }
     }

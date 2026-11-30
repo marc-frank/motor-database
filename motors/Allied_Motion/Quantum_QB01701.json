@@ -16,7 +16,18 @@
         "268",
         "126"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "0.59",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,17 +65,38 @@
     "Link": "https://www.alliedmotion.com/brushless-motors/brushless-servo-motors/quantum-nema-brushless-servo-motors/",
     "Per-KV Values": {
         "351": {
+            "Back-EMF Constant (V/krpm)": "2.85",
+            "Torque Constant (Nm/A)": "0.027",
+            "Rated Torque (Nm)": "0.14",
             "Internal Resistance (mΩ)": "520.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.8",
+            "Peak Current (A)": "22.0",
+            "Continuous Power (W)": "98.0",
             "Weight (incl. Cable) (g)": "360.0",
             "Weight (excl. Cable) (g)": "360.0"
         },
         "268": {
+            "Back-EMF Constant (V/krpm)": "3.73",
+            "Torque Constant (Nm/A)": "0.036",
+            "Rated Torque (Nm)": "0.12",
             "Internal Resistance (mΩ)": "1040.0",
+            "Rated Voltage (V)": "40.0",
+            "Continuous Current (A)": "4.6",
+            "Peak Current (A)": "17.0",
+            "Continuous Power (W)": "111.0",
             "Weight (incl. Cable) (g)": "350.0",
             "Weight (excl. Cable) (g)": "350.0"
         },
         "126": {
+            "Back-EMF Constant (V/krpm)": "7.95",
+            "Torque Constant (Nm/A)": "0.076",
+            "Rated Torque (Nm)": "0.09",
             "Internal Resistance (mΩ)": "6320.0",
+            "Rated Voltage (V)": "130.0",
+            "Continuous Current (A)": "1.4",
+            "Peak Current (A)": "8.0",
+            "Continuous Power (W)": "102.0",
             "Weight (incl. Cable) (g)": "340.0",
             "Weight (excl. Cable) (g)": "340.0"
         }

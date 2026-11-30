@@ -16,7 +16,18 @@
         "253",
         "133"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "45.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,15 +65,27 @@
     "Link": "",
     "Per-KV Values": {
         "563": {
+            "Torque Constant (Nm/A)": "0.017",
+            "Rated Torque (Nm)": "0.0687",
             "Internal Resistance (mΩ)": "305.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "4.01",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22U4ZF46C4IL1Y399A"
         },
         "253": {
+            "Torque Constant (Nm/A)": "0.0377",
+            "Rated Torque (Nm)": "0.0779",
             "Internal Resistance (mΩ)": "1220.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "2.01",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22U4ZF46C4IL1Y479A"
         },
         "133": {
+            "Torque Constant (Nm/A)": "0.0716",
+            "Rated Torque (Nm)": "0.0791",
             "Internal Resistance (mΩ)": "4210.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.07",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-TORQUE/ECXI22U4ZF46C4IL1Y543A"
         }
     }

@@ -17,7 +17,18 @@
         "86.8",
         "44.1"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "160.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -56,22 +67,38 @@
     "Per-KV Values": {
         "268": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.0356",
+            "Rated Torque (Nm)": "0.458",
             "Internal Resistance (mΩ)": "56.9",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "12.8",
             "Link": "https://www.maxongroup.com/maxon/view/product/586655"
         },
         "134": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.0712",
+            "Rated Torque (Nm)": "0.462",
             "Internal Resistance (mΩ)": "213.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "6.44",
             "Link": "https://www.maxongroup.com/maxon/view/product/515458"
         },
         "86.8": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.11",
+            "Rated Torque (Nm)": "0.457",
             "Internal Resistance (mΩ)": "514.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "4.12",
             "Link": "https://www.maxongroup.com/maxon/view/product/505592"
         },
         "44.1": {
             "Price ($)": "297.14",
+            "Torque Constant (Nm/A)": "0.217",
+            "Rated Torque (Nm)": "0.46",
             "Internal Resistance (mΩ)": "2000.0",
+            "Rated Voltage (V)": "60.0",
+            "Continuous Current (A)": "2.1",
             "Link": "https://www.maxongroup.com/maxon/view/product/580047"
         }
     }

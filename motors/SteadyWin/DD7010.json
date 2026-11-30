@@ -15,7 +15,18 @@
         "38.5",
         "15.5"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "0.8",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -53,10 +64,22 @@
     "Link": "https://www.steadywin.cn/en/h-pd-143.html",
     "Per-KV Values": {
         "38.5": {
-            "Internal Resistance (mΩ)": "830.0"
+            "Torque Constant (Nm/A)": "0.22",
+            "Peak Torque (Nm)": "1.93",
+            "Internal Resistance (mΩ)": "830.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.1",
+            "Peak Current (A)": "16.0",
+            "Continuous Power (W)": "74.4"
         },
         "15.5": {
-            "Internal Resistance (mΩ)": "5290.0"
+            "Torque Constant (Nm/A)": "0.61",
+            "Peak Torque (Nm)": "1.59",
+            "Internal Resistance (mΩ)": "5290.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "1.3",
+            "Peak Current (A)": "2.7",
+            "Continuous Power (W)": "46.8"
         }
     }
 }

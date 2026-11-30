@@ -16,7 +16,18 @@
         "10.2",
         "12.7"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,34 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "5.2": {
-            "Internal Resistance (mΩ)": "8450.0"
+            "Back-EMF Constant (V/krpm)": "192.0",
+            "Torque Constant (Nm/A)": "2.85",
+            "Rated Torque (Nm)": "8.48",
+            "Peak Torque (Nm)": "26.9",
+            "Internal Resistance (mΩ)": "8450.0",
+            "Continuous Current (A)": "2.99",
+            "Peak Current (A)": "11.97",
+            "Continuous Power (W)": "1720.0"
         },
         "10.2": {
-            "Internal Resistance (mΩ)": "2180.0"
+            "Back-EMF Constant (V/krpm)": "98.5",
+            "Torque Constant (Nm/A)": "1.46",
+            "Rated Torque (Nm)": "8.51",
+            "Peak Torque (Nm)": "27.0",
+            "Internal Resistance (mΩ)": "2180.0",
+            "Continuous Current (A)": "5.87",
+            "Peak Current (A)": "23.5",
+            "Continuous Power (W)": "2850.0"
         },
         "12.7": {
-            "Internal Resistance (mΩ)": "1390.0"
+            "Back-EMF Constant (V/krpm)": "78.8",
+            "Torque Constant (Nm/A)": "1.17",
+            "Rated Torque (Nm)": "8.47",
+            "Peak Torque (Nm)": "26.9",
+            "Internal Resistance (mΩ)": "1390.0",
+            "Continuous Current (A)": "7.30",
+            "Peak Current (A)": "29.2",
+            "Continuous Power (W)": "2780.0"
         }
     }
 }

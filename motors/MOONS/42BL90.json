@@ -15,7 +15,18 @@
         "333",
         "164"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.215",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "90.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "E",
@@ -53,10 +64,16 @@
     "Link": "https://www.moonsindustries.com/series/s42-series-brushless-dc-motors-a050101",
     "Per-KV Values": {
         "333": {
-            "Internal Resistance (mΩ)": "400.0"
+            "Back-EMF Constant (V/krpm)": "3.0",
+            "Internal Resistance (mΩ)": "400.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.92"
         },
         "164": {
-            "Internal Resistance (mΩ)": "1470.0"
+            "Back-EMF Constant (V/krpm)": "6.1",
+            "Internal Resistance (mΩ)": "1470.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.4"
         }
     }
 }

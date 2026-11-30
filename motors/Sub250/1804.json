@@ -15,7 +15,18 @@
         "2450",
         "3450"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -50,5 +61,17 @@
     "Mounting Pattern Diameter (mm)": "12.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://sub250.com/products/sub250-1804-2450kv-3450kv-motor"
+    "Link": "https://sub250.com/products/sub250-1804-2450kv-3450kv-motor",
+    "Per-KV Values": {
+        "2450": {
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "18.8",
+            "Continuous Power (W)": "452.2"
+        },
+        "3450": {
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "25.3",
+            "Continuous Power (W)": "404.8"
+        }
+    }
 }

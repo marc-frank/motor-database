@@ -16,7 +16,18 @@
         "16.8",
         "22.7"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,37 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "11.7": {
-            "Internal Resistance (mΩ)": "6350.0"
+            "Back-EMF Constant (V/krpm)": "85.6",
+            "Torque Constant (Nm/A)": "1.33",
+            "Rated Torque (Nm)": "3.86",
+            "Peak Torque (Nm)": "14.6",
+            "Internal Resistance (mΩ)": "6350.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "2.99",
+            "Peak Current (A)": "12.0",
+            "Continuous Power (W)": "1580.0"
         },
         "16.8": {
-            "Internal Resistance (mΩ)": "3140.0"
+            "Back-EMF Constant (V/krpm)": "59.7",
+            "Torque Constant (Nm/A)": "0.924",
+            "Rated Torque (Nm)": "3.81",
+            "Peak Torque (Nm)": "14.4",
+            "Internal Resistance (mΩ)": "3140.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "4.24",
+            "Peak Current (A)": "16.9",
+            "Continuous Power (W)": "1770.0"
         },
         "22.7": {
-            "Internal Resistance (mΩ)": "1670.0"
+            "Back-EMF Constant (V/krpm)": "44.1",
+            "Torque Constant (Nm/A)": "0.683",
+            "Rated Torque (Nm)": "3.85",
+            "Peak Torque (Nm)": "14.6",
+            "Internal Resistance (mΩ)": "1670.0",
+            "Rated Voltage (V)": "400.0",
+            "Continuous Current (A)": "5.80",
+            "Peak Current (A)": "23.2",
+            "Continuous Power (W)": "1570.0"
         }
     }
 }

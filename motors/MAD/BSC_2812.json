@@ -15,7 +15,18 @@
         "925",
         "1155"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,16 @@
     "Link": "https://www.mad-motor.com/products/mad-bsc-2812-brushless-motor-for-10-11inch-long-range-fpv-drone-9-10inch-x8-cinelifter-drone?VariantsId=10827",
     "Per-KV Values": {
         "925": {
-            "Internal Resistance (mΩ)": "69.0"
+            "Internal Resistance (mΩ)": "69.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "50.5",
+            "Peak Power (W)": "1262.0"
         },
         "1155": {
-            "Internal Resistance (mΩ)": "47.0"
+            "Internal Resistance (mΩ)": "47.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "54.0",
+            "Peak Power (W)": "1350.0"
         }
     }
 }

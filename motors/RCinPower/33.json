@@ -15,7 +15,18 @@
         "3400",
         "4100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://www.rcinpower.com/G-SERIES/2020/10-13/33.html",
     "Per-KV Values": {
         "3400": {
-            "Internal Resistance (mΩ)": "105.0"
+            "Internal Resistance (mΩ)": "105.0",
+            "Peak Current (A)": "25.0",
+            "Continuous Power (W)": "400.0"
         },
         "4100": {
-            "Internal Resistance (mΩ)": "75.0"
+            "Internal Resistance (mΩ)": "75.0",
+            "Peak Current (A)": "30.0",
+            "Continuous Power (W)": "480.0"
         }
     }
 }

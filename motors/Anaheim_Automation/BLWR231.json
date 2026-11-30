@@ -15,7 +15,18 @@
         "909",
         "263"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "23.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Insulation Class": "B",
@@ -53,11 +64,19 @@
     "Link": "",
     "Per-KV Values": {
         "909": {
+            "Back-EMF Constant (V/krpm)": "1.1",
+            "Torque Constant (Nm/A)": "0.01102",
+            "Rated Torque (Nm)": "0.01977",
             "Internal Resistance (mΩ)": "350.0",
+            "Rated Voltage (V)": "24.0",
             "Link": "https://anaheimautomation.com/blwr231s-24v-11000.html"
         },
         "263": {
+            "Back-EMF Constant (V/krpm)": "3.8",
+            "Torque Constant (Nm/A)": "0.05296",
+            "Rated Torque (Nm)": "0.05501",
             "Internal Resistance (mΩ)": "4200.0",
+            "Rated Voltage (V)": "36.0",
             "Link": "https://anaheimautomation.com/blwr231s-36v-4000.html"
         }
     }

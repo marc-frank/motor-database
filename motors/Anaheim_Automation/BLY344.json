@@ -17,7 +17,18 @@
         "34",
         "24"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "660.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "B",
@@ -55,22 +66,42 @@
     "Link": "",
     "Per-KV Values": {
         "111": {
+            "Back-EMF Constant (V/krpm)": "9.03",
+            "Torque Constant (Nm/A)": "0.1151",
+            "Rated Torque (Nm)": "3.503",
             "Internal Resistance (mΩ)": "120.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "30.43",
             "Weight (incl. Cable) (g)": "3991.6",
             "Link": "https://anaheimautomation.com/bly344s-24v-1000.html"
         },
         "114": {
+            "Back-EMF Constant (V/krpm)": "8.81",
+            "Torque Constant (Nm/A)": "0.117",
+            "Rated Torque (Nm)": "2.097",
             "Internal Resistance (mΩ)": "70.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "17.92",
             "Weight (incl. Cable) (g)": "4000.7",
             "Link": "https://anaheimautomation.com/bly344s-48v-3200.html"
         },
         "34": {
+            "Back-EMF Constant (V/krpm)": "29.77",
+            "Torque Constant (Nm/A)": "0.41",
+            "Rated Torque (Nm)": "2.097",
             "Internal Resistance (mΩ)": "730.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "5.12",
             "Weight (incl. Cable) (g)": "4000.7",
             "Link": "https://anaheimautomation.com/bly344s-160v-3000.html"
         },
         "24": {
+            "Back-EMF Constant (V/krpm)": "42.26",
+            "Torque Constant (Nm/A)": "0.66",
+            "Rated Torque (Nm)": "2.097",
             "Internal Resistance (mΩ)": "2400.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "3.18",
             "Weight (incl. Cable) (g)": "4000.7",
             "Link": "https://anaheimautomation.com/bly344s-240v-3000.html"
         }

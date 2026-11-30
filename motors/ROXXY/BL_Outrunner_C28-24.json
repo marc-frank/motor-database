@@ -15,7 +15,18 @@
         "1380",
         "1100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.0-12.0",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "90.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,6 +65,8 @@
     "Per-KV Values": {
         "1380": {
             "Price ($)": "39.38",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "11.0",
             "Length (mm)": "26.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2824-27-p4775/"
         },

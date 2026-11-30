@@ -15,7 +15,18 @@
         "17000",
         "22000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "58.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "1",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -50,5 +61,15 @@
     "Mounting Pattern Diameter (mm)": "6.6",
     "Number of Mounting Screws": "3",
     "Mounting Screw Thread": "M1.4",
-    "Link": "https://shop.iflight.com/motors-cat88/XING-NANO-0803-FPV-NextGen-Motor-with-Plug-Pro1661"
+    "Link": "https://shop.iflight.com/motors-cat88/XING-NANO-0803-FPV-NextGen-Motor-with-Plug-Pro1661",
+    "Per-KV Values": {
+        "17000": {
+            "Peak Current (A)": "4.11",
+            "Peak Power (W)": "16.4"
+        },
+        "22000": {
+            "Peak Current (A)": "5.81",
+            "Peak Power (W)": "23.2"
+        }
+    }
 }

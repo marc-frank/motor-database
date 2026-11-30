@@ -16,7 +16,18 @@
         "2300",
         "2700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.4-15.0",
+    "Cell Count (S)": "2-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -51,5 +62,19 @@
     "Mounting Pattern Diameter (mm)": "12.0, 16.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.flashhobby.com/be1806-brushless-dc-motor.html"
+    "Link": "https://www.flashhobby.com/be1806-brushless-dc-motor.html",
+    "Per-KV Values": {
+        "1400": {
+            "Peak Current (A)": "5.4",
+            "Peak Power (W)": "79.9"
+        },
+        "2300": {
+            "Peak Current (A)": "7.6",
+            "Peak Power (W)": "228.5"
+        },
+        "2700": {
+            "Peak Current (A)": "16.8",
+            "Peak Power (W)": "248.4"
+        }
+    }
 }

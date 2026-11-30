@@ -16,7 +16,18 @@
         "22.7",
         "15.2"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,17 +65,35 @@
     "Link": "https://www.alliedmotion.com/brushless-motors/brushless-direct-drive-torque-motors/megaflux-frameless-direct-drive-torque-motors/",
     "Per-KV Values": {
         "45.5": {
+            "Back-EMF Constant (V/krpm)": "22.0",
+            "Torque Constant (Nm/A)": "0.21",
+            "Rated Torque (Nm)": "1.35",
+            "Peak Torque (Nm)": "14.0",
             "Internal Resistance (mΩ)": "710.0",
+            "Rated Voltage (V)": "48.0",
+            "Peak Current (A)": "67.0",
             "Weight (incl. Cable) (g)": "650.0",
             "Weight (excl. Cable) (g)": "650.0"
         },
         "22.7": {
+            "Back-EMF Constant (V/krpm)": "44.0",
+            "Torque Constant (Nm/A)": "0.42",
+            "Rated Torque (Nm)": "1.30",
+            "Peak Torque (Nm)": "20.0",
             "Internal Resistance (mΩ)": "3080.0",
+            "Rated Voltage (V)": "150.0",
+            "Peak Current (A)": "49.0",
             "Weight (incl. Cable) (g)": "640.0",
             "Weight (excl. Cable) (g)": "640.0"
         },
         "15.2": {
+            "Back-EMF Constant (V/krpm)": "66.0",
+            "Torque Constant (Nm/A)": "0.63",
+            "Rated Torque (Nm)": "1.37",
+            "Peak Torque (Nm)": "21.0",
             "Internal Resistance (mΩ)": "6240.0",
+            "Rated Voltage (V)": "300.0",
+            "Peak Current (A)": "33.0",
             "Weight (incl. Cable) (g)": "640.0",
             "Weight (excl. Cable) (g)": "640.0"
         }

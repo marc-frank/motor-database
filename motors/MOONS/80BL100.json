@@ -15,7 +15,18 @@
         "291",
         "145"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "0.24",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "100.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "E",
@@ -53,10 +64,16 @@
     "Link": "https://www.moonsindustries.com/series/s80-series-brushless-dc-motors-a050103",
     "Per-KV Values": {
         "291": {
-            "Internal Resistance (mΩ)": "180.0"
+            "Back-EMF Constant (V/krpm)": "3.44",
+            "Internal Resistance (mΩ)": "180.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.0"
         },
         "145": {
-            "Internal Resistance (mΩ)": "710.0"
+            "Back-EMF Constant (V/krpm)": "6.88",
+            "Internal Resistance (mΩ)": "710.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.43"
         }
     }
 }

@@ -15,7 +15,18 @@
         "236",
         "114"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "E",
@@ -53,10 +64,24 @@
     "Link": "https://www.siemens.com/en-us/products/sinamics/drive-system-simotics-e/",
     "Per-KV Values": {
         "236": {
-            "Internal Resistance (mΩ)": "40.0"
+            "Back-EMF Constant (V/krpm)": "4.23",
+            "Rated Torque (Nm)": "0.8",
+            "Peak Torque (Nm)": "5.3",
+            "Internal Resistance (mΩ)": "40.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "17.6",
+            "Peak Current (A)": "150.0",
+            "Continuous Power (W)": "335.0"
         },
         "114": {
-            "Internal Resistance (mΩ)": "150.0"
+            "Back-EMF Constant (V/krpm)": "8.78",
+            "Rated Torque (Nm)": "0.88",
+            "Peak Torque (Nm)": "4.4",
+            "Internal Resistance (mΩ)": "150.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "8.5",
+            "Peak Current (A)": "57.0",
+            "Continuous Power (W)": "370.0"
         }
     }
 }

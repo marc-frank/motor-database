@@ -15,7 +15,18 @@
         "1260",
         "1660"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -50,5 +61,13 @@
     "Mounting Pattern Diameter (mm)": "34.5",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/gt2205"
+    "Link": "https://shop.emaxmodel.com/products/gt2205",
+    "Per-KV Values": {
+        "1260": {
+            "Peak Current (A)": "6.8"
+        },
+        "1660": {
+            "Peak Current (A)": "12.0"
+        }
+    }
 }

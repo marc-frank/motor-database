@@ -16,7 +16,18 @@
         "98.0",
         "152"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,37 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "51.3": {
-            "Internal Resistance (mΩ)": "13000.0"
+            "Back-EMF Constant (V/krpm)": "19.5",
+            "Torque Constant (Nm/A)": "0.26",
+            "Rated Torque (Nm)": "0.31",
+            "Peak Torque (Nm)": "1.43",
+            "Internal Resistance (mΩ)": "13000.0",
+            "Rated Voltage (V)": "640.0",
+            "Continuous Current (A)": "1.37",
+            "Peak Current (A)": "6.32",
+            "Continuous Power (W)": "180.0"
         },
         "98.0": {
-            "Internal Resistance (mΩ)": "3440.0"
+            "Back-EMF Constant (V/krpm)": "10.2",
+            "Torque Constant (Nm/A)": "0.15",
+            "Rated Torque (Nm)": "0.36",
+            "Peak Torque (Nm)": "1.46",
+            "Internal Resistance (mΩ)": "3440.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "2.67",
+            "Peak Current (A)": "12.4",
+            "Continuous Power (W)": "190.0"
         },
         "152": {
-            "Internal Resistance (mΩ)": "1460.0"
+            "Back-EMF Constant (V/krpm)": "6.6",
+            "Torque Constant (Nm/A)": "0.09",
+            "Rated Torque (Nm)": "0.34",
+            "Peak Torque (Nm)": "1.47",
+            "Internal Resistance (mΩ)": "1460.0",
+            "Rated Voltage (V)": "160.0",
+            "Continuous Current (A)": "4.09",
+            "Peak Current (A)": "19.5",
+            "Continuous Power (W)": "190.0"
         }
     }
 }

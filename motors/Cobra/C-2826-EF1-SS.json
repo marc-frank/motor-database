@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "1200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "22.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "68.0",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "1020.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta (7D)",
     "Enamel Type": "not published",
     "Insulation Class": "",

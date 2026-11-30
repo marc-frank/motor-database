@@ -16,7 +16,18 @@
         "890",
         "1110"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -56,18 +67,24 @@
         "780": {
             "Price ($)": "119.99",
             "Internal Resistance (mΩ)": "32.2",
+            "Continuous Current (A)": "40.0",
+            "Continuous Power (W)": "800.0",
             "Winding Type": "Delta (12D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3020-780KV/"
         },
         "890": {
             "Price ($)": "119.99",
             "Internal Resistance (mΩ)": "20.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "780.0",
             "Winding Type": "Delta (10D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3020-890KV/"
         },
         "1110": {
             "Price ($)": "71.99",
             "Internal Resistance (mΩ)": "16.0",
+            "Continuous Current (A)": "60.0",
+            "Continuous Power (W)": "840.0",
             "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/motors_1/s-30_v2/SII-3020-1110KV/"
         }

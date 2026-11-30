@@ -16,7 +16,18 @@
         "2200",
         "2500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,22 @@
     "Link": "https://www.t-hobby.com/products/fpv-drones-brushless-motor-f80-pro",
     "Per-KV Values": {
         "1900": {
-            "Internal Resistance (mΩ)": "42.0"
+            "Internal Resistance (mΩ)": "42.0",
+            "Cell Count (S)": "3-6",
+            "Peak Current (A)": "49.2",
+            "Peak Power (W)": "1122.0"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "35.0"
+            "Internal Resistance (mΩ)": "35.0",
+            "Cell Count (S)": "3-5",
+            "Peak Current (A)": "49.4",
+            "Peak Power (W)": "928.0"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "32.0"
+            "Internal Resistance (mΩ)": "32.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "47.6",
+            "Peak Power (W)": "706.0"
         }
     }
 }

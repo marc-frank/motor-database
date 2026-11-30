@@ -17,7 +17,18 @@
         "295",
         "216"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -55,16 +66,32 @@
     "Link": "https://www.moonsindustries.com/series/ect22064-high-torque-slotless-brushless-dc-motors-a060114",
     "Per-KV Values": {
         "880": {
-            "Internal Resistance (mΩ)": "186.0"
+            "Torque Constant (Nm/A)": "0.01085",
+            "Rated Torque (Nm)": "0.06066",
+            "Internal Resistance (mΩ)": "186.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "6.0"
         },
         "440": {
-            "Internal Resistance (mΩ)": "675.0"
+            "Torque Constant (Nm/A)": "0.0217",
+            "Rated Torque (Nm)": "0.05965",
+            "Internal Resistance (mΩ)": "675.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.15"
         },
         "295": {
-            "Internal Resistance (mΩ)": "1720.0"
+            "Torque Constant (Nm/A)": "0.03237",
+            "Rated Torque (Nm)": "0.05432",
+            "Internal Resistance (mΩ)": "1720.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.0"
         },
         "216": {
-            "Internal Resistance (mΩ)": "2462.0"
+            "Torque Constant (Nm/A)": "0.04421",
+            "Rated Torque (Nm)": "0.05982",
+            "Internal Resistance (mΩ)": "2462.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.65"
         }
     }
 }

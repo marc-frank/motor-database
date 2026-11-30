@@ -18,7 +18,18 @@
         "1450",
         "1050"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -58,30 +69,40 @@
         "2350": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/p/cp-2814-2000-l_1.jpg",
             "Internal Resistance (mΩ)": "10.0",
+            "Continuous Current (A)": "90.0",
+            "Continuous Power (W)": "1330.0",
             "Winding Type": "Delta (6D)",
             "Link": "https://innov8tivedesigns.com/cobra-cp-2814-2350-brushless-motor-kv-2350.html"
         },
         "2000": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/p/cp-2814-2000-l.jpg",
             "Internal Resistance (mΩ)": "12.0",
+            "Continuous Current (A)": "80.0",
+            "Continuous Power (W)": "1180.0",
             "Winding Type": "Delta (7D)",
             "Link": "https://innov8tivedesigns.com/cobra-cp-2814-2000-brushless-motor-kv-2000.html"
         },
         "1800": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/p/cp-2814-1800kv_1.jpg",
             "Internal Resistance (mΩ)": "13.0",
+            "Continuous Current (A)": "75.0",
+            "Continuous Power (W)": "1110.0",
             "Winding Type": "Delta (8D)",
             "Link": "https://innov8tivedesigns.com/cobra-cp-2814-1800-brushless-motor-kv-1800.html"
         },
         "1450": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/p/cp-2814-1450-l.jpg",
             "Internal Resistance (mΩ)": "16.0",
+            "Continuous Current (A)": "55.0",
+            "Continuous Power (W)": "1020.0",
             "Winding Type": "Delta (10D)",
             "Link": "https://innov8tivedesigns.com/cobra-cp-2814-1450-brushless-motor-kv-1450.html"
         },
         "1050": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/p/cp-2814-1050-l.jpg",
             "Internal Resistance (mΩ)": "34.0",
+            "Continuous Current (A)": "48.0",
+            "Continuous Power (W)": "1060.0",
             "Winding Type": "Delta (13D)",
             "Link": "https://innov8tivedesigns.com/cobra-cp-2814-1050-brushless-motor-kv-1050.html"
         }

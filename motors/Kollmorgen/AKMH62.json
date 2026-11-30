@@ -16,7 +16,18 @@
         "15.3",
         "17.0"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "640.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,34 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akmh-series/stainless-steel-akmh-series",
     "Per-KV Values": {
         "7.0": {
-            "Internal Resistance (mΩ)": "3300.0"
+            "Back-EMF Constant (V/krpm)": "142.1",
+            "Torque Constant (Nm/A)": "2.03",
+            "Rated Torque (Nm)": "10.6",
+            "Peak Torque (Nm)": "27.3",
+            "Internal Resistance (mΩ)": "3300.0",
+            "Continuous Current (A)": "5.32",
+            "Peak Current (A)": "16.2",
+            "Continuous Power (W)": "1900.0"
         },
         "15.3": {
-            "Internal Resistance (mΩ)": "710.0"
+            "Back-EMF Constant (V/krpm)": "65.5",
+            "Torque Constant (Nm/A)": "0.94",
+            "Rated Torque (Nm)": "10.5",
+            "Peak Torque (Nm)": "27.8",
+            "Internal Resistance (mΩ)": "710.0",
+            "Continuous Current (A)": "11.4",
+            "Peak Current (A)": "36.0",
+            "Continuous Power (W)": "1280.0"
         },
         "17.0": {
-            "Internal Resistance (mΩ)": "590.0"
+            "Back-EMF Constant (V/krpm)": "58.8",
+            "Torque Constant (Nm/A)": "0.84",
+            "Rated Torque (Nm)": "10.3",
+            "Peak Torque (Nm)": "27.8",
+            "Internal Resistance (mΩ)": "590.0",
+            "Continuous Current (A)": "12.5",
+            "Peak Current (A)": "40.2",
+            "Continuous Power (W)": "870.0"
         }
     }
 }

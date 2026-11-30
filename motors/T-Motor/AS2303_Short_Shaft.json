@@ -16,7 +16,18 @@
         "1800",
         "2300"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,19 @@
     "Link": "https://www.t-hobby.com/products/fixed-wing-brushless-motor-as2303-short-shaft",
     "Per-KV Values": {
         "1500": {
-            "Internal Resistance (mΩ)": "251.0"
+            "Internal Resistance (mΩ)": "251.0",
+            "Peak Current (A)": "10.0",
+            "Peak Power (W)": "108.0"
         },
         "1800": {
-            "Internal Resistance (mΩ)": "236.0"
+            "Internal Resistance (mΩ)": "236.0",
+            "Peak Current (A)": "10.0",
+            "Peak Power (W)": "67.0"
         },
         "2300": {
-            "Internal Resistance (mΩ)": "122.0"
+            "Internal Resistance (mΩ)": "122.0",
+            "Peak Current (A)": "25.0",
+            "Peak Power (W)": "62.0"
         }
     }
 }

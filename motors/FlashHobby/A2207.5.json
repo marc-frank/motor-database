@@ -16,7 +16,18 @@
         "2500",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,25 @@
     "Link": "https://www.flashhobby.com/a2207-5-brushless-motor.html",
     "Per-KV Values": {
         "1900": {
-            "Price ($)": "23.99"
+            "Price ($)": "23.99",
+            "Rated Voltage (V)": "7.4-24.0",
+            "Cell Count (S)": "2-6",
+            "Peak Current (A)": "45.38",
+            "Peak Power (W)": "1065.0"
         },
         "2500": {
-            "Price ($)": "22.99"
+            "Price ($)": "22.99",
+            "Rated Voltage (V)": "7.4-16.0",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "43.55",
+            "Peak Power (W)": "709.0"
         },
         "2750": {
-            "Price ($)": "not published"
+            "Price ($)": "not published",
+            "Rated Voltage (V)": "7.4-16.0",
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "56.93",
+            "Peak Power (W)": "910.0"
         }
     }
 }

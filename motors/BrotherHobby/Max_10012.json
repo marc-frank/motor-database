@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "98"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "65.21",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "38.94",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "1709.67",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",

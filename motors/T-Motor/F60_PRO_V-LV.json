@@ -15,7 +15,18 @@
         "1950",
         "2020"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,9 +64,13 @@
     "Link": "https://www.t-hobby.com/products/brushless-motor-for-fpv-drones-f60-pro-v-lv",
     "Per-KV Values": {
         "1950": {
+            "Peak Current (A)": "48.3",
+            "Peak Power (W)": "1191.0",
             "Weight (incl. Cable) (g)": "32.4"
         },
         "2020": {
+            "Peak Current (A)": "53.1",
+            "Peak Power (W)": "1306.0",
             "Weight (incl. Cable) (g)": "32.1"
         }
     }

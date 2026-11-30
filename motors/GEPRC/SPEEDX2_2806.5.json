@@ -15,7 +15,18 @@
         "1350",
         "1760"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://geprc.com/product/geprc-speedx2-2806-5-1350kv-1760kv-motor/",
     "Per-KV Values": {
         "1350": {
-            "Internal Resistance (mΩ)": "58.0"
+            "Internal Resistance (mΩ)": "58.0",
+            "Peak Current (A)": "40.0",
+            "Continuous Power (W)": "960.0"
         },
         "1760": {
-            "Internal Resistance (mΩ)": "47.0"
+            "Internal Resistance (mΩ)": "47.0",
+            "Peak Current (A)": "50.0",
+            "Continuous Power (W)": "1200.0"
         }
     }
 }

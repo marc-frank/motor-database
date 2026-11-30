@@ -17,7 +17,18 @@
         "22000",
         "25000"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -55,15 +66,19 @@
     "Link": "https://www.happymodel.cn/index.php/2020/05/29/happymodel-ex0802-new-series-brushless-motor-for-mobula6-mobula6-hd/",
     "Per-KV Values": {
         "14000": {
+            "Cell Count (S)": "1-2",
             "Cable length (mm)": "27"
         },
         "19000": {
+            "Cell Count (S)": "1",
             "Cable length (mm)": "27"
         },
         "22000": {
+            "Cell Count (S)": "1",
             "Cable length (mm)": "40"
         },
         "25000": {
+            "Cell Count (S)": "1",
             "Cable length (mm)": "27"
         }
     }

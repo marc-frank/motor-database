@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "300"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "23.3",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "155.7",
+    "Continuous Power (W)": "1679.0",
+    "Peak Power (W)": "6907.3",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Insulation Class": "R",

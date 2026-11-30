@@ -16,7 +16,18 @@
         "8.7",
         "9.8"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "480.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,34 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm2g/akm2g-servo-motor",
     "Per-KV Values": {
         "6.2": {
-            "Internal Resistance (mΩ)": "955.0"
+            "Back-EMF Constant (V/krpm)": "161.0",
+            "Torque Constant (Nm/A)": "2.38",
+            "Rated Torque (Nm)": "27.0",
+            "Peak Torque (Nm)": "70.7",
+            "Internal Resistance (mΩ)": "955.0",
+            "Continuous Current (A)": "11.4",
+            "Peak Current (A)": "34.1",
+            "Continuous Power (W)": "5950.0"
         },
         "8.7": {
-            "Internal Resistance (mΩ)": "491.0"
+            "Back-EMF Constant (V/krpm)": "115.2",
+            "Torque Constant (Nm/A)": "1.70",
+            "Rated Torque (Nm)": "26.9",
+            "Peak Torque (Nm)": "70.5",
+            "Internal Resistance (mΩ)": "491.0",
+            "Continuous Current (A)": "15.8",
+            "Peak Current (A)": "47.5",
+            "Continuous Power (W)": "6840.0"
         },
         "9.8": {
-            "Internal Resistance (mΩ)": "389.0"
+            "Back-EMF Constant (V/krpm)": "102.4",
+            "Torque Constant (Nm/A)": "1.51",
+            "Rated Torque (Nm)": "26.8",
+            "Peak Torque (Nm)": "70.3",
+            "Internal Resistance (mΩ)": "389.0",
+            "Continuous Current (A)": "17.8",
+            "Peak Current (A)": "53.3",
+            "Continuous Power (W)": "6670.0"
         }
     }
 }

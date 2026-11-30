@@ -16,7 +16,18 @@
         "1750",
         "2280"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,10 +65,13 @@
     "Link": "https://store.tmotor.com/product/am30-3d-4d-f3p-Indoor-fixed-wing-motor.html",
     "Per-KV Values": {
         "1450": {
-            "Internal Resistance (mΩ)": "204.0"
+            "Internal Resistance (mΩ)": "204.0",
+            "Peak Current (A)": "13.7",
+            "Peak Power (W)": "172.0"
         },
         "1750": {
-            "Internal Resistance (mΩ)": "147.0"
+            "Internal Resistance (mΩ)": "147.0",
+            "Peak Current (A)": "14.5"
         },
         "2280": {
             "Internal Resistance (mΩ)": "88.0"

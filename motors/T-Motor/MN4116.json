@@ -15,7 +15,18 @@
         "340",
         "450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "R",
@@ -53,10 +64,14 @@
     "Link": "https://store.tmotor.com/product/mn4116-motor-navigator-type.html",
     "Per-KV Values": {
         "340": {
-            "Internal Resistance (mΩ)": "59.0"
+            "Internal Resistance (mΩ)": "59.0",
+            "Peak Current (A)": "40.0",
+            "Peak Power (W)": "910.0"
         },
         "450": {
-            "Internal Resistance (mΩ)": "32.0"
+            "Internal Resistance (mΩ)": "32.0",
+            "Peak Current (A)": "54.0",
+            "Peak Power (W)": "1210.0"
         }
     }
 }

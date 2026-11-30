@@ -19,7 +19,18 @@
         "97",
         "195"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "10000.0",
+    "Peak Power (W)": "20000.0",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -57,27 +68,39 @@
     "Link": "https://neumotors.com/motors/neumotors-4400-series-bldc-motors-1000-to-4000-watt-class/",
     "Per-KV Values": {
         "30": {
+            "Torque Constant (Nm/A)": "0.318947",
             "Internal Resistance (mΩ)": "117.0",
+            "Peak Current (A)": "54.0",
             "Winding Type": "Wye (3Y)"
         },
         "38": {
+            "Torque Constant (Nm/A)": "0.2518",
             "Internal Resistance (mΩ)": "81.0",
+            "Peak Current (A)": "68.0",
             "Winding Type": "Wye (2.5Y)"
         },
         "46": {
+            "Torque Constant (Nm/A)": "0.208009",
             "Internal Resistance (mΩ)": "52.0",
+            "Peak Current (A)": "83.0",
             "Winding Type": "Wye (2Y)"
         },
         "60": {
+            "Torque Constant (Nm/A)": "0.159473",
             "Internal Resistance (mΩ)": "29.0",
+            "Peak Current (A)": "108.0",
             "Winding Type": "Wye (1.5Y)"
         },
         "97": {
+            "Torque Constant (Nm/A)": "0.098643",
             "Internal Resistance (mΩ)": "13.0",
+            "Peak Current (A)": "175.0",
             "Winding Type": "Wye (1Y)"
         },
         "195": {
+            "Torque Constant (Nm/A)": "0.049069",
             "Internal Resistance (mΩ)": "3.0",
+            "Peak Current (A)": "351.0",
             "Winding Type": "Wye (0.5Y)"
         }
     }

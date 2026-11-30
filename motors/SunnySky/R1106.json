@@ -16,7 +16,18 @@
         "6500",
         "8000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,22 @@
     "Link": "https://en.rcsunnysky.com/r-fpvracingmachineseries/1179.html",
     "Per-KV Values": {
         "5500": {
-            "Internal Resistance (mΩ)": "185.0"
+            "Internal Resistance (mΩ)": "185.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "14.5",
+            "Peak Power (W)": "240.0"
         },
         "6500": {
-            "Internal Resistance (mΩ)": "95.0"
+            "Internal Resistance (mΩ)": "95.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "18.0",
+            "Peak Power (W)": "225.0"
         },
         "8000": {
-            "Internal Resistance (mΩ)": "112.0"
+            "Internal Resistance (mΩ)": "112.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "23.0",
+            "Peak Power (W)": "287.0"
         }
     }
 }

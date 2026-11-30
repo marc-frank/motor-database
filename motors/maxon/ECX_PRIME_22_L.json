@@ -17,7 +17,18 @@
         "554",
         "369"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "100.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -55,19 +66,35 @@
     "Link": "",
     "Per-KV Values": {
         "1110": {
+            "Torque Constant (Nm/A)": "0.00862",
+            "Rated Torque (Nm)": "0.0652",
             "Internal Resistance (mΩ)": "103.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "7.85",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y340A"
         },
         "791": {
+            "Torque Constant (Nm/A)": "0.0121",
+            "Rated Torque (Nm)": "0.0648",
             "Internal Resistance (mΩ)": "183.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "5.58",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y374A"
         },
         "554": {
+            "Torque Constant (Nm/A)": "0.0172",
+            "Rated Torque (Nm)": "0.065",
             "Internal Resistance (mΩ)": "374.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.91",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y409A"
         },
         "369": {
+            "Torque Constant (Nm/A)": "0.0259",
+            "Rated Torque (Nm)": "0.065",
             "Internal Resistance (mΩ)": "824.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "2.61",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX22-PRIME/ECXZ22L1CF50K2IL1Y450A"
         }
     }

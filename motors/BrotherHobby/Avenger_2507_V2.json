@@ -18,7 +18,18 @@
         "1850",
         "2200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -56,19 +67,29 @@
     "Link": "https://www.brotherhobby.com/avenger2507v2motor-p00131p1.html",
     "Per-KV Values": {
         "1200": {
-            "Internal Resistance (mΩ)": "116.21"
+            "Internal Resistance (mΩ)": "116.21",
+            "Peak Current (A)": "33.4",
+            "Peak Power (W)": "798.3"
         },
         "1500": {
-            "Internal Resistance (mΩ)": "63.48"
+            "Internal Resistance (mΩ)": "63.48",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "906.78"
         },
         "1750": {
-            "Internal Resistance (mΩ)": "48.54"
+            "Internal Resistance (mΩ)": "48.54",
+            "Peak Current (A)": "41.9",
+            "Peak Power (W)": "829.62"
         },
         "1850": {
-            "Internal Resistance (mΩ)": "46.11"
+            "Internal Resistance (mΩ)": "46.11",
+            "Peak Current (A)": "43.3",
+            "Peak Power (W)": "1026.21"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "33.19"
+            "Internal Resistance (mΩ)": "33.19",
+            "Peak Current (A)": "48.8",
+            "Peak Power (W)": "961.36"
         }
     }
 }

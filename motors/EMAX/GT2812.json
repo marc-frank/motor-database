@@ -18,7 +18,18 @@
         "1550",
         "1840"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-3",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,5 +64,22 @@
     "Mounting Pattern Diameter (mm)": "25.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://shop.emaxmodel.com/products/gt2812"
+    "Link": "https://shop.emaxmodel.com/products/gt2812",
+    "Per-KV Values": {
+        "970": {
+            "Peak Current (A)": "27.0"
+        },
+        "1060": {
+            "Peak Current (A)": "34.0"
+        },
+        "1180": {
+            "Peak Current (A)": "43.0"
+        },
+        "1550": {
+            "Peak Current (A)": "36.0"
+        },
+        "1840": {
+            "Peak Current (A)": "40.0"
+        }
+    }
 }

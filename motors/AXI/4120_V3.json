@@ -16,7 +16,18 @@
         "515",
         "465"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,14 +66,23 @@
     "Per-KV Values": {
         "465": {
             "Internal Resistance (mΩ)": "27.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "53.0",
+            "Peak Power (W)": "1160.0",
             "Link": "https://www.modelmotors.cz/product/detail/274/"
         },
         "515": {
             "Internal Resistance (mΩ)": "21.0",
+            "Cell Count (S)": "5-7",
+            "Peak Current (A)": "59.0",
+            "Peak Power (W)": "1500.0",
             "Link": "https://www.modelmotors.cz/product/detail/273/"
         },
         "660": {
             "Internal Resistance (mΩ)": "13.0",
+            "Cell Count (S)": "4-5",
+            "Peak Current (A)": "57.0",
+            "Peak Power (W)": "1015.0",
             "Link": "https://www.modelmotors.cz/product/detail/272/"
         }
     }

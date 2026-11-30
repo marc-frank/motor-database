@@ -15,7 +15,18 @@
         "880",
         "1100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://shop.iflight.com/motors-cat88/xing-x2814-fpv-nextgen-motor-pro838",
     "Per-KV Values": {
         "880": {
-            "Internal Resistance (mΩ)": "57.3"
+            "Internal Resistance (mΩ)": "57.3",
+            "Peak Current (A)": "50.9",
+            "Peak Power (W)": "1221.6"
         },
         "1100": {
-            "Internal Resistance (mΩ)": "48.6"
+            "Internal Resistance (mΩ)": "48.6",
+            "Peak Current (A)": "43.9",
+            "Peak Power (W)": "816.0"
         }
     }
 }

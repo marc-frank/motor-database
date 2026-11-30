@@ -16,7 +16,18 @@
         "29.4",
         "37.7"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "21.2",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "96.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,31 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-low-voltage-servo-motor/akm-dc-servo-motor-low-voltage",
     "Per-KV Values": {
         "26.3": {
-            "Internal Resistance (mΩ)": "454.0"
+            "Back-EMF Constant (V/krpm)": "38.0",
+            "Torque Constant (Nm/A)": "0.567",
+            "Rated Torque (Nm)": "7.07",
+            "Internal Resistance (mΩ)": "454.0",
+            "Continuous Current (A)": "12.5",
+            "Peak Current (A)": "50.2",
+            "Continuous Power (W)": "654.0"
         },
         "29.4": {
-            "Internal Resistance (mΩ)": "364.0"
+            "Back-EMF Constant (V/krpm)": "34.0",
+            "Torque Constant (Nm/A)": "0.507",
+            "Rated Torque (Nm)": "7.06",
+            "Internal Resistance (mΩ)": "364.0",
+            "Continuous Current (A)": "14.0",
+            "Peak Current (A)": "56.0",
+            "Continuous Power (W)": "724.0"
         },
         "37.7": {
-            "Internal Resistance (mΩ)": "221.0"
+            "Back-EMF Constant (V/krpm)": "26.5",
+            "Torque Constant (Nm/A)": "0.395",
+            "Rated Torque (Nm)": "7.06",
+            "Internal Resistance (mΩ)": "221.0",
+            "Continuous Current (A)": "18.0",
+            "Peak Current (A)": "71.8",
+            "Continuous Power (W)": "930.0"
         }
     }
 }

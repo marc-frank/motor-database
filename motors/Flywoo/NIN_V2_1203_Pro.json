@@ -17,7 +17,18 @@
         "5500",
         "11500"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -55,13 +66,22 @@
     "Link": "https://www.getfpv.com/flywoo-nin-v2-1203-pro-motor-3400kv-4850kv-5500kv-11500kv.html",
     "Per-KV Values": {
         "3400": {
-            "Internal Resistance (mΩ)": "700.0"
+            "Internal Resistance (mΩ)": "700.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "6.2",
+            "Continuous Power (W)": "92.0"
         },
         "5500": {
-            "Internal Resistance (mΩ)": "350.0"
+            "Internal Resistance (mΩ)": "350.0",
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "6.5",
+            "Continuous Power (W)": "96.2"
         },
         "11500": {
-            "Internal Resistance (mΩ)": "150.0"
+            "Internal Resistance (mΩ)": "150.0",
+            "Cell Count (S)": "1-2",
+            "Peak Current (A)": "13.4",
+            "Continuous Power (W)": "88.0"
         },
         "4850": {
             "Internal Resistance (mΩ)": "not published"

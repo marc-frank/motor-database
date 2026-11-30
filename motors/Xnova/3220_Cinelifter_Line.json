@@ -15,7 +15,18 @@
         "490",
         "700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,12 @@
     "Link": "https://www.xnovamotors.com/new-xnova-3220-cinelifter-line-motor-series-700kv_490kv/",
     "Per-KV Values": {
         "700": {
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Cell Count (S)": "8"
         },
         "490": {
-            "Internal Resistance (mΩ)": "72.0"
+            "Internal Resistance (mΩ)": "72.0",
+            "Cell Count (S)": "12"
         }
     }
 }

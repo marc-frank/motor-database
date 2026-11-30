@@ -16,7 +16,18 @@
         "38.3",
         "73.0"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,37 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/ekm-series",
     "Per-KV Values": {
         "18.3": {
-            "Internal Resistance (mΩ)": "21400.0"
+            "Back-EMF Constant (V/krpm)": "54.5",
+            "Torque Constant (Nm/A)": "0.85",
+            "Rated Torque (Nm)": "1.10",
+            "Peak Torque (Nm)": "3.83",
+            "Internal Resistance (mΩ)": "21400.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "1.37",
+            "Peak Current (A)": "5.50",
+            "Continuous Power (W)": "540.0"
         },
         "38.3": {
-            "Internal Resistance (mΩ)": "4740.0"
+            "Back-EMF Constant (V/krpm)": "26.1",
+            "Torque Constant (Nm/A)": "0.41",
+            "Rated Torque (Nm)": "1.15",
+            "Peak Torque (Nm)": "3.95",
+            "Internal Resistance (mΩ)": "4740.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "2.99",
+            "Peak Current (A)": "12.0",
+            "Continuous Power (W)": "570.0"
         },
         "73.0": {
-            "Internal Resistance (mΩ)": "1290.0"
+            "Back-EMF Constant (V/krpm)": "13.7",
+            "Torque Constant (Nm/A)": "0.21",
+            "Rated Torque (Nm)": "1.18",
+            "Peak Torque (Nm)": "4.01",
+            "Internal Resistance (mΩ)": "1290.0",
+            "Rated Voltage (V)": "120.0",
+            "Continuous Current (A)": "5.85",
+            "Peak Current (A)": "23.4",
+            "Continuous Power (W)": "580.0"
         }
     }
 }

@@ -16,7 +16,18 @@
         "180",
         "200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "4218.0",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,16 +66,25 @@
     "Per-KV Values": {
         "160": {
             "Internal Resistance (mΩ)": "11.4",
+            "Continuous Current (A)": "80.0",
+            "Peak Current (A)": "124.0",
+            "Peak Power (W)": "6450.0",
             "Winding Type": "Delta (8D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_65_Series/A_6528_160_V2/"
         },
         "180": {
             "Internal Resistance (mΩ)": "6.85",
+            "Continuous Current (A)": "95.0",
+            "Peak Current (A)": "162.0",
+            "Peak Power (W)": "7200.0",
             "Winding Type": "Delta (7D), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_65_Series/A_6528_180_V2/"
         },
         "200": {
             "Internal Resistance (mΩ)": "8.4",
+            "Continuous Current (A)": "95.0",
+            "Peak Current (A)": "162.0",
+            "Peak Power (W)": "7200.0",
             "Winding Type": "Delta (6T/7T), Multi Strand",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/A_65_Series/A_6528_200_V2/"
         }

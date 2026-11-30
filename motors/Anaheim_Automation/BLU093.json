@@ -16,7 +16,18 @@
         "1695",
         "625"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,17 +65,38 @@
     "Link": "",
     "Per-KV Values": {
         "2273": {
+            "Back-EMF Constant (V/krpm)": "0.44",
+            "Torque Constant (Nm/A)": "0.005672",
+            "Rated Torque (Nm)": "0.02118",
+            "Peak Torque (Nm)": "0.03488",
             "Internal Resistance (mΩ)": "900.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "4.75",
+            "Continuous Power (W)": "84.0",
             "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-24v-34400.html"
         },
         "1695": {
+            "Back-EMF Constant (V/krpm)": "0.59",
+            "Torque Constant (Nm/A)": "0.007549",
+            "Rated Torque (Nm)": "0.02825",
+            "Peak Torque (Nm)": "0.03997",
             "Internal Resistance (mΩ)": "1100.0",
+            "Rated Voltage (V)": "32.0",
+            "Continuous Current (A)": "5.0",
+            "Continuous Power (W)": "102.0",
             "Overall Length (mm)": "60.3",
             "Link": "https://anaheimautomation.com/blu093s-32v-34400.html"
         },
         "625": {
+            "Back-EMF Constant (V/krpm)": "1.6",
+            "Torque Constant (Nm/A)": "0.005672",
+            "Rated Torque (Nm)": "0.01497",
+            "Peak Torque (Nm)": "0.04491",
             "Internal Resistance (mΩ)": "4800.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.8",
+            "Continuous Power (W)": "12.0",
             "Overall Length (mm)": "69.3",
             "Link": "https://anaheimautomation.com/blu093d-24v-8000.html"
         }

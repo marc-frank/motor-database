@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "66.7"
     ],
+    "Back-EMF Constant (V/krpm)": "15.0",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "5.84",
+    "Rated Torque (Nm)": "8.0",
+    "Peak Torque (Nm)": "25.0",
     "Internal Resistance (mΩ)": "1070.0",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "1.4",
+    "Peak Current (A)": "5.0",
+    "Continuous Power (W)": "33.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "F",

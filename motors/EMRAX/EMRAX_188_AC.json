@@ -19,7 +19,18 @@
         "56.89",
         "72.82"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "34.0",
+    "Peak Torque (Nm)": "100.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "23000.0",
+    "Peak Power (W)": "60000.0",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -57,22 +68,40 @@
     "Link": "https://emrax.com/e-motors/emrax-188/",
     "Per-KV Values": {
         "17.73": {
-            "Internal Resistance (mΩ)": "14.24"
+            "Back-EMF Constant (V/krpm)": "38.44",
+            "Torque Constant (Nm/A)": "0.54",
+            "Internal Resistance (mΩ)": "14.24",
+            "Peak Current (A)": "190.0"
         },
         "29.58": {
-            "Internal Resistance (mΩ)": "6.31"
+            "Back-EMF Constant (V/krpm)": "25.22",
+            "Torque Constant (Nm/A)": "0.32",
+            "Internal Resistance (mΩ)": "6.31",
+            "Peak Current (A)": "310.0"
         },
         "36.43": {
-            "Internal Resistance (mΩ)": "4.65"
+            "Back-EMF Constant (V/krpm)": "21.2",
+            "Torque Constant (Nm/A)": "0.26",
+            "Internal Resistance (mΩ)": "4.65",
+            "Peak Current (A)": "390.0"
         },
         "50.93": {
-            "Internal Resistance (mΩ)": "1.94"
+            "Back-EMF Constant (V/krpm)": "14.05",
+            "Torque Constant (Nm/A)": "0.19",
+            "Internal Resistance (mΩ)": "1.94",
+            "Peak Current (A)": "530.0"
         },
         "56.89": {
-            "Internal Resistance (mΩ)": "1.55"
+            "Back-EMF Constant (V/krpm)": "12.5",
+            "Torque Constant (Nm/A)": "0.17",
+            "Internal Resistance (mΩ)": "1.55",
+            "Peak Current (A)": "590.0"
         },
         "72.82": {
-            "Internal Resistance (mΩ)": "1.05"
+            "Back-EMF Constant (V/krpm)": "9.78",
+            "Torque Constant (Nm/A)": "0.13",
+            "Internal Resistance (mΩ)": "1.05",
+            "Peak Current (A)": "900.0"
         }
     }
 }

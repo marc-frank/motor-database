@@ -15,7 +15,18 @@
         "1960",
         "2450"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://geprc.com/product/geprc-speedx2-2107-5-1960kv-2450kv-motors/",
     "Per-KV Values": {
         "1960": {
-            "Internal Resistance (mΩ)": "55.0"
+            "Internal Resistance (mΩ)": "55.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "39.6"
         },
         "2450": {
-            "Internal Resistance (mΩ)": "49.0"
+            "Internal Resistance (mΩ)": "49.0",
+            "Cell Count (S)": "4-5",
+            "Peak Current (A)": "45.2"
         }
     }
 }

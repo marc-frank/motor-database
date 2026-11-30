@@ -18,7 +18,18 @@
         "830",
         "700"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -57,28 +68,44 @@
     "Per-KV Values": {
         "1300": {
             "Price ($)": "62.90",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "45.0",
+            "Continuous Power (W)": "500.0",
             "Length (mm)": "45.0",
             "Weight (incl. Cable) (g)": "172.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-48-1300kv-p4820/"
         },
         "1150": {
             "Price ($)": "62.90",
+            "Rated Voltage (V)": "7.0-12.0",
+            "Continuous Power (W)": "450.0",
             "Weight (incl. Cable) (g)": "169.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-48-1150kv-p4841/"
         },
         "990": {
             "Price ($)": "63.99",
+            "Rated Voltage (V)": "10.0-12.0",
+            "Continuous Power (W)": "490.0",
             "Weight (incl. Cable) (g)": "not published",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c35-48-990kv-funray-p4836/"
         },
         "830": {
             "Price ($)": "66.62",
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "60.0",
+            "Continuous Power (W)": "750.0",
             "Length (mm)": "45.0",
             "Weight (incl. Cable) (g)": "172.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3548-05-p4808/"
         },
         "700": {
             "Price ($)": "78.76",
+            "Rated Voltage (V)": "10.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "50.0",
+            "Continuous Power (W)": "660.0",
             "Length (mm)": "45.0",
             "Weight (incl. Cable) (g)": "172.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-3548-07-p4776/"

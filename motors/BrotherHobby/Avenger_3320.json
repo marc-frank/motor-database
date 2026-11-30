@@ -15,7 +15,18 @@
         "400",
         "690"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,16 @@
     "Link": "https://www.brotherhobby.com/avenger-3320-motor-p00205p1.html",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "102.50"
+            "Internal Resistance (mΩ)": "102.50",
+            "Cell Count (S)": "12",
+            "Peak Current (A)": "45.2",
+            "Peak Power (W)": "2264.52"
         },
         "690": {
-            "Internal Resistance (mΩ)": "47.30"
+            "Internal Resistance (mΩ)": "47.30",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "73.2",
+            "Peak Power (W)": "2459.52"
         }
     }
 }

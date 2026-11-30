@@ -17,7 +17,18 @@
         "400",
         "580"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -61,10 +72,16 @@
             "Price ($)": "52.80"
         },
         "400": {
-            "Price ($)": "52.80"
+            "Price ($)": "52.80",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "45.0",
+            "Peak Power (W)": "1764.0"
         },
         "580": {
-            "Price ($)": "52.80"
+            "Price ($)": "52.80",
+            "Cell Count (S)": "6-12",
+            "Peak Current (A)": "72.0",
+            "Peak Power (W)": "1776.0"
         }
     }
 }

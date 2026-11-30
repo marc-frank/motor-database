@@ -15,7 +15,18 @@
         "400",
         "310"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,6 +66,8 @@
         "400": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4520-14-l.jpg",
             "Internal Resistance (mΩ)": "32.0",
+            "Continuous Current (A)": "60.0",
+            "Continuous Power (W)": "1330.0",
             "Winding Type": "Delta (14D)",
             "Weight (incl. Cable) (g)": "342.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4520-14-brushless-motor-kv-400.html"
@@ -62,6 +75,8 @@
         "310": {
             "Image": "https://innov8tivedesigns.com/media/catalog/product/c/m/cm-4520-18-l.jpg",
             "Internal Resistance (mΩ)": "44.0",
+            "Continuous Current (A)": "45.0",
+            "Continuous Power (W)": "1000.0",
             "Winding Type": "Delta (18D)",
             "Weight (incl. Cable) (g)": "340.0",
             "Link": "https://innov8tivedesigns.com/cobra-cm-4520-18-brushless-motor-kv-310.html"

@@ -17,7 +17,18 @@
         "480",
         "100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -56,23 +67,37 @@
     "Per-KV Values": {
         "760": {
             "Price ($)": "117.59",
+            "Rated Voltage (V)": "10.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "90.0",
+            "Continuous Power (W)": "1100.0",
             "Length (mm)": "45.5",
             "Weight (incl. Cable) (g)": "276.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-5055-07-p4815/"
         },
         "570": {
             "Price ($)": "117.59",
+            "Rated Voltage (V)": "15.0-24.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "80.0",
+            "Continuous Power (W)": "1000.0",
             "Length (mm)": "45.5",
             "Weight (incl. Cable) (g)": "276.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-5055-09-p4779/"
         },
         "480": {
             "Price ($)": "90.03",
+            "Rated Voltage (V)": "15.0-24.0",
+            "Continuous Power (W)": "1000.0",
             "Weight (incl. Cable) (g)": "not published",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c50-55-480kv-3d-performance-p6591/"
         },
         "100": {
             "Price ($)": "112.56",
+            "Rated Voltage (V)": "12.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "18.0",
+            "Continuous Power (W)": "190.0",
             "Length (mm)": "46.0",
             "Weight (incl. Cable) (g)": "290.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-5055-46-p4821/"

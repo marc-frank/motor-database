@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "233"
     ],
+    "Back-EMF Constant (V/krpm)": "4.3",
+    "Back-EMF Basis": "Peak",
+    "Torque Constant (Nm/A)": "0.041",
+    "Rated Torque (Nm)": "0.07",
+    "Peak Torque (Nm)": "0.21",
     "Internal Resistance (mΩ)": "4250.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "1.7",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",

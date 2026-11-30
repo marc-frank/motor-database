@@ -15,7 +15,18 @@
         "1900",
         "2500"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,16 @@
     "Link": "https://www.mepsking.shop/sz2408-fpv-freestyle-motor.html",
     "Per-KV Values": {
         "1900": {
-            "Internal Resistance (mΩ)": "42"
+            "Internal Resistance (mΩ)": "42",
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "73.0",
+            "Peak Power (W)": "1122.0"
         },
         "2500": {
-            "Internal Resistance (mΩ)": "32"
+            "Internal Resistance (mΩ)": "32",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "73.5",
+            "Peak Power (W)": "705.0"
         }
     }
 }

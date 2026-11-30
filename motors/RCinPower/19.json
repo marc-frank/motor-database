@@ -15,7 +15,18 @@
         "1900",
         "2200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "270.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,12 @@
     "Link": "https://www.rcinpower.com/QAV-SERIES/2016/12-16/19.html",
     "Per-KV Values": {
         "1900": {
-            "Internal Resistance (mΩ)": "90.0"
+            "Internal Resistance (mΩ)": "90.0",
+            "Peak Current (A)": "18.0"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "65.0"
+            "Internal Resistance (mΩ)": "65.0",
+            "Peak Current (A)": "24.0"
         }
     }
 }

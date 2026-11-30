@@ -16,7 +16,18 @@
         "475",
         "580"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-8",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,19 @@
     "Link": "https://store.tmotor.com/product/mn4010-kv370-motor-navigator-type.html",
     "Per-KV Values": {
         "370": {
-            "Internal Resistance (mΩ)": "98.0"
+            "Internal Resistance (mΩ)": "98.0",
+            "Continuous Current (A)": "20.0",
+            "Peak Power (W)": "450.0"
         },
         "475": {
-            "Internal Resistance (mΩ)": "98.0"
+            "Internal Resistance (mΩ)": "98.0",
+            "Continuous Current (A)": "30.0",
+            "Peak Power (W)": "540.0"
         },
         "580": {
-            "Internal Resistance (mΩ)": "42.0"
+            "Internal Resistance (mΩ)": "42.0",
+            "Continuous Current (A)": "31.0",
+            "Peak Power (W)": "575.0"
         }
     }
 }

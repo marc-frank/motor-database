@@ -15,7 +15,18 @@
         "45",
         "60"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "200.0",
+    "Continuous Power (W)": "2900.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,11 +65,13 @@
     "Per-KV Values": {
         "45": {
             "Price ($)": "464.99",
+            "Cell Count (S)": "18",
             "Cable length (mm)": "1440.0",
             "Cable Gauge (AWG)": "12"
         },
         "60": {
             "Price ($)": "449.99",
+            "Cell Count (S)": "12-14",
             "Cable length (mm)": "not published",
             "Cable Gauge (AWG)": "not published"
         }

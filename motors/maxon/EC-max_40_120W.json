@@ -17,7 +17,18 @@
         "99.4",
         "76.1"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "120.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -55,19 +66,31 @@
     "Link": "",
     "Per-KV Values": {
         "213": {
+            "Torque Constant (Nm/A)": "0.0448",
+            "Rated Torque (Nm)": "0.17",
             "Internal Resistance (mΩ)": "1030.0",
+            "Continuous Current (A)": "4.06",
             "Link": "https://www.maxongroup.com/maxon/view/product/283870"
         },
         "152": {
+            "Torque Constant (Nm/A)": "0.0628",
+            "Rated Torque (Nm)": "0.185",
             "Internal Resistance (mΩ)": "2020.0",
+            "Continuous Current (A)": "3.1",
             "Link": "https://www.maxongroup.com/maxon/view/product/283871"
         },
         "99.4": {
+            "Torque Constant (Nm/A)": "0.0961",
+            "Rated Torque (Nm)": "0.203",
             "Internal Resistance (mΩ)": "4400.0",
+            "Continuous Current (A)": "2.19",
             "Link": "https://www.maxongroup.com/maxon/view/product/283872"
         },
         "76.1": {
+            "Torque Constant (Nm/A)": "0.126",
+            "Rated Torque (Nm)": "0.211",
             "Internal Resistance (mΩ)": "7190.0",
+            "Continuous Current (A)": "1.74",
             "Link": "https://www.maxongroup.com/maxon/view/product/283873"
         }
     }

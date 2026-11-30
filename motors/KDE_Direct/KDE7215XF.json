@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "135"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "0.0707",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "74.0",
+    "Rated Voltage (V)": "22.2-60.9",
+    "Cell Count (S)": "6-14",
+    "Continuous Current (A)": "45.0",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "2915.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "Polyimide",
     "Insulation Class": "N",

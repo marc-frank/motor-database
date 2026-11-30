@@ -15,7 +15,18 @@
         "37",
         "15"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "80.0",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "30000.0",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -53,10 +64,12 @@
     "Link": "https://plettenbergmotors.com/product/nova-30-en/",
     "Per-KV Values": {
         "37": {
-            "Internal Resistance (mΩ)": "15.0"
+            "Internal Resistance (mΩ)": "15.0",
+            "Rated Voltage (V)": "30.0-120.0"
         },
         "15": {
-            "Internal Resistance (mΩ)": "85.0"
+            "Internal Resistance (mΩ)": "85.0",
+            "Rated Voltage (V)": "100.0-350.0"
         }
     }
 }

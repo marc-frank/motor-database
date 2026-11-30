@@ -16,7 +16,18 @@
         "19000",
         "23500"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,25 @@
     "Link": "https://vci-rc.com/en/pd.jsp?id=45",
     "Per-KV Values": {
         "16500": {
-            "Internal Resistance (mΩ)": "375.0"
+            "Internal Resistance (mΩ)": "375.0",
+            "Rated Voltage (V)": "8.0",
+            "Cell Count (S)": "2",
+            "Peak Current (A)": "5.5",
+            "Peak Power (W)": "44.0"
         },
         "19000": {
-            "Internal Resistance (mΩ)": "275.0"
+            "Internal Resistance (mΩ)": "275.0",
+            "Rated Voltage (V)": "4.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "4.0",
+            "Peak Power (W)": "22.4"
         },
         "23500": {
-            "Internal Resistance (mΩ)": "185.0"
+            "Internal Resistance (mΩ)": "185.0",
+            "Rated Voltage (V)": "4.0",
+            "Cell Count (S)": "1",
+            "Peak Current (A)": "5.6",
+            "Peak Power (W)": "22.4"
         }
     }
 }

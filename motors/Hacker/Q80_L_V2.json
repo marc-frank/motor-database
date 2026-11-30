@@ -18,7 +18,18 @@
         "155",
         "135"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -57,18 +68,22 @@
     "Per-KV Values": {
         "135": {
             "Internal Resistance (mΩ)": "15",
+            "Peak Power (W)": "7000.0",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-Q80/Q80-8L-V2-kv135.htm?ProdNr=37418025&a=article&p=2986"
         },
         "155": {
             "Internal Resistance (mΩ)": "12",
+            "Peak Power (W)": "7000.0",
             "Link": "https://www.hacker-motor-shop.com/Elektromotoren/Hacker-Aussenlaeufer/Hacker-Q80/Q80-7L-V2-kv155.htm?ProdNr=37418024&a=article&p=2986"
         },
         "180": {
             "Internal Resistance (mΩ)": "9",
+            "Peak Power (W)": "7000.0",
             "Link": "https://www.hacker-motor-shop.com/Q80-6L-V2-kv180.htm?ProdNr=37418019&a=article&p=2986"
         },
         "215": {
             "Internal Resistance (mΩ)": "7",
+            "Peak Power (W)": "7000.0",
             "Link": "https://www.hacker-motor-shop.com/Q80-5L-V2-kv215.htm?ProdNr=37418018&a=article&p=2986"
         },
         "270": {

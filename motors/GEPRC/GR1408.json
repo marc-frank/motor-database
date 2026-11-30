@@ -16,7 +16,18 @@
         "3500",
         "3750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "2-4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "22.3",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -59,10 +70,12 @@
         },
         "3500": {
             "Internal Resistance (mΩ)": "98.0",
+            "Continuous Power (W)": "222.3",
             "Link": "https://geprc.com/product/gep-gr1408-3500kv/"
         },
         "3750": {
             "Internal Resistance (mΩ)": "92.0",
+            "Continuous Power (W)": "222.3",
             "Link": "https://geprc.com/product/geprc-gep-gr1408-3750kv/"
         }
     }

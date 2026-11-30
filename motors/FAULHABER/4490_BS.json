@@ -16,7 +16,18 @@
         "162",
         "126"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,28 @@
     "Link": "https://www.faulhaber.com/en/products/series/4490bs/",
     "Per-KV Values": {
         "227": {
-            "Internal Resistance (mΩ)": "660.0"
+            "Back-EMF Constant (V/krpm)": "4.4",
+            "Torque Constant (Nm/A)": "0.042",
+            "Rated Torque (Nm)": "0.183",
+            "Internal Resistance (mΩ)": "660.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "5.1"
         },
         "162": {
-            "Internal Resistance (mΩ)": "1310.0"
+            "Back-EMF Constant (V/krpm)": "6.16",
+            "Torque Constant (Nm/A)": "0.0588",
+            "Rated Torque (Nm)": "0.181",
+            "Internal Resistance (mΩ)": "1310.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "3.59"
         },
         "126": {
-            "Internal Resistance (mΩ)": "2100.0"
+            "Back-EMF Constant (V/krpm)": "7.92",
+            "Torque Constant (Nm/A)": "0.0756",
+            "Rated Torque (Nm)": "0.183",
+            "Internal Resistance (mΩ)": "2100.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "2.83"
         }
     }
 }

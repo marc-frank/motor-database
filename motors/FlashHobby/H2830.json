@@ -16,7 +16,18 @@
         "3500",
         "3250"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -51,5 +62,16 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M3",
-    "Link": "https://www.flashhobby.com/h2830-fixed-wing-motor.html"
+    "Link": "https://www.flashhobby.com/h2830-fixed-wing-motor.html",
+    "Per-KV Values": {
+        "4000": {
+            "Peak Power (W)": "260.0"
+        },
+        "3500": {
+            "Peak Power (W)": "180.0"
+        },
+        "3250": {
+            "Peak Power (W)": "160.0"
+        }
+    }
 }

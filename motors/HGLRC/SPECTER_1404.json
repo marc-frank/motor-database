@@ -16,7 +16,18 @@
         "4800",
         "5500"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,14 +65,23 @@
     "Link": "https://www.hglrc.com/products/hglrc-specter-1404-2750kv-brushless-motor",
     "Per-KV Values": {
         "2750": {
+            "Cell Count (S)": "4-6",
+            "Peak Current (A)": "6.9",
+            "Peak Power (W)": "155.0",
             "Weight (incl. Cable) (g)": "10.0",
             "Cable length (mm)": "150.0"
         },
         "4800": {
+            "Cell Count (S)": "3-4",
+            "Peak Current (A)": "15.4",
+            "Peak Power (W)": "223.0",
             "Weight (incl. Cable) (g)": "10.0",
             "Cable length (mm)": "150.0"
         },
         "5500": {
+            "Cell Count (S)": "2-4",
+            "Peak Current (A)": "15.8",
+            "Peak Power (W)": "234.0",
             "Weight (incl. Cable) (g)": "9.6",
             "Cable length (mm)": "100.0"
         }

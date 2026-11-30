@@ -15,7 +15,18 @@
         "842",
         "445"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -53,10 +64,18 @@
     "Link": "https://www.moonsindustries.com/series/ecu30042-slotless-brushless-dc-motors-a060112",
     "Per-KV Values": {
         "842": {
-            "Internal Resistance (mΩ)": "510.0"
+            "Torque Constant (Nm/A)": "0.01134",
+            "Rated Torque (Nm)": "0.0374",
+            "Internal Resistance (mΩ)": "510.0",
+            "Rated Voltage (V)": "12.0",
+            "Continuous Current (A)": "3.58"
         },
         "445": {
-            "Internal Resistance (mΩ)": "1800.0"
+            "Torque Constant (Nm/A)": "0.02146",
+            "Rated Torque (Nm)": "0.0361",
+            "Internal Resistance (mΩ)": "1800.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "1.91"
         }
     }
 }

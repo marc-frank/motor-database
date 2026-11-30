@@ -15,7 +15,18 @@
         "175",
         "210"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "4000.0",
+    "Peak Power (W)": "5900.0",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,6 +66,8 @@
         "175": {
             "Price ($)": "429.99",
             "Internal Resistance (mΩ)": "28.6",
+            "Continuous Current (A)": "75.0",
+            "Peak Current (A)": "110.0",
             "Winding Type": "Wye (10T+11T 4Y), Multi Strand",
             "Weight (incl. Cable) (g)": "822.6",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7418_175/"
@@ -62,6 +75,8 @@
         "210": {
             "Price ($)": "430.00",
             "Internal Resistance (mΩ)": "18.1",
+            "Continuous Current (A)": "85.0",
+            "Peak Current (A)": "130.0",
             "Winding Type": "Wye (8T+9T 4Y), Multi Strand",
             "Weight (incl. Cable) (g)": "833.8",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/A2_series_acro_UAV/a2_74/A2_7418_210/"

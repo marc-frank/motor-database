@@ -15,7 +15,18 @@
         "700",
         "800"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "5-6",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://www.flashhobby.com/d4245evo-fixed-wing-motor.html",
     "Per-KV Values": {
         "700": {
-            "Internal Resistance (mΩ)": "45.4"
+            "Internal Resistance (mΩ)": "45.4",
+            "Peak Current (A)": "55.63",
+            "Peak Power (W)": "1013.0"
         },
         "800": {
-            "Internal Resistance (mΩ)": "30.4"
+            "Internal Resistance (mΩ)": "30.4",
+            "Peak Current (A)": "58.6",
+            "Peak Power (W)": "1210.7"
         }
     }
 }

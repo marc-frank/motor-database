@@ -16,7 +16,18 @@
         "2050",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Single Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,19 @@
     "Link": "https://shop.iflight.com/motors-cat88/XING2-2207-4S-6S-FPV-Motor-Unibell-Black-for-Nazgul-Evoque-F5-pro1610",
     "Per-KV Values": {
         "1750": {
-            "Internal Resistance (mΩ)": "74.23"
+            "Internal Resistance (mΩ)": "74.23",
+            "Peak Current (A)": "36.03",
+            "Peak Power (W)": "898.0"
         },
         "2050": {
-            "Internal Resistance (mΩ)": "56.3"
+            "Internal Resistance (mΩ)": "56.3",
+            "Peak Current (A)": "49.53",
+            "Peak Power (W)": "1166.4"
         },
         "2750": {
-            "Internal Resistance (mΩ)": "74.23"
+            "Internal Resistance (mΩ)": "74.23",
+            "Peak Current (A)": "46.05",
+            "Peak Power (W)": "706.9"
         }
     }
 }

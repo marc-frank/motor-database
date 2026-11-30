@@ -15,7 +15,18 @@
         "3100",
         "4000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "7.4-11.1",
+    "Cell Count (S)": "1-2",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -50,5 +61,15 @@
     "Mounting Pattern Diameter (mm)": "12.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.flashhobby.com/bx1306-brushless-dc-motor.html"
+    "Link": "https://www.flashhobby.com/bx1306-brushless-dc-motor.html",
+    "Per-KV Values": {
+        "3100": {
+            "Peak Current (A)": "9.86",
+            "Peak Power (W)": "108.6"
+        },
+        "4000": {
+            "Peak Current (A)": "9.39",
+            "Peak Power (W)": "137.6"
+        }
+    }
 }

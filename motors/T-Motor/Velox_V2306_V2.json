@@ -15,7 +15,18 @@
         "1950",
         "2400"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,16 @@
     "Link": "https://www.t-hobby.com/products/v2306-v2",
     "Per-KV Values": {
         "1950": {
-            "Internal Resistance (mΩ)": "64.0"
+            "Internal Resistance (mΩ)": "64.0",
+            "Cell Count (S)": "5-6",
+            "Peak Current (A)": "38.1",
+            "Peak Power (W)": "850.0"
         },
         "2400": {
-            "Internal Resistance (mΩ)": "49.0"
+            "Internal Resistance (mΩ)": "49.0",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "34.1",
+            "Peak Power (W)": "494.0"
         }
     }
 }

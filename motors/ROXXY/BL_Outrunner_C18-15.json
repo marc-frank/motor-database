@@ -15,7 +15,18 @@
         "2900",
         "2000"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,9 +64,15 @@
     "Link": "",
     "Per-KV Values": {
         "2900": {
+            "Rated Voltage (V)": "7.0-9.0",
+            "Peak Current (A)": "8.0",
+            "Continuous Power (W)": "40.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-1815-17-p4781/"
         },
         "2000": {
+            "Rated Voltage (V)": "7.0-12.0",
+            "Peak Current (A)": "5.0",
+            "Continuous Power (W)": "35.0",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-1815-25-p4782/"
         }
     }

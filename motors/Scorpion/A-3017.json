@@ -16,7 +16,18 @@
         "600",
         "920"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,18 +66,30 @@
     "Per-KV Values": {
         "560": {
             "Internal Resistance (mΩ)": "80.0",
+            "Continuous Current (A)": "23.0",
+            "Peak Current (A)": "32.0",
+            "Continuous Power (W)": "510.0",
+            "Peak Power (W)": "710.0",
             "Winding Type": "Delta (10T/11T), Multi Strand",
             "Weight (incl. Cable) (g)": "134.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/A_3017_560/"
         },
         "600": {
             "Internal Resistance (mΩ)": "50.0",
+            "Continuous Current (A)": "25.0",
+            "Peak Current (A)": "43.0",
+            "Continuous Power (W)": "555.0",
+            "Peak Power (W)": "962.0",
             "Winding Type": "Delta (9T/10T), Multi Strand",
             "Weight (incl. Cable) (g)": "136.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/a_3017_600/"
         },
         "920": {
             "Internal Resistance (mΩ)": "25.0",
+            "Continuous Current (A)": "45.0",
+            "Peak Current (A)": "65.0",
+            "Continuous Power (W)": "665.0",
+            "Peak Power (W)": "962.0",
             "Winding Type": "Delta (6D), Multi Strand",
             "Weight (incl. Cable) (g)": "136.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/a_3017_920/"

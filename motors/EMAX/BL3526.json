@@ -15,7 +15,18 @@
         "685",
         "860"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "5",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -50,5 +61,13 @@
     "Mounting Pattern Diameter (mm)": "30.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M4",
-    "Link": "https://shop.emaxmodel.com/products/bl3526"
+    "Link": "https://shop.emaxmodel.com/products/bl3526",
+    "Per-KV Values": {
+        "685": {
+            "Peak Current (A)": "55.0"
+        },
+        "860": {
+            "Peak Current (A)": "62.0"
+        }
+    }
 }

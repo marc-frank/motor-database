@@ -16,7 +16,18 @@
         "1960",
         "2550"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,22 @@
     "Link": "https://www.mad-motor.com/products/mad-thruster-fs2306-brushless-motor-for-5-6inch-freestyle-fpv-drone?VariantsId=10862",
     "Per-KV Values": {
         "1750": {
-            "Internal Resistance (mΩ)": "72.0"
+            "Internal Resistance (mΩ)": "72.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "35.2",
+            "Peak Power (W)": "873.0"
         },
         "1960": {
-            "Internal Resistance (mΩ)": "63.0"
+            "Internal Resistance (mΩ)": "63.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "64.6",
+            "Peak Power (W)": "855.0"
         },
         "2550": {
-            "Internal Resistance (mΩ)": "47.5"
+            "Internal Resistance (mΩ)": "47.5",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "38.7",
+            "Peak Power (W)": "634.7"
         }
     }
 }

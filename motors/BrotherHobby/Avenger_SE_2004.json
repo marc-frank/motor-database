@@ -17,7 +17,18 @@
         "2100",
         "3150"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -52,5 +63,23 @@
     "Mounting Pattern Diameter (mm)": "12.0",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "M2",
-    "Link": "https://www.brotherhobby.com/avenger-se-2004-p00189p1.html"
+    "Link": "https://www.brotherhobby.com/avenger-se-2004-p00189p1.html",
+    "Per-KV Values": {
+        "1700": {
+            "Peak Current (A)": "14.1",
+            "Peak Power (W)": "338.4"
+        },
+        "1950": {
+            "Peak Current (A)": "18.8",
+            "Peak Power (W)": "449.32"
+        },
+        "2100": {
+            "Peak Current (A)": "13.4",
+            "Peak Power (W)": "214.4"
+        },
+        "3150": {
+            "Peak Current (A)": "32.5",
+            "Peak Power (W)": "513.5"
+        }
+    }
 }

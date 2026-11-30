@@ -15,7 +15,18 @@
         "2800",
         "3650"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "53.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,11 +65,15 @@
     "Per-KV Values": {
         "2800": {
             "Price ($)": "16.99",
-            "Internal Resistance (mΩ)": "160.0"
+            "Internal Resistance (mΩ)": "160.0",
+            "Rated Voltage (V)": "7.4-21.0",
+            "Cell Count (S)": "2-5"
         },
         "3650": {
             "Price ($)": "17.99",
-            "Internal Resistance (mΩ)": "109.0"
+            "Internal Resistance (mΩ)": "109.0",
+            "Rated Voltage (V)": "7.4-16.0",
+            "Cell Count (S)": "2-4"
         }
     }
 }

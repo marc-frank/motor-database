@@ -16,7 +16,18 @@
         "1150",
         "880"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "138.0",
+    "Peak Power (W)": "not published",
     "Winding Type": "Delta",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -54,13 +65,25 @@
     "Link": "https://www.moonsindustries.com/series/ech22060-high-speed-slotless-brushless-dc-motors-a060107",
     "Per-KV Values": {
         "1685": {
-            "Internal Resistance (mΩ)": "133.0"
+            "Torque Constant (Nm/A)": "0.00567",
+            "Rated Torque (Nm)": "0.0373",
+            "Internal Resistance (mΩ)": "133.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "7.63"
         },
         "1150": {
-            "Internal Resistance (mΩ)": "240.0"
+            "Torque Constant (Nm/A)": "0.0083",
+            "Rated Torque (Nm)": "0.0344",
+            "Internal Resistance (mΩ)": "240.0",
+            "Rated Voltage (V)": "36.0",
+            "Continuous Current (A)": "5.68"
         },
         "880": {
-            "Internal Resistance (mΩ)": "399.0"
+            "Torque Constant (Nm/A)": "0.01085",
+            "Rated Torque (Nm)": "0.0319",
+            "Internal Resistance (mΩ)": "399.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "4.4"
         }
     }
 }

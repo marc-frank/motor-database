@@ -15,7 +15,18 @@
         "650",
         "900"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "420.0",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "R",
@@ -53,10 +64,16 @@
     "Link": "https://www.hobbywing.com/en/products/xrotor-3115-pro",
     "Per-KV Values": {
         "650": {
-            "Internal Resistance (mΩ)": "48.0"
+            "Internal Resistance (mΩ)": "48.0",
+            "Cell Count (S)": "8",
+            "Peak Current (A)": "72.3",
+            "Peak Power (W)": "2313.0"
         },
         "900": {
-            "Internal Resistance (mΩ)": "31.0"
+            "Internal Resistance (mΩ)": "31.0",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "87.8",
+            "Peak Power (W)": "2106.0"
         }
     }
 }

@@ -17,7 +17,18 @@
         "700",
         "1100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,24 +66,38 @@
     "Link": "",
     "Per-KV Values": {
         "1280": {
+            "Rated Voltage (V)": "7.0-12.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "25.0",
+            "Continuous Power (W)": "220.0",
             "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-09-p4796/"
         },
         "910": {
+            "Rated Voltage (V)": "7.0-15.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "21.0",
+            "Continuous Power (W)": "210.0",
             "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-12-p4797/"
         },
         "700": {
+            "Rated Voltage (V)": "7.0-20.0",
+            "Cell Count (S)": "not published",
+            "Peak Current (A)": "17.0",
+            "Continuous Power (W)": "180.0",
             "Length (mm)": "26.5",
             "Weight (incl. Cable) (g)": "57.0",
             "Shaft Diameter (external) (mm)": "3.17",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-2830-16-p4798/"
         },
         "1100": {
+            "Rated Voltage (V)": "7.0-15.0",
+            "Continuous Power (W)": "220.0",
             "Weight (incl. Cable) (g)": "not published",
             "Shaft Diameter (external) (mm)": "3.2",
             "Link": "https://shop.multiplex-rc.de/en/roxxy-bl-outrunner-c28-30-1100kv-easystar-3-p4216/"

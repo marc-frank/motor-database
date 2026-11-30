@@ -14,7 +14,18 @@
     "KV (RPM/V)": [
         "1090"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "58.0",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "26.0",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "370.0",
+    "Peak Power (W)": "",
     "Winding Type": "Delta (23D), Multi Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",

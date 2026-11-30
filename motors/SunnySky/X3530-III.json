@@ -18,7 +18,18 @@
         "650",
         "860"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -57,26 +68,41 @@
     "Per-KV Values": {
         "220": {
             "Internal Resistance (mΩ)": "92.0",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "28.0",
+            "Continuous Power (W)": "1200.0",
             "Outer Diameter (mm)": "43.34",
             "Weight (incl. Cable) (g)": "307.0"
         },
         "255": {
             "Internal Resistance (mΩ)": "70.0",
+            "Cell Count (S)": "8-12",
+            "Continuous Current (A)": "30.0",
+            "Continuous Power (W)": "1300.0",
             "Outer Diameter (mm)": "43.34",
             "Weight (incl. Cable) (g)": "307.0"
         },
         "520": {
             "Internal Resistance (mΩ)": "19.7",
+            "Cell Count (S)": "6",
+            "Continuous Current (A)": "50.0",
+            "Continuous Power (W)": "1100.0",
             "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "305.0"
         },
         "650": {
             "Internal Resistance (mΩ)": "11.3",
+            "Cell Count (S)": "5-6",
+            "Continuous Current (A)": "59.0",
+            "Continuous Power (W)": "1300.0",
             "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "305.0"
         },
         "860": {
             "Internal Resistance (mΩ)": "7.3",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "120.0",
+            "Peak Power (W)": "1800.0",
             "Outer Diameter (mm)": "42.5",
             "Weight (incl. Cable) (g)": "303.0"
         }

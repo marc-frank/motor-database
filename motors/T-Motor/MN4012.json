@@ -16,7 +16,18 @@
         "400",
         "480"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "4-8",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,19 @@
     "Link": "https://store.tmotor.com/product/mn4012-kv340-motor-navigator-type.html",
     "Per-KV Values": {
         "340": {
-            "Internal Resistance (mΩ)": "133.0"
+            "Internal Resistance (mΩ)": "133.0",
+            "Continuous Current (A)": "22.0",
+            "Peak Power (W)": "660.0"
         },
         "400": {
-            "Internal Resistance (mΩ)": "75.0"
+            "Internal Resistance (mΩ)": "75.0",
+            "Continuous Current (A)": "25.0",
+            "Peak Power (W)": "750.0"
         },
         "480": {
-            "Internal Resistance (mΩ)": "57.0"
+            "Internal Resistance (mΩ)": "57.0",
+            "Continuous Current (A)": "29.0",
+            "Peak Power (W)": "870.0"
         }
     }
 }

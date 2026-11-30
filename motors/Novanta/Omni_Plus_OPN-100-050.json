@@ -16,7 +16,18 @@
         "17.2",
         "11.3"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "Peak",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "48.0",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "Wye",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,31 @@
     "Link": "https://novanta.com/robotics-automation/product/omni-series-frameless-motor-2/",
     "Per-KV Values": {
         "27.0": {
-            "Internal Resistance (mΩ)": "244.0"
+            "Back-EMF Constant (V/krpm)": "37.0",
+            "Torque Constant (Nm/A)": "0.353",
+            "Rated Torque (Nm)": "5.33",
+            "Peak Torque (Nm)": "16.3",
+            "Internal Resistance (mΩ)": "244.0",
+            "Continuous Current (A)": "16.6",
+            "Peak Current (A)": "50.8"
         },
         "17.2": {
-            "Internal Resistance (mΩ)": "593.0"
+            "Back-EMF Constant (V/krpm)": "58.0",
+            "Torque Constant (Nm/A)": "0.554",
+            "Rated Torque (Nm)": "5.38",
+            "Peak Torque (Nm)": "16.0",
+            "Internal Resistance (mΩ)": "593.0",
+            "Continuous Current (A)": "10.7",
+            "Peak Current (A)": "31.9"
         },
         "11.3": {
-            "Internal Resistance (mΩ)": "1290.0"
+            "Back-EMF Constant (V/krpm)": "88.2",
+            "Torque Constant (Nm/A)": "0.842",
+            "Rated Torque (Nm)": "5.53",
+            "Peak Torque (Nm)": "15.4",
+            "Internal Resistance (mΩ)": "1290.0",
+            "Continuous Current (A)": "7.24",
+            "Peak Current (A)": "20.1"
         }
     }
 }

@@ -16,7 +16,18 @@
         "1200",
         "1350"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -55,6 +66,9 @@
     "Per-KV Values": {
         "1000": {
             "Internal Resistance (mΩ)": "8.4",
+            "Continuous Current (A)": "100.0",
+            "Continuous Power (W)": "2200.0",
+            "Peak Power (W)": "2800.0",
             "Winding Type": "Wye (2Y)",
             "Outer Diameter (mm)": "49.5",
             "Length (mm)": "50.75",
@@ -62,6 +76,9 @@
         },
         "1200": {
             "Internal Resistance (mΩ)": "8.0",
+            "Continuous Current (A)": "105.0",
+            "Continuous Power (W)": "2400.0",
+            "Peak Power (W)": "2900.0",
             "Winding Type": "Wye (2Y)",
             "Outer Diameter (mm)": "49.5",
             "Length (mm)": "50.75",

@@ -15,7 +15,18 @@
         "150",
         "200"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "300.0",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -50,5 +61,14 @@
     "Mounting Pattern Diameter (mm)": "50.0",
     "Number of Mounting Screws": "6",
     "Mounting Screw Thread": "M6",
-    "Link": "https://maytech.cn/products/fully-waterproof-mti85165-210kv-inrunner-brushless-sensorless-motor-for-esurf-efoil-rc-boat-kv-customized"
+    "Link": "https://maytech.cn/products/fully-waterproof-mti85165-210kv-inrunner-brushless-sensorless-motor-for-esurf-efoil-rc-boat-kv-customized",
+    "Per-KV Values": {
+        "200": {
+            "Cell Count (S)": "6-12",
+            "Peak Power (W)": "10500.0"
+        },
+        "150": {
+            "Cell Count (S)": "6-16"
+        }
+    }
 }

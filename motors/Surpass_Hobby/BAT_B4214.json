@@ -15,7 +15,18 @@
         "400",
         "660"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "Multi Strand",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -53,10 +64,14 @@
     "Link": "https://www.surpass-hobby.com/bat-b4214-fpv-brushless-motor/",
     "Per-KV Values": {
         "400": {
-            "Internal Resistance (mΩ)": "57.0"
+            "Internal Resistance (mΩ)": "57.0",
+            "Peak Current (A)": "60.1",
+            "Peak Power (W)": "2477.9"
         },
         "660": {
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Peak Current (A)": "79.06",
+            "Peak Power (W)": "1665.0"
         }
     }
 }

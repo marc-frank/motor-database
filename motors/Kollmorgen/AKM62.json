@@ -20,7 +20,18 @@
         "23.7",
         "28.2"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "RMS",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "F",
@@ -58,25 +69,81 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akm-series/akm-series-ac-synchronous-motors/ac-synchronous-servo-motors",
     "Per-KV Values": {
         "6.3": {
-            "Internal Resistance (mΩ)": "4130.0"
+            "Back-EMF Constant (V/krpm)": "159.0",
+            "Torque Constant (Nm/A)": "2.47",
+            "Rated Torque (Nm)": "11.9",
+            "Peak Torque (Nm)": "29.8",
+            "Internal Resistance (mΩ)": "4130.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "4.9",
+            "Peak Current (A)": "14.6",
+            "Continuous Power (W)": "2140.0"
         },
         "7.0": {
-            "Internal Resistance (mΩ)": "3300.0"
+            "Back-EMF Constant (V/krpm)": "142.0",
+            "Torque Constant (Nm/A)": "2.21",
+            "Rated Torque (Nm)": "11.9",
+            "Peak Torque (Nm)": "29.6",
+            "Internal Resistance (mΩ)": "3300.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "5.4",
+            "Peak Current (A)": "16.2",
+            "Continuous Power (W)": "2490.0"
         },
         "12.2": {
-            "Internal Resistance (mΩ)": "1080.0"
+            "Back-EMF Constant (V/krpm)": "82.1",
+            "Torque Constant (Nm/A)": "1.27",
+            "Rated Torque (Nm)": "12.2",
+            "Peak Torque (Nm)": "30.2",
+            "Internal Resistance (mΩ)": "1080.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "9.6",
+            "Peak Current (A)": "28.8",
+            "Continuous Power (W)": "3770.0"
         },
         "15.3": {
-            "Internal Resistance (mΩ)": "710.0"
+            "Back-EMF Constant (V/krpm)": "65.5",
+            "Torque Constant (Nm/A)": "1.03",
+            "Rated Torque (Nm)": "12.2",
+            "Peak Torque (Nm)": "30.1",
+            "Internal Resistance (mΩ)": "710.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "12.0",
+            "Peak Current (A)": "36.0",
+            "Continuous Power (W)": "3610.0"
         },
         "17.0": {
-            "Internal Resistance (mΩ)": "570.0"
+            "Back-EMF Constant (V/krpm)": "58.8",
+            "Torque Constant (Nm/A)": "0.92",
+            "Rated Torque (Nm)": "12.2",
+            "Peak Torque (Nm)": "30.2",
+            "Internal Resistance (mΩ)": "570.0",
+            "Rated Voltage (V)": "480.0",
+            "Continuous Current (A)": "13.4",
+            "Peak Current (A)": "40.2",
+            "Continuous Power (W)": "3580.0"
         },
         "23.7": {
-            "Internal Resistance (mΩ)": "300.0"
+            "Back-EMF Constant (V/krpm)": "42.2",
+            "Torque Constant (Nm/A)": "0.66",
+            "Rated Torque (Nm)": "12.3",
+            "Peak Torque (Nm)": "30.3",
+            "Internal Resistance (mΩ)": "300.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "18.8",
+            "Peak Current (A)": "56.0",
+            "Continuous Power (W)": "3820.0"
         },
         "28.2": {
-            "Internal Resistance (mΩ)": "240.0"
+            "Back-EMF Constant (V/krpm)": "35.5",
+            "Torque Constant (Nm/A)": "0.55",
+            "Rated Torque (Nm)": "12.0",
+            "Peak Torque (Nm)": "29.8",
+            "Internal Resistance (mΩ)": "240.0",
+            "Rated Voltage (V)": "240.0",
+            "Continuous Current (A)": "21.8",
+            "Peak Current (A)": "65.0",
+            "Continuous Power (W)": "3740.0"
         }
     }
 }

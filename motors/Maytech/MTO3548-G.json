@@ -16,7 +16,18 @@
         "900",
         "1100"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "3-5",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,12 +65,18 @@
     "Link": "https://maytech.cn/products/maytech-ghost-series-3548-brushless-sensorless-motor-for-radio-control-airplane-helicopter",
     "Per-KV Values": {
         "790": {
+            "Peak Current (A)": "39.6",
+            "Peak Power (W)": "717.0",
             "Weight (incl. Cable) (g)": "156.0"
         },
         "900": {
+            "Peak Current (A)": "42.5",
+            "Peak Power (W)": "770.0",
             "Weight (incl. Cable) (g)": "155.0"
         },
         "1100": {
+            "Peak Current (A)": "50.3",
+            "Peak Power (W)": "911.0",
             "Weight (incl. Cable) (g)": "157.0"
         }
     }

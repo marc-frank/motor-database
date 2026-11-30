@@ -16,7 +16,18 @@
         "253",
         "127"
     ],
+    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,31 @@
     "Link": "https://www.faulhaber.com/en/products/series/4221bxtr/",
     "Per-KV Values": {
         "320": {
-            "Internal Resistance (mΩ)": "460.0"
+            "Back-EMF Constant (V/krpm)": "3.13",
+            "Torque Constant (Nm/A)": "0.0298",
+            "Rated Torque (Nm)": "0.122",
+            "Peak Torque (Nm)": "1.17",
+            "Internal Resistance (mΩ)": "460.0",
+            "Rated Voltage (V)": "18.0",
+            "Continuous Current (A)": "3.6"
         },
         "253": {
-            "Internal Resistance (mΩ)": "740.0"
+            "Back-EMF Constant (V/krpm)": "3.95",
+            "Torque Constant (Nm/A)": "0.0377",
+            "Rated Torque (Nm)": "0.127",
+            "Peak Torque (Nm)": "1.22",
+            "Internal Resistance (mΩ)": "740.0",
+            "Rated Voltage (V)": "24.0",
+            "Continuous Current (A)": "3.17"
         },
         "127": {
-            "Internal Resistance (mΩ)": "2600.0"
+            "Back-EMF Constant (V/krpm)": "7.87",
+            "Torque Constant (Nm/A)": "0.0752",
+            "Rated Torque (Nm)": "0.134",
+            "Peak Torque (Nm)": "1.39",
+            "Internal Resistance (mΩ)": "2600.0",
+            "Rated Voltage (V)": "48.0",
+            "Continuous Current (A)": "1.66"
         }
     }
 }

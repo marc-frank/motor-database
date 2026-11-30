@@ -16,7 +16,18 @@
         "300",
         "660"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "",
+    "Rated Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "4-12",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -54,13 +65,25 @@
     "Link": "https://www.vertiq.co/60-08-g2",
     "Per-KV Values": {
         "150": {
-            "Internal Resistance (mΩ)": "167.0"
+            "Torque Constant (Nm/A)": "0.0637",
+            "Rated Torque (Nm)": "1.05",
+            "Internal Resistance (mΩ)": "167.0",
+            "Continuous Current (A)": "16.5",
+            "Peak Current (A)": "45.0"
         },
         "300": {
-            "Internal Resistance (mΩ)": "43.0"
+            "Torque Constant (Nm/A)": "0.0318",
+            "Rated Torque (Nm)": "1.05",
+            "Internal Resistance (mΩ)": "43.0",
+            "Continuous Current (A)": "33.0",
+            "Peak Current (A)": "90.0"
         },
         "660": {
-            "Internal Resistance (mΩ)": "10.0"
+            "Torque Constant (Nm/A)": "0.0145",
+            "Rated Torque (Nm)": "0.9",
+            "Internal Resistance (mΩ)": "10.0",
+            "Continuous Current (A)": "62.0",
+            "Peak Current (A)": "90.0"
         }
     }
 }

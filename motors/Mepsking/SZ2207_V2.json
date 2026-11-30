@@ -16,7 +16,18 @@
         "1950",
         "2750"
     ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "",
@@ -54,13 +65,22 @@
     "Link": "https://www.mepsking.shop/sz2207-fpv-brushless-motor-for-5inch-racing-drone.html",
     "Per-KV Values": {
         "1750": {
-            "Internal Resistance (mΩ)": "71"
+            "Internal Resistance (mΩ)": "71",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "34.7",
+            "Peak Power (W)": "856.8"
         },
         "1950": {
-            "Internal Resistance (mΩ)": "64"
+            "Internal Resistance (mΩ)": "64",
+            "Cell Count (S)": "6",
+            "Peak Current (A)": "41.7",
+            "Peak Power (W)": "1024.7"
         },
         "2750": {
-            "Internal Resistance (mΩ)": "37"
+            "Internal Resistance (mΩ)": "37",
+            "Cell Count (S)": "4",
+            "Peak Current (A)": "50.7",
+            "Peak Power (W)": "814.1"
         }
     }
 }
