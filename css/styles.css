@@ -124,6 +124,16 @@ select {
     display: flex;
     align-items: center;
     gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Title and counts share one text baseline (their fonts differ, so centring the boxes misaligns them). */
+.brand-text {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    min-width: 0;
 }
 
 .wordmark {
@@ -138,7 +148,6 @@ select {
     margin: 0;
     color: var(--text-3);
     font-size: 13px;
-    flex: 1;
 }
 
 .stats b {
@@ -315,9 +324,22 @@ main {
 /* Border on top of the content; the page-coloured ring outside it hides content scrolled into the
    corners and into the gap before the scrollbars. */
 .table-frame::after {
-    z-index: 4;
+    z-index: 5;
     border: 1px solid var(--border);
     box-shadow: 0 0 0 var(--sb-gap) var(--bg);
+}
+
+/* The ring above has rounded outer corners, which leave a small wedge of content visible where the
+   gap meets the scrollbars; this square ring of the same width covers it. */
+.frame-mask {
+    position: absolute;
+    z-index: 4;
+    top: calc(-1 * var(--sb-gap));
+    left: calc(-1 * var(--sb-gap));
+    right: calc(var(--sb-right) - var(--sb-gap));
+    bottom: calc(var(--sb-bottom) - var(--sb-gap));
+    border: var(--sb-gap) solid var(--bg);
+    pointer-events: none;
 }
 
 .table-wrap {
