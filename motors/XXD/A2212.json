@@ -66,7 +66,7 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
+    "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "not published",
     "Link": "https://rcdrone.top/products/1pcs-a2212-brushless-motor-930-1000-1200-1400-1800-2200-2450-2700kv-for-rc-aircraft-plane-multi-copter-brushless-outrunner-motor",
     "Per-KV Values": {
@@ -77,7 +77,7 @@
             "Outer Diameter (mm)": "27.5",
             "Length (mm)": "30.0",
             "Weight (incl. Cable) (g)": "47.0",
-            "Weight (excl. Cable) (g)": "47.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "1000": {
             "Price ($)": "15.92",
@@ -86,7 +86,7 @@
             "Outer Diameter (mm)": "27.5",
             "Length (mm)": "27.0",
             "Weight (incl. Cable) (g)": "48.0",
-            "Weight (excl. Cable) (g)": "48.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "1200": {
             "Price ($)": "15.98",
@@ -104,7 +104,7 @@
             "Outer Diameter (mm)": "27.8",
             "Length (mm)": "27.0",
             "Weight (incl. Cable) (g)": "48.0",
-            "Weight (excl. Cable) (g)": "48.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "1600": {
             "Price ($)": "15.94",
@@ -131,7 +131,7 @@
             "Outer Diameter (mm)": "27.5",
             "Length (mm)": "30.0",
             "Weight (incl. Cable) (g)": "47.0",
-            "Weight (excl. Cable) (g)": "47.0"
+            "Weight (excl. Cable) (g)": "not published"
         },
         "2450": {
             "Price ($)": "15.97",
@@ -149,7 +149,7 @@
             "Outer Diameter (mm)": "27.0",
             "Length (mm)": "26.0",
             "Weight (incl. Cable) (g)": "50.0",
-            "Weight (excl. Cable) (g)": "50.0"
+            "Weight (excl. Cable) (g)": "not published"
         }
     }
 }

@@ -41,7 +41,7 @@
     "Length (mm)": "not published",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "21.0",
-    "Weight (excl. Cable) (g)": "21.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
@@ -59,7 +59,7 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
+    "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "not published",
     "Link": "https://rcdrone.top/products/xxd-a2205-1400kv-1600kv-micro-brushless-motor",
     "Per-KV Values": {
