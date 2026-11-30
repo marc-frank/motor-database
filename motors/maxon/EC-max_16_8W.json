@@ -1,0 +1,67 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845890584606/EC-max-16-283831-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC-max 16 8 W",
+    "Price ($)": "320.47",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "2070",
+        "1360",
+        "1020",
+        "681",
+        "510"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "52.0",
+    "Weight (excl. Cable) (g)": "52.0",
+    "Cable length (mm)": "150.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "8-pin 2.5 mm (e.g. WCON WF2512-HXX)",
+    "Shaft Diameter (external) (mm)": "2.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "10.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M1.6",
+    "Link": "",
+    "Per-KV Values": {
+        "2070": {
+            "Internal Resistance (mΩ)": "1440.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283831"
+        },
+        "1360": {
+            "Internal Resistance (mΩ)": "3190.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283832"
+        },
+        "1020": {
+            "Internal Resistance (mΩ)": "5300.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax16/283833"
+        },
+        "681": {
+            "Internal Resistance (mΩ)": "12400.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/283834"
+        },
+        "510": {
+            "Internal Resistance (mΩ)": "20500.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax16/283835"
+        }
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8797331947550/EC-45-fl-45-BL-50W-1WE-mSensor-Detail.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 45 flat 50 W (Ø42.8 mm)",
+    "Price ($)": "190.37",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "380",
+        "285",
+        "201",
+        "95"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "110.0",
+    "Weight (excl. Cable) (g)": "110.0",
+    "Cable length (mm)": "0.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "8-pin 2.5 mm PCB header (mates e.g. WCON WF2512-HXX)",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "22.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M3",
+    "Link": "",
+    "Per-KV Values": {
+        "380": {
+            "Internal Resistance (mΩ)": "834.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/339285"
+        },
+        "285": {
+            "Internal Resistance (mΩ)": "1030.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/251601"
+        },
+        "201": {
+            "Internal Resistance (mΩ)": "2830.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/339286"
+        },
+        "95": {
+            "Internal Resistance (mΩ)": "7480.0",
+            "Link": "https://www.maxongroup.com/maxon/view/product/339287"
+        }
+    }
+}
