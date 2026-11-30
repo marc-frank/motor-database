@@ -50,19 +50,19 @@
     "Per-KV Values": {
         "560": {
             "Internal Resistance (mΩ)": "80.0",
-            "Winding Type": "Multi Strand, Delta (10T/11T)",
+            "Winding Type": "Delta (10T/11T), Multi Strand",
             "Weight (incl. Cable) (g)": "134.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/A_3017_560/"
         },
         "600": {
             "Internal Resistance (mΩ)": "50.0",
-            "Winding Type": "Multi Strand, Delta (9T/10T)",
+            "Winding Type": "Delta (9T/10T), Multi Strand",
             "Weight (incl. Cable) (g)": "136.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/a_3017_600/"
         },
         "920": {
             "Internal Resistance (mΩ)": "25.0",
-            "Winding Type": "Multi Strand, Delta (6D)",
+            "Winding Type": "Delta (6D), Multi Strand",
             "Weight (incl. Cable) (g)": "136.0",
             "Link": "https://www.scorpionsystem.com/catalog/aeroplane/a_series/a_30_series/a_3017_920/"
         }

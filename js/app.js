@@ -156,7 +156,9 @@
     function sizeOf(r) {
         var d = num(r["Stator Diameter (mm)"]);
         var h = num(r["Stator Height (mm)"]);
-        if (d == null || h == null) return "";
+        if (d == null && h == null) return "";
+        if (d == null) return "?×" + fmtNum(h);
+        if (h == null) return fmtNum(d) + "×?";
         if (Number.isInteger(d) && Number.isInteger(h) && d < 100 && h < 100) return pad2(d) + pad2(h);
         return fmtNum(d) + "×" + fmtNum(h);
     }

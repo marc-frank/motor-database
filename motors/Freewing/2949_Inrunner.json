@@ -3,7 +3,7 @@
     "Manufacturer": "Freewing",
     "Name": "2949 Inrunner",
     "Application": "RC Airplane",
-    "Price ($)": "39.99",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -49,11 +49,13 @@
     "Per-KV Values": {
         "2300": {
             "Image": "https://img.motionrc.com/web/image/product.template/2573/image_1920/1020x680/6aa01d47_freewing-2949-2300kv-brushless-inrunner-motor",
+            "Price ($)": "37.79",
             "Weight (incl. Cable) (g)": "141.0",
             "Link": "https://motionrc.com/products/freewing-2949-2300kv-brushless-inrunner-motor-mi029491"
         },
         "2500": {
             "Image": "https://img.motionrc.com/web/image/product.template/4210/image_1920/1020x680/6aa01d47_freewing-2949-2500kv-brushless-inrunner-motor",
+            "Price ($)": "39.43",
             "Weight (incl. Cable) (g)": "142.4",
             "Link": "https://motionrc.com/products/freewing-2949-2500kv-brushless-inrunner-motor-mi029492"
         }

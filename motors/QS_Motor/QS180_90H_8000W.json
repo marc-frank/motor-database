@@ -5,13 +5,13 @@
     "Application": "Electric Vehicle",
     "Price ($)": "not published",
     "Stator Diameter (mm)": "180.0",
-    "Stator Height (mm)": "not published",
+    "Stator Height (mm)": "90.0",
     "Stator Configuration": "12N8P",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "82.6"
     ],
     "Internal Resistance (mΩ)": "9.0",
     "Rated Voltage (V)": "",
