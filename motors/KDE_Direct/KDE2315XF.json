@@ -32,7 +32,7 @@
     "Enamel Type": "",
     "Insulation Class": "",
     "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
+    "IP Rating": "not published",
     "Cooling": "",
     "Base Type": "Naked Bottom",
     "Base Material": "not published",
@@ -74,6 +74,7 @@
             "Continuous Current (A)": "24.0",
             "Continuous Power (W)": "355.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "N",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-885"
         },
@@ -87,6 +88,7 @@
             "Continuous Current (A)": "26.0",
             "Continuous Power (W)": "385.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "N",
             "Max Winding Temperature (°C)": "200.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-965"
         },
@@ -100,6 +102,7 @@
             "Continuous Current (A)": "44.0",
             "Continuous Power (W)": "766.0",
             "Enamel Type": "Polyimide",
+            "Insulation Class": "not published",
             "Max Winding Temperature (°C)": "240.0",
             "Link": "https://www.kdedirect.com/products/kde2315xf-2050"
         }
