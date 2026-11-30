@@ -18,10 +18,10 @@
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Insulation Class": "",
-    "Max Winding Temperature (°C)": "",
-    "IP Rating": "",
-    "Cooling": "",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "120.0",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -51,12 +51,12 @@
     "Link": "https://www.vertiq.co/23-06-g1",
     "Per-KV Values": {
         "220": {
-            "Internal Resistance (mΩ)": "4700.0",
-            "Price ($)": "130.48"
+            "Price ($)": "130.48",
+            "Internal Resistance (mΩ)": "4700.0"
         },
         "2200": {
-            "Internal Resistance (mΩ)": "38.0",
-            "Price ($)": "130.33"
+            "Price ($)": "130.33",
+            "Internal Resistance (mΩ)": "38.0"
         }
     }
 }
