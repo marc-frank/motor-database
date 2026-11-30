@@ -1,0 +1,53 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/9254943916062/Produktbild-IDX-70-M-Motor-Detail.jpg",
+    "Manufacturer": "maxon",
+    "Name": "IDX 70 M",
+    "Application": "Industrial",
+    "Price ($)": "1119.38",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "76.9",
+        "62.5"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "2295.0",
+    "Weight (excl. Cable) (g)": "2295.0",
+    "Cable length (mm)": "0.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "M23 6-pin N-coded (power), M12 17-pin A-coded (sensor)",
+    "Shaft Diameter (external) (mm)": "14.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "86.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "",
+    "Per-KV Values": {
+        "76.9": {
+            "Internal Resistance (mΩ)": "71.5",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-M-MOTOR/IDX70MA0STD4Y574B"
+        },
+        "62.5": {
+            "Internal Resistance (mΩ)": "97.5",
+            "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-M-MOTOR/IDX70MA0STD4Y595B"
+        }
+    }
+}
