@@ -465,6 +465,11 @@ main {
     color: var(--text);
 }
 
+.np {
+    color: var(--text-3);
+    font-size: 12px;
+}
+
 .stub .motor-name {
     font-weight: 500;
     color: var(--text-2);

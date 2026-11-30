@@ -6,6 +6,7 @@
 
     // Order and grouping of fields in the details panel. Anything not listed lands in "Other".
     var GROUPS = [
+        ["Use", ["Application"]],
         ["Stator", ["Stator Diameter (mm)", "Stator Height (mm)", "Stator Configuration", "Stator Material", "Stator Lamination Thickness (mm)", "Flux Direction"]],
         ["Electrical", ["KV (RPM/V)", "Internal Resistance (mΩ)", "Winding Type", "Enamel Type", "Magnet Type"]],
         ["Construction", ["Base Type", "Base Material", "Bell Type", "Bell Material"]],
@@ -17,7 +18,7 @@
     ];
 
     // Columns kept to the left of the spec columns, in this order.
-    var LEAD_KEYS = ["KV (RPM/V)", "Price ($)"];
+    var LEAD_KEYS = ["Application", "KV (RPM/V)", "Price ($)"];
 
     var MOTOR_ICON =
         '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4" stroke="currentColor" stroke-width="1.5"/></svg>';
@@ -38,6 +39,18 @@
 
     function filled(v) {
         return v != null && String(v).trim() !== "";
+    }
+
+    // "not published" means someone checked and the maker doesn't state it: shown, but treated as no value
+    // for sorting, number detection and range filters.
+    var NOT_PUBLISHED = "not published";
+
+    function isNP(v) {
+        return v != null && String(v).trim().toLowerCase() === NOT_PUBLISHED;
+    }
+
+    function known(v) {
+        return filled(v) && !isNP(v);
     }
 
     function num(v) {
@@ -124,17 +137,22 @@
 
     function rawColumn(key) {
         var parts = splitLabel(key);
-        var values = rows.map(function (r) { return r[key]; }).filter(filled);
+        var values = rows.map(function (r) { return r[key]; }).filter(known);
         var numeric = values.length > 0 && values.filter(isPureNumber).length / values.length >= 0.8;
         return {
             id: key,
             label: parts.label,
             unit: parts.unit,
             num: numeric,
+            // Blank and "not published" both sort last, whichever direction.
             value: function (r) {
-                return numeric ? num(r[key]) : filled(r[key]) ? String(r[key]).toLowerCase() : null;
+                return numeric ? num(r[key]) : known(r[key]) ? String(r[key]).toLowerCase() : null;
+            },
+            html: function (r) {
+                return isNP(r[key]) ? '<span class="np">' + NOT_PUBLISHED + "</span>" : esc(this.text(r));
             },
             text: function (r) {
+                if (isNP(r[key])) return NOT_PUBLISHED;
                 if (key === "Price ($)" && isPureNumber(r[key] || "")) return "$" + parseFloat(r[key]).toFixed(2);
                 return numeric ? fmtNum(r[key]) : filled(r[key]) ? String(r[key]) : "";
             },
@@ -770,7 +788,7 @@
             r._size = sizeOf(r);
             var w = num(r["Weight (incl. Cable) (g)"]);
             r._weight = w != null ? w : num(r["Weight (excl. Cable) (g)"]);
-            var n = specKeys.filter(function (k) { return filled(r[k]); }).length;
+            var n = specKeys.filter(function (k) { return known(r[k]); }).length;
             r._hasSpecs = filled(r.Name) || n >= 3 ? 1 : 0;
             // Global search looks at every field (except image/link URLs), plus "1950kv"-style KV.
             var hay = [r._name, r._size, filled(r["KV (RPM/V)"]) ? r["KV (RPM/V)"] + "kv" : ""];

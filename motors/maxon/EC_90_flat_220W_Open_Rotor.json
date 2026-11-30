@@ -1,0 +1,61 @@
+{
+    "Image": "https://www.maxongroup.com/medias/sys_master/root/8845989019678/EC-flat-90-607942-NEW.jpg",
+    "Manufacturer": "maxon",
+    "Name": "EC 90 flat 220 W Open Rotor",
+    "Application": "Industrial",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "134",
+        "86.8",
+        "44.1"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "Unibell",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "624.0",
+    "Weight (excl. Cable) (g)": "624.0",
+    "Cable length (mm)": "0.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "Molex 46015-0806",
+    "Shaft Diameter (external) (mm)": "10.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "65.0",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M5",
+    "Link": "",
+    "Per-KV Values": {
+        "134": {
+            "Internal Resistance (mΩ)": "213.0",
+            "Price ($)": "313.19",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607942"
+        },
+        "86.8": {
+            "Internal Resistance (mΩ)": "514.0",
+            "Price ($)": "313.19",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607943"
+        },
+        "44.1": {
+            "Internal Resistance (mΩ)": "2000.0",
+            "Price ($)": "313.19",
+            "Link": "https://www.maxongroup.com/maxon/view/product/607944"
+        }
+    }
+}

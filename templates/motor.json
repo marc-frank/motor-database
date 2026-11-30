@@ -2,6 +2,7 @@
     "Image": "https://www.examplemanufacturer.com/example-model/image.png",
     "Manufacturer": "Example Manufacturer",
     "Name": "Example Model 2205",
+    "Application": "FPV Drone",
     "Price ($)": "19.99",
     "Stator Diameter (mm)": "22.0",
     "Stator Height (mm)": "5.0",

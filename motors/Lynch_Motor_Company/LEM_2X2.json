@@ -1,0 +1,58 @@
+{
+    "Image": "https://www.lynchmotors.co.uk/sites/default/files/media/2024-01/LEM%202x2%20no%20background%202.png",
+    "Manufacturer": "Lynch Motor Company",
+    "Name": "LEM 2X2",
+    "Application": "Industrial, Electric Vehicle, Marine",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Axial",
+    "KV (RPM/V)": [
+        "45",
+        "60",
+        "81"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "Strip",
+    "Enamel Type": "not published",
+    "Base Type": "Naked Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "25000.0",
+    "Weight (excl. Cable) (g)": "25000.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "terminal tabs",
+    "Shaft Diameter (external) (mm)": "19.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "Clip",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.lynchmotors.co.uk/products/lynch-electric-motor-lem-2x2",
+    "Per-KV Values": {
+        "45": {
+            "Price ($)": "3499.99",
+            "Internal Resistance (mΩ)": "16.0"
+        },
+        "60": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "23.0"
+        },
+        "81": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "21.5"
+        }
+    }
+}
