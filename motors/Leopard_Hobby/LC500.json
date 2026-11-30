@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC500",
     "Application": "RC Helicopter",
-    "Price ($)": "72.99",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -32,19 +32,19 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
-    "Outer Diameter (mm)": "37.0",
-    "Length (mm)": "47.0",
+    "Outer Diameter (mm)": "37.4",
+    "Length (mm)": "49.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "175.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "bullet",
+    "Connector": "4.0mm bullet",
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
@@ -66,12 +66,14 @@
         "1720": {
             "Peak Power (W)": "1500.0",
             "Peak Current (A)": "80.0",
-            "Internal Resistance (mΩ)": "21.4"
+            "Internal Resistance (mΩ)": "21.4",
+            "Price ($)": "not published"
         },
         "1450": {
             "Peak Power (W)": "1400.0",
             "Peak Current (A)": "70.0",
-            "Internal Resistance (mΩ)": "28.2"
+            "Internal Resistance (mΩ)": "28.2",
+            "Price ($)": "23.99"
         }
     }
 }

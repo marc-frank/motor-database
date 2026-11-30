@@ -1,9 +1,9 @@
 {
-    "Image": "not published",
+    "Image": "https://cdn.asiatees.com/img/main/s1/leopard-hobby-lh-lbp365055y.jpg",
     "Manufacturer": "Leopard Hobby",
     "Name": "LBP3650",
     "Application": "RC Car, RC Boat",
-    "Price ($)": "not published",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -81,87 +81,104 @@
         "5400": {
             "Peak Current (A)": "115.0",
             "Internal Resistance (mΩ)": "4.3",
-            "Winding Type": "Delta (2.5D)"
+            "Winding Type": "Delta (2.5D)",
+            "Price ($)": "not published"
         },
         "4550": {
             "Peak Current (A)": "100.0",
             "Internal Resistance (mΩ)": "5.1",
-            "Winding Type": "Delta (3D)"
+            "Winding Type": "Delta (3D)",
+            "Price ($)": "not published"
         },
         "3900": {
             "Peak Current (A)": "86.0",
             "Internal Resistance (mΩ)": "7.5",
-            "Winding Type": "Delta (3.5D)"
+            "Winding Type": "Delta (3.5D)",
+            "Price ($)": "not published"
         },
         "3650": {
             "Peak Current (A)": "81.0",
             "Internal Resistance (mΩ)": "5.3",
-            "Winding Type": "Wye (2Y)"
+            "Winding Type": "Wye (2Y)",
+            "Price ($)": "not published"
         },
         "3430": {
             "Peak Current (A)": "76.0",
             "Internal Resistance (mΩ)": "8.1",
-            "Winding Type": "Delta (4D)"
+            "Winding Type": "Delta (4D)",
+            "Price ($)": "not published"
         },
         "3060": {
             "Peak Current (A)": "68.0",
             "Internal Resistance (mΩ)": "11.2",
-            "Winding Type": "Delta (4.5D)"
+            "Winding Type": "Delta (4.5D)",
+            "Price ($)": "not published"
         },
         "2930": {
             "Peak Current (A)": "65.0",
             "Internal Resistance (mΩ)": "10.1",
-            "Winding Type": "Wye (2.5Y)"
+            "Winding Type": "Wye (2.5Y)",
+            "Price ($)": "not published"
         },
         "2750": {
             "Peak Current (A)": "61.0",
             "Internal Resistance (mΩ)": "12.6",
-            "Winding Type": "Delta (5D)"
+            "Winding Type": "Delta (5D)",
+            "Price ($)": "not published"
         },
         "2500": {
             "Peak Current (A)": "54.0",
             "Internal Resistance (mΩ)": "16.2",
-            "Winding Type": "Delta (5.5D)"
+            "Winding Type": "Delta (5.5D)",
+            "Price ($)": "not published"
         },
         "2450": {
             "Peak Current (A)": "54.0",
             "Internal Resistance (mΩ)": "11.8",
-            "Winding Type": "Wye (3Y)"
+            "Winding Type": "Wye (3Y)",
+            "Price ($)": "not published"
         },
         "2290": {
             "Peak Current (A)": "50.0",
             "Internal Resistance (mΩ)": "17.8",
-            "Winding Type": "Delta (6D)"
+            "Winding Type": "Delta (6D)",
+            "Price ($)": "not published"
         },
         "2090": {
             "Peak Current (A)": "46.0",
             "Internal Resistance (mΩ)": "18.2",
-            "Winding Type": "Wye (3.5Y)"
+            "Winding Type": "Wye (3.5Y)",
+            "Price ($)": "not published"
         },
         "1840": {
             "Peak Current (A)": "40.0",
             "Internal Resistance (mΩ)": "21.2",
-            "Winding Type": "Wye (4Y)"
+            "Winding Type": "Wye (4Y)",
+            "Price ($)": "not published"
         },
         "1650": {
             "Peak Current (A)": "36.0",
             "Internal Resistance (mΩ)": "28.6",
-            "Winding Type": "Wye (4.5Y)"
+            "Winding Type": "Wye (4.5Y)",
+            "Price ($)": "not published"
         },
         "1480": {
             "Peak Current (A)": "32.0",
             "Internal Resistance (mΩ)": "31.8",
-            "Winding Type": "Wye (5Y)"
+            "Winding Type": "Wye (5Y)",
+            "Price ($)": "not published"
         },
         "1350": {
             "Peak Current (A)": "28.0",
             "Internal Resistance (mΩ)": "41.2",
-            "Winding Type": "Wye (5.5Y)"
+            "Winding Type": "Wye (5.5Y)",
+            "Price ($)": "31.25"
         },
         "1230": {
             "Peak Current (A)": "27.0",
             "Internal Resistance (mΩ)": "43.6",
-            "Winding Type": "Wye (6Y)"
+            "Winding Type": "Wye (6Y)",
+            "Price ($)": "not published"
         }
     }
 }

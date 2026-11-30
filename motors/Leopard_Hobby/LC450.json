@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC450",
     "Application": "RC Helicopter",
-    "Price ($)": "52.99",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -32,7 +32,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -44,7 +44,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "bullet",
+    "Connector": "3.5mm bullet",
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "3.175",
@@ -67,13 +67,15 @@
             "Cell Count (S)": "3-4",
             "Peak Power (W)": "460.0",
             "Peak Current (A)": "38.0",
-            "Internal Resistance (mΩ)": "25.8"
+            "Internal Resistance (mΩ)": "25.8",
+            "Price ($)": "15.99"
         },
         "3200": {
             "Cell Count (S)": "3-5",
             "Peak Power (W)": "450.0",
             "Peak Current (A)": "35.0",
-            "Internal Resistance (mΩ)": "28.0"
+            "Internal Resistance (mΩ)": "28.0",
+            "Price ($)": "not published"
         }
     }
 }
