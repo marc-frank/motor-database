@@ -19,7 +19,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,9 +52,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/0824b/",
     "Per-KV Values": {
         "5968": {
+            "Back-EMF Constant (V/krpm)": "0.168",
+            "Torque Constant (Nm/A)": "0.0016",
+            "Rated Torque (Nm)": "0.00089",
             "Internal Resistance (mΩ)": "2910.0"
         },
         "3183": {
+            "Back-EMF Constant (V/krpm)": "0.314",
+            "Torque Constant (Nm/A)": "0.003",
+            "Rated Torque (Nm)": "0.00086",
             "Internal Resistance (mΩ)": "10700.0"
         }
     }

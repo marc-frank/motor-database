@@ -19,7 +19,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,9 +52,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/2610b/",
     "Per-KV Values": {
         "1085": {
+            "Back-EMF Constant (V/krpm)": "0.922",
+            "Torque Constant (Nm/A)": "0.0088",
+            "Rated Torque (Nm)": "0.00287",
             "Internal Resistance (mΩ)": "6970.0"
         },
         "543": {
+            "Back-EMF Constant (V/krpm)": "1.842",
+            "Torque Constant (Nm/A)": "0.0176",
+            "Rated Torque (Nm)": "0.00285",
             "Internal Resistance (mΩ)": "28200.0"
         }
     }

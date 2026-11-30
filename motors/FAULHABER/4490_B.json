@@ -20,7 +20,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,12 +53,21 @@
     "Link": "https://www.faulhaber.com/en/products/series/4490b/",
     "Per-KV Values": {
         "395": {
+            "Back-EMF Constant (V/krpm)": "2.53",
+            "Torque Constant (Nm/A)": "0.0242",
+            "Rated Torque (Nm)": "0.148",
             "Internal Resistance (mΩ)": "220.0"
         },
         "283": {
+            "Back-EMF Constant (V/krpm)": "3.54",
+            "Torque Constant (Nm/A)": "0.0338",
+            "Rated Torque (Nm)": "0.139",
             "Internal Resistance (mΩ)": "440.0"
         },
         "220": {
+            "Back-EMF Constant (V/krpm)": "4.56",
+            "Torque Constant (Nm/A)": "0.0435",
+            "Rated Torque (Nm)": "0.137",
             "Internal Resistance (mΩ)": "700.0"
         }
     }

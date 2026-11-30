@@ -20,7 +20,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,12 +53,21 @@
     "Link": "https://www.faulhaber.com/en/products/series/2250bx4/",
     "Per-KV Values": {
         "502": {
+            "Back-EMF Constant (V/krpm)": "1.994",
+            "Torque Constant (Nm/A)": "0.019",
+            "Rated Torque (Nm)": "0.0262",
             "Internal Resistance (mΩ)": "1550.0"
         },
         "354": {
+            "Back-EMF Constant (V/krpm)": "2.825",
+            "Torque Constant (Nm/A)": "0.027",
+            "Rated Torque (Nm)": "0.0255",
             "Internal Resistance (mΩ)": "3170.0"
         },
         "255": {
+            "Back-EMF Constant (V/krpm)": "3.927",
+            "Torque Constant (Nm/A)": "0.0375",
+            "Rated Torque (Nm)": "0.0262",
             "Internal Resistance (mΩ)": "5900.0"
         }
     }

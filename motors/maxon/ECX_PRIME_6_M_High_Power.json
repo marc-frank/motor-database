@@ -15,11 +15,11 @@
         "6300",
         "3150"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "0.00058",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,10 +52,12 @@
     "Link": "",
     "Per-KV Values": {
         "6300": {
+            "Torque Constant (Nm/A)": "0.00152",
             "Internal Resistance (mΩ)": "2830.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX06-PRIME/ECXZ06M1KC50E2IL1Y474A"
         },
         "3150": {
+            "Torque Constant (Nm/A)": "0.00303",
             "Internal Resistance (mΩ)": "11300.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX06-PRIME/ECXZ06M1KC50E2IL1Y543A"
         }

@@ -19,7 +19,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,9 +52,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/1218b/",
     "Per-KV Values": {
         "5276": {
+            "Back-EMF Constant (V/krpm)": "0.19",
+            "Torque Constant (Nm/A)": "0.00181",
+            "Rated Torque (Nm)": "0.00096",
             "Internal Resistance (mΩ)": "3140.0"
         },
         "2721": {
+            "Back-EMF Constant (V/krpm)": "0.368",
+            "Torque Constant (Nm/A)": "0.00351",
+            "Rated Torque (Nm)": "0.00095",
             "Internal Resistance (mΩ)": "12000.0"
         }
     }

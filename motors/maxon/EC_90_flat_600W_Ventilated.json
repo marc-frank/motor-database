@@ -17,11 +17,11 @@
         "41.3",
         "33.4"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,6 +55,8 @@
     "Per-KV Values": {
         "117": {
             "Price ($)": "399.52",
+            "Torque Constant (Nm/A)": "0.0816",
+            "Rated Torque (Nm)": "1.61",
             "Internal Resistance (mΩ)": "96.8",
             "Cable length (mm)": "300.0",
             "Cable Gauge (AWG)": "14",
@@ -63,6 +65,8 @@
         },
         "70.2": {
             "Price ($)": "388.96",
+            "Torque Constant (Nm/A)": "0.136",
+            "Rated Torque (Nm)": "1.56",
             "Internal Resistance (mΩ)": "275.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
@@ -71,6 +75,8 @@
         },
         "41.3": {
             "Price ($)": "388.96",
+            "Torque Constant (Nm/A)": "0.231",
+            "Rated Torque (Nm)": "1.49",
             "Internal Resistance (mΩ)": "831.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",
@@ -79,6 +85,8 @@
         },
         "33.4": {
             "Price ($)": "388.96",
+            "Torque Constant (Nm/A)": "0.286",
+            "Rated Torque (Nm)": "1.5",
             "Internal Resistance (mΩ)": "1260.0",
             "Cable length (mm)": "0.0",
             "Cable Gauge (AWG)": "not published",

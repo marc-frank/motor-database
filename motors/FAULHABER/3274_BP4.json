@@ -22,7 +22,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,18 +55,33 @@
     "Link": "https://www.faulhaber.com/en/products/series/3274bp4/",
     "Per-KV Values": {
         "680": {
+            "Back-EMF Constant (V/krpm)": "1.47",
+            "Torque Constant (Nm/A)": "0.014",
+            "Rated Torque (Nm)": "0.158",
             "Internal Resistance (mΩ)": "63.0"
         },
         "465": {
+            "Back-EMF Constant (V/krpm)": "2.15",
+            "Torque Constant (Nm/A)": "0.0205",
+            "Rated Torque (Nm)": "0.153",
             "Internal Resistance (mΩ)": "139.0"
         },
         "340": {
+            "Back-EMF Constant (V/krpm)": "2.94",
+            "Torque Constant (Nm/A)": "0.0281",
+            "Rated Torque (Nm)": "0.158",
             "Internal Resistance (mΩ)": "253.0"
         },
         "233": {
+            "Back-EMF Constant (V/krpm)": "4.3",
+            "Torque Constant (Nm/A)": "0.0411",
+            "Rated Torque (Nm)": "0.153",
             "Internal Resistance (mΩ)": "557.0"
         },
         "170": {
+            "Back-EMF Constant (V/krpm)": "5.88",
+            "Torque Constant (Nm/A)": "0.0562",
+            "Rated Torque (Nm)": "0.158",
             "Internal Resistance (mΩ)": "1010.0"
         }
     }

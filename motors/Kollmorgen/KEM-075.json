@@ -16,7 +16,7 @@
         "14.1"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
@@ -52,9 +52,17 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/kollmorgen-essentials-servo-motors",
     "Per-KV Values": {
         "21.6": {
+            "Back-EMF Constant (V/krpm)": "46.4",
+            "Torque Constant (Nm/A)": "0.72",
+            "Rated Torque (Nm)": "2.74",
+            "Peak Torque (Nm)": "7.2",
             "Internal Resistance (mΩ)": "3280.0"
         },
         "14.1": {
+            "Back-EMF Constant (V/krpm)": "71.0",
+            "Torque Constant (Nm/A)": "1.1",
+            "Rated Torque (Nm)": "2.68",
+            "Peak Torque (Nm)": "7.0",
             "Internal Resistance (mΩ)": "8000.0"
         }
     }

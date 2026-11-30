@@ -16,11 +16,11 @@
         "873",
         "655"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,14 +53,20 @@
     "Link": "",
     "Per-KV Values": {
         "1310": {
+            "Torque Constant (Nm/A)": "0.00729",
+            "Rated Torque (Nm)": "0.0142",
             "Internal Resistance (mΩ)": "1020.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16M4KF50K2IL1Y497A"
         },
         "873": {
+            "Torque Constant (Nm/A)": "0.0109",
+            "Rated Torque (Nm)": "0.0142",
             "Internal Resistance (mΩ)": "2280.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16M4KF50K2IL1Y538A"
         },
         "655": {
+            "Torque Constant (Nm/A)": "0.0146",
+            "Rated Torque (Nm)": "0.0146",
             "Internal Resistance (mΩ)": "3830.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-PRIME/ECX16-PRIME/ECXZ16M4KF50K2IL1Y566A"
         }

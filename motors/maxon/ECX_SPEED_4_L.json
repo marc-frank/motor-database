@@ -15,11 +15,11 @@
         "14300",
         "5360"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,10 +52,14 @@
     "Link": "",
     "Per-KV Values": {
         "14300": {
+            "Torque Constant (Nm/A)": "0.00067",
+            "Rated Torque (Nm)": "0.00034",
             "Internal Resistance (mΩ)": "2420.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX04-SPEED/ECXZ04L1KF50N1IL1D456A"
         },
         "5360": {
+            "Torque Constant (Nm/A)": "0.00178",
+            "Rated Torque (Nm)": "0.000344",
             "Internal Resistance (mΩ)": "16400.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX04-SPEED/ECXZ04L1KF50N1IL1D554A"
         }

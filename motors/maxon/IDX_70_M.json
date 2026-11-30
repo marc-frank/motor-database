@@ -15,11 +15,11 @@
         "76.9",
         "62.5"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,10 +52,14 @@
     "Link": "",
     "Per-KV Values": {
         "76.9": {
+            "Torque Constant (Nm/A)": "0.124",
+            "Rated Torque (Nm)": "2.48",
             "Internal Resistance (mΩ)": "71.5",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-M-MOTOR/IDX70MA0STD4Y574B"
         },
         "62.5": {
+            "Torque Constant (Nm/A)": "0.153",
+            "Rated Torque (Nm)": "2.6",
             "Internal Resistance (mΩ)": "97.5",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/IDX-MOTOR/IDX-70-MOTOR/IDX-70-M-MOTOR/IDX70MA0STD4Y595B"
         }

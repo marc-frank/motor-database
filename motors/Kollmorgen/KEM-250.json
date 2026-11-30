@@ -16,10 +16,10 @@
         "10.3"
     ],
     "Back-EMF Constant (V/krpm)": "",
-    "Back-EMF Basis": "",
+    "Back-EMF Basis": "RMS",
     "Torque Constant (Nm/A)": "",
-    "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Rated Torque (Nm)": "10.1",
+    "Peak Torque (Nm)": "23.4",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "Insulation class F (155 °C)",
@@ -52,9 +52,13 @@
     "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/kollmorgen-essentials-servo-motors",
     "Per-KV Values": {
         "16.4": {
+            "Back-EMF Constant (V/krpm)": "61.0",
+            "Torque Constant (Nm/A)": "0.94",
             "Internal Resistance (mΩ)": "690.0"
         },
         "10.3": {
+            "Back-EMF Constant (V/krpm)": "97.0",
+            "Torque Constant (Nm/A)": "1.49",
             "Internal Resistance (mΩ)": "1720.0"
         }
     }

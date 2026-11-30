@@ -19,11 +19,11 @@
         "224",
         "129"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -56,26 +56,38 @@
     "Link": "",
     "Per-KV Values": {
         "364": {
+            "Torque Constant (Nm/A)": "0.0263",
+            "Rated Torque (Nm)": "0.311",
             "Internal Resistance (mΩ)": "143.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136210"
         },
         "210": {
+            "Torque Constant (Nm/A)": "0.0455",
+            "Rated Torque (Nm)": "0.331",
             "Internal Resistance (mΩ)": "430.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136207"
         },
         "291": {
+            "Torque Constant (Nm/A)": "0.0328",
+            "Rated Torque (Nm)": "0.312",
             "Internal Resistance (mΩ)": "206.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136211"
         },
         "168": {
+            "Torque Constant (Nm/A)": "0.0569",
+            "Rated Torque (Nm)": "0.341",
             "Internal Resistance (mΩ)": "617.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136208"
         },
         "224": {
+            "Torque Constant (Nm/A)": "0.0427",
+            "Rated Torque (Nm)": "0.316",
             "Internal Resistance (mΩ)": "336.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136212"
         },
         "129": {
+            "Torque Constant (Nm/A)": "0.0739",
+            "Rated Torque (Nm)": "0.35",
             "Internal Resistance (mΩ)": "991.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/136209"
         }

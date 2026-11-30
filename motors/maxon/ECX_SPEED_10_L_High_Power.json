@@ -16,11 +16,11 @@
         "2360",
         "1570"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -53,14 +53,20 @@
     "Link": "",
     "Per-KV Values": {
         "4720": {
+            "Torque Constant (Nm/A)": "0.00202",
+            "Rated Torque (Nm)": "0.00334",
             "Internal Resistance (mΩ)": "666.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX10-SPEED/ECXZ10L1KF50N1IL1D443A"
         },
         "2360": {
+            "Torque Constant (Nm/A)": "0.00405",
+            "Rated Torque (Nm)": "0.00331",
             "Internal Resistance (mΩ)": "2270.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX10-SPEED/ECXZ10L1KF50N1IL1D512A"
         },
         "1570": {
+            "Torque Constant (Nm/A)": "0.00607",
+            "Rated Torque (Nm)": "0.00338",
             "Internal Resistance (mΩ)": "4740.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ECX/ECX-SPEED/ECX10-SPEED/ECXZ10L1KF50N1IL1D553A"
         }

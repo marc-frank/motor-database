@@ -18,11 +18,11 @@
         "526",
         "352"
     ],
-    "Back-EMF Constant (V/krpm)": "",
+    "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -55,22 +55,32 @@
     "Link": "",
     "Per-KV Values": {
         "1990": {
+            "Torque Constant (Nm/A)": "0.00481",
+            "Rated Torque (Nm)": "0.0105",
             "Internal Resistance (mΩ)": "963.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283837"
         },
         "1060": {
+            "Torque Constant (Nm/A)": "0.00902",
+            "Rated Torque (Nm)": "0.0102",
             "Internal Resistance (mΩ)": "3460.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283838"
         },
         "701": {
+            "Torque Constant (Nm/A)": "0.0136",
+            "Rated Torque (Nm)": "0.0109",
             "Internal Resistance (mΩ)": "6930.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283839"
         },
         "526": {
+            "Torque Constant (Nm/A)": "0.0181",
+            "Rated Torque (Nm)": "0.0108",
             "Internal Resistance (mΩ)": "12400.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/motor/ecmotor/ecmax/ecmax22/283840"
         },
         "352": {
+            "Torque Constant (Nm/A)": "0.0272",
+            "Rated Torque (Nm)": "0.0106",
             "Internal Resistance (mΩ)": "28700.0",
             "Link": "https://www.maxongroup.com/maxon/view/product/283841"
         }

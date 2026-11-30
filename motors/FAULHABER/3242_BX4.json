@@ -23,7 +23,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -56,21 +56,39 @@
     "Link": "https://www.faulhaber.com/en/products/series/3242bx4/",
     "Per-KV Values": {
         "461": {
+            "Back-EMF Constant (V/krpm)": "2.168",
+            "Torque Constant (Nm/A)": "0.0207",
+            "Rated Torque (Nm)": "0.0418",
             "Internal Resistance (mΩ)": "920.0"
         },
         "304": {
+            "Back-EMF Constant (V/krpm)": "3.285",
+            "Torque Constant (Nm/A)": "0.0314",
+            "Rated Torque (Nm)": "0.043",
             "Internal Resistance (mΩ)": "2010.0"
         },
         "231": {
+            "Back-EMF Constant (V/krpm)": "4.335",
+            "Torque Constant (Nm/A)": "0.0414",
+            "Rated Torque (Nm)": "0.0418",
             "Internal Resistance (mΩ)": "3670.0"
         },
         "152": {
+            "Back-EMF Constant (V/krpm)": "6.571",
+            "Torque Constant (Nm/A)": "0.0628",
+            "Rated Torque (Nm)": "0.0407",
             "Internal Resistance (mΩ)": "8960.0"
         },
         "130": {
+            "Back-EMF Constant (V/krpm)": "7.666",
+            "Torque Constant (Nm/A)": "0.0731",
+            "Rated Torque (Nm)": "0.0416",
             "Internal Resistance (mΩ)": "11700.0"
         },
         "114": {
+            "Back-EMF Constant (V/krpm)": "8.762",
+            "Torque Constant (Nm/A)": "0.0837",
+            "Rated Torque (Nm)": "0.0418",
             "Internal Resistance (mΩ)": "15100.0"
         }
     }

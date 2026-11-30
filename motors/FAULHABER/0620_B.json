@@ -19,7 +19,7 @@
     "Back-EMF Basis": "",
     "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
-    "Peak Torque (Nm)": "",
+    "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -52,9 +52,15 @@
     "Link": "https://www.faulhaber.com/en/products/series/0620b/",
     "Per-KV Values": {
         "8761": {
+            "Back-EMF Constant (V/krpm)": "0.114",
+            "Torque Constant (Nm/A)": "0.00109",
+            "Rated Torque (Nm)": "0.00028",
             "Internal Resistance (mΩ)": "8800.0"
         },
         "3386": {
+            "Back-EMF Constant (V/krpm)": "0.295",
+            "Torque Constant (Nm/A)": "0.00282",
+            "Rated Torque (Nm)": "0.0003",
             "Internal Resistance (mΩ)": "60200.0"
         }
     }
