@@ -1,0 +1,95 @@
+{
+    "Image": "",
+    "Manufacturer": "Kyosho",
+    "Name": "Le Mans Gold Brushless",
+    "Application": "RC Car",
+    "Price ($)": "68.91",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "9100",
+        "6500",
+        "5600",
+        "3100",
+        "2450",
+        "1950"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "not published",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "not published",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "",
+    "Per-KV Values": {
+        "9100": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37012_37012_pc1_l_1.jpg",
+            "Link": "https://rc.kyosho.com/en/37012.html"
+        },
+        "6500": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37013.jpg",
+            "Link": "https://rc.kyosho.com/en/37013.html"
+        },
+        "5600": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37014.jpg",
+            "Link": "https://rc.kyosho.com/en/37014.html"
+        },
+        "3100": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37015.jpg",
+            "Link": "https://rc.kyosho.com/en/37015.html"
+        },
+        "2450": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37016.jpg",
+            "Link": "https://rc.kyosho.com/en/37016.html"
+        },
+        "1950": {
+            "Image": "https://rc.kyosho.com/media/catalog/product/cache/27162257d5f8063149617d88ac944f4c/3/7/37017.jpg",
+            "Link": "https://rc.kyosho.com/en/37017.html"
+        }
+    }
+}
