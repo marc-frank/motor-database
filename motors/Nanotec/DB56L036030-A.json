@@ -34,8 +34,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "47.14, 47.14",
-    "Number of Mounting Screws": "4",
-    "Mounting Screw Thread": "Unthreaded",
+    "Mounting Pattern Diameter (mm)": "47.14, 38.88",
+    "Number of Mounting Screws": "4, 4",
+    "Mounting Screw Thread": "Unthreaded, M4",
     "Link": "https://www.nanotec.com/eu/en/products/2370-db56l036030-a"
 }
