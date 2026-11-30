@@ -18,10 +18,10 @@
     "Internal Resistance (mΩ)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
-    "Insulation Class": "",
+    "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "240.0",
-    "IP Rating": "",
-    "Cooling": "",
+    "IP Rating": "not published",
+    "Cooling": "not published",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "Unibell",
@@ -55,8 +55,8 @@
             "Weight (incl. Cable) (g)": "17.5"
         },
         "2900": {
-            "Weight (incl. Cable) (g)": "18.0",
-            "Internal Resistance (mΩ)": "90.0"
+            "Internal Resistance (mΩ)": "90.0",
+            "Weight (incl. Cable) (g)": "18.0"
         }
     }
 }
