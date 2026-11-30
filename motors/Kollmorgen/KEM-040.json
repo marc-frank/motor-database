@@ -1,0 +1,51 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/2025-09/Kollmorgen%20Essentials%20Motor_trns.png",
+    "Manufacturer": "Kollmorgen",
+    "Name": "Kollmorgen Essentials KEM-xV040",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "27.3",
+        "16.1"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class F (155 °C)",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "1480.0",
+    "Weight (excl. Cable) (g)": "1480.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "SpeedTec M23 (single rotatable IP65, power + brake + feedback)",
+    "Shaft Diameter (external) (mm)": "14.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "70.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/kollmorgen-essentials-servo-motors",
+    "Per-KV Values": {
+        "27.3": {
+            "Internal Resistance (mΩ)": "7000.0"
+        },
+        "16.1": {
+            "Internal Resistance (mΩ)": "20800.0"
+        }
+    }
+}

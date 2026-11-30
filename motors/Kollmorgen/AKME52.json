@@ -1,0 +1,67 @@
+{
+    "Image": "https://www.kollmorgen.cn/sites/default/files/2026-02/Kollmorgen%20AKME%20IECEx%20ATEX%20Servo%20Motor_ed.png",
+    "Manufacturer": "Kollmorgen",
+    "Name": "AKME52",
+    "Application": "Industrial",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5.6",
+        "8.7",
+        "10.8",
+        "16.6",
+        "20.7",
+        "23.6"
+    ],
+    "Internal Resistance (mΩ)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "Insulation class F (155 °C)",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Weight (incl. Cable) (g)": "5800.0",
+    "Weight (excl. Cable) (g)": "5800.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "M23 IP67 (single hybrid or dual, 90°, motor-mounted)",
+    "Shaft Diameter (external) (mm)": "24.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "130.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
+    "Link": "https://www.kollmorgen.com/en-us/products/motors/servo/akme-hazardous-location-motor",
+    "Per-KV Values": {
+        "5.6": {
+            "Internal Resistance (mΩ)": "9000.0"
+        },
+        "8.7": {
+            "Internal Resistance (mΩ)": "3700.0"
+        },
+        "10.8": {
+            "Internal Resistance (mΩ)": "2350.0"
+        },
+        "16.6": {
+            "Internal Resistance (mΩ)": "960.0"
+        },
+        "20.7": {
+            "Internal Resistance (mΩ)": "610.0"
+        },
+        "23.6": {
+            "Internal Resistance (mΩ)": "490.0"
+        }
+    }
+}
