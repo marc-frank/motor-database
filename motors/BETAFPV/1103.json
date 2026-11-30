@@ -32,8 +32,8 @@
     "Cable length (mm)": "",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST-1.25",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -51,24 +51,24 @@
     "Link": "https://betafpv.com/collections/brushless-motors/products/1103-brushless-motors",
     "Per-KV Values": {
         "8000": {
+            "Price ($)": "10.00",
             "Weight (incl. Cable) (g)": "3.8",
-            "Cable length (mm)": "35",
-            "Price ($)": "10.00"
+            "Cable length (mm)": "35"
         },
         "11000": {
+            "Price ($)": "10.00",
             "Weight (incl. Cable) (g)": "3.3",
-            "Cable length (mm)": "32",
-            "Price ($)": "10.00"
+            "Cable length (mm)": "32"
         },
         "15000": {
+            "Price ($)": "10.00",
             "Weight (incl. Cable) (g)": "3.7",
-            "Cable length (mm)": "45",
-            "Price ($)": "10.00"
+            "Cable length (mm)": "45"
         },
         "8500": {
+            "Price ($)": "6.00",
             "Weight (incl. Cable) (g)": "not published",
-            "Cable length (mm)": "not published",
-            "Price ($)": "6.00"
+            "Cable length (mm)": "not published"
         }
     }
 }

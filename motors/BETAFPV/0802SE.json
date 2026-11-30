@@ -31,8 +31,8 @@
     "Cable length (mm)": "35",
     "Cable Gauge (AWG)": "30",
     "Connector": "JST-1.25",
-    "Sensors": "",
-    "Integrated Controller": "",
+    "Sensors": "none",
+    "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
@@ -50,16 +50,16 @@
     "Link": "https://betafpv.com/products/0802se-22000kv-brushless-motors",
     "Per-KV Values": {
         "19500": {
-            "Weight (incl. Cable) (g)": "1.83",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Weight (incl. Cable) (g)": "1.83"
         },
         "23000": {
-            "Weight (incl. Cable) (g)": "1.8",
-            "Price ($)": "9.75"
+            "Price ($)": "9.75",
+            "Weight (incl. Cable) (g)": "1.8"
         },
         "22000": {
-            "Weight (incl. Cable) (g)": "not published",
-            "Price ($)": "7.00"
+            "Price ($)": "7.00",
+            "Weight (incl. Cable) (g)": "not published"
         }
     }
 }
