@@ -23,7 +23,7 @@
     "Rated Voltage (V)": "not published",
     "Cell Count (S)": "not published",
     "Continuous Current (A)": "not published",
-    "Peak Current (A)": "not published",
+    "Peak Current (A)": "60.0",
     "Continuous Power (W)": "not published",
     "Peak Power (W)": "1100.0",
     "Winding Type": "not published",

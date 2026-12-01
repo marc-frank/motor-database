@@ -26,7 +26,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "not published",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "",
     "Continuous Power (W)": "not published",
@@ -36,7 +36,7 @@
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
-    "Cooling": "not published",
+    "Cooling": "Air",
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
@@ -71,37 +71,43 @@
             "Internal Resistance (mΩ)": "22.5",
             "Peak Current (A)": "75.0",
             "Peak Power (W)": "2800.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1130-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1130-kv",
+            "Cell Count (S)": "12"
         },
         "1340": {
             "Internal Resistance (mΩ)": "17.5",
             "Peak Current (A)": "120.0",
             "Peak Power (W)": "4100.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1340-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1340-kv",
+            "Cell Count (S)": "12"
         },
         "1500": {
             "Internal Resistance (mΩ)": "13.0",
             "Peak Current (A)": "120.0",
             "Peak Power (W)": "3500.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1500-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1500-kv",
+            "Cell Count (S)": "not published"
         },
         "1600": {
             "Internal Resistance (mΩ)": "12.0",
             "Peak Current (A)": "100.0",
             "Peak Power (W)": "2300.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1600-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-1600-kv",
+            "Cell Count (S)": "not published"
         },
         "2250": {
             "Internal Resistance (mΩ)": "6.2",
             "Peak Current (A)": "120.0",
             "Peak Power (W)": "2100.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-2250-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-2250-kv",
+            "Cell Count (S)": "not published"
         },
         "2670": {
             "Internal Resistance (mΩ)": "4.6",
             "Peak Current (A)": "120.0",
             "Peak Power (W)": "1900.0",
-            "Link": "https://shop.wemotec.com/HET-650-68-Motor-2670-kv"
+            "Link": "https://shop.wemotec.com/HET-650-68-Motor-2670-kv",
+            "Cell Count (S)": "not published"
         }
     }
 }
