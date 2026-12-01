@@ -39,7 +39,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "",
     "Length (mm)": "",
-    "Overall Length (mm)": "not published",
+    "Overall Length (mm)": "",
     "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -70,6 +70,7 @@
             "Peak Current (A)": "28.0",
             "Outer Diameter (mm)": "34.7",
             "Length (mm)": "36.9",
+            "Overall Length (mm)": "not published",
             "Weight (incl. Cable) (g)": "80.0",
             "Link": "https://www.modellsport.gr/index.php?main_page=product_info&products_id=7964&language=en"
         },
@@ -78,8 +79,9 @@
             "Price ($)": "23.97",
             "Internal Resistance (mΩ)": "60.0",
             "Peak Current (A)": "22.0",
-            "Outer Diameter (mm)": "not published",
+            "Outer Diameter (mm)": "35.0",
             "Length (mm)": "not published",
+            "Overall Length (mm)": "51.0",
             "Weight (incl. Cable) (g)": "81.0",
             "Link": "https://www.modellsport.gr/index.php?main_page=product_info&products_id=7975&language=en"
         }
