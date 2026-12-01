@@ -40,7 +40,7 @@
     "Outer Diameter (mm)": "37.2",
     "Length (mm)": "25.7",
     "Overall Length (mm)": "not published",
-    "Weight (incl. Cable) (g)": "76.0",
+    "Weight (incl. Cable) (g)": "",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
@@ -65,11 +65,13 @@
     "Per-KV Values": {
         "1440": {
             "Peak Power (W)": "360.0",
-            "Internal Resistance (mΩ)": "37.8"
+            "Internal Resistance (mΩ)": "37.8",
+            "Weight (incl. Cable) (g)": "76.0"
         },
         "1180": {
             "Peak Power (W)": "300.0",
-            "Internal Resistance (mΩ)": "55.4"
+            "Internal Resistance (mΩ)": "55.4",
+            "Weight (incl. Cable) (g)": "75.0"
         }
     }
 }
