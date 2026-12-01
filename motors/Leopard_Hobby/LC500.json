@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC500",
     "Application": "RC Helicopter",
-    "Price ($)": "",
+    "Price ($)": "72.99",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -66,14 +66,12 @@
         "1720": {
             "Peak Power (W)": "1500.0",
             "Peak Current (A)": "80.0",
-            "Internal Resistance (mΩ)": "21.4",
-            "Price ($)": "not published"
+            "Internal Resistance (mΩ)": "21.4"
         },
         "1450": {
             "Peak Power (W)": "1400.0",
             "Peak Current (A)": "70.0",
-            "Internal Resistance (mΩ)": "28.2",
-            "Price ($)": "23.99"
+            "Internal Resistance (mΩ)": "28.2"
         }
     }
 }
