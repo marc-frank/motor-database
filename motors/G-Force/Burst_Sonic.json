@@ -1,0 +1,105 @@
+{
+    "Image": "https://www.gforce-hobby.jp/products/image/G0360/G0360-004.jpg",
+    "Manufacturer": "G-Force",
+    "Name": "Burst Sonic",
+    "Application": "RC Car",
+    "Price ($)": "82.00",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "6850",
+        "6050",
+        "5250",
+        "4800",
+        "4500",
+        "3500",
+        "2750",
+        "2250"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "Air",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "not published",
+    "Length (mm)": "not published",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "not published",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "not published",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (internal) (mm)": "3.175",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "9.525",
+    "Bearing Inner Diameter": "3.175",
+    "Bearing Thickness": "3.967",
+    "Magnet Type": "Sintered",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "not published",
+    "Link": "https://www.gforce-hobby.jp/products/G0360.html",
+    "Per-KV Values": {
+        "6850": {
+            "Internal Resistance (mΩ)": "4.9",
+            "Peak Power (W)": "1000.0"
+        },
+        "6050": {
+            "Internal Resistance (mΩ)": "6.45",
+            "Peak Power (W)": "940.0"
+        },
+        "5250": {
+            "Internal Resistance (mΩ)": "8.3",
+            "Peak Power (W)": "850.0"
+        },
+        "4800": {
+            "Internal Resistance (mΩ)": "10.60",
+            "Peak Power (W)": "697.0"
+        },
+        "4500": {
+            "Internal Resistance (mΩ)": "15.77",
+            "Peak Power (W)": "630.0"
+        },
+        "3500": {
+            "Internal Resistance (mΩ)": "25.56",
+            "Peak Power (W)": "495.0"
+        },
+        "2750": {
+            "Internal Resistance (mΩ)": "42.05",
+            "Peak Power (W)": "352.0"
+        },
+        "2250": {
+            "Internal Resistance (mΩ)": "65.76",
+            "Peak Power (W)": "268.0"
+        }
+    }
+}
