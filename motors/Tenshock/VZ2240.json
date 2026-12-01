@@ -1,0 +1,142 @@
+{
+    "Image": "https://images-oss.2cshop.com/upload/customer_8775/upload/20220920/c6c1f68a60d23f087834b5d44b493a2e.jpg",
+    "Manufacturer": "Tenshock",
+    "Name": "VZ2240",
+    "Application": "RC Boat",
+    "Price ($)": "133.99",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "9N6P",
+    "Pole Count": "6",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5100",
+        "3830",
+        "3180",
+        "2580",
+        "2260",
+        "1930",
+        "1770",
+        "1600",
+        "1080",
+        "890",
+        "730"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "Aluminium",
+    "Outer Diameter (mm)": "38.0",
+    "Length (mm)": "60.5",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.tenshock.com/products/vz2240brushlessmotor.html",
+    "Per-KV Values": {
+        "5100": {
+            "Internal Resistance (mΩ)": "1.8",
+            "Peak Current (A)": "220.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "3830": {
+            "Internal Resistance (mΩ)": "3.1",
+            "Peak Current (A)": "175.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "3180": {
+            "Internal Resistance (mΩ)": "4.2",
+            "Peak Current (A)": "140.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "2580": {
+            "Internal Resistance (mΩ)": "5.8",
+            "Peak Current (A)": "120.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "2260": {
+            "Internal Resistance (mΩ)": "7.8",
+            "Peak Current (A)": "100.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "1930": {
+            "Internal Resistance (mΩ)": "9.9",
+            "Peak Current (A)": "88.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "1770": {
+            "Internal Resistance (mΩ)": "12.0",
+            "Peak Current (A)": "80.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "1600": {
+            "Internal Resistance (mΩ)": "14.5",
+            "Peak Current (A)": "72.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "1080": {
+            "Internal Resistance (mΩ)": "31.8",
+            "Peak Current (A)": "46.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "890": {
+            "Internal Resistance (mΩ)": "44.0",
+            "Peak Current (A)": "38.0",
+            "Peak Power (W)": "2200.0",
+            "Weight (incl. Cable) (g)": "292.0"
+        },
+        "730": {
+            "Internal Resistance (mΩ)": "not published",
+            "Peak Current (A)": "not published",
+            "Peak Power (W)": "not published",
+            "Weight (incl. Cable) (g)": "not published"
+        }
+    }
+}
