@@ -48,7 +48,7 @@
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
-    "Shaft Type": "not published",
+    "Shaft Type": "Solid",
     "Shaft Material": "not published",
     "Shaft Retention": "not published",
     "Gear Ratio": "1:1",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "9.0, 9.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M2",
     "Link": "https://4-max.co.uk/ppom-1413-3800.htm"
 }
