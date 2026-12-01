@@ -21,16 +21,16 @@
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "not published",
+    "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "not published",
-    "Peak Current (A)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -46,12 +46,12 @@
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "87.0",
     "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "not published",
-    "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
-    "Sensors": "not published",
+    "Cable length (mm)": "260.0",
+    "Cable Gauge (AWG)": "24",
+    "Connector": "Molex 51021-0500 (Hall)",
+    "Sensors": "Hall",
     "Integrated Controller": "none",
-    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (external) (mm)": "3.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",
     "Shaft Material": "not published",
@@ -62,46 +62,76 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "12.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M2",
     "Link": "https://www.x-teamrc.com/product/high-temp-coreless-bldc-motor-xt-bl2051ae-1221-12v/",
     "Per-KV Values": {
         "1717": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.014",
             "Continuous Power (W)": "27.0",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.131",
+            "Internal Resistance (mΩ)": "500.0",
+            "Torque Constant (Nm/A)": "0.0055",
+            "Peak Current (A)": "24.0",
+            "Peak Power (W)": "70.5",
+            "Continuous Current (A)": "2.8"
         },
         "1305.8": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0145",
             "Continuous Power (W)": "20.3",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.098",
+            "Internal Resistance (mΩ)": "870.0",
+            "Torque Constant (Nm/A)": "0.0072",
+            "Peak Current (A)": "13.793",
+            "Peak Power (W)": "40.3",
+            "Continuous Current (A)": "2.2"
         },
         "1075": {
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.0106",
             "Continuous Power (W)": "26.9",
-            "Peak Torque (Nm)": "0.169"
+            "Peak Torque (Nm)": "0.169",
+            "Internal Resistance (mΩ)": "1240.0",
+            "Torque Constant (Nm/A)": "0.0088",
+            "Peak Current (A)": "19.355",
+            "Peak Power (W)": "114.3",
+            "Continuous Current (A)": "1.36"
         },
         "891.7": {
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.012",
             "Continuous Power (W)": "24.4",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.13",
+            "Internal Resistance (mΩ)": "1940.0",
+            "Torque Constant (Nm/A)": "0.0106",
+            "Peak Current (A)": "12.371",
+            "Peak Power (W)": "72.7",
+            "Continuous Current (A)": "1.26"
         },
         "536": {
             "Rated Voltage (V)": "36.0",
             "Rated Torque (Nm)": "0.0148",
             "Continuous Power (W)": "26.6",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.137",
+            "Internal Resistance (mΩ)": "4600.0",
+            "Torque Constant (Nm/A)": "0.0177",
+            "Peak Current (A)": "7.826",
+            "Peak Power (W)": "69.3",
+            "Continuous Current (A)": "0.9"
         },
         "688.4": {
             "Rated Voltage (V)": "36.0",
             "Rated Torque (Nm)": "0.012",
             "Continuous Power (W)": "28.7",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.159",
+            "Internal Resistance (mΩ)": "3100.0",
+            "Torque Constant (Nm/A)": "0.0138",
+            "Peak Current (A)": "11.613",
+            "Peak Power (W)": "102.9",
+            "Continuous Current (A)": "0.96"
         }
     }
 }
