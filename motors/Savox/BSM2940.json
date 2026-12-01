@@ -9,7 +9,7 @@
     "Stator Configuration": "12N10P",
     "Pole Count": "10",
     "Stator Material": "not published",
-    "Stator Lamination Thickness (mm)": "0.02",
+    "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "3500"
