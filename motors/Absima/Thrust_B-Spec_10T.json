@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.lindinger.at/media/3a/14/7a/1633073412/9787558.JPG",
     "Manufacturer": "Absima",
     "Name": "Thrust B-Spec 10T",
     "Application": "RC Car",
@@ -43,7 +43,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
+    "Connector": "bullet",
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "3.18",

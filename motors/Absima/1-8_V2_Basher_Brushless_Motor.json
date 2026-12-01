@@ -22,7 +22,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
@@ -64,13 +64,11 @@
     "Link": "",
     "Per-KV Values": {
         "2300": {
-            "Cell Count (S)": "4",
-            "Price ($)": "109.81",
+            "Price ($)": "130.67",
             "Link": "https://www.absima.shop/Ersatzteile-Tuningteile/Absima-Ersatz-Tuningteile/1-8-Buggy-Truggy-Truck/2300KV-Motor.htm?a=article&ProdNr=1330401&p=21624"
         },
         "2100": {
-            "Cell Count (S)": "6",
-            "Price ($)": "118.96",
+            "Price ($)": "141.57",
             "Link": "https://www.absima.shop/Ersatzteile-Tuningteile/Absima-Ersatz-Tuningteile/1-8-Buggy-Truggy-Truck/2100KV-Motor.htm?a=article&ProdNr=1330403&p=21624"
         }
     }
