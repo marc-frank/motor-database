@@ -20,14 +20,14 @@
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
-    "Torque Constant (Nm/A)": "not published",
+    "Torque Constant (Nm/A)": "",
     "Rated Torque (Nm)": "",
     "Peak Torque (Nm)": "",
-    "Internal Resistance (mΩ)": "not published",
+    "Internal Resistance (mΩ)": "",
     "Rated Voltage (V)": "",
     "Cell Count (S)": "not published",
-    "Continuous Current (A)": "not published",
-    "Peak Current (A)": "not published",
+    "Continuous Current (A)": "",
+    "Peak Current (A)": "",
     "Continuous Power (W)": "",
     "Peak Power (W)": "not published",
     "Winding Type": "not published",
@@ -45,12 +45,12 @@
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "31.0",
     "Weight (excl. Cable) (g)": "not published",
-    "Cable length (mm)": "not published",
-    "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
-    "Sensors": "not published",
+    "Cable length (mm)": "260.0",
+    "Cable Gauge (AWG)": "26",
+    "Connector": "Molex 51021-0500 (Hall)",
+    "Sensors": "Hall",
     "Integrated Controller": "none",
-    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (external) (mm)": "2.0",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "not published",
     "Shaft Material": "not published",
@@ -61,40 +61,60 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "10.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M2",
     "Link": "https://www.x-teamrc.com/product/high-temp-coreless-bldc-motor-xt-bl1624ae-0514-4-5v/",
     "Per-KV Values": {
         "3011.1": {
             "Rated Voltage (V)": "4.5",
             "Rated Torque (Nm)": "0.0025",
             "Continuous Power (W)": "3.8",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.006",
+            "Internal Resistance (mΩ)": "2100.0",
+            "Torque Constant (Nm/A)": "0.0029",
+            "Peak Current (A)": "2.143",
+            "Continuous Current (A)": "1.0"
         },
         "2349.7": {
             "Rated Voltage (V)": "6.0",
             "Rated Torque (Nm)": "0.0025",
             "Continuous Power (W)": "4.0",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.006",
+            "Internal Resistance (mΩ)": "3500.0",
+            "Torque Constant (Nm/A)": "0.0038",
+            "Peak Current (A)": "1.714",
+            "Continuous Current (A)": "0.78"
         },
         "1505.6": {
             "Rated Voltage (V)": "9.0",
             "Rated Torque (Nm)": "0.0025",
             "Continuous Power (W)": "4.0",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.006",
+            "Internal Resistance (mΩ)": "8100.0",
+            "Torque Constant (Nm/A)": "0.0059",
+            "Peak Current (A)": "1.111",
+            "Continuous Current (A)": "0.5"
         },
         "1118.8": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0025",
             "Continuous Power (W)": "4.5",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.006",
+            "Internal Resistance (mΩ)": "14500.0",
+            "Torque Constant (Nm/A)": "0.0079",
+            "Peak Current (A)": "0.828",
+            "Continuous Current (A)": "0.38"
         },
         "1233.3": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0026",
             "Continuous Power (W)": "4.8",
-            "Peak Torque (Nm)": "0.007"
+            "Peak Torque (Nm)": "0.007",
+            "Internal Resistance (mΩ)": "11500.0",
+            "Torque Constant (Nm/A)": "0.0073",
+            "Peak Current (A)": "1.043",
+            "Continuous Current (A)": "0.42"
         }
     }
 }
