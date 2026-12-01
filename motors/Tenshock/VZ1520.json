@@ -1,0 +1,125 @@
+{
+    "Image": "https://images-oss.2cshop.com/upload/customer_8775/upload/20220920/13deb57b78520b97cb00c4f3bf7ad86a.jpg",
+    "Manufacturer": "Tenshock",
+    "Name": "VZ1520",
+    "Application": "RC Boat",
+    "Price ($)": "73.99",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "6N4P",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "6080",
+        "5350",
+        "4750",
+        "4270",
+        "3880",
+        "3560",
+        "3330",
+        "3090",
+        "2700",
+        "2550",
+        "2410",
+        "2170"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "650.0",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "Aluminium",
+    "Outer Diameter (mm)": "29.0",
+    "Length (mm)": "38.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "105.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "4.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "19.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.tenshock.com/products/vz1520brushlessmotor.html",
+    "Per-KV Values": {
+        "6080": {
+            "Internal Resistance (mΩ)": "6.5",
+            "Peak Current (A)": "100.0"
+        },
+        "5350": {
+            "Internal Resistance (mΩ)": "8.0",
+            "Peak Current (A)": "85.0"
+        },
+        "4750": {
+            "Internal Resistance (mΩ)": "9.7",
+            "Peak Current (A)": "70.0"
+        },
+        "4270": {
+            "Internal Resistance (mΩ)": "12.0",
+            "Peak Current (A)": "65.0"
+        },
+        "3880": {
+            "Internal Resistance (mΩ)": "14.0",
+            "Peak Current (A)": "60.0"
+        },
+        "3560": {
+            "Internal Resistance (mΩ)": "17.0",
+            "Peak Current (A)": "55.0"
+        },
+        "3330": {
+            "Internal Resistance (mΩ)": "19.2",
+            "Peak Current (A)": "50.0"
+        },
+        "3090": {
+            "Internal Resistance (mΩ)": "23.0",
+            "Peak Current (A)": "45.0"
+        },
+        "2700": {
+            "Internal Resistance (mΩ)": "28.0",
+            "Peak Current (A)": "40.0"
+        },
+        "2550": {
+            "Internal Resistance (mΩ)": "32.0",
+            "Peak Current (A)": "37.0"
+        },
+        "2410": {
+            "Internal Resistance (mΩ)": "35.0",
+            "Peak Current (A)": "35.0"
+        },
+        "2170": {
+            "Internal Resistance (mΩ)": "44.3",
+            "Peak Current (A)": "30.0"
+        }
+    }
+}
