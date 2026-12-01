@@ -3,7 +3,7 @@
     "Manufacturer": "Goosky",
     "Name": "E2 Tail Motor (GT050016)",
     "Application": "RC Helicopter",
-    "Price ($)": "26.08",
+    "Price ($)": "21.74",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -43,7 +43,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "plug (type not published)",
+    "Connector": "3-pin plug (type not published)",
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
@@ -58,7 +58,7 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
+    "Number of Mounting Screws": "3",
     "Mounting Screw Thread": "not published",
     "Link": "https://modelhelicopters.co.uk/products/goosky-e2-tail-motor-gt050016"
 }

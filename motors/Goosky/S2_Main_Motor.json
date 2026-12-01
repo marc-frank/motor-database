@@ -3,7 +3,7 @@
     "Manufacturer": "Goosky",
     "Name": "S2 Main Motor (GT000030)",
     "Application": "RC Helicopter",
-    "Price ($)": "61.99",
+    "Price ($)": "54.36",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -43,7 +43,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "18",
-    "Connector": "pin terminals",
+    "Connector": "terminal pins",
     "Sensors": "none",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
@@ -60,5 +60,5 @@
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "3",
     "Mounting Screw Thread": "not published",
-    "Link": "https://pyrodrone.com/products/goosky-s2-3d-helicopter-main-motor"
+    "Link": "https://modelhelicopters.co.uk/products/goosky-s2-main-motor-gt000030"
 }
