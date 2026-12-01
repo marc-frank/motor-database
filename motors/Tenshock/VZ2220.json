@@ -38,7 +38,7 @@
     "Peak Current (A)": "",
     "Continuous Power (W)": "not published",
     "Peak Power (W)": "",
-    "Winding Type": "not published",
+    "Winding Type": "",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
     "Max Winding Temperature (°C)": "not published",
@@ -78,79 +78,92 @@
             "Internal Resistance (mΩ)": "3.0",
             "Peak Current (A)": "140.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "5000": {
             "Internal Resistance (mΩ)": "4.0",
             "Peak Current (A)": "120.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "4500": {
             "Internal Resistance (mΩ)": "5.4",
             "Peak Current (A)": "100.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "3880": {
             "Internal Resistance (mΩ)": "6.8",
             "Peak Current (A)": "88.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "3440": {
             "Internal Resistance (mΩ)": "8.1",
             "Peak Current (A)": "80.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "3050": {
             "Internal Resistance (mΩ)": "9.8",
             "Peak Current (A)": "72.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "2780": {
             "Internal Resistance (mΩ)": "12.0",
             "Peak Current (A)": "64.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "2520": {
             "Internal Resistance (mΩ)": "13.6",
             "Peak Current (A)": "60.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "2040": {
             "Internal Resistance (mΩ)": "20.7",
             "Peak Current (A)": "46.0",
             "Peak Power (W)": "1000.0",
-            "Weight (incl. Cable) (g)": "168.0"
+            "Weight (incl. Cable) (g)": "168.0",
+            "Winding Type": "not published"
         },
         "1650": {
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "not published",
             "Peak Power (W)": "not published",
-            "Weight (incl. Cable) (g)": "not published"
+            "Weight (incl. Cable) (g)": "not published",
+            "Winding Type": "not published"
         },
         "1580": {
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "not published",
             "Peak Power (W)": "not published",
-            "Weight (incl. Cable) (g)": "not published"
+            "Weight (incl. Cable) (g)": "not published",
+            "Winding Type": "not published"
         },
         "1500": {
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "not published",
             "Peak Power (W)": "not published",
-            "Weight (incl. Cable) (g)": "not published"
+            "Weight (incl. Cable) (g)": "not published",
+            "Winding Type": "not published"
         },
         "1700": {
             "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "not published",
             "Peak Power (W)": "not published",
-            "Weight (incl. Cable) (g)": "not published"
+            "Weight (incl. Cable) (g)": "not published",
+            "Winding Type": "Wye (11Y)"
         }
     }
 }
