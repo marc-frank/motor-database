@@ -37,7 +37,7 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "not published",
-    "Length (mm)": "not published",
+    "Length (mm)": "65.0",
     "Overall Length (mm)": "150.2",
     "Weight (incl. Cable) (g)": "not published",
     "Weight (excl. Cable) (g)": "not published",
@@ -46,7 +46,7 @@
     "Connector": "not published",
     "Sensors": "not published",
     "Integrated Controller": "none",
-    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (external) (mm)": "9.6",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
@@ -58,7 +58,7 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Number of Mounting Screws": "5",
+    "Mounting Screw Thread": "M5",
     "Link": "https://www.x-teamrc.com/product/x-team-brushless-motor-for-energy-conservation-cooking-range/"
 }

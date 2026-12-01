@@ -38,7 +38,7 @@
     "Bell Material": "not published",
     "Outer Diameter (mm)": "237.0",
     "Length (mm)": "72.0",
-    "Overall Length (mm)": "not published",
+    "Overall Length (mm)": "97.0",
     "Weight (incl. Cable) (g)": "8700.0",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "80.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M8",
     "Link": "https://www.x-teamrc.com/product/x-team-22040-outrunner-brushless-motor-for-sports-equipment/"
 }

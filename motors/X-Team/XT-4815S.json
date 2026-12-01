@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "866.7"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -25,7 +25,7 @@
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "342.71",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -37,13 +37,13 @@
     "Bell Type": "not published",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "48.0",
-    "Length (mm)": "not published",
+    "Length (mm)": "44.9",
     "Overall Length (mm)": "54.5",
     "Weight (incl. Cable) (g)": "not published",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
+    "Connector": "none",
     "Sensors": "not published",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",

@@ -12,7 +12,7 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "not published"
+        "208.3"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -25,7 +25,7 @@
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "821.91",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -43,7 +43,7 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
+    "Connector": "none",
     "Sensors": "not published",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "10.0",
@@ -57,8 +57,8 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "76.2",
+    "Number of Mounting Screws": "3",
+    "Mounting Screw Thread": "M4",
     "Link": "https://www.x-teamrc.com/product/x-team-7234-dc-brushless-motor-for-electrical-tools/"
 }
