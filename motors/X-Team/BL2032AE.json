@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2022/02/2032.jpg",
     "Manufacturer": "X-Team",
     "Name": "BL2032AE",
     "Application": "Industrial, Robotics",
@@ -44,7 +44,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
-    "Sensors": "not published",
+    "Sensors": "Hall (optional, 120°/60°)",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",

@@ -70,7 +70,7 @@
             "Rated Voltage (V)": "4.5",
             "Rated Torque (Nm)": "0.0025",
             "Continuous Power (W)": "3.8",
-            "Peak Torque (Nm)": "0.007"
+            "Peak Torque (Nm)": "not published"
         },
         "2349.7": {
             "Rated Voltage (V)": "6.0",
@@ -94,7 +94,7 @@
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0026",
             "Continuous Power (W)": "4.8",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.007"
         }
     }
 }

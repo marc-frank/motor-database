@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2022/03/45100.jpg",
     "Manufacturer": "X-Team",
     "Name": "BL45110AN",
     "Application": "Industrial, Robotics",
@@ -71,7 +71,7 @@
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.069",
             "Continuous Power (W)": "72.0",
-            "Peak Torque (Nm)": "3.567"
+            "Peak Torque (Nm)": "not published"
         },
         "245.8": {
             "Rated Voltage (V)": "24.0",
@@ -95,7 +95,7 @@
             "Rated Voltage (V)": "48.0",
             "Rated Torque (Nm)": "0.0498",
             "Continuous Power (W)": "48.0",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "3.567"
         },
         "134.4": {
             "Rated Voltage (V)": "48.0",

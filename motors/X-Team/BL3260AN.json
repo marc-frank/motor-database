@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2022/03/3260.jpg",
     "Manufacturer": "X-Team",
     "Name": "BL3260AN",
     "Application": "Industrial, Robotics",
@@ -105,7 +105,7 @@
             "Rated Torque (Nm)": "0.0344",
             "Continuous Current (A)": "1.6",
             "Continuous Power (W)": "32.5",
-            "Peak Current (A)": "120.168",
+            "Peak Current (A)": "20.168",
             "Peak Torque (Nm)": "0.468",
             "Peak Power (W)": "119.5",
             "Internal Resistance (mΩ)": "1190.0",

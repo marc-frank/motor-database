@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2022/03/3660.jpg",
     "Manufacturer": "X-Team",
     "Name": "BL3660AN",
     "Application": "Industrial, Robotics",
@@ -71,7 +71,7 @@
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0476",
             "Continuous Power (W)": "48.0",
-            "Peak Torque (Nm)": "0.807"
+            "Peak Torque (Nm)": "not published"
         },
         "736.7": {
             "Rated Voltage (V)": "12.0",
@@ -83,7 +83,7 @@
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.0361",
             "Continuous Power (W)": "42.0",
-            "Peak Torque (Nm)": "not published"
+            "Peak Torque (Nm)": "0.807"
         },
         "425": {
             "Rated Voltage (V)": "24.0",

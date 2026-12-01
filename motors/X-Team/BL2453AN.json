@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2022/03/2453.jpg",
     "Manufacturer": "X-Team",
     "Name": "BL2453AN",
     "Application": "Industrial, Robotics",
@@ -29,7 +29,7 @@
     "Cell Count (S)": "not published",
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
-    "Continuous Power (W)": "not published",
+    "Continuous Power (W)": "",
     "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
@@ -76,7 +76,8 @@
             "Peak Power (W)": "65.6",
             "Internal Resistance (mΩ)": "540.0",
             "Torque Constant (Nm/A)": "0.0087",
-            "Weight (incl. Cable) (g)": "126.7"
+            "Weight (incl. Cable) (g)": "126.7",
+            "Continuous Power (W)": "25.6"
         },
         "880": {
             "Rated Voltage (V)": "12.0",
@@ -87,7 +88,8 @@
             "Peak Power (W)": "40.2",
             "Internal Resistance (mΩ)": "840.0",
             "Torque Constant (Nm/A)": "0.0108",
-            "Weight (incl. Cable) (g)": "126.8"
+            "Weight (incl. Cable) (g)": "126.8",
+            "Continuous Power (W)": "20.9"
         },
         "1607": {
             "Rated Voltage (V)": "18.0",
@@ -98,7 +100,8 @@
             "Peak Power (W)": "257.5",
             "Internal Resistance (mΩ)": "310.0",
             "Torque Constant (Nm/A)": "0.0059",
-            "Weight (incl. Cable) (g)": "126.7"
+            "Weight (incl. Cable) (g)": "126.7",
+            "Continuous Power (W)": "27.5"
         },
         "724": {
             "Rated Voltage (V)": "18.0",
@@ -109,7 +112,8 @@
             "Peak Power (W)": "56.0",
             "Internal Resistance (mΩ)": "1420.0",
             "Torque Constant (Nm/A)": "0.0132",
-            "Weight (incl. Cable) (g)": "125.7"
+            "Weight (incl. Cable) (g)": "125.7",
+            "Continuous Power (W)": "26.0"
         },
         "572": {
             "Rated Voltage (V)": "24.0",
@@ -120,7 +124,8 @@
             "Peak Power (W)": "74.6",
             "Internal Resistance (mΩ)": "1900.0",
             "Torque Constant (Nm/A)": "0.0167",
-            "Weight (incl. Cable) (g)": "126.3"
+            "Weight (incl. Cable) (g)": "126.3",
+            "Continuous Power (W)": "25.8"
         },
         "411": {
             "Rated Voltage (V)": "24.0",
@@ -131,7 +136,8 @@
             "Peak Power (W)": "42.7",
             "Internal Resistance (mΩ)": "3300.0",
             "Torque Constant (Nm/A)": "0.0232",
-            "Weight (incl. Cable) (g)": "127.5"
+            "Weight (incl. Cable) (g)": "127.5",
+            "Continuous Power (W)": "20.9"
         }
     }
 }
