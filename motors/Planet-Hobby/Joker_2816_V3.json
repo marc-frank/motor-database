@@ -3,7 +3,7 @@
     "Manufacturer": "Planet-Hobby",
     "Name": "Joker 2816 V3",
     "Application": "RC Airplane",
-    "Price ($)": "25.05",
+    "Price ($)": "20.87",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -59,9 +59,9 @@
     "Bearing Inner Diameter": "not published",
     "Bearing Thickness": "not published",
     "Magnet Type": "Neodymium",
-    "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Pattern Diameter (mm)": "32.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "Unthreaded",
     "Link": "",
     "Per-KV Values": {
         "2000": {
