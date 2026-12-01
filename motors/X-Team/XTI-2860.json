@@ -1,0 +1,105 @@
+{
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2021/11/IMG_3597.jpg",
+    "Manufacturer": "X-Team",
+    "Name": "XTI-2860",
+    "Application": "RC Car, RC Boat, RC Airplane",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "12N4P",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5200",
+        "4600",
+        "3950",
+        "3650",
+        "3200",
+        "2850",
+        "2550",
+        "2200",
+        "1850",
+        "1550"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "1100.0",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "Closed Bottom",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "28.0",
+    "Length (mm)": "60.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "153.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "3.5mm bullet",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "3.175",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Sintered Neodymium",
+    "Mounting Pattern Diameter (mm)": "16.0, 19.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.x-teamrc.com/product/x-team-xti-2860-inrunner-brushless-motor-for-1-12th-r-c-car/",
+    "Per-KV Values": {
+        "5200": {
+            "Peak Current (A)": "110.0"
+        },
+        "4600": {
+            "Peak Current (A)": "100.0"
+        },
+        "3950": {
+            "Peak Current (A)": "85.0"
+        },
+        "3650": {
+            "Peak Current (A)": "79.0"
+        },
+        "3200": {
+            "Peak Current (A)": "69.0"
+        },
+        "2850": {
+            "Peak Current (A)": "61.0"
+        },
+        "2550": {
+            "Peak Current (A)": "55.0"
+        },
+        "2200": {
+            "Peak Current (A)": "48.0"
+        },
+        "1850": {
+            "Peak Current (A)": "41.0"
+        },
+        "1550": {
+            "Peak Current (A)": "34.0"
+        }
+    }
+}
