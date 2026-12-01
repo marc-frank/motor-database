@@ -41,7 +41,7 @@
     "Length (mm)": "18.0",
     "Overall Length (mm)": "23.0",
     "Weight (incl. Cable) (g)": "21.0",
-    "Weight (excl. Cable) (g)": "21.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "none",
@@ -64,15 +64,15 @@
     "Link": "",
     "Per-KV Values": {
         "2300": {
-            "Price ($)": "",
-            "Internal Resistance (mΩ)": "190.0",
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "13.6",
             "Peak Power (W)": "228.5",
             "Link": "https://hongkong24.ru/goods/quanum-be1806-2300kv-race-edition-brushless-motor-3-4s-cw-22270/"
         },
         "2700": {
             "Price ($)": "20.38",
-            "Internal Resistance (mΩ)": "140.0",
+            "Internal Resistance (mΩ)": "not published",
             "Peak Current (A)": "18.2",
             "Peak Power (W)": "305.8",
             "Link": "https://www.optimusdigital.ro/en/brushless-motors/3636-quanum-be1806-2700kv-race-edition-brushless-motor-3-4s-cw.html"
