@@ -3,7 +3,7 @@
     "Manufacturer": "SSS",
     "Name": "4082",
     "Application": "RC Boat",
-    "Price ($)": "109.99",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -64,10 +64,12 @@
     "Link": "",
     "Per-KV Values": {
         "1850": {
-            "Link": "https://integy.shop/products/rc-boats-parts-c33746"
+            "Link": "https://integy.shop/products/rc-boats-parts-c33746",
+            "Price ($)": "104.53"
         },
         "1600": {
-            "Link": "https://integy.shop/products/rc-boats-parts-c33786"
+            "Link": "https://integy.shop/products/rc-boats-parts-c33786",
+            "Price ($)": "99.08"
         }
     }
 }

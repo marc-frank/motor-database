@@ -3,7 +3,7 @@
     "Manufacturer": "SSS",
     "Name": "3660 (water-cooled)",
     "Application": "RC Boat",
-    "Price ($)": "79.99",
+    "Price ($)": "",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -64,10 +64,12 @@
     "Link": "",
     "Per-KV Values": {
         "1620": {
-            "Link": "https://integy.shop/products/rc-boats-parts-c33733"
+            "Link": "https://integy.shop/products/rc-boats-parts-c33733",
+            "Price ($)": "86.01"
         },
         "2070": {
-            "Link": "https://integy.shop/products/rc-boats-parts-c33783"
+            "Link": "https://integy.shop/products/rc-boats-parts-c33783",
+            "Price ($)": "71.85"
         }
     }
 }
