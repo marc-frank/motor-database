@@ -1,5 +1,5 @@
 {
-    "Image": "not published",
+    "Image": "https://geigerengineering.de/_Resources/Persistent/0/d/0/f/0d0f5be59dce608aaea115754d50c41bbe360548/Single%20Motor.jpg",
     "Manufacturer": "Geiger Engineering",
     "Name": "HPD8 (HPD08-12-S-60-42-N-N)",
     "Application": "Electric Aircraft",
@@ -44,7 +44,7 @@
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "not published",
-    "Sensors": "Thermistor (motor temperature sensor)",
+    "Sensors": "Thermistor (KTY81-110)",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "not published",
     "Shaft Diameter (internal) (mm)": "not published",
@@ -59,6 +59,6 @@
     "Magnet Type": "Neodymium",
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Mounting Screw Thread": "M6",
     "Link": "https://geigerengineering.de/en/e-drive/products"
 }
