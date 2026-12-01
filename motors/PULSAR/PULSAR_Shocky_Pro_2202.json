@@ -1,18 +1,19 @@
 {
-    "Image": "https://pichler.de/media/image/product/9896/lg/brushless-motor-pulsar-shocky-pro-muenster-edition-2204-2200-kv.jpg",
-    "Manufacturer": "Pichler",
-    "Name": "PULSAR Shocky Pro Münster Edition 2204",
+    "Image": "https://pichler.de/media/image/product/17550/lg/brushless-motor-pulsar-shocky-pro-2202-1650-kv.jpg",
+    "Manufacturer": "PULSAR",
+    "Name": "PULSAR Shocky Pro 2202",
     "Application": "RC Airplane",
     "Price ($)": "24.67",
     "Stator Diameter (mm)": "22.0",
-    "Stator Height (mm)": "4.0",
+    "Stator Height (mm)": "2.0",
     "Stator Configuration": "12N14P",
     "Pole Count": "14",
     "Stator Material": "not published",
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "2200"
+        "1650",
+        "2300"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -21,7 +22,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "2",
+    "Cell Count (S)": "",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "not published",
@@ -37,9 +38,9 @@
     "Bell Type": "Assembled Bell",
     "Bell Material": "not published",
     "Outer Diameter (mm)": "27.0",
-    "Length (mm)": "13.0",
+    "Length (mm)": "11.0",
     "Overall Length (mm)": "not published",
-    "Weight (incl. Cable) (g)": "22.0",
+    "Weight (incl. Cable) (g)": "14.5",
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
@@ -60,5 +61,15 @@
     "Mounting Pattern Diameter (mm)": "31.5",
     "Number of Mounting Screws": "4",
     "Mounting Screw Thread": "not published",
-    "Link": "https://pichler.de/Brushless-Motor-PULSAR-Shocky-Pro-MUeNSTER-Edition-2204-2200-KV"
+    "Link": "",
+    "Per-KV Values": {
+        "1650": {
+            "Cell Count (S)": "2-3",
+            "Link": "https://pichler.de/Brushless-Motor-PULSAR-Shocky-Pro-2202-1650-KV"
+        },
+        "2300": {
+            "Cell Count (S)": "2",
+            "Link": "https://pichler.de/Brushless-Motor-PULSAR-Shocky-Pro-2202-2300-KV"
+        }
+    }
 }

@@ -59,6 +59,7 @@ motors/
 ```
 
 - **Folder:** the `Manufacturer` value with spaces and special characters replaced by `_`. The check tells you if a file is in the wrong folder.
+- **Sub-brands** get their own folder and `Manufacturer` value, even when a parent company sells them (Spektrum, Dynamite and E-flite are Horizon Hobby brands; PULSAR is a Pichler brand).
 - **File name:** the motor name in the same style. It only has to be unique and readable; the website uses the file's contents.
 - **Fields:** every file has all the fields from [`motor.schema.json`](../motor.schema.json), in the order of the template. Unknown values are `""`. `Manufacturer` and `Link` are required.
 - **All values are strings** (`"22.0"`, not `22.0`), except `KV (RPM/V)`.
@@ -240,6 +241,7 @@ The motor's outside size, for fitting it into a design. Numbers in mm like any o
 - **`Outer Diameter (mm)`**: the largest diameter of the housing, can or bell (not the stator). For a motor with a square flange (NEMA 17/23/34 and other square-housing servo motors), the flange width across the flats.
 - **`Length (mm)`**: the motor body along the shaft axis, from the mounting face or base to the end of the can or housing, without the shaft.
 - **`Overall Length (mm)`**: the full length including the protruding shaft (and a rear shaft, if any).
+  If the drawing gives the body and the shaft separately but no total, add them (54.8 body + 14.35 shaft → `"69.15"`).
 - Take them from the maker's drawing or spec table. Don't read them off a model number: FPV codes such as `2207` are stator sizes, and RC can codes such as `2836` are only a naming convention.
 
 | ❌ | ✅ |

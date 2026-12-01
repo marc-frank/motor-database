@@ -81,6 +81,8 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
   - KV = 1000 / Ke from a published back-EMF constant, or no-load speed ÷ voltage when only that is
     published (not after a gearbox). Keep published decimals.
   - Stator height from a magnet height in the model name (QS Motor "205 50H" → 50.0).
+  - Overall Length = body length + protruding shaft length when the maker's drawing or table gives
+    both parts but no total (G-Force SHORYU: 54.8 body + 14.35 shaft → 69.15). Add a rear shaft too.
   - One published weight on a motor with no cable at all (terminal studs, plug on the housing,
     sealed unit) goes in both weight fields. A motor with leads puts a single published weight in
     Weight (incl. Cable) only and sets Weight (excl. Cable) to `"not published"`.
@@ -112,6 +114,17 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
 - `scripts/motordb.py` has no writer. Serialize with
   `json.dumps(motor, indent=4, ensure_ascii=False) + "\n"` *before* opening the file, so a failure
   can't truncate it. Then run `python3 scripts/motordb.py validate`.
+
+## Closing issues
+
+- Close a manufacturer or field request as soon as the PR that does it is merged (write `Fixes #N`
+  in the PR so GitHub closes it). Every closed issue gets one label saying why:
+  - `added`: the requested motors are in the database.
+  - `partially added`: motors were added, but part of the range has no reachable source.
+  - `added under another maker`: the motors are filed under a different maker (e.g. a successor
+    or the OEM).
+  - `no source`: nothing could be added; no published data or every source is blocked.
+  - `implemented`: a field or feature request is done.
 
 ## Merging
 
