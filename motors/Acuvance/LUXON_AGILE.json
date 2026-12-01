@@ -38,7 +38,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "Air",
-    "Base Type": "not published",
+    "Base Type": "Naked Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "Aluminium",
@@ -72,13 +72,13 @@
             "Price ($)": "not published"
         },
         "4360": {
-            "Price ($)": "not published"
+            "Price ($)": "139.99"
         },
         "3950": {
             "Price ($)": "131.68"
         },
         "3620": {
-            "Price ($)": "145.18"
+            "Price ($)": "131.68"
         },
         "3100": {
             "Price ($)": "131.68"
@@ -87,7 +87,7 @@
             "Price ($)": "131.68"
         },
         "1910": {
-            "Price ($)": "not published"
+            "Price ($)": "129.99"
         }
     }
 }
