@@ -1,0 +1,85 @@
+{
+    "Image": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9128/17105/27507_md___43950.1765309189.jpg",
+    "Manufacturer": "Reedy",
+    "Name": "Sonic 1525",
+    "Application": "RC Car",
+    "Price ($)": "65.23",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "not published",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "2500",
+        "3500",
+        "4500",
+        "5500",
+        "6800"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "not published",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "not published",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "15.0",
+    "Length (mm)": "25.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "17.0",
+    "Weight (excl. Cable) (g)": "17.0",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "not published",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "2.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "Ball Bearing",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "not published",
+    "Number of Mounting Screws": "not published",
+    "Mounting Screw Thread": "M2",
+    "Link": "",
+    "Per-KV Values": {
+        "2500": {
+            "Link": "https://60years.associatedelectrics.com/sonic-1525-2500kv-micro-brushless-motor/"
+        },
+        "3500": {
+            "Link": "https://60years.associatedelectrics.com/sonic-1525-3500kv-micro-brushless-motor/"
+        },
+        "4500": {
+            "Link": "https://60years.associatedelectrics.com/sonic-1525-4500kv-micro-brushless-motor/"
+        },
+        "5500": {
+            "Link": "https://60years.associatedelectrics.com/sonic-1525-5500kv-micro-brushless-motor/"
+        },
+        "6800": {
+            "Link": "https://60years.associatedelectrics.com/sonic-1525-6800kv-micro-brushless-motor/"
+        }
+    }
+}
