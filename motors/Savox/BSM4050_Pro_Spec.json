@@ -41,7 +41,7 @@
     "Length (mm)": "50.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "215.0",
-    "Weight (excl. Cable) (g)": "215.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
@@ -75,7 +75,7 @@
             "Internal Resistance (mΩ)": "13.0",
             "Continuous Current (A)": "90.0",
             "Continuous Power (W)": "1900.0",
-            "Link": "https://www.amainhobbies.com/savox-500-class-bsm4050-pro-spec-brushless-outrunner-motor-1300kv-sav-bsm-4050p-1300/p249936"
+            "Link": "https://www.worldhobbies.com.au/brushless-heli-motor-1300kv-22.2v"
         }
     }
 }

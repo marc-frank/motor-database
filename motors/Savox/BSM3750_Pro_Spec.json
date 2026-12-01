@@ -41,7 +41,7 @@
     "Length (mm)": "50.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "184.0",
-    "Weight (excl. Cable) (g)": "184.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
@@ -68,14 +68,14 @@
             "Internal Resistance (mΩ)": "12.0",
             "Continuous Current (A)": "90.0",
             "Continuous Power (W)": "1880.0",
-            "Link": "https://www.amainhobbies.com/savox-500-class-bsm3750-pro-spec-brushless-outrunner-motor-1200kv-sav-bsm-3750p-1200/p249933"
+            "Link": "https://www.worldhobbies.com.au/brushless-heli-motor-37x50-1200kv-22.2v"
         },
         "1300": {
-            "Price ($)": "149.99",
+            "Price ($)": "129.64",
             "Internal Resistance (mΩ)": "19.0",
             "Continuous Current (A)": "99.0",
             "Continuous Power (W)": "2100.0",
-            "Link": "https://www.amainhobbies.com/savox-500-class-bsm3750-pro-spec-brushless-outrunner-motor-1300kv-sav-bsm-3750p-1300/p249934"
+            "Link": "https://www.elyshop.com/brushless-motor-bsm-1300kv-pro-special-edition-dim-37x50-weight-192-gr-saxbsm-3750-1300.html"
         }
     }
 }

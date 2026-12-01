@@ -41,7 +41,7 @@
     "Length (mm)": "60.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "358.0",
-    "Weight (excl. Cable) (g)": "358.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
@@ -71,11 +71,11 @@
             "Link": "https://sussex-model-centre.co.uk/products/savox-outrunner-bsm4760-530kv-pro-spec-motor-700"
         },
         "1200": {
-            "Price ($)": "239.99",
+            "Price ($)": "211.32",
             "Cell Count (S)": "3-6",
             "Continuous Current (A)": "134.0",
             "Continuous Power (W)": "2780.0",
-            "Link": "https://www.amainhobbies.com/savox-600-class-bsm4760-pro-spec-brushless-outrunner-motor-1200kv-sav-bsm-4760p-1200/p249938"
+            "Link": "https://www.elyshop.com/savox-brushless-motor-bsm-4760-pro-1200kv.html"
         }
     }
 }

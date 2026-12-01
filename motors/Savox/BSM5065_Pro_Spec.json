@@ -42,7 +42,7 @@
     "Length (mm)": "65.0",
     "Overall Length (mm)": "not published",
     "Weight (incl. Cable) (g)": "454.0",
-    "Weight (excl. Cable) (g)": "454.0",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "bullet",
@@ -76,14 +76,14 @@
             "Internal Resistance (mΩ)": "18.0",
             "Continuous Current (A)": "100.0",
             "Continuous Power (W)": "4400.0",
-            "Link": "https://www.amainhobbies.com/savox-700-class-bsm5065-pro-spec-brushless-outrunner-motor-500kv-sav-bsm-5065p-500/p249941"
+            "Link": "https://thehelihangar.ca/products/savox-bsm5065-500kv-pro-spec-700-class-brushless-outrunner-motor"
         },
         "530": {
             "Price ($)": "173.07",
             "Internal Resistance (mΩ)": "13.0",
             "Continuous Current (A)": "95.0",
             "Continuous Power (W)": "4200.0",
-            "Link": "https://www.amainhobbies.com/savox-700-class-bsm5065-pro-spec-brushless-outrunner-motor-530kv-sav-bsm-5065p-530/p249942"
+            "Link": "https://www.worldhobbies.com.au/brushless-heli-motor-530kv-44.4v"
         }
     }
 }
