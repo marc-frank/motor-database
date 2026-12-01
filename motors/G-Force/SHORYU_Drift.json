@@ -3,7 +3,7 @@
     "Manufacturer": "G-Force",
     "Name": "SHORYU Drift Brushless Motor",
     "Application": "RC Car",
-    "Price ($)": "",
+    "Price ($)": "89.45",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -37,10 +37,10 @@
     "Base Type": "not published",
     "Base Material": "not published",
     "Bell Type": "not published",
-    "Bell Material": "not published",
+    "Bell Material": "Aluminium",
     "Outer Diameter (mm)": "35.8",
     "Length (mm)": "54.8",
-    "Overall Length (mm)": "not published",
+    "Overall Length (mm)": "69.15",
     "Weight (incl. Cable) (g)": "168.0",
     "Weight (excl. Cable) (g)": "168.0",
     "Cable length (mm)": "not published",
@@ -67,20 +67,17 @@
         "3850": {
             "Internal Resistance (mΩ)": "15.5",
             "Peak Current (A)": "65.0",
-            "Peak Power (W)": "550.0",
-            "Price ($)": "89.45"
+            "Peak Power (W)": "550.0"
         },
         "3000": {
             "Internal Resistance (mΩ)": "25.2",
             "Peak Current (A)": "50.0",
-            "Peak Power (W)": "420.0",
-            "Price ($)": "not published"
+            "Peak Power (W)": "420.0"
         },
         "2700": {
             "Internal Resistance (mΩ)": "32.2",
             "Peak Current (A)": "46.0",
-            "Peak Power (W)": "390.0",
-            "Price ($)": "89.45"
+            "Peak Power (W)": "390.0"
         }
     }
 }
