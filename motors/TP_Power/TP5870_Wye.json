@@ -1,0 +1,121 @@
+{
+    "Image": "https://www.tppower.com/upload/1092514285550043136.jpg",
+    "Manufacturer": "TP Power",
+    "Name": "TP5870 (Y windings)",
+    "Application": "RC Airplane, RC Boat",
+    "Price ($)": "",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "6",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "900",
+        "680",
+        "585",
+        "490",
+        "415",
+        "360",
+        "320",
+        "290"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "9000.0",
+    "Peak Power (W)": "15000.0",
+    "Winding Type": "",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "57.8",
+    "Length (mm)": "122.0",
+    "Overall Length (mm)": "152.0",
+    "Weight (incl. Cable) (g)": "1200.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "not published",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "8.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "30.0",
+    "Number of Mounting Screws": "6",
+    "Mounting Screw Thread": "M4",
+    "Link": "https://www.tppower.com/product/motors/CM%20Serids/TP56xx%20-TP58xx/zh-cn/content/post_1092514047384879105.html",
+    "Per-KV Values": {
+        "900": {
+            "Price ($)": "309.95",
+            "Internal Resistance (mΩ)": "4.76",
+            "Peak Current (A)": "340.0",
+            "Winding Type": "Wye (3Y)"
+        },
+        "680": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "7.8",
+            "Peak Current (A)": "258.0",
+            "Winding Type": "Wye (4Y)"
+        },
+        "585": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "12.8",
+            "Peak Current (A)": "220.0",
+            "Winding Type": "Wye (5Y)"
+        },
+        "490": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "14.84",
+            "Peak Current (A)": "185.0",
+            "Winding Type": "Wye (6Y)"
+        },
+        "415": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "24.5",
+            "Peak Current (A)": "156.0",
+            "Winding Type": "Wye (7Y)"
+        },
+        "360": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "27.5",
+            "Peak Current (A)": "135.0",
+            "Winding Type": "Wye (8Y)"
+        },
+        "320": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "31.0",
+            "Peak Current (A)": "120.0",
+            "Winding Type": "Wye (9Y)"
+        },
+        "290": {
+            "Price ($)": "not published",
+            "Internal Resistance (mΩ)": "42.6",
+            "Peak Current (A)": "109.0",
+            "Winding Type": "Wye (10Y)"
+        }
+    }
+}
