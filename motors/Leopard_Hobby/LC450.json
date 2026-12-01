@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC450",
     "Application": "RC Helicopter",
-    "Price ($)": "",
+    "Price ($)": "52.99",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -13,7 +13,9 @@
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "3200",
-        "3500"
+        "3500",
+        "4000",
+        "4200"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -61,21 +63,35 @@
     "Mounting Pattern Diameter (mm)": "16.0, 19.0",
     "Number of Mounting Screws": "2, 2",
     "Mounting Screw Thread": "M2.5, M3",
-    "Link": "https://www.leopardhobby.com/list_92/216.html",
+    "Link": "",
     "Per-KV Values": {
         "3500": {
             "Cell Count (S)": "3-4",
             "Peak Power (W)": "460.0",
             "Peak Current (A)": "38.0",
             "Internal Resistance (mΩ)": "25.8",
-            "Price ($)": "15.99"
+            "Link": "https://www.leopardhobby.com/list_92/216.html"
         },
         "3200": {
             "Cell Count (S)": "3-5",
             "Peak Power (W)": "450.0",
             "Peak Current (A)": "35.0",
             "Internal Resistance (mΩ)": "28.0",
-            "Price ($)": "not published"
+            "Link": "https://www.leopardhobby.com/list_92/216.html"
+        },
+        "4000": {
+            "Cell Count (S)": "2-3",
+            "Peak Power (W)": "480.0",
+            "Peak Current (A)": "45.0",
+            "Internal Resistance (mΩ)": "29.5",
+            "Link": "https://www.banggood.com/Leopard-Motor-LC450-3200KV-or-3500KV-or-4000KV-or-4200KV-Helicopter-External-Rotor-Brushless-Motor-p-2057316.html"
+        },
+        "4200": {
+            "Cell Count (S)": "2-3",
+            "Peak Power (W)": "480.0",
+            "Peak Current (A)": "48.0",
+            "Internal Resistance (mΩ)": "23.9",
+            "Link": "https://www.banggood.com/Leopard-Motor-LC450-3200KV-or-3500KV-or-4000KV-or-4200KV-Helicopter-External-Rotor-Brushless-Motor-p-2057316.html"
         }
     }
 }
