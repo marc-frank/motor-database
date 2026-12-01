@@ -5,7 +5,7 @@
     "Application": "RC Airplane, RC Helicopter",
     "Price ($)": "",
     "Stator Diameter (mm)": "not published",
-    "Stator Height (mm)": "not published",
+    "Stator Height (mm)": "45.0",
     "Stator Configuration": "not published",
     "Pole Count": "6",
     "Stator Material": "not published",
@@ -73,8 +73,8 @@
         },
         "640": {
             "Price ($)": "136.16",
-            "Internal Resistance (mΩ)": "not published",
-            "Peak Current (A)": "not published",
+            "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "40.0",
             "Connector": "bullet",
             "Shaft Type": "Solid",
             "Link": "https://www.lindinger.at/en/Produkte/Airplanes/Aircraft-Engines/Motors/MEGA-AC-N-22-45-3E-640-KV-brushless-motor-Brushless-motor-for-RC-models/60966"

@@ -5,7 +5,7 @@
     "Application": "RC Airplane",
     "Price ($)": "",
     "Stator Diameter (mm)": "not published",
-    "Stator Height (mm)": "not published",
+    "Stator Height (mm)": "25.0",
     "Stator Configuration": "not published",
     "Pole Count": "6",
     "Stator Material": "not published",
@@ -13,6 +13,7 @@
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
         "4900",
+        "2990",
         "2470",
         "1250"
     ],
@@ -73,6 +74,16 @@
             "Shaft Diameter (external) (mm)": "3.175",
             "Shaft Type": "Solid",
             "Link": "https://www.lindinger.at/en/Produkte/Airplanes/Aircraft-Engines/Motors/MEGA-AC-N-16-25-1-brushless-motor-Brushless-motor-for-RC-models/9706405"
+        },
+        "2990": {
+            "Price ($)": "140.00",
+            "Internal Resistance (mΩ)": "7.0",
+            "Cell Count (S)": "3",
+            "Peak Current (A)": "40.0",
+            "Connector": "not published",
+            "Shaft Diameter (external) (mm)": "3.2",
+            "Shaft Type": "Solid",
+            "Link": "https://alofthobbies.com/products/mega-acn-16-25-1-5s"
         },
         "2470": {
             "Price ($)": "99.85",
