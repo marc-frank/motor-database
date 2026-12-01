@@ -1,0 +1,173 @@
+{
+    "Image": "https://www.tppower.com/S_UploadFile/20161227162448650.jpg",
+    "Manufacturer": "TP Power",
+    "Name": "TP2940",
+    "Application": "RC Airplane, RC Helicopter, RC Boat",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "not published",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "5560",
+        "3770",
+        "2800",
+        "2270",
+        "1900",
+        "1630",
+        "1430",
+        "1279",
+        "1130",
+        "9980",
+        "6800",
+        "5250",
+        "4220",
+        "3570",
+        "3000",
+        "2670",
+        "2380",
+        "2150"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "900.0",
+    "Peak Power (W)": "1600.0",
+    "Winding Type": "",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "29.5",
+    "Length (mm)": "66.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "182.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "not published",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "none",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "4.0, 3.175",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "not published",
+    "Mounting Pattern Diameter (mm)": "19.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.tppower.com/product/motors/CM%20Serids/TP20xx%20TP29xx/zh-cn/content/post_1092228681255878656.html",
+    "Per-KV Values": {
+        "5560": {
+            "Internal Resistance (mΩ)": "3.1",
+            "Peak Current (A)": "160.0",
+            "Winding Type": "Wye (2Y)"
+        },
+        "3770": {
+            "Internal Resistance (mΩ)": "7.4",
+            "Peak Current (A)": "100.0",
+            "Winding Type": "Wye (3Y)"
+        },
+        "2800": {
+            "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "72.0",
+            "Winding Type": "Wye (4Y)"
+        },
+        "2270": {
+            "Internal Resistance (mΩ)": "20.0",
+            "Peak Current (A)": "61.0",
+            "Winding Type": "Wye (5Y)"
+        },
+        "1900": {
+            "Internal Resistance (mΩ)": "22.0",
+            "Peak Current (A)": "50.0",
+            "Winding Type": "Wye (6Y)"
+        },
+        "1630": {
+            "Internal Resistance (mΩ)": "32.0",
+            "Peak Current (A)": "44.0",
+            "Winding Type": "Wye (7Y)"
+        },
+        "1430": {
+            "Internal Resistance (mΩ)": "34.0",
+            "Peak Current (A)": "38.0",
+            "Winding Type": "Wye (8Y)"
+        },
+        "1279": {
+            "Internal Resistance (mΩ)": "48.0",
+            "Peak Current (A)": "33.0",
+            "Winding Type": "Wye (9Y)"
+        },
+        "1130": {
+            "Internal Resistance (mΩ)": "49.0",
+            "Peak Current (A)": "30.0",
+            "Winding Type": "Wye (10Y)"
+        },
+        "9980": {
+            "Internal Resistance (mΩ)": "1.0",
+            "Peak Current (A)": "266.0",
+            "Winding Type": "Delta (2D)"
+        },
+        "6800": {
+            "Internal Resistance (mΩ)": "2.5",
+            "Peak Current (A)": "186.0",
+            "Winding Type": "Delta (3D)"
+        },
+        "5250": {
+            "Internal Resistance (mΩ)": "3.5",
+            "Peak Current (A)": "140.0",
+            "Winding Type": "Delta (4D)"
+        },
+        "4220": {
+            "Internal Resistance (mΩ)": "6.3",
+            "Peak Current (A)": "114.0",
+            "Winding Type": "Delta (5D)"
+        },
+        "3570": {
+            "Internal Resistance (mΩ)": "6.9",
+            "Peak Current (A)": "94.0",
+            "Winding Type": "Delta (6D)"
+        },
+        "3000": {
+            "Internal Resistance (mΩ)": "10.0",
+            "Peak Current (A)": "80.0",
+            "Winding Type": "Delta (7D)"
+        },
+        "2670": {
+            "Internal Resistance (mΩ)": "11.0",
+            "Peak Current (A)": "72.0",
+            "Winding Type": "Delta (8D)"
+        },
+        "2380": {
+            "Internal Resistance (mΩ)": "15.0",
+            "Peak Current (A)": "64.0",
+            "Winding Type": "Delta (9D)"
+        },
+        "2150": {
+            "Internal Resistance (mΩ)": "16.0",
+            "Peak Current (A)": "59.0",
+            "Winding Type": "Delta (10D)"
+        }
+    }
+}
