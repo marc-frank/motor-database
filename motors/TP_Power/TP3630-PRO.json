@@ -28,7 +28,7 @@
     "Peak Torque (Nm)": "not published",
     "Internal Resistance (mΩ)": "not published",
     "Rated Voltage (V)": "not published",
-    "Cell Count (S)": "",
+    "Cell Count (S)": "not published",
     "Continuous Current (A)": "not published",
     "Peak Current (A)": "not published",
     "Continuous Power (W)": "1300.0",
@@ -71,42 +71,34 @@
     "Per-KV Values": {
         "5110": {
             "Price ($)": "not published",
-            "Cell Count (S)": "3",
             "Link": "https://wrekd.com/products/tp-power-3630-1530kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "3830": {
             "Price ($)": "not published",
-            "Cell Count (S)": "4",
             "Link": "https://wrekd.com/products/tp-power-3630-1530kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "3060": {
             "Price ($)": "not published",
-            "Cell Count (S)": "5",
             "Link": "https://wrekd.com/products/tp-power-3630-1530kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "2550": {
             "Price ($)": "not published",
-            "Cell Count (S)": "6",
             "Link": "https://wrekd.com/products/tp-power-3630-1530kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "2190": {
             "Price ($)": "119.99",
-            "Cell Count (S)": "7",
             "Link": "https://wrekd.com/products/tp-power-3630-2190kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "1870": {
             "Price ($)": "119.99",
-            "Cell Count (S)": "8",
             "Link": "https://wrekd.com/products/tp-power-3630-1870kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "1700": {
             "Price ($)": "119.99",
-            "Cell Count (S)": "9",
             "Link": "https://wrekd.com/products/tp-power-3630-1700kv-pro-1-10-scale-motors-pro-series-5mm"
         },
         "1530": {
             "Price ($)": "119.99",
-            "Cell Count (S)": "10",
             "Link": "https://wrekd.com/products/tp-power-3630-1530kv-pro-1-10-scale-motors-pro-series-5mm"
         }
     }
