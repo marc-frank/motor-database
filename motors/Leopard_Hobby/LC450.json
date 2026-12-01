@@ -3,7 +3,7 @@
     "Manufacturer": "Leopard Hobby",
     "Name": "LC450",
     "Application": "RC Helicopter",
-    "Price ($)": "",
+    "Price ($)": "52.99",
     "Stator Diameter (mm)": "not published",
     "Stator Height (mm)": "not published",
     "Stator Configuration": "not published",
@@ -67,15 +67,13 @@
             "Cell Count (S)": "3-4",
             "Peak Power (W)": "460.0",
             "Peak Current (A)": "38.0",
-            "Internal Resistance (mΩ)": "25.8",
-            "Price ($)": "15.99"
+            "Internal Resistance (mΩ)": "25.8"
         },
         "3200": {
             "Cell Count (S)": "3-5",
             "Peak Power (W)": "450.0",
             "Peak Current (A)": "35.0",
-            "Internal Resistance (mΩ)": "28.0",
-            "Price ($)": "not published"
+            "Internal Resistance (mΩ)": "28.0"
         }
     }
 }
