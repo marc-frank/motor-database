@@ -78,12 +78,12 @@
             "Rated Voltage (V)": "40.0",
             "Rated Torque (Nm)": "0.4035",
             "Continuous Power (W)": "135.0",
-            "Internal Resistance (mΩ)": "not published",
-            "Torque Constant (Nm/A)": "not published",
-            "Peak Current (A)": "not published",
-            "Peak Torque (Nm)": "not published",
-            "Peak Power (W)": "not published",
-            "Continuous Current (A)": "not published"
+            "Internal Resistance (mΩ)": "1660.0",
+            "Torque Constant (Nm/A)": "0.1101",
+            "Peak Current (A)": "24.096",
+            "Peak Torque (Nm)": "2.638",
+            "Peak Power (W)": "238.3",
+            "Continuous Current (A)": "3.8"
         }
     }
 }

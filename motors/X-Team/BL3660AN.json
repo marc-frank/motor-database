@@ -70,7 +70,7 @@
         "933.3": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0476",
-            "Continuous Power (W)": "48.0",
+            "Continuous Power (W)": "51.5",
             "Peak Torque (Nm)": "0.607",
             "Internal Resistance (mΩ)": "200.0",
             "Torque Constant (Nm/A)": "0.0102",
@@ -81,7 +81,7 @@
         "736.7": {
             "Rated Voltage (V)": "12.0",
             "Rated Torque (Nm)": "0.0512",
-            "Continuous Power (W)": "40.0",
+            "Continuous Power (W)": "42.8",
             "Peak Torque (Nm)": "0.496",
             "Internal Resistance (mΩ)": "310.0",
             "Torque Constant (Nm/A)": "0.0129",
@@ -92,7 +92,7 @@
         "520.8": {
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.0361",
-            "Continuous Power (W)": "42.0",
+            "Continuous Power (W)": "45.2",
             "Peak Torque (Nm)": "0.807",
             "Internal Resistance (mΩ)": "540.0",
             "Torque Constant (Nm/A)": "0.0182",
@@ -103,7 +103,7 @@
         "425": {
             "Rated Voltage (V)": "24.0",
             "Rated Torque (Nm)": "0.0432",
-            "Continuous Power (W)": "38.0",
+            "Continuous Power (W)": "42.9",
             "Peak Torque (Nm)": "0.62",
             "Internal Resistance (mΩ)": "860.0",
             "Torque Constant (Nm/A)": "0.0223",
@@ -114,7 +114,7 @@
         "341.7": {
             "Rated Voltage (V)": "36.0",
             "Rated Torque (Nm)": "0.0412",
-            "Continuous Power (W)": "46.0",
+            "Continuous Power (W)": "50.2",
             "Peak Torque (Nm)": "0.779",
             "Internal Resistance (mΩ)": "1280.0",
             "Torque Constant (Nm/A)": "0.0278",
@@ -125,7 +125,7 @@
         "290.3": {
             "Rated Voltage (V)": "36.0",
             "Rated Torque (Nm)": "0.0457",
-            "Continuous Power (W)": "44.0",
+            "Continuous Power (W)": "46.7",
             "Peak Torque (Nm)": "0.69",
             "Internal Resistance (mΩ)": "1700.0",
             "Torque Constant (Nm/A)": "0.0327",

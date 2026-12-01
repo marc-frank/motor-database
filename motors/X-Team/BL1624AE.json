@@ -29,7 +29,7 @@
     "Continuous Current (A)": "",
     "Peak Current (A)": "",
     "Continuous Power (W)": "",
-    "Peak Power (W)": "not published",
+    "Peak Power (W)": "",
     "Winding Type": "not published",
     "Enamel Type": "not published",
     "Insulation Class": "not published",
@@ -74,7 +74,8 @@
             "Internal Resistance (mΩ)": "2100.0",
             "Torque Constant (Nm/A)": "0.0029",
             "Peak Current (A)": "2.143",
-            "Continuous Current (A)": "1.0"
+            "Continuous Current (A)": "1.0",
+            "Peak Power (W)": "2.1"
         },
         "2349.7": {
             "Rated Voltage (V)": "6.0",
@@ -84,7 +85,8 @@
             "Internal Resistance (mΩ)": "3500.0",
             "Torque Constant (Nm/A)": "0.0038",
             "Peak Current (A)": "1.714",
-            "Continuous Current (A)": "0.78"
+            "Continuous Current (A)": "0.78",
+            "Peak Power (W)": "2.2"
         },
         "1505.6": {
             "Rated Voltage (V)": "9.0",
@@ -94,7 +96,8 @@
             "Internal Resistance (mΩ)": "8100.0",
             "Torque Constant (Nm/A)": "0.0059",
             "Peak Current (A)": "1.111",
-            "Continuous Current (A)": "0.5"
+            "Continuous Current (A)": "0.5",
+            "Peak Power (W)": "2.2"
         },
         "1118.8": {
             "Rated Voltage (V)": "12.0",
@@ -104,7 +107,8 @@
             "Internal Resistance (mΩ)": "14500.0",
             "Torque Constant (Nm/A)": "0.0079",
             "Peak Current (A)": "0.828",
-            "Continuous Current (A)": "0.38"
+            "Continuous Current (A)": "0.38",
+            "Peak Power (W)": "2.1"
         },
         "1233.3": {
             "Rated Voltage (V)": "12.0",
@@ -114,7 +118,8 @@
             "Internal Resistance (mΩ)": "11500.0",
             "Torque Constant (Nm/A)": "0.0073",
             "Peak Current (A)": "1.043",
-            "Continuous Current (A)": "0.42"
+            "Continuous Current (A)": "0.42",
+            "Peak Power (W)": "2.8"
         }
     }
 }
