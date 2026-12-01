@@ -32,7 +32,7 @@
     "Max Winding Temperature (°C)": "not published",
     "IP Rating": "not published",
     "Cooling": "not published",
-    "Base Type": "not published",
+    "Base Type": "Closed Bottom",
     "Base Material": "not published",
     "Bell Type": "not published",
     "Bell Material": "not published",
@@ -44,7 +44,7 @@
     "Cable length (mm)": "200.0",
     "Cable Gauge (AWG)": "not published",
     "Connector": "6mm bullet",
-    "Sensors": "not published",
+    "Sensors": "Hall, Thermistor",
     "Integrated Controller": "none",
     "Shaft Diameter (external) (mm)": "5.0",
     "Shaft Diameter (internal) (mm)": "not published",
@@ -58,7 +58,7 @@
     "Bearing Thickness": "not published",
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
-    "Number of Mounting Screws": "not published",
-    "Mounting Screw Thread": "not published",
+    "Number of Mounting Screws": "4, 4",
+    "Mounting Screw Thread": "M3, M4",
     "Link": "https://www.x-teamrc.com/product/x-team-4280-sensored-brushless-motor-for-1-8th-car-model/"
 }
