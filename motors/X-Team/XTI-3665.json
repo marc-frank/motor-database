@@ -1,0 +1,109 @@
+{
+    "Image": "https://www.x-teamrc.com/wp-content/uploads/2021/11/1-33.jpg",
+    "Manufacturer": "X-Team",
+    "Name": "XTI-3665",
+    "Application": "RC Car, RC Boat, RC Airplane",
+    "Price ($)": "not published",
+    "Stator Diameter (mm)": "not published",
+    "Stator Height (mm)": "not published",
+    "Stator Configuration": "12N4P",
+    "Pole Count": "4",
+    "Stator Material": "not published",
+    "Stator Lamination Thickness (mm)": "not published",
+    "Flux Direction": "Radial",
+    "KV (RPM/V)": [
+        "4500",
+        "3800",
+        "3200",
+        "2850",
+        "2650",
+        "2400",
+        "2200",
+        "1800",
+        "1600",
+        "1450",
+        "1200"
+    ],
+    "Back-EMF Constant (V/krpm)": "not published",
+    "Back-EMF Basis": "",
+    "Torque Constant (Nm/A)": "not published",
+    "Rated Torque (Nm)": "not published",
+    "Peak Torque (Nm)": "not published",
+    "Internal Resistance (mΩ)": "not published",
+    "Rated Voltage (V)": "not published",
+    "Cell Count (S)": "not published",
+    "Continuous Current (A)": "not published",
+    "Peak Current (A)": "",
+    "Continuous Power (W)": "not published",
+    "Peak Power (W)": "1800.0",
+    "Winding Type": "not published",
+    "Enamel Type": "not published",
+    "Insulation Class": "not published",
+    "Max Winding Temperature (°C)": "not published",
+    "IP Rating": "not published",
+    "Cooling": "not published",
+    "Base Type": "not published",
+    "Base Material": "not published",
+    "Bell Type": "not published",
+    "Bell Material": "not published",
+    "Outer Diameter (mm)": "36.0",
+    "Length (mm)": "65.0",
+    "Overall Length (mm)": "not published",
+    "Weight (incl. Cable) (g)": "269.0",
+    "Weight (excl. Cable) (g)": "not published",
+    "Cable length (mm)": "80.0",
+    "Cable Gauge (AWG)": "not published",
+    "Connector": "4mm bullet",
+    "Sensors": "none",
+    "Integrated Controller": "none",
+    "Shaft Diameter (external) (mm)": "5.0",
+    "Shaft Diameter (internal) (mm)": "not published",
+    "Shaft Type": "Solid",
+    "Shaft Material": "not published",
+    "Shaft Retention": "not published",
+    "Gear Ratio": "1:1",
+    "Bearing Type": "not published",
+    "Bearing Outer Diameter": "not published",
+    "Bearing Inner Diameter": "not published",
+    "Bearing Thickness": "not published",
+    "Magnet Type": "Neodymium",
+    "Mounting Pattern Diameter (mm)": "25.0",
+    "Number of Mounting Screws": "4",
+    "Mounting Screw Thread": "M3",
+    "Link": "https://www.x-teamrc.com/product/x-team-xti-3665-inrunner-brushless-motor-for-1-10th-r-c-car/",
+    "Per-KV Values": {
+        "4500": {
+            "Peak Current (A)": "164.0"
+        },
+        "3800": {
+            "Peak Current (A)": "138.0"
+        },
+        "3200": {
+            "Peak Current (A)": "113.0"
+        },
+        "2850": {
+            "Peak Current (A)": "100.0"
+        },
+        "2650": {
+            "Peak Current (A)": "95.0"
+        },
+        "2400": {
+            "Peak Current (A)": "86.0"
+        },
+        "2200": {
+            "Peak Current (A)": "78.0"
+        },
+        "1800": {
+            "Peak Current (A)": "64.0"
+        },
+        "1600": {
+            "Peak Current (A)": "58.0"
+        },
+        "1450": {
+            "Peak Current (A)": "53.0"
+        },
+        "1200": {
+            "Peak Current (A)": "43.0"
+        }
+    }
+}
