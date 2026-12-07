@@ -107,6 +107,9 @@ Data rules and formats are in `.github/CONTRIBUTING.md`; this section is about *
 - Maker manuals, catalog PDFs and spare-part pages: bearing sets often state the bearing size.
 - Cloudflare- or JS-rendered sites (getfpv, t-hobby, mad-motor, brotherhobby) need a headless
   browser; plain curl gets a challenge page.
+- The owner allows browsing as regular Chrome: when a site answers 403 to curl or to default
+  headless Chromium (portescap.com, getfpv), set a normal desktop Chrome User-Agent, e.g.
+  `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36`.
 
 ### Before reporting done
 
