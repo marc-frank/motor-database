@@ -3,7 +3,7 @@
     "Manufacturer": "Tiny Whoop",
     "Name": "802EX HEX Edition",
     "Application": "FPV Drone",
-    "Price ($)": "9.75",
+    "Price ($)": "",
     "Stator Diameter (mm)": "8.0",
     "Stator Height (mm)": "2.0",
     "Stator Configuration": "not published",
@@ -12,8 +12,13 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
+        "19000",
         "20500",
-        "22000"
+        "22000",
+        "25000",
+        "27000",
+        "30000",
+        "33000"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -41,13 +46,13 @@
     "Length (mm)": "not published",
     "Overall Length (mm)": "14.9",
     "Weight (incl. Cable) (g)": "1.7",
-    "Weight (excl. Cable) (g)": "1.7",
+    "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
     "Connector": "JST-1.25",
     "Sensors": "none",
     "Integrated Controller": "none",
-    "Shaft Diameter (external) (mm)": "1.0",
+    "Shaft Diameter (external) (mm)": "",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
@@ -63,13 +68,47 @@
     "Mounting Screw Thread": "not published",
     "Link": "",
     "Per-KV Values": {
+        "19000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/signal-2024-07-01-124309_006.png",
+            "Price ($)": "10.00",
+            "Shaft Diameter (external) (mm)": "1.0",
+            "Link": "https://www.tinywhoop.com/products/802ex-19-000kv-hex-edition-secret-advantage"
+        },
         "20500": {
             "Image": "https://cdn.shopify.com/s/files/1/1368/1453/products/339806191_523830273298024_5364597227175274606_n.jpg",
+            "Price ($)": "10.00",
+            "Shaft Diameter (external) (mm)": "1.0",
             "Link": "https://www.tinywhoop.com/products/802ex-20-500kv-hex-edition-unibell-brushless-motors"
         },
         "22000": {
             "Image": "https://cdn.shopify.com/s/files/1/1368/1453/products/339588486_256925680109559_5233872031188983892_n.jpg",
+            "Price ($)": "9.75",
+            "Shaft Diameter (external) (mm)": "1.0",
             "Link": "https://www.tinywhoop.com/products/802ex-22-000kv-hex-edition-unibell-brushless-motors"
+        },
+        "25000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/signal-2023-12-21-133529_003.jpg",
+            "Price ($)": "9.75",
+            "Shaft Diameter (external) (mm)": "1.0",
+            "Link": "https://www.tinywhoop.com/products/802ex-25-000kv-hex-edition-unibell-brushless-motors"
+        },
+        "27000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/signal-2023-12-21-133529_004.jpg",
+            "Price ($)": "9.75",
+            "Shaft Diameter (external) (mm)": "1.0",
+            "Link": "https://www.tinywhoop.com/products/802ex-27-000kv-hex-edition-unibell-brushless-motors"
+        },
+        "30000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/signal-2023-12-21-133529_002.jpg",
+            "Price ($)": "11.25",
+            "Shaft Diameter (external) (mm)": "1.0",
+            "Link": "https://www.tinywhoop.com/products/802ex-30-000kv-hex-edition-unibell-brushless-motors"
+        },
+        "33000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/802ex33kkv.jpg",
+            "Price ($)": "10.00",
+            "Shaft Diameter (external) (mm)": "not published",
+            "Link": "https://www.tinywhoop.com/products/802ex-33-000kv-hex-edition-unibell-brushless-motors"
         }
     }
 }
