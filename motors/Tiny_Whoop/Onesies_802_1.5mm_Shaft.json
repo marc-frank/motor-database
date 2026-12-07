@@ -1,7 +1,7 @@
 {
-    "Image": "https://cdn.shopify.com/s/files/1/1368/1453/products/117368926_587286395493718_7890718946339222661_n.jpg",
+    "Image": "",
     "Manufacturer": "Tiny Whoop",
-    "Name": "Onesies 802 Deuce Juice",
+    "Name": "Onesies 802 (1.5 mm Shaft)",
     "Application": "FPV Drone",
     "Price ($)": "10.00",
     "Stator Diameter (mm)": "8.0",
@@ -12,7 +12,8 @@
     "Stator Lamination Thickness (mm)": "not published",
     "Flux Direction": "Radial",
     "KV (RPM/V)": [
-        "22000"
+        "25000",
+        "27000"
     ],
     "Back-EMF Constant (V/krpm)": "not published",
     "Back-EMF Basis": "",
@@ -43,10 +44,10 @@
     "Weight (excl. Cable) (g)": "not published",
     "Cable length (mm)": "not published",
     "Cable Gauge (AWG)": "not published",
-    "Connector": "not published",
+    "Connector": "JST-1.25",
     "Sensors": "none",
     "Integrated Controller": "none",
-    "Shaft Diameter (external) (mm)": "not published",
+    "Shaft Diameter (external) (mm)": "1.5",
     "Shaft Diameter (internal) (mm)": "not published",
     "Shaft Type": "Solid",
     "Shaft Material": "not published",
@@ -59,6 +60,16 @@
     "Magnet Type": "not published",
     "Mounting Pattern Diameter (mm)": "not published",
     "Number of Mounting Screws": "3",
-    "Mounting Screw Thread": "not published",
-    "Link": "https://www.tinywhoop.com/products/double-deuce-juice-802-22-000kv"
+    "Mounting Screw Thread": "M1.4",
+    "Link": "",
+    "Per-KV Values": {
+        "25000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/files/signal-2024-09-27-125726_002.jpg",
+            "Link": "https://www.tinywhoop.com/products/802-25-000kv-1-5mm-shaft-snowblowers-tiny-whoop-onsies-brushless-motors"
+        },
+        "27000": {
+            "Image": "https://cdn.shopify.com/s/files/1/1368/1453/products/325247600_517621360187691_7908110619924782821_n.jpg",
+            "Link": "https://www.tinywhoop.com/products/copy-of-802-27000kv-tiny-whoop-danger-onesies-brushless-motors-bottle-rockets-1"
+        }
+    }
 }
